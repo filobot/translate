@@ -14,15 +14,15 @@
             "channel": {
               "name": "channel",
               "description": "Channel where you want to set the cooldown."
-            },
-            "reset": {
-              "description": "Reset the cooldown of a channel.",
-              "arguments": {
-                "channel": {
-                  "name": "channel",
-                  "description": "Channel where you want to reset the cooldown."
-                }
-              }
+            }
+          }
+        },
+        "reset": {
+          "description": "Reset the cooldown of a channel.",
+          "arguments": {
+            "channel": {
+              "name": "channel",
+              "description": "Channel where you want to reset the cooldown."
             }
           }
         }
@@ -107,7 +107,11 @@
         },
         "temporary": {
           "name": "temporary",
-          "description": "Specify if you want to grant temporary or permanent membership."
+          "description": "Specify if you want to grant temporary or permanent membership.",
+          "choices": {
+            "true": "Yes",
+            "false": "No"
+          }
         },
         "max-age": {
           "name": "max-age",
@@ -119,7 +123,11 @@
         },
         "force": {
           "name": "force",
-          "description": "Force the creation of the invite."
+          "description": "Force the creation of the invite.",
+          "choices": {
+            "true": "Yes",
+            "false": "No"
+          }
         }
       }
     }

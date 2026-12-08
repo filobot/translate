@@ -94,5 +94,7 @@
   "TYPE": "Type",
   "VALUE": "Value",
   "SANCTIONS": "Sanctions",
-  "BLACKLISTED": "Blacklisted"
+  "BLACKLISTED": "Blacklisted",
+  "AFTER_EARLIER_REQUESTS": "after earlier requests",
+  "USERS": "Users"
 }

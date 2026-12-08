@@ -1,0 +1,58 @@
+{
+  "name": "roles",
+  "description": "Manage roles in an advanced way",
+  "subcommands": {
+    "muted": {
+      "name": "muted",
+      "description": "Create or select the muted role",
+      "arguments": {
+        "role": {
+          "name": "role",
+          "description": "Role to use for mutes"
+        }
+      }
+    },
+    "permissions": {
+      "name": "permissions",
+      "description": "Set Filo permissions for a role",
+      "arguments": {
+        "role": {
+          "name": "role",
+          "description": "Role to configure"
+        },
+        "permission": {
+          "name": "permission",
+          "description": "Filo permissions bitfield"
+        }
+      }
+    },
+    "remove": {
+      "name": "remove",
+      "description": "Remove a role from the settings",
+      "arguments": {
+        "role": {
+          "name": "role",
+          "description": "Role ID or mention"
+        }
+      }
+    },
+    "view": {
+      "name": "view",
+      "description": "View the guild role settings"
+    },
+    "reset": {
+      "name": "reset",
+      "description": "Reset the guild role settings",
+      "arguments": {
+        "confirmation": {
+          "name": "confirmation",
+          "description": "Confirm the reset",
+          "choices": {
+            "true": "Yes",
+            "false": "No"
+          }
+        }
+      }
+    }
+  }
+}
