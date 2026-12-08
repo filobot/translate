@@ -43,5 +43,6 @@
   "VIEW_CREATOR_MONETIZATION_ANALYTICS": "View Creator Monetization Analytics",
   "USE_SOUNDBOARD": "Use Soundboard",
   "USE_EXTERNAL_SOUNDS": "Use External Sounds",
-  "SEND_VOICE_MESSAGES": "Send Voice Messages"
+  "SEND_VOICE_MESSAGES": "Send Voice Messages",
+  "PIN_MESSAGES": "Pin Messages"
 }
