@@ -111,8 +111,10 @@
       "SOFTBAN": "Soft ban a user from the server",
       "TEMPBAN": "Temporarily ban a user from the server.",
       "TEMPMUTE": "Temporarily mute a user from the server",
+      "TIMEOUT": "Timeout a user from the server.",
       "UNBAN": "Remove the ban from a user",
       "UNMUTE": "Remove the mute from a user",
+      "UNTIMEOUT": "Remove the timeout from a user.",
       "UNWARN": "Remove a warn from a user",
       "WARN": "Warn a user from the server"
     },
