@@ -1,4 +1,7 @@
 {
+  "COMMAND_UNAVAILABLE": "This command is not available in this version of Filo.",
+  "INTERACTION_UNAVAILABLE": "This interaction is no longer available.",
+  "TEST_SERVER_ONLY": "This Filo instance is limited to its test server.",
   "SOMETHING_WENT_WRONG": "Something went wrong while trying to execute that action",
   "GENERIC_ERROR": "Contact us for further instructions on what happened.",
   "GUILD_REQUIRED": "This action requires the bot to be added to the guild.",
@@ -85,5 +88,10 @@
   "MAX_NUMBER_OF_NOTIFICATION_ROLES_CONFIGURED": "This module has reached the maximum number of notification roles ({{number}}).",
   "MAX_CONDITIONALS_REACHED": "This level has reached the maximum number of conditionals ({{number}}).",
   "NO_CONDITIONALS_CONFIGURED": "This level doesn't have any conditionals configured.",
-  "SEARCH_FOR_ADULTS": "This search is for adults only and therefore can't be performed."
+  "SEARCH_FOR_ADULTS": "This search is for adults only and therefore can't be performed.",
+  "MUTED_ROLE_OVERWRITES_FAILED": "The Muted role was not set. Overwrites could not be installed in {{channels}}.",
+  "MUTED_ROLE_CLEANUP_FAILED": "Filo could not remove the newly created role <@&{{id}}>. Delete it manually to clear its overwrites.",
+  "ROLE_SETTINGS_CHANGED": "The role settings changed while this action was running. Please try again.",
+  "NO_MESSAGES_PURGED": "No messages were eligible for deletion.",
+  "ROLE_CHANGE_UNCONFIRMED": "Filo could not confirm whether the role change was applied. Check the member's roles before trying again."
 }
