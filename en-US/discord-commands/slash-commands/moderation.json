@@ -1,0 +1,38 @@
+{
+  "name": "moderation",
+  "description": "Manage moderation settings",
+  "subcommands": {
+    "dm-notifications": {
+      "name": "dm-notifications",
+      "description": "Set moderation DM notifications",
+      "arguments": {
+        "action": {
+          "name": "action",
+          "description": "Notification setting",
+          "choices": {
+            "true": "Enable",
+            "false": "Disable"
+          }
+        }
+      }
+    },
+    "view": {
+      "name": "view",
+      "description": "View moderation settings"
+    },
+    "reset": {
+      "name": "reset",
+      "description": "Reset moderation settings",
+      "arguments": {
+        "confirmation": {
+          "name": "confirmation",
+          "description": "Confirm the reset",
+          "choices": {
+            "true": "Yes",
+            "false": "No"
+          }
+        }
+      }
+    }
+  }
+}

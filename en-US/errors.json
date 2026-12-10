@@ -76,6 +76,7 @@
   "INVALID_MORSE_CODE": "The morse code you specified is invalid.",
   "SETUP_MENU_EXPIRED": "The setup menu has expired, this may be because another setup menu has been opened, otherwise **[contact us]({{url}})**.",
   "PENDING_SANCTIONS": "**[{{user.tag}}]({{url}})** ({{user.id}}) has one or more sanctions pending processing.",
+  "SANCTION_OUTCOME_UNCONFIRMED": "Filo could not confirm the sanction and its case. Check Discord and the case history before trying again.",
   "MISSING_REASON": "You must specify a reason to continue.",
   "IGNORED_ROLE_NOT_CONFIGURED": "The ignored role hasn't been configured yet.",
   "ACTION_UNAVAILABLE_IN_THIS_CHANNEL": "This action isn't available in this channel.",
