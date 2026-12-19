@@ -170,12 +170,15 @@
       "WEBSITE": "Get the link to Filo's Website",
       "WIKI": "Get the link to Filo's Wiki"
     },
-    "COMMANDS": "Get the list of bot commands or information about a command",
-    "FLAGS": "Show your flags or that of another specific user",
-    "HELP": "Get basic help on the bot",
-    "PING": "Get the latency from Filo and from the Discord API",
-    "ROLES": "Manage roles in an advanced way",
-    "SETUP": "Configure the modules and behavior of Filo"
+    "CORE": {
+      "COMMANDS": "Get the list of bot commands or information about a command",
+      "FLAGS": "Show your flags or that of another specific user",
+      "HELP": "Get basic help on the bot",
+      "MODERATION": "Manage moderation settings",
+      "PING": "Get the latency from Filo and from the Discord API",
+      "ROLES": "Manage roles in an advanced way",
+      "SETUP": "Configure the modules and behavior of Filo"
+    }
   },
   "REQUIRED_FILO_PERMISSIONS": "Required Filo permissions",
   "REQUIRED_USER_PERMISSIONS": "Required user permissions",
