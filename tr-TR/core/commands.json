@@ -68,28 +68,12 @@
       "WAIFU": "Rastgele bir waifu resmi gönder"
     },
     "CORE": {
-      "CLUSTER": "Geçerli Filo kümesi hakkında bilgi alın",
       "COMMANDS": "Bot komutlarının listesini veya bir komut hakkında bilgi alın",
-      "DISCORD": "Filo'nun Discord Sunucusunun bağlantısını alın",
-      "DONATE": "Bot için yapılan bağışlar hakkında bilgi alın",
       "FLAGS": "Kendi bayraklarınızı veya başka bir kullanıcının bayraklarını gösterin",
-      "GITHUB": "Filo'nun GitHub bağlantısını alın",
       "HELP": "Bot üzerinde temel yardım alın",
-      "INFO": "Bot hakkında bilgi alın",
-      "INVITE": "Önerilen Filo's davetiyesini alın",
       "PING": "Filo'dan ve Discord API'sinden gecikme süresini alın",
-      "PRIVACY": "Filo'nun Gizlilik Politikası bağlantısını alın",
       "ROLES": "Rolleri gelişmiş bir şekilde yönetin",
-      "SETUP": "Filo'nun modüllerini ve davranışını yapılandırma",
-      "STATISTICS": "Filo'nun küresel istatistiklerini alın",
-      "STATUS": "Filo'nun Durumuna ilişkin bağlantıyı alın",
-      "SUPPORT": "Nasıl destek alabileceğiniz hakkında bilgi alın",
-      "TERMS": "Filo'nun Hüküm ve Koşullarının bağlantısını alın",
-      "TWITTER": "Filo'nun Twitter bağlantısını alın",
-      "VOTE": "Filo'nun oylama sayfalarının bağlantısını alın",
-      "VOTES": "Filo'nun tüm oylama sayfalarının oy sayacını alın",
-      "WEBSITE": "Filo'nun Web Sitesinin bağlantısını alın",
-      "WIKI": "Filo'nun Wiki'sinin bağlantısını alın"
+      "SETUP": "Filo'nun modüllerini ve davranışını yapılandırma"
     },
     "ECONOMY": {
       "CREDITS": "Mevcut kredilerinizi veya bir kullanıcının kredilerini alın",

@@ -68,28 +68,12 @@
       "WAIFU": "Senden Sie ein zufälliges Bild einer Waifu"
     },
     "CORE": {
-      "CLUSTER": "Informationen über den aktuellen Filo-Cluster abrufen",
       "COMMANDS": "Die Liste der Bot-Befehle oder Informationen über einen Befehl abrufen",
-      "DISCORD": "Holen Sie sich den Link zu Filo's Discord Server",
-      "DONATE": "Informationen über Spenden für den Bot erhalten",
       "FLAGS": "Zeigen Sie Ihre Flaggen oder die eines bestimmten anderen Benutzers",
-      "GITHUB": "Den Link zu Filo GitHub erhalten",
       "HELP": "Grundlegende Hilfe für den Bot erhalten",
-      "INFO": "Informationen über den Bot abrufen",
-      "INVITE": "Holen Sie sich die empfohlene Filo Einladung",
       "PING": "Holen Sie sich die Latenz von Filo und von der Discord-API",
-      "PRIVACY": "Link zu den Datenschutzbestimmungen von Filo",
       "ROLES": "Rollen auf fortschrittliche Weise verwalten",
-      "SETUP": "Konfigurieren Sie die Module und das Verhalten von Filo",
-      "STATISTICS": "Holen Sie sich Filo Gesamtstatistiken",
-      "STATUS": "Holen Sie sich den Link zu Filo Status",
-      "SUPPORT": "Erhalten Sie Informationen darüber, wie Sie Unterstützung erhalten können",
-      "TERMS": "Hier der Link zu den Allgemeinen Geschäftsbedingungen von Filo",
-      "TWITTER": "Holen Sie sich den Link zu Filo Twitter",
-      "VOTE": "Link zu den Abstimmungsseiten von Filo",
-      "VOTES": "Den Stimmenzähler aller Abstimmungsseiten von Filo abrufen",
-      "WEBSITE": "Link zur Website von Filo",
-      "WIKI": "Holen Sie sich den Link zu Filo Wiki"
+      "SETUP": "Konfigurieren Sie die Module und das Verhalten von Filo"
     },
     "ECONOMY": {
       "CREDITS": "Ihre aktuellen Credits oder die Credits eines Benutzers abrufen",
