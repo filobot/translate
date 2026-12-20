@@ -1,5 +1,5 @@
 {
-  "description": "获取一个 CSGO 玩家的统计数据。",
+  "description": "获取一个 CS2 玩家的统计数据。",
   "arguments": {
     "player": {
       "name": "玩家",

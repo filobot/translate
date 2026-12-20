@@ -1,5 +1,5 @@
 {
-  "description": "Get the statistics of a CSGO player.",
+  "description": "Get the statistics of a CS2 player.",
   "arguments": {
     "player": {
       "name": "player",
