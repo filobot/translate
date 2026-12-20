@@ -1,13 +1,9 @@
 {
-  "GUILD": "ギルド",
-  "GUILDS": "ギルド",
   "GUILD_ID": "ギルド ID",
-  "NSFW_LEVEL": "NSFW レベル",
   "PREMIUM_TIER": "プレミアム・ティア",
   "EXPLICIT_CONTENT_FILTER": "明示的なコンテンツフィルター",
   "MEMBERS_WITHOUT_ROLES": "役割のないメンバー",
   "ALL_MEMBERS": "全メンバー",
-  "MFA_LEVEL": "MFA レベル",
   "GUILD_OWNER": "ギルドオーナー",
   "BOOSTS": "ブースト",
   "MODERATION_LEVEL": "モデュレーションレベル",

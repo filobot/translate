@@ -1,13 +1,9 @@
 {
-  "GUILD": "Serveur",
-  "GUILDS": "Serveurs",
   "GUILD_ID": "ID du Serveur",
-  "NSFW_LEVEL": "Niveau NSFW",
   "PREMIUM_TIER": "Niveau Premium",
   "EXPLICIT_CONTENT_FILTER": "Filtre de contenu explicite",
   "MEMBERS_WITHOUT_ROLES": "Membres sans rôle",
   "ALL_MEMBERS": "Tous les membres",
-  "MFA_LEVEL": "Niveau de l'A2F",
   "GUILD_OWNER": "Propriétaire du serveur",
   "BOOSTS": "Boosts",
   "MODERATION_LEVEL": "Niveau de modération",
