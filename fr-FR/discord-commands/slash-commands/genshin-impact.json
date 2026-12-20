@@ -10,24 +10,5 @@
     "random": {
       "description": "Obtenez des fonds d'écran aléatoires entre l'ordinateur et le mobile."
     }
-  },
-  "subcommand_groups": {
-    "cards": {
-      "description": "Obtenez un fond d'écran aléatoire.",
-      "subcommands": {
-        "characters": {
-          "description": "Obtenez une carte de personnage au hasard."
-        },
-        "equipments": {
-          "description": "Obtenez une carte d'équipement aléatoire."
-        },
-        "events": {
-          "description": "Obtenez une carte d'évènement aléatoire."
-        },
-        "supports": {
-          "description": "Obtenez une carte de soutien aléatoire."
-        }
-      }
-    }
   }
 }

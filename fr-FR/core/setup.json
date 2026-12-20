@@ -4,10 +4,6 @@
     "DESCRIPTION": "Commencez à configurer Filo en sélectionnant la catégorie de modules que vous souhaitez configurer et sélectionnez ensuite le module avec lequel vous souhaitez opérer.\n\n**Vous avez besoin d'un guide de référence ? Ne vous inquiétez pas !**\nEn **[cliquant ici]({{url}})**, vous serez redirigé vers le wiki de Filo, qui contient des informations sur la façon dont configurer n'importe quoi.\n\n**Trop compliqué ?**\n**[Contactez-nous]({{url2}})** si vous avez des questions ou si vous avez besoin d'éclaircissements supplémentaires.",
     "SELECT_A_MODULE_CATEGORY": {
       "PLACEHOLDER": "Sélectionnez une catégorie de module",
-      "ADMINISTRATION": {
-        "LABEL": "Modules d'Administration",
-        "DESCRIPTION": "Modules pour vous aider dans l'administration de votre serveur."
-      },
       "COMMUNITY": {
         "LABEL": "Modules communautaires",
         "DESCRIPTION": "Des modules pour vous aider à améliorer l'expérience dans votre communauté."
@@ -131,8 +127,7 @@
             "ADD": {
               "LABEL": "Ajouter des rôles de notification",
               "DESCRIPTION": "Ajouter les rôles qui seront notifiés lorsqu'un signalement est envoyé.",
-              "COMPLETED": "Vous avez ajouté le rôle **{{role.mention}}** ({{role.id}}) comme rôle de notification avec succès.",
-              "COMPLETED_ALTERNATIVE": "Vous avez ajouté les rôles **{{number}}** comme rôles de notification avec succès."
+              "COMPLETED": "Vous avez ajouté le rôle **{{role.mention}}** ({{role.id}}) comme rôle de notification avec succès."
             },
             "SET": {
               "LABEL": "Définir les rôles de notification",

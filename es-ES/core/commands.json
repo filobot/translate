@@ -36,11 +36,8 @@
     "DEVELOPER": "Comandos del desarrollador.",
     "PRIVATE": "Comandos privados."
   },
-  "GENERIC_CATEGORY_DESCRIPTION": "Comandos de la categoría {{category}}.",
   "MULTIPLE_COMMANDS": "Se han encontrado varios comandos con el mismo nombre. Seleccione el comando que quieres consultar a continuación.",
-  "SELECT_A_COMMAND": "Seleccione el comando que quieres consultar.",
   "SELECT_A_CATEGORY": "Seleccionar la categoría que quieres consultar.",
-  "COMMAND_SELECTED": "Has seleccionado correctamente el comando.",
   "COMMAND_DESCRIPTIONS": {
     "ADMINISTRATION": {
       "CHANNEL": "Gestiona un canal",
@@ -82,18 +79,14 @@
     },
     "FUN": {
       "8BALL": "Haz una pregunta a la bola 8 y te responderá sabiamente",
-      "CHUCKNORRIS": "Envía un meme de Chuck Norris al canal actual",
-      "DRAKE": "Envía un meme de Drake al canal actual",
       "JOKE": "Envía un chiste aleatorio al canal actual",
       "LOVE": "Envía una imagen mostrando el amor que tienes con otro usuario al canal actual",
       "MEME": "Envía un meme aleatorio al canal actual",
       "OWOIFY": "Convertir texto a owo"
     },
     "GAME_STATISTICS": {
-      "CSGO": "Mira las estadísticas de un jugador de CSGO",
-      "FORTNITE": "Mira las estadísticas de un jugador de Fortnite",
-      "OSU": "Mira las estadísticas de un jugador de osu!",
-      "R6S": "Mira las estadísticas de un jugador de R6S"
+      "CS2": "Mira las estadísticas de un jugador de CS2",
+      "OSU": "Mira las estadísticas de un jugador de osu!"
     },
     "GAMES": {
       "COINFLIP": "Juego clásico de giro de moneda"
@@ -101,7 +94,6 @@
     "MISCELLANEOUS": {
       "ASCII": "Convierta su texto a texto ASCII",
       "AVATAR": "Muestra tu avatar o el de un usuario",
-      "FORTNITE-STORE": "Obtén un artículo aleatorio de la tienda Fortnite",
       "LYRICS": "Obtén la letra de una canción",
       "MINECRAFT": "Comandos de utilidad de Minecraft",
       "POLL": "Crea una encuesta en el canal actual",
@@ -126,11 +118,8 @@
     },
     "SERVER": {
       "ACTIVITY": "Inicia una actividad en un canal de voz",
-      "CHANNEL": "Obtén la información de un canal",
-      "INVITE": "Genera una invitación para un canal",
       "NEWS": "Sigue u obtén información sobre nuestros canales de noticias",
       "REPORT": "Informa del comportamiento de un usuario a un moderador del servidor",
-      "ROLE": "Obtén la información de un rol",
       "SERVER": "Obtén información acerca del servidor"
     },
     "SETTINGS": {

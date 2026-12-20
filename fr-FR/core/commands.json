@@ -36,11 +36,8 @@
     "DEVELOPER": "Commandes du développeur.",
     "PRIVATE": "Commandes privées."
   },
-  "GENERIC_CATEGORY_DESCRIPTION": "Commandes de la catégorie {{category}}.",
   "MULTIPLE_COMMANDS": "Plusieurs commandes portant le même nom ont été trouvées. Sélectionnez la commande que vous souhaitez consulter ci-dessous.",
-  "SELECT_A_COMMAND": "Sélectionnez la commande que vous souhaitez consulter.",
   "SELECT_A_CATEGORY": "Sélectionnez la catégorie que vous souhaitez consulter.",
-  "COMMAND_SELECTED": "Vous avez sélectionné la commande avec succès.",
   "COMMAND_DESCRIPTIONS": {
     "ADMINISTRATION": {
       "CHANNEL": "Gérez un salon",
@@ -82,18 +79,14 @@
     },
     "FUN": {
       "8BALL": "Posez une question à la 8ball et elle vous répondra avec sagesse",
-      "CHUCKNORRIS": "Envoyez un mème de Chuck Norris dans le salon",
-      "DRAKE": "Envoyez un mème de Drake dans le salon",
       "JOKE": "Envoyez une blague aléatoire dans le salon",
       "LOVE": "Envoyez une image montrant l'amour que vous portez à un autre utilisateur sur le salon",
       "MEME": "Envoyez un mème aléatoire dans le salon",
       "OWOIFY": "Convertissez un texte en owo"
     },
     "GAME_STATISTICS": {
-      "CSGO": "Obtenez les statistiques d'un joueur CSGO",
-      "FORTNITE": "Obtenez les statistiques d'un joueur Fortnite",
-      "OSU": "Obtenez les statistiques d'un joueur osu!",
-      "R6S": "Obtenez les statistiques d'un joueur R6S"
+      "CS2": "Obtenez les statistiques d'un joueur CS2",
+      "OSU": "Obtenez les statistiques d'un joueur osu!"
     },
     "GAMES": {
       "COINFLIP": "Jeu classique de pile ou face"
@@ -101,7 +94,6 @@
     "MISCELLANEOUS": {
       "ASCII": "Convertissez votre texte en texte ASCII",
       "AVATAR": "Montrez votre avatar ou celui d'un utilisateur",
-      "FORTNITE-STORE": "Obtenez un objet aléatoire dans la boutique Fortnite",
       "LYRICS": "Obtenez les paroles d'une chanson",
       "MINECRAFT": "Commandes utilitaires Minecraft",
       "POLL": "Créez un sondage sur le salon actuel",
@@ -126,11 +118,8 @@
     },
     "SERVER": {
       "ACTIVITY": "Démarrer une activité dans un salon vocal",
-      "CHANNEL": "Obtenez les informations d'un salon",
-      "INVITE": "Générez une invitation pour un salon",
       "NEWS": "Suivez ou obtenez des informations sur nos salons d'information",
       "REPORT": "Signalez le comportement d'un utilisateur à un modérateur du serveur",
-      "ROLE": "Obtenez des informations sur un rôle",
       "SERVER": "Obtenez des informations sur le serveur"
     },
     "SETTINGS": {
