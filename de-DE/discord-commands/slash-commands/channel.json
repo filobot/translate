@@ -14,15 +14,6 @@
             "channel": {
               "name": "kanal",
               "description": "Kanal, für den Sie die Abklingzeit festlegen möchten."
-            },
-            "reset": {
-              "description": "Setzt die Abklingzeit eines Kanals zurück.",
-              "arguments": {
-                "channel": {
-                  "name": "kanal",
-                  "description": "Kanal, in dem Sie die Abklingzeit zurücksetzen möchten."
-                }
-              }
             }
           }
         }

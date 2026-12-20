@@ -1,13 +1,9 @@
 {
-  "GUILD": "Gremi",
-  "GUILDS": "Gremis",
   "GUILD_ID": "ID del gremi",
-  "NSFW_LEVEL": "Nivell NSFW",
   "PREMIUM_TIER": "Nivell prèmium",
   "EXPLICIT_CONTENT_FILTER": "Filtre de contingut explícit",
   "MEMBERS_WITHOUT_ROLES": "Membres sense rols",
   "ALL_MEMBERS": "Tots els membres",
-  "MFA_LEVEL": "Nivell MFA",
   "GUILD_OWNER": "Propietari del gremi",
   "BOOSTS": "Millores",
   "MODERATION_LEVEL": "Nivell de moderació",

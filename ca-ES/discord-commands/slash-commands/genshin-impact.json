@@ -10,24 +10,5 @@
     "random": {
       "description": "Obté un fons d'escriptori aleatori entre ordinador i mòbil."
     }
-  },
-  "subcommand_groups": {
-    "cards": {
-      "description": "Obté un fons d'escriptori de carta.",
-      "subcommands": {
-        "characters": {
-          "description": "Obté una carta de personatge aleatòria."
-        },
-        "equipments": {
-          "description": "Obté una carta d'equipament aleatòria."
-        },
-        "events": {
-          "description": "Obté una carta d'esdeveniment aleatòria."
-        },
-        "supports": {
-          "description": "Obté una carta de suport aleatòria."
-        }
-      }
-    }
   }
 }

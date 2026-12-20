@@ -36,11 +36,8 @@
     "DEVELOPER": "Ordres del desenvolupador.",
     "PRIVATE": "Ordres privades."
   },
-  "GENERIC_CATEGORY_DESCRIPTION": "Ordres de la categoria {{category}}.",
   "MULTIPLE_COMMANDS": "S'han trobat diverses ordres amb el mateix nom. Seleccioni l'ordre que vols consultar a continuació.",
-  "SELECT_A_COMMAND": "Seleccioni l'ordre que vols consultar.",
   "SELECT_A_CATEGORY": "Seleccionar la categoria que vols consultar.",
-  "COMMAND_SELECTED": "Has seleccionat correctament l'ordre.",
   "COMMAND_DESCRIPTIONS": {
     "ADMINISTRATION": {
       "CHANNEL": "Gestiona un canal",
@@ -82,18 +79,14 @@
     },
     "FUN": {
       "8BALL": "Fes una pregunta a la bola 8 i et respondrà sàviament",
-      "CHUCKNORRIS": "Envia un mem de Chuck Norris al canal actual",
-      "DRAKE": "Envia un mem de Drake al canal actual",
       "JOKE": "Envia un acudit aleatori al canal actual",
       "LOVE": "Envia una imatge mostrant l'amor que tens amb altre usuari al canal actual",
       "MEME": "Envia un mem aleatori al canal actual",
       "OWOIFY": "Convertir text a owo"
     },
     "GAME_STATISTICS": {
-      "CSGO": "Mira les estadístiques d'un jugador de CSGO",
-      "FORTNITE": "Mira les estadístiques d'un jugador Fornite",
-      "OSU": "Mira les estadístiques d'un jugador d'osu",
-      "R6S": "Mira les estadístiques d'un jugador de R6S"
+      "CS2": "Mira les estadístiques d'un jugador de CS2",
+      "OSU": "Mira les estadístiques d'un jugador d'osu"
     },
     "GAMES": {
       "COINFLIP": "Joc clàssic de gir de moneda"
@@ -101,7 +94,6 @@
     "MISCELLANEOUS": {
       "ASCII": "Converteix el seu text a text ASCII",
       "AVATAR": "Mostra el teu avatar o el d'un usuari",
-      "FORTNITE-STORE": "Obté un article aleatori de la botiga de Fortnite",
       "LYRICS": "Obté la lletra d'una cançó",
       "MINECRAFT": "Ordres d'utilitat de Minecraft",
       "POLL": "Crea una enquesta en el canal actual",
@@ -126,11 +118,8 @@
     },
     "SERVER": {
       "ACTIVITY": "Inicia una activitat en un canal de veu",
-      "CHANNEL": "Obté la informació d'un canal",
-      "INVITE": "Genera una invitació per a un canal",
       "NEWS": "Segueix o obté informació sobre els nostres canals de notícies",
       "REPORT": "Informa del comportament d'un usuari a un moderador del servidor",
-      "ROLE": "Obté la informació d'un rol",
       "SERVER": "Obté informació sobre el servidor"
     },
     "SETTINGS": {

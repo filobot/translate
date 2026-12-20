@@ -1,0 +1,39 @@
+{
+  "CLUSTER": {
+    "CLUSTER": "Clúster",
+    "SHARD": "Fragment",
+    "SHARDS": "Fragments",
+    "PING": "Latència",
+    "LIBRARY": "Llibreria",
+    "NODE_VERSION": "Versió de Node",
+    "OPERATIVE_SYSTEM": "Sistema operatiu",
+    "TOTAL_SERVERS": "Servidors totals",
+    "TOTAL_USERS": "Usuaris totals",
+    "TOTAL_CACHED_CHANNELS": "Canals escorcollats totals",
+    "SERVERS": "Servidors",
+    "USERS": "Usuaris",
+    "CACHED_CHANNELS": "Canals en memòria cau"
+  },
+  "DONATE": {
+    "DONATE_TITLE": "Dona suport a Filo fent una donació!",
+    "DONATE_DESCRIPTION": "Qualsevol quantitat és benvinguda i serà molt apreciada. Per qualsevol donació superior a $1 guanyaràs una **[reward]({{url}})** en el nostre servidor.\n\nTotes les donacions que realitzis s'utilitzaran per millorar el servei i mantenir-lo."
+  },
+  "STATISTICS": {
+    "WATCHING_FILO_STATISTICS": "Veient les estadístiques de Filo",
+    "RAM": "RAM",
+    "VERSION": "Versió",
+    "UPTIME": "Temps d'activitat"
+  },
+  "SUPPORT": {
+    "FILO_SUPPORT_TITLE": "Suport de Filo",
+    "FILO_SUPPORT_DESCRIPTION": "Necessites la nostra ajuda? No et preocupis! A continuació pots veure diversos mètodes d'ajuda que et proporcionem.",
+    "FILO_SERVER": "Servidor de Filo",
+    "FILO_WIKI": "Wiki de Filo",
+    "FILO_TWITTER": "Twitter de Filo",
+    "FILO_SUPPORT_EMAIL": "Correu electrònic del suport de Filo"
+  },
+  "VOTES": {
+    "WATCHING_THE_FILO_VOTES": "Veient els vots de Filo",
+    "TOTAL_VOTES": "Votacions totals"
+  }
+}
