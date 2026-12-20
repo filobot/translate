@@ -1,13 +1,9 @@
 {
-  "GUILD": "Server",
-  "GUILDS": "Các server",
   "GUILD_ID": "ID của server",
-  "NSFW_LEVEL": "Cấp độ NSFW",
   "PREMIUM_TIER": "Hạng premium",
   "EXPLICIT_CONTENT_FILTER": "Lọc nội dung không phù hợp",
   "MEMBERS_WITHOUT_ROLES": "Các thành viên không có role",
   "ALL_MEMBERS": "Tất cả thành viên",
-  "MFA_LEVEL": "Cấp độ MFA",
   "GUILD_OWNER": "Chủ sở hữu của server",
   "BOOSTS": "Các lần boost",
   "MODERATION_LEVEL": "Cấp độ quản lý",
