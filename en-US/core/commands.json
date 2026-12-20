@@ -67,6 +67,16 @@
       "TRAP": "Send a random image of a trap",
       "WAIFU": "Send a random image of a waifu"
     },
+    "CORE": {
+      "BOT": "Information, links and statistics about Filo",
+      "COMMANDS": "Get the list of bot commands or information about a command",
+      "FLAGS": "Show your flags or that of another specific user",
+      "HELP": "Get basic help on the bot",
+      "MODERATION": "Manage moderation settings",
+      "PING": "Get the latency from Filo and from the Discord API",
+      "ROLES": "Manage roles in an advanced way",
+      "SETUP": "Configure the modules and behavior of Filo"
+    },
     "ECONOMY": {
       "CREDITS": "Get your current credits or a user's credits",
       "DAILY": "Claim your daily credits or gift them to a user",
@@ -111,8 +121,10 @@
       "SOFTBAN": "Soft ban a user from the server",
       "TEMPBAN": "Temporarily ban a user from the server.",
       "TEMPMUTE": "Temporarily mute a user from the server",
+      "TIMEOUT": "Timeout a user from the server.",
       "UNBAN": "Remove the ban from a user",
       "UNMUTE": "Remove the mute from a user",
+      "UNTIMEOUT": "Remove the timeout from a user.",
       "UNWARN": "Remove a warn from a user",
       "WARN": "Warn a user from the server"
     },
@@ -149,31 +161,7 @@
       "BINARY": "Encode binary or decode binary code",
       "MORSE": "Encode morse or decode morse code",
       "SHORTEN": "Shorten a URL"
-    },
-    "BOT": {
-      "CLUSTER": "Get information about the current Filo's cluster",
-      "DISCORD": "Get the link to Filo's Discord Server",
-      "DONATE": "Get information about donations for the bot",
-      "GITHUB": "Get the link to Filo's GitHub",
-      "INFO": "Get information about the bot",
-      "INVITE": "Get the recommended Filo's invite",
-      "PRIVACY": "Get the link to Filo's Privacy Policy",
-      "STATISTICS": "Get Filo's global stats",
-      "STATUS": "Get the link to Filo's Status",
-      "SUPPORT": "Get information on how to receive support",
-      "TERMS": "Get the link to Filo's Terms and Conditions",
-      "TWITTER": "Get the link to Filo's Twitter",
-      "VOTE": "Get the link to Filo's voting pages",
-      "VOTES": "Get the vote counter of all Filo's voting pages",
-      "WEBSITE": "Get the link to Filo's Website",
-      "WIKI": "Get the link to Filo's Wiki"
-    },
-    "COMMANDS": "Get the list of bot commands or information about a command",
-    "FLAGS": "Show your flags or that of another specific user",
-    "HELP": "Get basic help on the bot",
-    "PING": "Get the latency from Filo and from the Discord API",
-    "ROLES": "Manage roles in an advanced way",
-    "SETUP": "Configure the modules and behavior of Filo"
+    }
   },
   "REQUIRED_FILO_PERMISSIONS": "Required Filo permissions",
   "REQUIRED_USER_PERMISSIONS": "Required user permissions",

@@ -68,28 +68,12 @@
       "WAIFU": "Envoyez une image aléatoire d'un waifu"
     },
     "CORE": {
-      "CLUSTER": "Obtenez des informations sur ce cluster de Filo",
       "COMMANDS": "Obtenez la liste des commandes du bot ou des informations sur une commande",
-      "DISCORD": "Obtenez le lien vers le Serveur Discord de Filo",
-      "DONATE": "Obtenez des informations sur les dons pour le bot",
       "FLAGS": "Montrez vos drapeaux ou celui d'un autre utilisateur spécifique",
-      "GITHUB": "Obtenez le lien vers le GitHub de Filo",
       "HELP": "Obtenez de l'aide de base sur le bot",
-      "INFO": "Obtenez des informations sur le bot",
-      "INVITE": "Obtenez le lien d'invitation recommandé de Filo",
       "PING": "Obtenez la latence de Filo et de l'API Discord",
-      "PRIVACY": "Obtenez le lien vers la Politique de Confidentialité de Filo",
       "ROLES": "Gérez les rôles de manière avancée",
-      "STATISTICS": "Obtenez les statistiques globales de Filo",
-      "STATUS": "Obteniez le lien vers le statut de Filo",
-      "SETUP": "Configurez les modules et le comportement de Filo",
-      "SUPPORT": "Obtenez des informations sur la manière de bénéficier d'une aide",
-      "TERMS": "Obtenez le lien vers les Conditions Générales de Filo",
-      "TWITTER": "Obtenez le lien vers le Twitter de Filo",
-      "VOTE": "Obtenez le lien vers les pages de vote de Filo",
-      "VOTES": "Obtenez le compteur de votes de toutes les pages de vote de Filo",
-      "WEBSITE": "Obtenez le lien vers le site web de Filo",
-      "WIKI": "Obtenez le lien vers le Wiki de Filo"
+      "SETUP": "Configurez les modules et le comportement de Filo"
     },
     "ECONOMY": {
       "CREDITS": "Obtenez vos crédits actuels ou les crédits d'un utilisateur",

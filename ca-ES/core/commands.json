@@ -68,28 +68,12 @@
       "WAIFU": "Envia una imatge aleatòria d'una waifu"
     },
     "CORE": {
-      "CLUSTER": "Obté informació sobre el clúster actual de Filo",
       "COMMANDS": "Obté la llista d'ordres del bot o la informació sobre una ordre",
-      "DISCORD": "Obté l'enllaç al Servidor Discord de Filo",
-      "DONATE": "Obté informació sobre les donacions del bot",
       "FLAGS": "Mostra les teves banderes o les de l'usuari especificat",
-      "GITHUB": "Obté l'enllaç del GitHub de Filo",
       "HELP": "Obté ajuda bàsica del bot",
-      "INFO": "Obté informació sobre el bot",
-      "INVITE": "Obté la invitació recomanada de Filo",
       "PING": "Obté la latència de Filo i de la API de Discord",
-      "PRIVACY": "Obté l'enllaç a la Política de Privacitat de Filo",
       "ROLES": "Administra els rols d'una manera avançada",
-      "STATISTICS": "Obté les estadístiques globals de Filo",
-      "STATUS": "Obté l'enllaç fins a la pàgina d'estat de Filo",
-      "SETUP": "Configura els mòduls i el comportament de Filo",
-      "SUPPORT": "Obté informació sobre com rebre suport",
-      "TERMS": "Obté l'enllaç als Terminis i Condicions de Filo",
-      "TWITTER": "Obté l'enllaç del Twitter de Filo",
-      "VOTE": "Obté l'enllaç de les pàgines de votacions de Filo",
-      "VOTES": "Obté el comptador de vots de totes les pàgines de vots de Filo",
-      "WEBSITE": "Obté l'enllaç de la pàgina web de Filo",
-      "WIKI": "Obté l'enllaç de la Wiki de Filo"
+      "SETUP": "Configura els mòduls i el comportament de Filo"
     },
     "ECONOMY": {
       "CREDITS": "Obté els teus crèdits actuals o els crèdits d'un usuari",
