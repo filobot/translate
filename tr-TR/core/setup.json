@@ -4,10 +4,6 @@
     "DESCRIPTION": "Yapılandırmak istediğiniz modül kategorisini seçerek Filo'yu yapılandırmaya başlayın ve ardından çalıştırmak istediğiniz modülü seçin.\n\n**Bir referans kılavuzuna mı ihtiyacınız var? Endişelenmeyin!**\n**[Buraya tıklayarak]({{url}})**, herhangi bir şeyin nasıl yapılandırılacağı hakkında bilgi içeren Filo'nun Wiki'sine yönlendirileceksiniz.\n\n**Çok mu karmaşık?**\n**[Bize ulaşın]({{url2}})** herhangi bir sorunuz varsa veya ek açıklamaya ihtiyacınız varsa.",
     "SELECT_A_MODULE_CATEGORY": {
       "PLACEHOLDER": "Bir modül kategorisi seçin",
-      "ADMINISTRATION": {
-        "LABEL": "Yönetim modülleri",
-        "DESCRIPTION": "Sunucunuzun yönetiminde size yardımcı olacak modüller."
-      },
       "COMMUNITY": {
         "LABEL": "Topluluk modülleri",
         "DESCRIPTION": "Toplumunuzdaki deneyimi geliştirmenize yardımcı olacak modüller."
@@ -131,8 +127,7 @@
             "ADD": {
               "LABEL": "Bildirim rolleri ekleme",
               "DESCRIPTION": "Bir rapor gönderildiğinde bilgilendirilecek roller ekleyin.",
-              "COMPLETED": "**{{role.mention}}** ({{role.id}}) rolünü bir bildirim rolü olarak başarıyla eklediniz.",
-              "COMPLETED_ALTERNATIVE": "**{{number}}** rollerini bildirim rolleri olarak başarıyla eklediniz."
+              "COMPLETED": "**{{role.mention}}** ({{role.id}}) rolünü bir bildirim rolü olarak başarıyla eklediniz."
             },
             "SET": {
               "LABEL": "Bildirim rollerini ayarlama",

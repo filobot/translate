@@ -14,15 +14,6 @@
             "channel": {
               "name": "channel",
               "description": "Channel where you want to set the cooldown."
-            },
-            "reset": {
-              "description": "Reset the cooldown of a channel.",
-              "arguments": {
-                "channel": {
-                  "name": "channel",
-                  "description": "Channel where you want to reset the cooldown."
-                }
-              }
             }
           }
         }

@@ -14,15 +14,6 @@
             "channel": {
               "name": "kanal",
               "description": "Bekleme süresini ayarlamak istediğiniz kanal."
-            },
-            "reset": {
-              "description": "Bir kanalın bekleme süresini sıfırlayın.",
-              "arguments": {
-                "channel": {
-                  "name": "kanal",
-                  "description": "Bekleme süresini sıfırlamak istediğiniz kanal."
-                }
-              }
             }
           }
         }

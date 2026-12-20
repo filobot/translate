@@ -4,10 +4,6 @@
     "DESCRIPTION": "Bắt đầu thiết lập Filo bằng cách chọn những module bạn muốn thiết lập và sau đó chọn module bạn muốn hoạt động.\n\n**Bạn cần hướng dẫn? Đừng lo!**\nBằng cách nhấn vào **[đây]({{url}})**, bạn sẽ được chuyển hướng tới Wiki của Filo, nơi chứa thông tin về cách thiết lập mọi thứ của Filo.\n\n**Quá khó đối với bạn?**\nHãy **[liên lạc với chúng tôi]({{url2}})** nếu bạn có câu hỏi hoặc cần giải thích thêm.",
     "SELECT_A_MODULE_CATEGORY": {
       "PLACEHOLDER": "Chọn một thể loại module",
-      "ADMINISTRATION": {
-        "LABEL": "Các module quản lý",
-        "DESCRIPTION": "Các module để giúp bạn quản lý server."
-      },
       "COMMUNITY": {
         "LABEL": "Các module cộng đồng",
         "DESCRIPTION": "Các module để giúp bạn cải thiện trải nghiệm của người dùng ở trong cộng đồng của bạn."
@@ -131,8 +127,7 @@
             "ADD": {
               "LABEL": "Add notification roles",
               "DESCRIPTION": "Add roles that will be notified when a report is sent.",
-              "COMPLETED": "You have added the **{{role.mention}}** ({{role.id}}) role as a notification role successfully.",
-              "COMPLETED_ALTERNATIVE": "You have added **{{number}}** roles as notification roles successfully."
+              "COMPLETED": "You have added the **{{role.mention}}** ({{role.id}}) role as a notification role successfully."
             },
             "SET": {
               "LABEL": "Set the notification roles",

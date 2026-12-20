@@ -1,13 +1,9 @@
 {
-  "GUILD": "Lonca",
-  "GUILDS": "Loncalar",
   "GUILD_ID": "Lonca Kimliği",
-  "NSFW_LEVEL": "NSFW seviyesi",
   "PREMIUM_TIER": "Premium kademe",
   "EXPLICIT_CONTENT_FILTER": "Açık içerik filtresi",
   "MEMBERS_WITHOUT_ROLES": "Rolü olmayan üyeler",
   "ALL_MEMBERS": "Tüm üyeler",
-  "MFA_LEVEL": "MFA seviyesi",
   "GUILD_OWNER": "Lonca sahibi",
   "BOOSTS": "Güçlendirir",
   "MODERATION_LEVEL": "Moderasyon seviyesi",

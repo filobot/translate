@@ -1,0 +1,39 @@
+{
+  "CLUSTER": {
+    "CLUSTER": "Cụm dữ liệu",
+    "SHARD": "Shard",
+    "SHARDS": "Các shard",
+    "PING": "Ping",
+    "LIBRARY": "Thư viện",
+    "NODE_VERSION": "Phiên bản Node",
+    "OPERATIVE_SYSTEM": "Hệ điều hành",
+    "TOTAL_SERVERS": "Tổng số server",
+    "TOTAL_USERS": "Tổng số người dùng",
+    "TOTAL_CACHED_CHANNELS": "Tổng số kênh",
+    "SERVERS": "Các server",
+    "USERS": "Các người dùng",
+    "CACHED_CHANNELS": "Các kênh"
+  },
+  "DONATE": {
+    "DONATE_TITLE": "Hãy ủng hộ Filo bằng cách quyên góp!",
+    "DONATE_DESCRIPTION": "Số lượng bao nhiêu, chúng tôi đều cảm ơn. Cho tất cả các số tiền quyên góp trên 1 đô la, bạn sẽ nhận một phần thưởng **[reward]({{url}})** ở trong server của chúng tôi.\n\nTất cả quyên góp sẽ được dùng để cải thiện dịch vụ."
+  },
+  "STATISTICS": {
+    "WATCHING_FILO_STATISTICS": "Đang xem thông tin của Filo",
+    "RAM": "RAM",
+    "VERSION": "Phiên bản",
+    "UPTIME": "Thời gian hoạt động"
+  },
+  "SUPPORT": {
+    "FILO_SUPPORT_TITLE": "Trợ giúp của Filo",
+    "FILO_SUPPORT_DESCRIPTION": "Bạn đang cần sự trợ giúp của chúng tôi? Không cần phải lo lắng, ở bên dưới là một số cách để tiếp cận sự trợ giúp.",
+    "FILO_SERVER": "Server của Filo",
+    "FILO_WIKI": "Wiki của Filo",
+    "FILO_TWITTER": "Twitter của Filo",
+    "FILO_SUPPORT_EMAIL": "Email trợ giúp của Filo"
+  },
+  "VOTES": {
+    "WATCHING_THE_FILO_VOTES": "Đang xem tống số lượt bình chọn của Filo",
+    "TOTAL_VOTES": "Tổng số bình chọn"
+  }
+}

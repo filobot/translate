@@ -36,11 +36,8 @@
     "DEVELOPER": "Những lệnh dành cho nhà phát triển.",
     "PRIVATE": "Những lệnh riêng tư."
   },
-  "GENERIC_CATEGORY_DESCRIPTION": "Những lệnh từ nhóm {{category}}.",
   "MULTIPLE_COMMANDS": "Có một số lệnh với tên giống nhau đã được tìm thấy. Vui lòng chọn lệnh bạn muốn xem thông tin ở bên dưới.",
-  "SELECT_A_COMMAND": "Vui lòng chọn lệnh bạn muốn xem thêm thông tin.",
   "SELECT_A_CATEGORY": "Vui lòng chọn nhóm lệnh bạn muốn xem thêm thông tin.",
-  "COMMAND_SELECTED": "Bạn đã chọn lệnh thành công.",
   "COMMAND_DESCRIPTIONS": {
     "ADMINISTRATION": {
       "CHANNEL": "Quản lý một kênh",
@@ -82,18 +79,14 @@
     },
     "FUN": {
       "8BALL": "Hỏi bi số 8 một câu hỏi và nó sẽ trả lời bạn",
-      "CHUCKNORRIS": "Gửi một meme về Chuck Norris tới kênh hiện tại",
-      "DRAKE": "Gửi một meme về Drake tới kênh hiện tại",
       "JOKE": "Gửi một truyện cười bất kì tới kênh hiện tại",
       "LOVE": "Gửi một hình ảnh cho thấy tình yêu của bạn với người dùng khác tới kênh hiện tại",
       "MEME": "Gửi một meme bất kì tới kênh hiện tại",
       "OWOIFY": "Hoán đổi chữ thành owo"
     },
     "GAME_STATISTICS": {
-      "CSGO": "Xem thông tin của một người chơi CSGO",
-      "FORTNITE": "Xem thông tin của một người chơi Fortnite",
-      "OSU": "Xem thông tin của một người chơi osu!",
-      "R6S": "Xem thông tin của một người chơi R6S"
+      "CS2": "Xem thông tin của một người chơi CS2",
+      "OSU": "Xem thông tin của một người chơi osu!"
     },
     "GAMES": {
       "COINFLIP": "Trò chơi lật đồng tiền"
@@ -101,7 +94,6 @@
     "MISCELLANEOUS": {
       "ASCII": "Hoán đổi chữ của bạn thành chữ ASCII",
       "AVATAR": "Xem avatar của bạn hoặc của một người dùng khác",
-      "FORTNITE-STORE": "Lấy một món đồ bất kì từ cửa hàng của Fortnite",
       "LYRICS": "Xem lời của một bài hát",
       "MINECRAFT": "Các lệnh tiện ích của Minecraft",
       "POLL": "Tạo một cuộc thăm dò ý kiến ở kênh hiện tại",
@@ -126,11 +118,8 @@
     },
     "SERVER": {
       "ACTIVITY": "Bắt đầu một hoạt động ở trong một kênh thoại",
-      "CHANNEL": "Xem thông tin của một kênh",
-      "INVITE": "Tạo một link invite cho một channel",
       "NEWS": "Theo dõi hoặc lấy thông tin về kênh thông báo của chúng tôi",
       "REPORT": "Báo cáo hành vi của người dùng cho quản lý của server",
-      "ROLE": "Xem thông tin của một role",
       "SERVER": "Xem thông tin của server"
     },
     "SETTINGS": {

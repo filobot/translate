@@ -1,6 +1,5 @@
 {
   "ANIME": "Anime",
-  "ANIMES": "Những Anime",
   "ANIME_TYPE": "Loại Anime",
   "ANIME_TYPES": {
     "TV": "Phim truyền hình",
@@ -21,16 +20,14 @@
     "G": "Mọi lứa tuổi",
     "PG": "Trẻ em",
     "PG-13": "Thanh thiếu niên từ 13 tuổi trở lên",
-    "R": "Thanh thiếu niên từ 17 tuổi trở lên (R)",
-    "R+": "Thanh niên từ 18 tuổi trở lên (R+)",
-    "RX": "Thanh niên từ 18 tuổi trở lên (Rx)"
+    "R": "Thanh thiếu niên từ 17 tuổi trở lên (R)"
   },
   "ANIME_TRAILER": "Đoạn phim giới thiệu",
   "WATCH_TRAILER": "Xem đoạn phim giới thiệu",
   "WITHOUT_TRAILER": "Không có đoạn phim giới thiệu",
   "ANIME_SOURCE": "Nguồn của phim Anime",
   "SOURCES": {
-    "4_KOMA_MANGA": "Loại truyện tranh có 4 hình vẽ",
+    "4-KOMA_MANGA": "Loại truyện tranh có 4 hình vẽ",
     "BOOK": "Sách",
     "CARD_GAME": "Bộ bài",
     "DIGITAL_MANGA": "Truyện tranh trực tuyến",

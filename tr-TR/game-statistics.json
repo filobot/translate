@@ -6,11 +6,9 @@
   "GENERAL_STATISTICS": "Genel istatistikler",
   "KILLS": "Öldürür",
   "MELEE_KILLS": "Yakın dövüş öldürmeleri",
-  "KD": "K/D",
   "DEATHS": "Ölümler",
   "HEADSHOTS": "Vesikalıklar",
   "WINS": "Kazanır",
-  "WINS_PERCENT": "Kazanılan maç yüzdesi",
   "LOSSES": "Kayıplar",
   "MVP": "MVP",
   "GAMES_PLAYED": "Oynanan Oyunlar",
@@ -23,9 +21,7 @@
   "KILL_STATISTICS": "Öldürme istatistikleri",
   "HE_GRENADES": "HE el bombaları",
   "ENEMY_WEAPONS": "Düşman silahları",
-  "TOP_NUMBER": "ÜST {{number}}",
   "LEVEL": "Seviye",
-  "TOTAL_XP": "Toplam xp",
   "ACCURACY": "Doğruluk",
   "TIME_PLAYED": "Oynanan zaman",
   "RANKING_STATISTICS": "Sıralama istatistikleri",
@@ -37,23 +33,11 @@
   "RAW": "Çiğ",
   "RANKS": {
     "UNRANKED": "Rütbesiz",
-    "COPPER": "Bakır {{rank}}",
     "BRONZE": "Bronz {{rank}}",
     "SILVER": "Gümüş {{rank}}",
     "GOLD": "Altın {{rank}}",
     "PLATINUM": "Platin {{rank}}",
-    "DIAMOND": "Elmas {{rank}}",
-    "CHAMPION": "Şampiyon {{rank}}"
+    "DIAMOND": "Elmas {{rank}}"
   },
-  "SEASON": "Sezon",
-  "BLIND_KILLS": "Kör öldürmeler",
-  "ASSISTS": "Asistler",
-  "SUICIDES": "İntiharlar",
-  "DBNOS": "DBNOS",
-  "REVIVES": "Canlandırır",
-  "WIN_RATE": "Kazanma oranı",
-  "RANKED_STATISTICS": "Sıralı istatistikler",
-  "CASUAL_STATISTICS": "Sıradan istatistikler",
-  "OTHER_STATISTICS": "Diğer istatistikler",
-  "MMR": "MMR"
+  "WIN_RATE": "Kazanma oranı"
 }
