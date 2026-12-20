@@ -68,28 +68,12 @@
       "WAIFU": "Gửi một hình ảnh bất kì của một waifu"
     },
     "CORE": {
-      "CLUSTER": "Xem thông tin về cluster của Filo",
       "COMMANDS": "Xem tất cả các lệnh của Filo hoặc thông tin về một lệnh",
-      "DISCORD": "Xem link dẫn tới server của Filo",
-      "DONATE": "Xem thông tin về việc quyên góp của Filo",
       "FLAGS": "Xem tất cả các flags của bạn hoặc tất cả flags của người dùng khác",
-      "GITHUB": "Xem link tới GitHub của Filo",
       "HELP": "Xem thông tin cơ bản của bot",
-      "INFO": "Xem thông tin về bot",
-      "INVITE": "Xem link mời của Filo",
       "PING": "Lấy tốc độ đường truyền từ Filo và từ API của Discord",
-      "PRIVACY": "Xem link chính sách bảo mật của Filo",
       "ROLES": "Quản lý roles theo một cách phức tạp hơn",
-      "STATISTICS": "Xem thông tin global của Filo",
-      "STATUS": "Xem link tới trạng thái của Filo",
-      "SETUP": "Cài đặt các module và thái độ của Filo",
-      "SUPPORT": "Xem thông tin về cách để được hỗ trợ",
-      "TERMS": "Xem link tới Các Điều khoản và Điều kiện của Filo",
-      "TWITTER": "Xem link tới Twitter của Filo",
-      "VOTE": "Xem link tới trang vote của Filo",
-      "VOTES": "Lấy tất cả số vote của Filo",
-      "WEBSITE": "Xem link tới website của Filo",
-      "WIKI": "Xem link tới wiki của Filo"
+      "SETUP": "Cài đặt các module và thái độ của Filo"
     },
     "ECONOMY": {
       "CREDITS": "Xem số tiền của bạn hoặc số tiền của người dùng khác",
