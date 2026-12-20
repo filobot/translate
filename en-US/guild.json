@@ -1,13 +1,9 @@
 {
-  "GUILD": "Guild",
-  "GUILDS": "Guilds",
   "GUILD_ID": "Guild ID",
-  "NSFW_LEVEL": "NSFW level",
   "PREMIUM_TIER": "Premium tier",
   "EXPLICIT_CONTENT_FILTER": "Explicit content filter",
   "MEMBERS_WITHOUT_ROLES": "Members without roles",
   "ALL_MEMBERS": "All members",
-  "MFA_LEVEL": "MFA level",
   "GUILD_OWNER": "Guild owner",
   "BOOSTS": "Boosts",
   "MODERATION_LEVEL": "Moderation level",

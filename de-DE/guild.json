@@ -1,13 +1,9 @@
 {
-  "GUILD": "Gilde",
-  "GUILDS": "Zünfte",
   "GUILD_ID": "Gilden-ID",
-  "NSFW_LEVEL": "NSFW-Level",
   "PREMIUM_TIER": "Premium-Stufe",
   "EXPLICIT_CONTENT_FILTER": "Expliziter Inhaltsfilter",
   "MEMBERS_WITHOUT_ROLES": "Mitglieder ohne Rollen",
   "ALL_MEMBERS": "Alle Mitglieder",
-  "MFA_LEVEL": "MFA-Ebene",
   "GUILD_OWNER": "Besitzer der Gilde",
   "BOOSTS": "Fördert",
   "MODERATION_LEVEL": "Moderationsniveau",
