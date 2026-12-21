@@ -36,11 +36,8 @@
     "DEVELOPER": "Developer's commands.",
     "PRIVATE": "Private's commands."
   },
-  "GENERIC_CATEGORY_DESCRIPTION": "Commands from the {{category}} category.",
   "MULTIPLE_COMMANDS": "Multiple commands with the same name have been found. Select the command you want to consult below.",
-  "SELECT_A_COMMAND": "Select the command you want to consult.",
   "SELECT_A_CATEGORY": "Select the category you want to consult.",
-  "COMMAND_SELECTED": "You have successfully selected the command.",
   "COMMAND_DESCRIPTIONS": {
     "ADMINISTRATION": {
       "CHANNEL": "Manage a channel",
@@ -84,18 +81,14 @@
     },
     "FUN": {
       "8BALL": "Ask the 8 ball a question and it will answer you wisely",
-      "CHUCKNORRIS": "Send a Chuck Norris meme to the current channel",
-      "DRAKE": "Send a Drake meme to the current channel",
       "JOKE": "Send a random joke to the current channel",
       "LOVE": "Send an image showing the love you have with another user to the current channel",
       "MEME": "Send a random meme to the current channel",
       "OWOIFY": "Convert text to owo"
     },
     "GAME_STATISTICS": {
-      "CSGO": "Watch the statistics of a CSGO player",
-      "FORTNITE": "Watch the statistics of a Fortnite player",
-      "OSU": "Watch the statistics of a osu! player",
-      "R6S": "Watch the statistics of a R6S player"
+      "CS2": "Watch the statistics of a CS2 player",
+      "OSU": "Watch the statistics of a osu! player"
     },
     "GAMES": {
       "COINFLIP": "Classic coin flip game"
@@ -103,7 +96,6 @@
     "MISCELLANEOUS": {
       "ASCII": "Convert your text to ASCII text",
       "AVATAR": "Show your avatar or that of a user",
-      "FORTNITE-STORE": "Get a random item from the Fortnite store",
       "LYRICS": "Get the lyrics of a song",
       "MINECRAFT": "Minecraft utility commands",
       "POLL": "Create a poll on the current channel",
@@ -130,11 +122,8 @@
     },
     "SERVER": {
       "ACTIVITY": "Start an activity on a voice channel",
-      "CHANNEL": "Get the information of a channel",
-      "INVITE": "Generate an invite for a channel",
       "NEWS": "Follow or get information about our news channels",
       "REPORT": "Report user behavior to a server moderator",
-      "ROLE": "Get the information of a role",
       "SERVER": "Get information about the server"
     },
     "SETTINGS": {

@@ -14,15 +14,6 @@
             "channel": {
               "name": "salon",
               "description": "Salon où vous souhaitez initialiser le temps d'attente."
-            },
-            "reset": {
-              "description": "Réinitialisez le temps d'attante d'un salon.",
-              "arguments": {
-                "channel": {
-                  "name": "salon",
-                  "description": "Salon où vous souhaitez réinitialiser le temps d'attente."
-                }
-              }
             }
           }
         }

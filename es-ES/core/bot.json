@@ -1,0 +1,39 @@
+{
+  "CLUSTER": {
+    "CLUSTER": "Clúster",
+    "SHARD": "Fragmento",
+    "SHARDS": "Fragmentos",
+    "PING": "Latencia",
+    "LIBRARY": "Librería",
+    "NODE_VERSION": "Versión de Node",
+    "OPERATIVE_SYSTEM": "Sistema operativo",
+    "TOTAL_SERVERS": "Servidores totales",
+    "TOTAL_USERS": "Usuarios totales",
+    "TOTAL_CACHED_CHANNELS": "Canales cacheados totales",
+    "SERVERS": "Servidores",
+    "USERS": "Usuarios",
+    "CACHED_CHANNELS": "Canales en caché"
+  },
+  "DONATE": {
+    "DONATE_TITLE": "¡Apoya a Filo donando!",
+    "DONATE_DESCRIPTION": "Cualquier cantidad es bienvenida y será muy apreciada. Por cualquier donación superior a $1 recibirás una **[recompensa]({{url}})** en nuestro servidor.\n\nTodas las donaciones que realices se utilizarán para mejorar el servicio y mantenerlo."
+  },
+  "STATISTICS": {
+    "WATCHING_FILO_STATISTICS": "Viendo las estadísticas de Filo",
+    "RAM": "RAM",
+    "VERSION": "Versión",
+    "UPTIME": "Tiempo de actividad"
+  },
+  "SUPPORT": {
+    "FILO_SUPPORT_TITLE": "Soporte de Filo",
+    "FILO_SUPPORT_DESCRIPTION": "¿Necesitas nuestra ayuda? ¡No te preocupes! A continuación puedes ver varios métodos de ayuda que proporcionamos.",
+    "FILO_SERVER": "Servidor de Filo",
+    "FILO_WIKI": "Wiki de Filo",
+    "FILO_TWITTER": "Twitter de Filo",
+    "FILO_SUPPORT_EMAIL": "Correo electrónico del soporte de Filo"
+  },
+  "VOTES": {
+    "WATCHING_THE_FILO_VOTES": "Viendo los votos de Filo",
+    "TOTAL_VOTES": "Votos totales"
+  }
+}

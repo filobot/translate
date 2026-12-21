@@ -14,15 +14,6 @@
             "channel": {
               "name": "チャンネル",
               "description": "クールダウンを設定したいチャンネル。"
-            },
-            "reset": {
-              "description": "チャネルのクールダウンをリセットします。",
-              "arguments": {
-                "channel": {
-                  "name": "チャンネル",
-                  "description": "クールダウンをリセットしたいチャンネル。"
-                }
-              }
             }
           }
         }

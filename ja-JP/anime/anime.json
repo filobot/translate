@@ -1,6 +1,5 @@
 {
   "ANIME": "アニメ",
-  "ANIMES": "アニメ",
   "ANIME_TYPE": "アニメタイプ",
   "ANIME_TYPES": {
     "TV": "テレビ",
@@ -21,16 +20,14 @@
     "G": "全年齢対象",
     "PG": "子どもたち",
     "PG-13": "10代 13歳以上",
-    "R": "17歳以上のティーン (R)",
-    "R+": "ティーンエイジャー 18歳以上 (R+)",
-    "RX": "10代 18歳以上 (Rx)"
+    "R": "17歳以上のティーン (R)"
   },
   "ANIME_TRAILER": "アニメ予告編",
   "WATCH_TRAILER": "予告編を見る",
   "WITHOUT_TRAILER": "トレーラーなし",
   "ANIME_SOURCE": "アニメソース",
   "SOURCES": {
-    "4_KOMA_MANGA": "4コマ漫画",
+    "4-KOMA_MANGA": "4コマ漫画",
     "BOOK": "書籍",
     "CARD_GAME": "カードゲーム",
     "DIGITAL_MANGA": "デジタルマンガ",

@@ -36,11 +36,8 @@
     "DEVELOPER": "Geliştirici komutları.",
     "PRIVATE": "Erin emirleri."
   },
-  "GENERIC_CATEGORY_DESCRIPTION": "{{category}} kategorisindeki komutlar.",
   "MULTIPLE_COMMANDS": "Aynı ada sahip birden fazla komut bulundu. Aşağıdan danışmak istediğiniz komutu seçin.",
-  "SELECT_A_COMMAND": "Danışmak istediğiniz komutu seçin.",
   "SELECT_A_CATEGORY": "Danışmak istediğiniz kategoriyi seçin.",
-  "COMMAND_SELECTED": "Komutu başarıyla seçtiniz.",
   "COMMAND_DESCRIPTIONS": {
     "ADMINISTRATION": {
       "CHANNEL": "Kanal yönetme",
@@ -82,18 +79,14 @@
     },
     "FUN": {
       "8BALL": "8 topuna bir soru sorun, size akıllıca cevap verecektir",
-      "CHUCKNORRIS": "Geçerli kanala bir Chuck Norris memesi gönderin",
-      "DRAKE": "Geçerli kanala bir Drake meme'i gönder",
       "JOKE": "Geçerli kanala rastgele bir şaka gönderir",
       "LOVE": "Başka bir kullanıcıyla yaşadığınız aşkı gösteren bir görüntüyü mevcut kanala gönderin",
       "MEME": "Geçerli kanala rastgele bir meme gönderir",
       "OWOIFY": "Metni owo'ya dönüştür"
     },
     "GAME_STATISTICS": {
-      "CSGO": "Bir CSGO oyuncusunun istatistiklerini izleyin",
-      "FORTNITE": "Bir Fortnite oyuncusunun istatistiklerini izleyin",
-      "OSU": "Bir osu! oyuncusunun istatistiklerini izleyin",
-      "R6S": "Bir R6S oyuncusunun istatistiklerini izleyin"
+      "CS2": "Bir CS2 oyuncusunun istatistiklerini izleyin",
+      "OSU": "Bir osu! oyuncusunun istatistiklerini izleyin"
     },
     "GAMES": {
       "COINFLIP": "Klasik yazı tura oyunu"
@@ -101,7 +94,6 @@
     "MISCELLANEOUS": {
       "ASCII": "Metninizi ASCII metnine dönüştürün",
       "AVATAR": "Avatarınızı veya bir kullanıcının avatarını gösterin",
-      "FORTNITE-STORE": "Fortnite mağazasından rastgele bir eşya al",
       "LYRICS": "Bir şarkının sözlerini alın",
       "MINECRAFT": "Minecraft yardımcı program komutları",
       "POLL": "Geçerli kanalda bir anket oluşturun",
@@ -126,11 +118,8 @@
     },
     "SERVER": {
       "ACTIVITY": "Bir ses kanalında etkinlik başlatma",
-      "CHANNEL": "Bir kanalın bilgilerini alın",
-      "INVITE": "Bir kanal için davetiye oluşturma",
       "NEWS": "Haber kanallarımızı takip edin veya bilgi alın",
       "REPORT": "Kullanıcı davranışını bir sunucu moderatörüne bildirme",
-      "ROLE": "Bir rolün bilgilerini alın",
       "SERVER": "Sunucu hakkında bilgi alın"
     },
     "SETTINGS": {

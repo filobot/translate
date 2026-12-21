@@ -14,15 +14,6 @@
             "channel": {
               "name": "canal",
               "description": "Canal donde quieres establecer el enfriamiento."
-            },
-            "reset": {
-              "description": "Restablece el enfriamiento de un canal.",
-              "arguments": {
-                "channel": {
-                  "name": "canal",
-                  "description": "Canal donde quieres restablecer el enfriamiento."
-                }
-              }
             }
           }
         }

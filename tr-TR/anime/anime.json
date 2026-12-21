@@ -1,6 +1,5 @@
 {
   "ANIME": "Anime",
-  "ANIMES": "Animeler",
   "ANIME_TYPE": "Anime türü",
   "ANIME_TYPES": {
     "TV": "TV",
@@ -21,16 +20,14 @@
     "G": "Her yaştan",
     "PG": "Çocuklar",
     "PG-13": "13 yaş ve üstü gençler",
-    "R": "17 yaş ve üstü gençler (R)",
-    "R+": "18 yaş ve üstü gençler (R+)",
-    "RX": "18 yaş ve üstü gençler (Rx)"
+    "R": "17 yaş ve üstü gençler (R)"
   },
   "ANIME_TRAILER": "Anime fragmanı",
   "WATCH_TRAILER": "Fragmanı izleyin",
   "WITHOUT_TRAILER": "Römork olmadan",
   "ANIME_SOURCE": "Anime kaynağı",
   "SOURCES": {
-    "4_KOMA_MANGA": "4-koma manga",
+    "4-KOMA_MANGA": "4-koma manga",
     "BOOK": "Kitap",
     "CARD_GAME": "Kart oyunu",
     "DIGITAL_MANGA": "Dijital manga",

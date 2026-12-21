@@ -1,13 +1,9 @@
 {
-  "GUILD": "协会",
-  "GUILDS": "行会",
   "GUILD_ID": "公会ID",
-  "NSFW_LEVEL": "NSFW 级别",
   "PREMIUM_TIER": "优质层级",
   "EXPLICIT_CONTENT_FILTER": "明确的内容过滤器",
   "MEMBERS_WITHOUT_ROLES": "没有角色的成员",
   "ALL_MEMBERS": "所有成员",
-  "MFA_LEVEL": "MFA 级别",
   "GUILD_OWNER": "公会老板",
   "BOOSTS": "提升",
   "MODERATION_LEVEL": "调节水平",

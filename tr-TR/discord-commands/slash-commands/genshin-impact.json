@@ -10,24 +10,5 @@
     "random": {
       "description": "Masaüstü ve mobil cihazlar arasında rastgele duvar kağıdı alın."
     }
-  },
-  "subcommand_groups": {
-    "cards": {
-      "description": "Rastgele bir kart duvar kağıdı alın.",
-      "subcommands": {
-        "characters": {
-          "description": "Rastgele bir karakter kartı alın."
-        },
-        "equipments": {
-          "description": "Rastgele bir ekipman kartı alın."
-        },
-        "events": {
-          "description": "Rastgele bir etkinlik kartı alın."
-        },
-        "supports": {
-          "description": "Rastgele bir destek kartı alın."
-        }
-      }
-    }
   }
 }

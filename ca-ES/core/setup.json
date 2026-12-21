@@ -4,10 +4,6 @@
     "DESCRIPTION": "Comença a configurar Filo seleccionant la categoria de mòduls que vols configurar i després selecciona el mòdul que desitja operar.\n\n**Necessita una guia de referència? No et preocupis!**\nFent **[clic aquí]({{url}})**, et redirigirem a la Wiki de Filo, la qual conté informació sobre com configurar qualsevol cosa.\n\n**Massa complicat?**\n**[Contactan's]({{url2}})** si tens alguna pregunta o necessites alguna aclaració adicional.",
     "SELECT_A_MODULE_CATEGORY": {
       "PLACEHOLDER": "Selecciona una categoria de mòduls",
-      "ADMINISTRATION": {
-        "LABEL": "Mòduls d'administració",
-        "DESCRIPTION": "Mòduls per ajudar-te en l'administració del teu servidor."
-      },
       "COMMUNITY": {
         "LABEL": "Mòduls de comunitat",
         "DESCRIPTION": "Mòduls per ajudar-te a millorar l'experiència de la teva comunitat."
@@ -131,8 +127,7 @@
             "ADD": {
               "LABEL": "Afegir rols de notificació",
               "DESCRIPTION": "Afegeix rols que seran notificats quan un informe sigui enviat.",
-              "COMPLETED": "Has establert el rol **{{role.mention}}** ({{role.id}}) com un rol de notificació correctament.",
-              "COMPLETED_ALTERNATIVE": "Has afegit **{{number}}** rols com a rols de notificació correctament."
+              "COMPLETED": "Has establert el rol **{{role.mention}}** ({{role.id}}) com un rol de notificació correctament."
             },
             "SET": {
               "LABEL": "Establir els rols de notificació",

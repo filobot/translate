@@ -1,6 +1,5 @@
 {
   "ANIME": "动漫",
-  "ANIMES": "动画片",
   "ANIME_TYPE": "动漫类型",
   "ANIME_TYPES": {
     "TV": "电视",
@@ -21,16 +20,14 @@
     "G": "所有年龄段",
     "PG": "儿童",
     "PG-13": "13 岁或以上的青少年",
-    "R": "17 岁或以上的青少年 (R)",
-    "R+": "18 岁或以上的青少年 (R+)",
-    "RX": "18 岁或以上的青少年 (Rx)"
+    "R": "17 岁或以上的青少年 (R)"
   },
   "ANIME_TRAILER": "动漫预告片",
   "WATCH_TRAILER": "观看预告片",
   "WITHOUT_TRAILER": "不带拖车",
   "ANIME_SOURCE": "动漫来源",
   "SOURCES": {
-    "4_KOMA_MANGA": "4-koma 漫画",
+    "4-KOMA_MANGA": "4-koma 漫画",
     "BOOK": "书籍",
     "CARD_GAME": "卡片游戏",
     "DIGITAL_MANGA": "数字漫画",

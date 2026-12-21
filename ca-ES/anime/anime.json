@@ -1,6 +1,5 @@
 {
   "ANIME": "Anime",
-  "ANIMES": "Animes",
   "ANIME_TYPE": "Tipus d'anime",
   "ANIME_TYPES": {
     "TV": "TV",
@@ -21,16 +20,14 @@
     "G": "Totes les edats",
     "PG": "Nens",
     "PG-13": "Adolescents de 13 anys o més",
-    "R": "Adolescents de 17 anys o més (R)",
-    "R+": "Adolescents de 18 anys o més (R+)",
-    "RX": "Adolescents de 18 anys o més (Rx)"
+    "R": "Adolescents de 17 anys o més (R)"
   },
   "ANIME_TRAILER": "Tràiler de l'anime",
   "WATCH_TRAILER": "Veure tràiler",
   "WITHOUT_TRAILER": "Sense tràiler",
   "ANIME_SOURCE": "Origen de l'anime",
   "SOURCES": {
-    "4_KOMA_MANGA": "4-koma manga",
+    "4-KOMA_MANGA": "4-koma manga",
     "BOOK": "Llibre",
     "CARD_GAME": "Joc de cartes",
     "DIGITAL_MANGA": "Manga digital",

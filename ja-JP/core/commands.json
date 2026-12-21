@@ -36,11 +36,8 @@
     "DEVELOPER": "デベロッパーズコマンド。",
     "PRIVATE": "プライベートのコマンドです。"
   },
-  "GENERIC_CATEGORY_DESCRIPTION": "{{category}} のカテゴリにあるコマンドです。",
   "MULTIPLE_COMMANDS": "同じ名前のコマンドが複数見つかりました。以下、参照したいコマンドを選択してください。",
-  "SELECT_A_COMMAND": "参照したいコマンドを選択します。",
   "SELECT_A_CATEGORY": "相談したいカテゴリーを選択します。",
-  "COMMAND_SELECTED": "コマンドの選択に成功しました。",
   "COMMAND_DESCRIPTIONS": {
     "ADMINISTRATION": {
       "CHANNEL": "チャンネルを管理する",
@@ -82,18 +79,14 @@
     },
     "FUN": {
       "8BALL": "8ボールは質問すれば、賢明に答えてくれる。",
-      "CHUCKNORRIS": "Chuck Norris のミームを現在のチャンネルに送信します。",
-      "DRAKE": "Drake のミームを現在のチャンネルに送信します。",
       "JOKE": "ランダムなジョークを現在のチャンネルに送信する",
       "LOVE": "他のユーザーとの愛を示す画像を現在のチャンネルに送信する",
       "MEME": "ランダムなミームを現在のチャンネルに送信する",
       "OWOIFY": "テキストを owo に変換する"
     },
     "GAME_STATISTICS": {
-      "CSGO": "CSGO プレイヤーの統計情報を見る",
-      "FORTNITE": "Fortnite 』プレイヤーの統計データを見る",
-      "OSU": "osu! 選手の統計データを見る",
-      "R6S": "R6S プレーヤーの統計データを見る"
+      "CS2": "CS2 プレイヤーの統計情報を見る",
+      "OSU": "osu! 選手の統計データを見る"
     },
     "GAMES": {
       "COINFLIP": "クラシックコインフリップゲーム"
@@ -101,7 +94,6 @@
     "MISCELLANEOUS": {
       "ASCII": "テキストを ASCII テキストに変換する",
       "AVATAR": "自分のアバターまたはユーザーのアバターを表示する",
-      "FORTNITE-STORE": "フォートナイトストアからランダムでアイテムが手に入る",
       "LYRICS": "曲の歌詞を取得する",
       "MINECRAFT": "Minecraft ユーティリティコマンド",
       "POLL": "現在のチャンネルにポールを作成する",
@@ -126,11 +118,8 @@
     },
     "SERVER": {
       "ACTIVITY": "音声チャネルでアクティビティを開始する",
-      "CHANNEL": "チャネルの情報を取得する",
-      "INVITE": "チャンネルへの招待を生成する",
       "NEWS": "ニュースチャンネルをフォローする、または情報を得る",
       "REPORT": "ユーザーの行動をサーバーのモデレーターに報告する",
-      "ROLE": "ロールの情報を取得する",
       "SERVER": "サーバーの情報を取得する"
     },
     "SETTINGS": {

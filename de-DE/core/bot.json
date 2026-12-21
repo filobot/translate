@@ -1,0 +1,39 @@
+{
+  "CLUSTER": {
+    "CLUSTER": "Cluster",
+    "SHARD": "Scherbe",
+    "SHARDS": "Scherben",
+    "PING": "Ping",
+    "LIBRARY": "Bibliothek",
+    "NODE_VERSION": "Version des Knotens",
+    "OPERATIVE_SYSTEM": "Operatives System",
+    "TOTAL_SERVERS": "Server insgesamt",
+    "TOTAL_USERS": "Benutzer insgesamt",
+    "TOTAL_CACHED_CHANNELS": "Zwischengespeicherte Kanäle insgesamt",
+    "SERVERS": "Server",
+    "USERS": "Benutzer",
+    "CACHED_CHANNELS": "Zwischengespeicherte Kanäle"
+  },
+  "DONATE": {
+    "DONATE_TITLE": "Unterstützen Sie Filo mit einer Spende!",
+    "DONATE_DESCRIPTION": "Jeder Betrag ist willkommen und wird sehr geschätzt. Für jede Spende über $1 erhalten Sie eine **[reward]({{url}})** auf unserem Server.\n\nAlle Spenden, die Sie machen, werden verwendet, um den Dienst zu verbessern und zu erhalten."
+  },
+  "STATISTICS": {
+    "WATCHING_FILO_STATISTICS": "Beobachtung der Statistiken von Filo",
+    "RAM": "RAM",
+    "VERSION": "Version",
+    "UPTIME": "Betriebszeit"
+  },
+  "SUPPORT": {
+    "FILO_SUPPORT_TITLE": "Filo Unterstützung",
+    "FILO_SUPPORT_DESCRIPTION": "Brauchen Sie unsere Hilfe? Keine Sorge! Nachstehend finden Sie verschiedene Möglichkeiten der Hilfe, die wir anbieten.",
+    "FILO_SERVER": "Filo Server",
+    "FILO_WIKI": "Filo wiki",
+    "FILO_TWITTER": "Filo Twitter",
+    "FILO_SUPPORT_EMAIL": "Filo Support-E-Mail"
+  },
+  "VOTES": {
+    "WATCHING_THE_FILO_VOTES": "Beobachtung der Stimmabgabe der Filo",
+    "TOTAL_VOTES": "Stimmen insgesamt"
+  }
+}

@@ -4,10 +4,6 @@
     "DESCRIPTION": "开始配置 Filo，选择你要配置的模块类别，然后选择你要操作的模块。\n\n**你需要一个参考指南吗？别担心！**\n通过 **[点击这里]({{url}})**，你会重定向到 Filo 的 Wiki，其中包含如何配置任何东西的信息。\n\n**太复杂了？**\n**[联系我们]({{url2}})**如果你有任何问题或需要任何额外的澄清。",
     "SELECT_A_MODULE_CATEGORY": {
       "PLACEHOLDER": "选择一个模块类别",
-      "ADMINISTRATION": {
-        "LABEL": "行政管理模块",
-        "DESCRIPTION": "帮助你管理服务器的模块。"
-      },
       "COMMUNITY": {
         "LABEL": "社区模块",
         "DESCRIPTION": "帮助你改善你的社区经验的模块。"
@@ -131,8 +127,7 @@
             "ADD": {
               "LABEL": "添加通知角色",
               "DESCRIPTION": "添加报告发送时将被通知的角色。",
-              "COMPLETED": "您已成功添加 **{{role.mention}}** ({{role.id}}) 角色为通知角色。",
-              "COMPLETED_ALTERNATIVE": "您已成功将 **{{number}}** 角色添加为通知角色。"
+              "COMPLETED": "您已成功添加 **{{role.mention}}** ({{role.id}}) 角色为通知角色。"
             },
             "SET": {
               "LABEL": "设置通知角色",

@@ -10,24 +10,5 @@
     "random": {
       "description": "Holen Sie sich zufällige Hintergrundbilder für Desktop und Handy."
     }
-  },
-  "subcommand_groups": {
-    "cards": {
-      "description": "Holen Sie sich ein zufälliges Karten-Hintergrundbild.",
-      "subcommands": {
-        "characters": {
-          "description": "Nimm eine zufällige Charakterkarte."
-        },
-        "equipments": {
-          "description": "Erhalte eine zufällige Ausrüstungskarte."
-        },
-        "events": {
-          "description": "Erhalte eine zufällige Ereigniskarte."
-        },
-        "supports": {
-          "description": "Holen Sie sich eine zufällige Unterstützungskarte."
-        }
-      }
-    }
   }
 }

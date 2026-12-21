@@ -14,15 +14,6 @@
             "channel": {
               "name": "渠道",
               "description": "你想设置冷却时间的通道。"
-            },
-            "reset": {
-              "description": "重置一个通道的冷却时间。",
-              "arguments": {
-                "channel": {
-                  "name": "渠道",
-                  "description": "你想重置冷却时间的通道。"
-                }
-              }
             }
           }
         }

@@ -14,15 +14,6 @@
             "channel": {
               "name": "canal",
               "description": "Canal on vols establir el refredament."
-            },
-            "reset": {
-              "description": "Restableix el refredament d'un canal.",
-              "arguments": {
-                "channel": {
-                  "name": "canal",
-                  "description": "Canal on vols restablir el refredament."
-                }
-              }
             }
           }
         }

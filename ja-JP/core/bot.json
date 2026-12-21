@@ -1,0 +1,39 @@
+{
+  "CLUSTER": {
+    "CLUSTER": "クラスター",
+    "SHARD": "シャード",
+    "SHARDS": "破片",
+    "PING": "ピング",
+    "LIBRARY": "図書館",
+    "NODE_VERSION": "ノードのバージョン",
+    "OPERATIVE_SYSTEM": "オペレーショナルシステム",
+    "TOTAL_SERVERS": "総サーバー数",
+    "TOTAL_USERS": "総ユーザー数",
+    "TOTAL_CACHED_CHANNELS": "キャッシュされた総チャンネル数",
+    "SERVERS": "サーバー",
+    "USERS": "ユーザー",
+    "CACHED_CHANNELS": "キャッシュされたチャンネル"
+  },
+  "DONATE": {
+    "DONATE_TITLE": "寄付で Filo を応援しよう",
+    "DONATE_DESCRIPTION": "どんな金額でも歓迎しますし、大変喜ばれます。1ドル以上の寄付には、私たちのサーバーに **[報奨金]({{url}})** が表示されます。\n\n皆様からいただいた寄付金は、サービスの向上と維持のために使わせていただきます。"
+  },
+  "STATISTICS": {
+    "WATCHING_FILO_STATISTICS": "Filo の統計情報を見る",
+    "RAM": "ラム",
+    "VERSION": "バージョン",
+    "UPTIME": "アップタイム"
+  },
+  "SUPPORT": {
+    "FILO_SUPPORT_TITLE": "Filo のサポート",
+    "FILO_SUPPORT_DESCRIPTION": "私たちの助けが必要なのでしょうか？以下は、私たちが提供するヘルプのいくつかの方法を見ることができます。",
+    "FILO_SERVER": "Filo のサーバー",
+    "FILO_WIKI": "Filo ウィキ",
+    "FILO_TWITTER": "Filo のツイッター",
+    "FILO_SUPPORT_EMAIL": "Filo のサポートメール"
+  },
+  "VOTES": {
+    "WATCHING_THE_FILO_VOTES": "Filo の投票を見守る",
+    "TOTAL_VOTES": "総得票数"
+  }
+}

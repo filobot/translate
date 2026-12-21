@@ -4,10 +4,6 @@
     "DESCRIPTION": "Beginnen Sie mit der Konfiguration von Filo, indem Sie die Kategorie der Module auswählen, die Sie konfigurieren möchten, und dann das Modul auswählen, mit dem Sie arbeiten möchten.\n\n**Brauchen Sie ein Referenzhandbuch? Keine Sorge!**\nWenn Sie **[hier klicken]({{url}})**, werden Sie zum Filo Wiki weitergeleitet, das Informationen über die Konfiguration von allem enthält.\n\n**Zu kompliziert?**\n**[Kontaktieren Sie uns]({{url2}})**, wenn Sie Fragen haben oder zusätzliche Informationen benötigen.",
     "SELECT_A_MODULE_CATEGORY": {
       "PLACEHOLDER": "Wählen Sie eine Modulkategorie",
-      "ADMINISTRATION": {
-        "LABEL": "Module für die Verwaltung",
-        "DESCRIPTION": "Module, die Sie bei der Verwaltung Ihres Servers unterstützen."
-      },
       "COMMUNITY": {
         "LABEL": "Gemeinschaftsmodule",
         "DESCRIPTION": "Module, die Ihnen helfen, die Erfahrungen in Ihrer Gemeinschaft zu verbessern."
@@ -131,8 +127,7 @@
             "ADD": {
               "LABEL": "Benachrichtigungsrollen hinzufügen",
               "DESCRIPTION": "Fügen Sie Rollen hinzu, die benachrichtigt werden sollen, wenn ein Bericht gesendet wird.",
-              "COMPLETED": "Sie haben die Rolle **{{role.mention}}** ({{role.id}}) erfolgreich als Benachrichtigungsrolle hinzugefügt.",
-              "COMPLETED_ALTERNATIVE": "Sie haben **{{number}}** Rollen erfolgreich als Benachrichtigungsrollen hinzugefügt."
+              "COMPLETED": "Sie haben die Rolle **{{role.mention}}** ({{role.id}}) erfolgreich als Benachrichtigungsrolle hinzugefügt."
             },
             "SET": {
               "LABEL": "Festlegen der Benachrichtigungsrollen",
