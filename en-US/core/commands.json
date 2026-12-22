@@ -159,5 +159,6 @@
   "COMMAND_RESTRICTIONS": "Command restrictions",
   "ONLY_IN_A_SERVER": "This command can only be executed on a server.",
   "REQUIRED_FLAG": "Required flag",
-  "COMMAND_USAGE": "Command usage"
+  "COMMAND_USAGE": "Command usage",
+  "CONTINUATION": "(cont.)"
 }

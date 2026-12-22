@@ -24,5 +24,38 @@
   "SOURCE_REQUIRED": "Enter code or upload a source file.",
   "SOURCE_CONFLICT": "Provide either code or a source file, not both.",
   "SOURCE_FILE_INVALID": "Upload one nonempty UTF-8 .js, .mjs or .txt file no larger than 1 MiB.",
-  "SOURCE_DOWNLOAD_FAILED": "The source file could not be read. Upload it again and retry."
+  "SOURCE_DOWNLOAD_FAILED": "The source file could not be read. Upload it again and retry.",
+  "ATTACHMENT": {
+    "CHANNEL_ID": "Channel ID",
+    "COMMAND_ROUTE": "Command route",
+    "ELAPSED": "Elapsed",
+    "ELAPSED_SINCE_CREATION": "Elapsed since interaction creation",
+    "ERROR_DETAILS": "Error details",
+    "ERROR_TITLE": "Filo evaluation error",
+    "EVALUATED_CODE": "Evaluated code",
+    "EVAL_MODAL": "eval modal",
+    "FILO_VERSION": "Filo version",
+    "GUILD_ID": "Guild ID",
+    "INPUT": "Input",
+    "INPUT_MODAL": "modal",
+    "INPUT_SLASH": "slash",
+    "INTERACTION_ID": "Interaction ID",
+    "INVOCATION": "Invocation",
+    "INVOKED_AS": "Invoked as",
+    "NODE_VERSION": "Node version",
+    "RECORDED_AT": "Recorded at",
+    "RESULT": "Result",
+    "RESULT_TITLE": "Filo evaluation result",
+    "UNAVAILABLE": "Unavailable",
+    "USER_ID": "User ID"
+  },
+  "BUTTONS": {
+    "DELETE": "Delete"
+  },
+  "RESULT": {
+    "TITLE": "Result of the evaluated code"
+  },
+  "FOOTER": {
+    "TIMING": "{{time}} ms"
+  }
 }

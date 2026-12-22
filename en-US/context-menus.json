@@ -8,6 +8,14 @@
       "UNPIN_MESSAGE_DESCRIPTION": "Unpin this message from this channel."
     }
   },
+  "PRIVATE_ACTIONS": {
+    "OPTIONS": {
+      "EVALUATE": {
+        "DESCRIPTION": "Evaluates the code that contains the message.",
+        "LABEL": "Evaluate the code of the message"
+      }
+    }
+  },
   "USER": {
     "MISCELLANEOUS_ACTIONS": {
       "SHOW_USER_AVATAR_TITLE": "Show user avatar",
