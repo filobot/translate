@@ -14,15 +14,33 @@
     "USERS": "Users",
     "CACHED_CHANNELS": "Cached channels"
   },
+  "DISCORD": {
+    "TITLE": "Discord"
+  },
   "DONATE": {
     "DONATE_TITLE": "Support Filo by donating!",
     "DONATE_DESCRIPTION": "Any amount is welcome and will be greatly appreciated. For any donation over $1 you'll receive a **[reward]({{url}})** on our server.\n\nAll donations you make will be used in order to improve the service and maintain it."
+  },
+  "GITHUB": {
+    "TITLE": "GitHub"
+  },
+  "INFO": {
+    "DESCRIPTION": "Filo is a powerful multipurpose Discord bot serving Discord guilds since 2019. Featuring a wide range of admin and moderation modules to make things easier for you."
+  },
+  "INVITE": {
+    "TITLE": "Invite"
+  },
+  "PRIVACY": {
+    "TITLE": "Privacy Policy"
   },
   "STATISTICS": {
     "WATCHING_FILO_STATISTICS": "Watching Filo's statistics",
     "RAM": "RAM",
     "VERSION": "Version",
     "UPTIME": "Uptime"
+  },
+  "STATUS": {
+    "TITLE": "Status"
   },
   "SUPPORT": {
     "FILO_SUPPORT_TITLE": "Filo's support",
@@ -32,8 +50,20 @@
     "FILO_TWITTER": "Filo's twitter",
     "FILO_SUPPORT_EMAIL": "Filo's support email"
   },
+  "TERMS": {
+    "TITLE": "Terms and Conditions"
+  },
+  "TWITTER": {
+    "TITLE": "Twitter"
+  },
+  "VOTE": {
+    "TITLE": "Vote"
+  },
   "VOTES": {
     "WATCHING_THE_FILO_VOTES": "Watching the Filo's votes",
     "TOTAL_VOTES": "Total votes"
+  },
+  "WIKI": {
+    "TITLE": "Wiki"
   }
 }

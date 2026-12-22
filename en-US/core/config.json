@@ -144,5 +144,6 @@
   "MUTED_ROLE_SET": "You have successfully set the **Muted** role.",
   "ROLE_REMOVED": "You have removed all the parameters from the **{{role.mention}}** ({{role.id}}) role.",
   "BITFIELD_SET": "You have set the **[permissions]({{url}})** for the **{{role.mention}}** ({{role.id}}) role.",
-  "DM_NOTIFICATIONS_ENABLED_OR_DISABLED": "You have successfully **{{status}}** the direct messages notifications."
+  "DM_NOTIFICATIONS_ENABLED_OR_DISABLED": "You have successfully **{{status}}** the direct messages notifications.",
+  "MUTED_ROLE_NAME": "Muted"
 }
