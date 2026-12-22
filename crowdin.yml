@@ -1,0 +1,6 @@
+pull_request_labels:
+  - dash
+  - blocked
+files:
+  - source: /en-US/*.json
+    translation: /%locale%/%original_file_name%

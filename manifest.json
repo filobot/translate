@@ -1,0 +1,12 @@
+[
+  {
+    "name": "en-US",
+    "nativeName": "English",
+    "wikiCode": "en",
+    "flag": "🇺🇸",
+    "default": true,
+    "contributors": [
+      "266103595949096960"
+    ]
+  }
+]
