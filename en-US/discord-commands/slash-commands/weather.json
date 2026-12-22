@@ -7,7 +7,11 @@
     },
     "degree-type": {
       "name": "degree-type",
-      "description": "Type of temperature degrees."
+      "description": "Type of temperature degrees.",
+      "choices": {
+        "C": "Celsius degrees (°C)",
+        "F": "Fahrenheit degrees (°F)"
+      }
     }
   }
 }

@@ -8,7 +8,7 @@
       "description": "Get a random mobile wallpaper."
     },
     "random": {
-      "description": "Get random wallpaper between desktop and mobile."
+      "description": "Show random wallpapers between desktop and mobile."
     }
   }
 }

@@ -6,9 +6,6 @@
     },
     "drake": {
       "description": "Send a Drake meme."
-    },
-    "random": {
-      "description": "Send a random meme."
     }
   }
 }

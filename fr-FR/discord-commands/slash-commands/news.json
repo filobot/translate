@@ -1,7 +1,7 @@
 {
   "description": "Suivez ou obtenez des informations sur nos salons d'information.",
   "subcommands": {
-    "information": {
+    "info": {
       "description": "Obtenez des informations sur nos salons d'information.",
       "arguments": {
         "news": {

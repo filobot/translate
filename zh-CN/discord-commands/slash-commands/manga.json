@@ -16,10 +16,6 @@
           "name": "身份",
           "description": "漫画的地位。"
         },
-        "rating": {
-          "name": "评级",
-          "description": "漫画的评级。"
-        },
         "genre": {
           "name": "体裁",
           "description": "体裁或动漫的体裁之一。"

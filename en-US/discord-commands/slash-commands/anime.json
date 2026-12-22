@@ -22,15 +22,34 @@
         },
         "type": {
           "name": "type",
-          "description": "Anime type."
+          "description": "Anime type.",
+          "choices": {
+            "1": "TV",
+            "2": "OVA",
+            "3": "Movie",
+            "4": "Special",
+            "5": "ONA",
+            "6": "Music"
+          }
         },
         "status": {
           "name": "status",
-          "description": "Anime's status."
+          "description": "Anime's status.",
+          "choices": {
+            "1": "Finished airing",
+            "2": "Currently airing",
+            "3": "Not yet aired"
+          }
         },
         "rating": {
           "name": "rating",
-          "description": "Anime's rating."
+          "description": "Anime's rating.",
+          "choices": {
+            "1": "All ages",
+            "2": "Children",
+            "3": "Teens 13 or older",
+            "4": "Teens 17 or older (R)"
+          }
         },
         "genre": {
           "name": "genre",

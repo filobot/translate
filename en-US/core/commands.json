@@ -56,8 +56,8 @@
       "FOOD": "Send a random gif of a food",
       "GECG": "Send a random image of a gecg",
       "GENSHIN-IMPACT": "Send a random Genshin Impact wallpaper",
-      "INTERACTION": "Interact with other users with gifs and actions",
       "HUSBAND": "Send a random image of a husband",
+      "INTERACTION": "Interact with other users with gifs and actions",
       "MANGA": "Manga Utilities",
       "NEKO": "Send a random image of a neko",
       "REACTION": "React to other users using gifs",
@@ -74,6 +74,10 @@
       "ROLES": "Manage roles in an advanced way",
       "SETUP": "Configure the modules and behavior of Filo"
     },
+    "DEVELOPER": {
+      "EVAL": "Evaluate the specified code",
+      "TEST": "Perform tests on specific features or systems"
+    },
     "ECONOMY": {
       "CREDITS": "Get your current credits or a user's credits",
       "DAILY": "Claim your daily credits or gift them to a user",
@@ -88,7 +92,8 @@
     },
     "GAME_STATISTICS": {
       "CS2": "Watch the statistics of a CS2 player",
-      "OSU": "Watch the statistics of a osu! player"
+      "LOL": "League of Legends command utilities",
+      "OSU": "Watch the statistics of an osu! player"
     },
     "GAMES": {
       "COINFLIP": "Classic coin flip game"
@@ -111,7 +116,7 @@
       "KICK": "Kick a user from the server",
       "MUTE": "Permanently mute a user from the server",
       "SOFTBAN": "Soft ban a user from the server",
-      "TEMPBAN": "Temporarily ban a user from the server.",
+      "TEMPBAN": "Temporarily ban a user from the server",
       "TEMPMUTE": "Temporarily mute a user from the server",
       "TIMEOUT": "Timeout a user from the server.",
       "UNBAN": "Remove the ban from a user",
@@ -123,7 +128,7 @@
     "SERVER": {
       "ACTIVITY": "Start an activity on a voice channel",
       "NEWS": "Follow or get information about our news channels",
-      "REPORT": "Report user behavior to a server moderator",
+      "REPORT": "Report bad behavior to a server moderator",
       "SERVER": "Get information about the server"
     },
     "SETTINGS": {
@@ -150,6 +155,102 @@
       "BINARY": "Encode binary or decode binary code",
       "MORSE": "Encode morse or decode morse code",
       "SHORTEN": "Shorten a URL"
+    }
+  },
+  "COMMAND_EXAMPLES": {
+    "ANIMALS": {
+      "BIRDS": "{{prefix}}{{command}} random",
+      "MAMMALS": "{{prefix}}{{command}} bear",
+      "REPTILES": "{{prefix}}{{command}} snake"
+    },
+    "ANIME": {
+      "ANIME": "{{prefix}}{{command}} avatar",
+      "COFFEE": "{{prefix}}{{command}}",
+      "FAN-ART": "{{prefix}}{{command}}",
+      "FOOD": "{{prefix}}{{command}}",
+      "GECG": "{{prefix}}{{command}}",
+      "GENSHIN-IMPACT": "{{prefix}}{{command}}",
+      "HUSBAND": "{{prefix}}{{command}}",
+      "INTERACTION": "{{prefix}}{{command}}",
+      "MANGA": "{{prefix}}{{command}} random",
+      "NEKO": "{{prefix}}{{command}} blushing",
+      "REACTION": "{{prefix}}{{command}}",
+      "TRAP": "{{prefix}}{{command}}",
+      "WAIFU": "{{prefix}}{{command}} fox"
+    },
+    "CORE": {
+      "BOT": "{{prefix}}{{command}}",
+      "COMMANDS": "{{prefix}}{{command}}",
+      "FLAGS": "{{prefix}}{{command}}",
+      "HELP": "{{prefix}}{{command}}",
+      "MODERATION": "{{prefix}}{{command}} view",
+      "PING": "{{prefix}}{{command}}",
+      "ROLES": "{{prefix}}{{command}} muted"
+    },
+    "DEVELOPER": {
+      "EVAL": "{{prefix}}{{command}} ``code:console.log('Test!');``",
+      "TEST": "{{prefix}}{{command}}"
+    },
+    "ECONOMY": {
+      "CREDITS": "{{prefix}}{{command}}",
+      "DAILY": "{{prefix}}{{command}}",
+      "PAY": "{{prefix}}{{command}} ``user:{{user}}`` ``amount:100``"
+    },
+    "FUN": {
+      "8BALL": "{{prefix}}{{command}} ``question:Am I Kawaii?``",
+      "JOKE": "{{prefix}}{{command}}",
+      "LOVE": "{{prefix}}{{command}} ``user:{{user}}``",
+      "MEME": "{{prefix}}{{command}}",
+      "OWOIFY": "{{prefix}}{{command}} uvu ``text:Hello world!``"
+    },
+    "GAME_STATISTICS": {
+      "CS2": "{{prefix}}{{command}} ``player:{{player}}``",
+      "LOL": "{{prefix}}{{command}} stats ``player:Filo`` ``tag:BOT`` ``region:Europe West (EUW1)``",
+      "OSU": "{{prefix}}{{command}} ``player:{{player}}``"
+    },
+    "GAMES": {
+      "COINFLIP": "{{prefix}}{{command}} ``choice:Heads``"
+    },
+    "MISCELLANEOUS": {
+      "ASCII": "{{prefix}}{{command}} ``text:Hello World!``",
+      "AVATAR": "{{prefix}}{{command}}",
+      "LYRICS": "{{prefix}}{{command}} search song:RISE MADKID",
+      "MINECRAFT": "{{prefix}}{{command}} body",
+      "POLL": "{{prefix}}{{command}} ``message:Am I Kawaii?`` ``choice-1:Yes!`` ``choice-2:No!``",
+      "RANDOM-COLOR": "{{prefix}}{{command}}",
+      "RANDOM-NUMBER": "{{prefix}}{{command}}",
+      "SAY": "{{prefix}}{{command}} normal ``message:Hello World!``",
+      "WEATHER": "{{prefix}}{{command}} ``location:Tokyo Japan``"
+    },
+    "MODERATION": {
+      "BAN": "{{prefix}}{{command}} ``user:{{user}}``",
+      "CASE": "{{prefix}}{{command}} info ``case:1``",
+      "HISTORY": "{{prefix}}{{command}} ``user:{{user}}``",
+      "KICK": "{{prefix}}{{command}} ``user:{{user}}``",
+      "MUTE": "{{prefix}}{{command}} ``user:{{user}}``",
+      "SOFTBAN": "{{prefix}}{{command}} ``user:{{user}}``",
+      "TEMPBAN": "{{prefix}}{{command}} ``user:{{user}}`` ``time:24h``",
+      "TEMPMUTE": "{{prefix}}{{command}} ``user:{{user}}`` ``time:24h``",
+      "TIMEOUT": "{{prefix}}{{command}} ``user:{{user}}`` ``time:24h``",
+      "UNBAN": "{{prefix}}{{command}} ``user:{{user}}``",
+      "UNMUTE": "{{prefix}}{{command}} ``user:{{user}}``",
+      "UNTIMEOUT": "{{prefix}}{{command}} ``user:{{user}}``",
+      "UNWARN": "{{prefix}}{{command}} ``user:{{user}}``",
+      "WARN": "{{prefix}}{{command}} ``user:{{user}}`` ``reason:Be too Kawaii!``"
+    },
+    "SERVER": {
+      "ACTIVITY": "{{prefix}}{{command}} ``activity:Watch Together`` ``channel:{{channel}}``",
+      "NEWS": "{{prefix}}{{command}} info ``news:Filo's Announcements``",
+      "REPORT": "{{prefix}}{{command}} ``member:{{user}}`` ``reason:Be too Kawaii!``",
+      "SERVER": "{{prefix}}{{command}}"
+    },
+    "SOCIAL": {
+      "PROFILE": "{{prefix}}{{command}}"
+    },
+    "UTILITIES": {
+      "BINARY": "{{prefix}}{{command}} encode ``code:Hello world``",
+      "MORSE": "{{prefix}}{{command}} encode ``code:Hello world``",
+      "SHORTEN": "{{prefix}}{{command}} ``url:https://filo.gg``"
     }
   },
   "REQUIRED_FILO_PERMISSIONS": "Required Filo permissions",

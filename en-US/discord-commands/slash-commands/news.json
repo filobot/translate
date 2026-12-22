@@ -1,12 +1,20 @@
 {
   "description": "Follow or get information about our news channels.",
   "subcommands": {
-    "information": {
+    "info": {
       "description": "Get information about our news channels.",
       "arguments": {
         "news": {
           "name": "news",
-          "description": "News you want to get the information."
+          "description": "News you want to get the information.",
+          "choices": {
+            "announcements": "Filo's Announcements",
+            "status": "Filo's Status",
+            "updates": "Filo's Developer Updates",
+            "free-games": "Free Games",
+            "mal": "MyAnimeList",
+            "discord-datamining": "Discord Datamining"
+          }
         }
       }
     },
@@ -15,7 +23,15 @@
       "arguments": {
         "news": {
           "name": "news",
-          "description": "News channel you want to follow."
+          "description": "News channel you want to follow.",
+          "choices": {
+            "announcements": "Filo's Announcements",
+            "status": "Filo's Status",
+            "updates": "Filo's Developer Updates",
+            "free-games": "Free Games",
+            "mal": "MyAnimeList",
+            "discord-datamining": "Discord Datamining"
+          }
         },
         "channel": {
           "name": "channel",

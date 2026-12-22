@@ -6,9 +6,6 @@
     },
     "drake": {
       "description": "Bir Drake memesi gönder."
-    },
-    "random": {
-      "description": "Rastgele bir meme gönder."
     }
   }
 }

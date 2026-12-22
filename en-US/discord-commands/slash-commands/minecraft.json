@@ -2,7 +2,7 @@
   "description": "Minecraft utility commands.",
   "subcommand_groups": {
     "front": {
-      "description": "Send a render of the specified player's front.",
+      "description": "Send a render of the specified player's front or front body.",
       "subcommands": {
         "body": {
           "description": "Send a render of the specified player's front body.",

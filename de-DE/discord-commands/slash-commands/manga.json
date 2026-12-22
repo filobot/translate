@@ -16,10 +16,6 @@
           "name": "status",
           "description": "Der Status des Mangas."
         },
-        "rating": {
-          "name": "bewertung",
-          "description": "Bewertung des Mangas."
-        },
         "genre": {
           "name": "genre",
           "description": "Genre oder eines der Genres des Anime."

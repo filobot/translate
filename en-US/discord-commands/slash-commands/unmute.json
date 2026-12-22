@@ -11,11 +11,19 @@
     },
     "silent": {
       "name": "silent",
-      "description": "Specify if you want the sanction not to be notified to the user."
+      "description": "Specify if you want the sanction not to be notified to the user.",
+      "choices": {
+        "true": "$t(general:YES)",
+        "false": "$t(general:NO)"
+      }
     },
     "force": {
       "name": "force",
-      "description": "Force removal of the mute."
+      "description": "Force removal of the mute.",
+      "choices": {
+        "true": "$t(general:YES)",
+        "false": "$t(general:NO)"
+      }
     }
   }
 }

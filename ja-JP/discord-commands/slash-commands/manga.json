@@ -16,10 +16,6 @@
           "name": "地位",
           "description": "マンガのステータスです。"
         },
-        "rating": {
-          "name": "ひょうてん",
-          "description": "マンガの評価。"
-        },
         "genre": {
           "name": "ジャンル",
           "description": "ジャンルまたはアニメのジャンルの一つ。"

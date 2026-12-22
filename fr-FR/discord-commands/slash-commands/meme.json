@@ -6,9 +6,6 @@
     },
     "drake": {
       "description": "Envoyez un mème de Drake."
-    },
-    "random": {
-      "description": "Envoyez un mème aléatoire."
     }
   }
 }

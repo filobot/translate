@@ -1,7 +1,7 @@
 {
   "description": "Follow or get information about our news channels.",
   "subcommands": {
-    "information": {
+    "info": {
       "description": "Get information about our news channels.",
       "arguments": {
         "news": {
