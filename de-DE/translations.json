@@ -1,0 +1,16 @@
+{
+  "WIDGET": {
+    "NAME": "Filo-Status",
+    "DEGRADED": "Langsam",
+    "PARTIAL": "Teilweise gestört",
+    "MAJOR": "Schwerer Ausfall",
+    "SCHEDULED": "Geplante Wartung",
+    "MAINTENANCE": "Laufende Wartung",
+    "SINCE": "Seit {{time}}",
+    "OPEN": "Details ansehen",
+    "CLOSE": "Schließen",
+    "LESS": "Weniger anzeigen",
+    "MORE_ONE": "1 weiterer Hinweis",
+    "MORE": "{{count}} weitere Hinweise"
+  }
+}

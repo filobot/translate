@@ -1,0 +1,16 @@
+{
+  "WIDGET": {
+    "NAME": "Filo 狀態",
+    "DEGRADED": "回應緩慢",
+    "PARTIAL": "部分服務異常",
+    "MAJOR": "嚴重故障",
+    "SCHEDULED": "計畫維護",
+    "MAINTENANCE": "維護進行中",
+    "SINCE": "自 {{time}} 起",
+    "OPEN": "查看詳情",
+    "CLOSE": "關閉",
+    "LESS": "收合",
+    "MORE_ONE": "還有 1 則通知",
+    "MORE": "還有 {{count}} 則通知"
+  }
+}

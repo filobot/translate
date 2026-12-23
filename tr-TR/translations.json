@@ -1,0 +1,16 @@
+{
+  "WIDGET": {
+    "NAME": "Filo durumu",
+    "DEGRADED": "Yavaş",
+    "PARTIAL": "Kısmi sorun",
+    "MAJOR": "Büyük kesinti",
+    "SCHEDULED": "Planlı bakım",
+    "MAINTENANCE": "Bakım sürüyor",
+    "SINCE": "Başlangıç: {{time}}",
+    "OPEN": "Ayrıntıları gör",
+    "CLOSE": "Kapat",
+    "LESS": "Daha az göster",
+    "MORE_ONE": "1 bildirim daha",
+    "MORE": "{{count}} bildirim daha"
+  }
+}

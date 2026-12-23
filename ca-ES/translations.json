@@ -1,0 +1,16 @@
+{
+  "WIDGET": {
+    "NAME": "Estat de Filo",
+    "DEGRADED": "Lentitud",
+    "PARTIAL": "Degradació parcial",
+    "MAJOR": "Caiguda general",
+    "SCHEDULED": "Manteniment previst",
+    "MAINTENANCE": "Manteniment en curs",
+    "SINCE": "Des de {{time}}",
+    "OPEN": "Veure detalls",
+    "CLOSE": "Tanca",
+    "LESS": "Mostra'n menys",
+    "MORE_ONE": "1 avís més",
+    "MORE": "{{count}} avisos més"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "WIDGET": {
+    "NAME": "État de Filo",
+    "DEGRADED": "Ralentissements",
+    "PARTIAL": "Dégradation partielle",
+    "MAJOR": "Panne majeure",
+    "SCHEDULED": "Maintenance prévue",
+    "MAINTENANCE": "Maintenance en cours",
+    "SINCE": "Depuis {{time}}",
+    "OPEN": "Voir les détails",
+    "CLOSE": "Fermer",
+    "LESS": "Voir moins",
+    "MORE_ONE": "1 autre avis",
+    "MORE": "{{count}} autres avis"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "WIDGET": {
+    "NAME": "Trạng thái của Filo",
+    "DEGRADED": "Chậm",
+    "PARTIAL": "Gián đoạn một phần",
+    "MAJOR": "Sự cố nghiêm trọng",
+    "SCHEDULED": "Bảo trì theo kế hoạch",
+    "MAINTENANCE": "Đang bảo trì",
+    "SINCE": "Từ {{time}}",
+    "OPEN": "Xem chi tiết",
+    "CLOSE": "Đóng",
+    "LESS": "Thu gọn",
+    "MORE_ONE": "1 thông báo khác",
+    "MORE": "{{count}} thông báo khác"
+  }
+}

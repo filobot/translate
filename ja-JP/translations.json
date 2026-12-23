@@ -1,0 +1,16 @@
+{
+  "WIDGET": {
+    "NAME": "Filo の稼働状況",
+    "DEGRADED": "遅延",
+    "PARTIAL": "一部で障害",
+    "MAJOR": "大規模障害",
+    "SCHEDULED": "メンテナンス予定",
+    "MAINTENANCE": "メンテナンス中",
+    "SINCE": "{{time}} から",
+    "OPEN": "詳細を見る",
+    "CLOSE": "閉じる",
+    "LESS": "折りたたむ",
+    "MORE_ONE": "ほか 1 件",
+    "MORE": "ほか {{count}} 件"
+  }
+}
