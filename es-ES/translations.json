@@ -1253,6 +1253,43 @@
             "FAQ": "Preguntas frecuentes"
         }
     },
+    "CONSENT": {
+        "BANNER": {
+            "LABEL": "Aviso de cookies",
+            "TITLE": "Cookies",
+            "DESCRIPTION": "Usamos cookies y tecnologías similares para el chat de soporte, los avisos de estado del servicio y la analítica. Permanecen desactivadas hasta que las permitas."
+        },
+        "ACCEPT_ALL": "Aceptar todo",
+        "REJECT_ALL": "Rechazar todo",
+        "CUSTOMIZE": "Personalizar",
+        "PREFERENCES": {
+            "TITLE": "Preferencias de cookies",
+            "DESCRIPTION": "Elige qué puede usar Filo en este dispositivo. Puedes cambiar tu elección cuando quieras con el botón de cookies que hay al pie de cada página.",
+            "ALWAYS_ACTIVE": "Siempre activas",
+            "SERVICES": "Servicios: {{services}}",
+            "SAVE": "Guardar mi selección",
+            "CLOSE": "Cerrar las preferencias de cookies",
+            "SAVED": "Tus preferencias de cookies se han guardado."
+        },
+        "CATEGORIES": {
+            "NECESSARY": {
+                "NAME": "Necesarias",
+                "DESCRIPTION": "Mantienen la web en funcionamiento y protegida, y recuerdan tu idioma, tus preferencias de cookies y si has pausado las animaciones. No se pueden desactivar."
+            },
+            "CHAT": {
+                "NAME": "Chat de soporte",
+                "DESCRIPTION": "Muestra el chat en vivo para hablar con nuestro equipo de soporte."
+            },
+            "STATUS": {
+                "NAME": "Avisos de estado del servicio",
+                "DESCRIPTION": "Muestra un aviso cuando Filo tiene una incidencia o un mantenimiento programado."
+            },
+            "ANALYTICS": {
+                "NAME": "Analítica",
+                "DESCRIPTION": "Mide las visitas y el uso de la web para que podamos mejorarla."
+            }
+        }
+    },
     "ERROR": {
         "508": {
             "DESCRIPTION": "Bucle Detectado"

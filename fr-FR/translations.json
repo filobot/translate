@@ -842,6 +842,43 @@
             "FAQ": "Questions fréquemment posées"
         }
     },
+    "CONSENT": {
+        "BANNER": {
+            "LABEL": "Avis sur les cookies",
+            "TITLE": "Cookies",
+            "DESCRIPTION": "Nous utilisons des cookies et des technologies similaires pour le chat d'assistance, les avis sur l'état du service et la mesure d'audience. Ils restent désactivés tant que vous ne les autorisez pas."
+        },
+        "ACCEPT_ALL": "Tout accepter",
+        "REJECT_ALL": "Tout refuser",
+        "CUSTOMIZE": "Personnaliser",
+        "PREFERENCES": {
+            "TITLE": "Préférences de cookies",
+            "DESCRIPTION": "Choisissez ce que Filo peut utiliser sur cet appareil. Vous pouvez modifier vos choix à tout moment avec le bouton des cookies situé en bas de chaque page.",
+            "ALWAYS_ACTIVE": "Toujours actifs",
+            "SERVICES": "Services : {{services}}",
+            "SAVE": "Enregistrer mes choix",
+            "CLOSE": "Fermer les préférences de cookies",
+            "SAVED": "Vos préférences de cookies ont été enregistrées."
+        },
+        "CATEGORIES": {
+            "NECESSARY": {
+                "NAME": "Nécessaires",
+                "DESCRIPTION": "Ils assurent le fonctionnement et la protection du site, et mémorisent votre langue, vos choix de cookies et la mise en pause des animations. Ils ne peuvent pas être désactivés."
+            },
+            "CHAT": {
+                "NAME": "Chat d'assistance",
+                "DESCRIPTION": "Affiche le chat en direct pour échanger avec notre équipe d'assistance."
+            },
+            "STATUS": {
+                "NAME": "Avis sur l'état du service",
+                "DESCRIPTION": "Affiche un avis lorsque Filo connaît un incident ou une maintenance planifiée."
+            },
+            "ANALYTICS": {
+                "NAME": "Mesure d'audience",
+                "DESCRIPTION": "Mesure les visites et l'utilisation du site, afin que nous puissions l'améliorer."
+            }
+        }
+    },
     "BUTTON_LABELS": {
         "DISCORD_SERVER": "Serveur Discord",
         "GO_HOME": "Go home",

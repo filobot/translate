@@ -1535,5 +1535,42 @@
             "DESCRIPTION": "写信之前，不妨先看看文档和常见问题",
             "FAQ": "常见问题"
         }
+    },
+    "CONSENT": {
+        "BANNER": {
+            "LABEL": "Cookie 提示",
+            "TITLE": "Cookie",
+            "DESCRIPTION": "我们使用 Cookie 及类似技术来提供支持聊天、服务状态通知和分析。在您允许之前，它们将保持关闭。"
+        },
+        "ACCEPT_ALL": "全部接受",
+        "REJECT_ALL": "全部拒绝",
+        "CUSTOMIZE": "自定义",
+        "PREFERENCES": {
+            "TITLE": "Cookie 偏好设置",
+            "DESCRIPTION": "请选择 Filo 可以在此设备上使用的内容。您可以随时通过每个页面底部的 Cookie 按钮更改选择。",
+            "ALWAYS_ACTIVE": "始终启用",
+            "SERVICES": "服务：{{services}}",
+            "SAVE": "保存我的选择",
+            "CLOSE": "关闭 Cookie 偏好设置",
+            "SAVED": "您的 Cookie 偏好设置已保存。"
+        },
+        "CATEGORIES": {
+            "NECESSARY": {
+                "NAME": "必要",
+                "DESCRIPTION": "保持网站正常运行并受到保护，并记住您的语言、Cookie 选择以及是否暂停了动画。无法关闭。"
+            },
+            "CHAT": {
+                "NAME": "支持聊天",
+                "DESCRIPTION": "显示在线聊天，以便您与我们的支持团队交流。"
+            },
+            "STATUS": {
+                "NAME": "服务状态通知",
+                "DESCRIPTION": "当 Filo 出现故障或计划维护时显示通知。"
+            },
+            "ANALYTICS": {
+                "NAME": "分析",
+                "DESCRIPTION": "统计访问量和网站的使用情况，以便我们改进网站。"
+            }
+        }
     }
 }

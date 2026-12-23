@@ -1393,6 +1393,43 @@
       "FAQ": "Frequently asked questions"
     }
   },
+  "CONSENT": {
+    "BANNER": {
+      "LABEL": "Cookie notice",
+      "TITLE": "Cookies",
+      "DESCRIPTION": "We use cookies and similar technologies for the support chat, the service status notices and analytics. These stay off until you allow them."
+    },
+    "ACCEPT_ALL": "Accept all",
+    "REJECT_ALL": "Reject all",
+    "CUSTOMIZE": "Customize",
+    "PREFERENCES": {
+      "TITLE": "Cookie preferences",
+      "DESCRIPTION": "Choose what Filo may use on this device. You can change your choices at any time with the cookie button at the bottom of every page.",
+      "ALWAYS_ACTIVE": "Always active",
+      "SERVICES": "Services: {{services}}",
+      "SAVE": "Save my choices",
+      "CLOSE": "Close the cookie preferences",
+      "SAVED": "Your cookie preferences have been saved."
+    },
+    "CATEGORIES": {
+      "NECESSARY": {
+        "NAME": "Necessary",
+        "DESCRIPTION": "Keep the website working and protected, and remember your language, your cookie choices and whether you paused the animations. They cannot be switched off."
+      },
+      "CHAT": {
+        "NAME": "Support chat",
+        "DESCRIPTION": "Show the live chat to talk with our support team."
+      },
+      "STATUS": {
+        "NAME": "Service status notices",
+        "DESCRIPTION": "Show a notice when Filo has an incident or scheduled maintenance."
+      },
+      "ANALYTICS": {
+        "NAME": "Analytics",
+        "DESCRIPTION": "Measure visits and how the website is used, so we can improve it."
+      }
+    }
+  },
   "FOOTER": {
     "HELPFUL_LINKS": "Helpful links",
     "IMPORTANT_LINKS": "Important links",

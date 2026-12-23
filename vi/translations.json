@@ -1400,5 +1400,42 @@
             "DESCRIPTION": "Trước khi nhắn, hãy xem qua tài liệu và các câu hỏi thường gặp",
             "FAQ": "Câu hỏi thường gặp"
         }
+    },
+    "CONSENT": {
+        "BANNER": {
+            "LABEL": "Thông báo về cookie",
+            "TITLE": "Cookie",
+            "DESCRIPTION": "Chúng tôi sử dụng cookie và các công nghệ tương tự cho trò chuyện hỗ trợ, thông báo trạng thái dịch vụ và phân tích. Chúng sẽ ở trạng thái tắt cho đến khi bạn cho phép."
+        },
+        "ACCEPT_ALL": "Chấp nhận tất cả",
+        "REJECT_ALL": "Từ chối tất cả",
+        "CUSTOMIZE": "Tùy chỉnh",
+        "PREFERENCES": {
+            "TITLE": "Tùy chọn cookie",
+            "DESCRIPTION": "Hãy chọn những gì Filo được phép sử dụng trên thiết bị này. Bạn có thể thay đổi lựa chọn bất cứ lúc nào bằng nút cookie ở cuối mỗi trang.",
+            "ALWAYS_ACTIVE": "Luôn bật",
+            "SERVICES": "Dịch vụ: {{services}}",
+            "SAVE": "Lưu lựa chọn của tôi",
+            "CLOSE": "Đóng tùy chọn cookie",
+            "SAVED": "Đã lưu tùy chọn cookie của bạn."
+        },
+        "CATEGORIES": {
+            "NECESSARY": {
+                "NAME": "Cần thiết",
+                "DESCRIPTION": "Giúp trang web hoạt động và được bảo vệ, đồng thời ghi nhớ ngôn ngữ, lựa chọn cookie và việc bạn có tạm dừng hiệu ứng động hay không. Không thể tắt."
+            },
+            "CHAT": {
+                "NAME": "Trò chuyện hỗ trợ",
+                "DESCRIPTION": "Hiển thị khung trò chuyện trực tiếp để bạn trao đổi với đội ngũ hỗ trợ của chúng tôi."
+            },
+            "STATUS": {
+                "NAME": "Thông báo trạng thái dịch vụ",
+                "DESCRIPTION": "Hiển thị thông báo khi Filo gặp sự cố hoặc có lịch bảo trì."
+            },
+            "ANALYTICS": {
+                "NAME": "Phân tích",
+                "DESCRIPTION": "Đo lượt truy cập và cách trang web được sử dụng để chúng tôi có thể cải thiện."
+            }
+        }
     }
 }

@@ -1535,5 +1535,42 @@
             "DESCRIPTION": "Abans d'escriure, fes una ullada a la documentació i a les preguntes freqüents",
             "FAQ": "Preguntes freqüents"
         }
+    },
+    "CONSENT": {
+        "BANNER": {
+            "LABEL": "Avís de cookies",
+            "TITLE": "Cookies",
+            "DESCRIPTION": "Fem servir cookies i tecnologies similars per al xat de suport, els avisos d'estat del servei i l'analítica. Es mantenen desactivades fins que les permetis."
+        },
+        "ACCEPT_ALL": "Acceptar totes",
+        "REJECT_ALL": "Rebutjar totes",
+        "CUSTOMIZE": "Personalitzar",
+        "PREFERENCES": {
+            "TITLE": "Preferències de cookies",
+            "DESCRIPTION": "Tria què pot fer servir Filo en aquest dispositiu. Pots canviar la teva elecció quan vulguis amb el botó de cookies que hi ha al peu de cada pàgina.",
+            "ALWAYS_ACTIVE": "Sempre actives",
+            "SERVICES": "Serveis: {{services}}",
+            "SAVE": "Desar la meva selecció",
+            "CLOSE": "Tancar les preferències de cookies",
+            "SAVED": "Les teves preferències de cookies s'han desat."
+        },
+        "CATEGORIES": {
+            "NECESSARY": {
+                "NAME": "Necessàries",
+                "DESCRIPTION": "Mantenen el web en funcionament i protegit, i recorden el teu idioma, les teves preferències de cookies i si has posat en pausa les animacions. No es poden desactivar."
+            },
+            "CHAT": {
+                "NAME": "Xat de suport",
+                "DESCRIPTION": "Mostra el xat en viu per parlar amb el nostre equip de suport."
+            },
+            "STATUS": {
+                "NAME": "Avisos d'estat del servei",
+                "DESCRIPTION": "Mostra un avís quan Filo té una incidència o un manteniment programat."
+            },
+            "ANALYTICS": {
+                "NAME": "Analítica",
+                "DESCRIPTION": "Mesura les visites i l'ús del web perquè puguem millorar-lo."
+            }
+        }
     }
 }

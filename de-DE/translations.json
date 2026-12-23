@@ -1204,6 +1204,43 @@
             "FAQ": "Häufig gestellte Fragen"
         }
     },
+    "CONSENT": {
+        "BANNER": {
+            "LABEL": "Cookie-Hinweis",
+            "TITLE": "Cookies",
+            "DESCRIPTION": "Wir verwenden Cookies und ähnliche Technologien für den Support-Chat, die Hinweise zum Dienststatus und die Analyse. Sie bleiben deaktiviert, bis Sie sie erlauben."
+        },
+        "ACCEPT_ALL": "Alle akzeptieren",
+        "REJECT_ALL": "Alle ablehnen",
+        "CUSTOMIZE": "Anpassen",
+        "PREFERENCES": {
+            "TITLE": "Cookie-Einstellungen",
+            "DESCRIPTION": "Wählen Sie, was Filo auf diesem Gerät verwenden darf. Sie können Ihre Auswahl jederzeit über die Cookie-Schaltfläche am unteren Rand jeder Seite ändern.",
+            "ALWAYS_ACTIVE": "Immer aktiv",
+            "SERVICES": "Dienste: {{services}}",
+            "SAVE": "Auswahl speichern",
+            "CLOSE": "Cookie-Einstellungen schließen",
+            "SAVED": "Ihre Cookie-Einstellungen wurden gespeichert."
+        },
+        "CATEGORIES": {
+            "NECESSARY": {
+                "NAME": "Notwendig",
+                "DESCRIPTION": "Halten die Website funktionsfähig und geschützt und merken sich Ihre Sprache, Ihre Cookie-Auswahl und ob Sie die Animationen pausiert haben. Sie können nicht deaktiviert werden."
+            },
+            "CHAT": {
+                "NAME": "Support-Chat",
+                "DESCRIPTION": "Zeigt den Live-Chat an, über den Sie mit unserem Support-Team sprechen können."
+            },
+            "STATUS": {
+                "NAME": "Hinweise zum Dienststatus",
+                "DESCRIPTION": "Zeigt einen Hinweis an, wenn es bei Filo eine Störung oder eine geplante Wartung gibt."
+            },
+            "ANALYTICS": {
+                "NAME": "Analyse",
+                "DESCRIPTION": "Misst die Besuche und die Nutzung der Website, damit wir sie verbessern können."
+            }
+        }
+    },
     "BUTTON_LABELS": {
         "FEATURES": "Eigenschaften",
         "INVITE": "Einladen",
