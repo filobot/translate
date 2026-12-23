@@ -241,7 +241,7 @@
     "SERVER": {
       "ACTIVITY": "{{prefix}}{{command}} ``activity:Watch Together`` ``channel:{{channel}}``",
       "NEWS": "{{prefix}}{{command}} info ``news:Filo's Announcements``",
-      "REPORT": "{{prefix}}{{command}} ``member:{{user}}`` ``reason:Be too Kawaii!``",
+      "REPORT": "{{prefix}}{{command}} member ``member:{{user}}`` ``reason:Be too Kawaii!``",
       "SERVER": "{{prefix}}{{command}}"
     },
     "SOCIAL": {
