@@ -44,5 +44,11 @@
   "USE_SOUNDBOARD": "Use Soundboard",
   "USE_EXTERNAL_SOUNDS": "Use External Sounds",
   "SEND_VOICE_MESSAGES": "Send Voice Messages",
-  "PIN_MESSAGES": "Pin Messages"
+  "PIN_MESSAGES": "Pin Messages",
+  "CREATE_GUILD_EXPRESSIONS": "Create Expressions",
+  "CREATE_EVENTS": "Create Events",
+  "SET_VOICE_CHANNEL_STATUS": "Set Voice Channel Status",
+  "SEND_POLLS": "Send Polls",
+  "USE_EXTERNAL_APPS": "Use External Apps",
+  "BYPASS_SLOWMODE": "Bypass Slowmode"
 }
