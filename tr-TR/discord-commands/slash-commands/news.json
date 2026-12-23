@@ -1,7 +1,7 @@
 {
   "description": "Haber kanallarımızı takip edin veya bilgi alın.",
   "subcommands": {
-    "information": {
+    "info": {
       "description": "Haber kanallarımız hakkında bilgi alın.",
       "arguments": {
         "news": {

@@ -6,9 +6,6 @@
     },
     "drake": {
       "description": "发送一个德雷克的备忘录。"
-    },
-    "random": {
-      "description": "发送一个随机的备忘录。"
     }
   }
 }

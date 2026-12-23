@@ -16,10 +16,6 @@
           "name": "trạng thái",
           "description": "Manga's status."
         },
-        "rating": {
-          "name": "xếp hạng",
-          "description": "Manga's rating."
-        },
         "genre": {
           "name": "thể loại",
           "description": "Một hoặc một trong những thể loại của anime."

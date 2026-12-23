@@ -1,7 +1,7 @@
 {
   "description": "Sigue u obtén información acerca de nuestros canales de noticias.",
   "subcommands": {
-    "information": {
+    "info": {
       "description": "Obtén información acerca de nuestros canales de noticias.",
       "arguments": {
         "news": {

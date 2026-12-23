@@ -16,10 +16,6 @@
           "name": "estado",
           "description": "Estado del manga."
         },
-        "rating": {
-          "name": "calificación",
-          "description": "Calificación del manga."
-        },
         "genre": {
           "name": "género",
           "description": "Género o uno de los géneros del anime."

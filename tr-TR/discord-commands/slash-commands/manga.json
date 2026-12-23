@@ -16,10 +16,6 @@
           "name": "durum",
           "description": "Manga'nın durumu."
         },
-        "rating": {
-          "name": "derecelendirme",
-          "description": "Manga'nın puanı."
-        },
         "genre": {
           "name": "tür",
           "description": "Tür veya Anime türlerinden biri."

@@ -16,10 +16,6 @@
           "name": "statut",
           "description": "Statut du Manga."
         },
-        "rating": {
-          "name": "évaluation",
-          "description": "Cote du Manga."
-        },
         "genre": {
           "name": "genre",
           "description": "Genre ou l'un des genres de l'anime."

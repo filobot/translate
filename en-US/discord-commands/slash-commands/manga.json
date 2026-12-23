@@ -10,19 +10,28 @@
         },
         "type": {
           "name": "type",
-          "description": "Manga type."
+          "description": "Manga type.",
+          "choices": {
+            "1": "Manga",
+            "2": "Novel",
+            "3": "One-shot",
+            "4": "Doujinshi",
+            "5": "Manhwa",
+            "6": "Manhua"
+          }
         },
         "status": {
           "name": "status",
-          "description": "Manga's status."
-        },
-        "rating": {
-          "name": "rating",
-          "description": "Manga's rating."
+          "description": "Manga's status.",
+          "choices": {
+            "1": "Finished publishing",
+            "2": "Currently publishing",
+            "3": "Not yet published"
+          }
         },
         "genre": {
           "name": "genre",
-          "description": "Genre or one of the genres of the Anime."
+          "description": "Genre or one of the genres of the Manga."
         }
       }
     },

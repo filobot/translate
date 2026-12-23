@@ -3,7 +3,7 @@
   "arguments": {
     "number": {
       "name": "number",
-      "description": "Number with which you want to multiply the random value."
+      "description": "Upper bound for the random number."
     }
   }
 }

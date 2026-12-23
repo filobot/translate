@@ -6,7 +6,27 @@
       "arguments": {
         "region": {
           "name": "region",
-          "description": "Region where the player plays."
+          "description": "Region where the player plays.",
+          "choices": {
+            "BR1": "Brazil (BR1)",
+            "EUN1": "Europe East (EUN1)",
+            "EUW1": "Europe West (EUW1)",
+            "KR": "Korea (KR)",
+            "LA1": "Latin America North (LA1)",
+            "LA2": "Latin America South (LA2)",
+            "NA1": "North America (NA1)",
+            "OC1": "Oceania (OC1)",
+            "TR1": "Turkey (TR1)",
+            "RU": "Russia (RU)",
+            "JP1": "Japan (JP1)",
+            "VN2": "Vietnam (VN2)",
+            "TW2": "Taiwan (TW2)",
+            "TH2": "Thailand (TH2)",
+            "SG2": "Singapore (SG2)",
+            "PH2": "Philippines (PH2)",
+            "ME1": "Middle East (ME1)",
+            "PBE1": "PBE (PBE1)"
+          }
         },
         "player": {
           "name": "player",
@@ -23,7 +43,27 @@
       "arguments": {
         "region": {
           "name": "region",
-          "description": "Region where the player plays."
+          "description": "Region where the player plays.",
+          "choices": {
+            "BR1": "Brazil (BR1)",
+            "EUN1": "Europe East (EUN1)",
+            "EUW1": "Europe West (EUW1)",
+            "KR": "Korea (KR)",
+            "LA1": "Latin America North (LA1)",
+            "LA2": "Latin America South (LA2)",
+            "NA1": "North America (NA1)",
+            "OC1": "Oceania (OC1)",
+            "TR1": "Turkey (TR1)",
+            "RU": "Russia (RU)",
+            "JP1": "Japan (JP1)",
+            "VN2": "Vietnam (VN2)",
+            "TW2": "Taiwan (TW2)",
+            "TH2": "Thailand (TH2)",
+            "SG2": "Singapore (SG2)",
+            "PH2": "Philippines (PH2)",
+            "ME1": "Middle East (ME1)",
+            "PBE1": "PBE (PBE1)"
+          }
         },
         "player": {
           "name": "player",

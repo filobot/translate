@@ -53,7 +53,7 @@
     "name": "fr-FR",
     "nativeName": "Français",
     "wikiCode": null,
-    "discordCode": null,
+    "discordCode": "fr",
     "iso639": "fr",
     "flag": "🇫🇷",
     "default": false,
@@ -78,5 +78,15 @@
     "flag": "🇩🇪",
     "default": false,
     "contributors": ["266103595949096960"]
+  },
+  {
+    "name": "tr-TR",
+    "nativeName": "Türkçe",
+    "wikiCode": null,
+    "discordCode": "tr",
+    "iso639": "tr",
+    "flag": "🇹🇷",
+    "default": false,
+    "contributors": []
   }
 ]

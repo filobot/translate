@@ -6,9 +6,6 @@
     },
     "drake": {
       "description": "Drake のミームを送る。"
-    },
-    "random": {
-      "description": "ランダムにミームを送る。"
     }
   }
 }

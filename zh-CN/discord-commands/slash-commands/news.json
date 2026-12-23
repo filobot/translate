@@ -1,7 +1,7 @@
 {
   "description": "关注或获取有关我们新闻频道的信息。",
   "subcommands": {
-    "information": {
+    "info": {
       "description": "获取有关我们的新闻频道的信息。",
       "arguments": {
         "news": {
