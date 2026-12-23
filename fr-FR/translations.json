@@ -165,6 +165,72 @@
         "GETTING_STARTED": "Premiers Pas",
         "DESCRIPTION": "Invitez Filo aujourd'hui afin de dynamiser votre expérience Discord avec de puissantes fonctionnalités de modération et d'amélioration de la communauté"
     },
+    "PLANS": {
+        "TITLE": "Plans",
+        "DESCRIPTION": "Filo est gratuit. L'abonnement premium débloque des fonctionnalités supplémentaires et nous aide à le maintenir en ligne.",
+        "BILLING_PERIOD": "Période de facturation",
+        "MONTHLY": "Mensuel",
+        "YEARLY": "Annuel",
+        "MOST_POPULAR": "Le plus populaire",
+        "SUBSCRIBE": "S'abonner",
+        "FREE": {
+            "NAME": "Filo",
+            "TAGLINE": "Tout ce qu'il vous faut pour modérer votre communauté",
+            "PRICE_NOTE": "Gratuit"
+        },
+        "PREMIUM": {
+            "NAME": "Filo Premium",
+            "TAGLINE": "Manifestez votre soutien à Filo",
+            "PER_MONTH": "par mois · TVA non incluse",
+            "PER_YEAR": "par an · TVA non incluse",
+            "PRICE_PER_MONTH": "{{price}} par mois",
+            "PRICE_AT_CHECKOUT": "Prix affiché lors du paiement"
+        },
+        "PERKS": {
+            "REPORTS_AND_LOGS": "Signalements et Logs",
+            "WELCOMES_AND_FAREWELLS": "Messages de bienvenue et d'au revoir",
+            "WELCOMES_AND_COUNTER": "Messages de bienvenue et d'au revoir, compteur de membres",
+            "EVERYTHING_BEFORE": "Tout ce qui est inclus dans le plan précédent",
+            "ROLE": "Rôle symbolique sur notre serveur",
+            "NICKNAME": "Pseudonyme personnalisable sur notre serveur",
+            "EMOJIS": "Utilisation d'émojis externes sur notre serveur",
+            "MORE": "Bientôt™ plus"
+        },
+        "COMPARE": {
+            "TITLE": "Comparez les plans",
+            "DESCRIPTION": "Tout ce que comprend chaque plan, en un coup d'œil",
+            "SWIPE": "Faites glisser le tableau pour voir les deux plans",
+            "FEATURES": "Fonctionnalités",
+            "PRICE": "Prix"
+        },
+        "FAQ": {
+            "TITLE": "Questions sur les plans",
+            "DESCRIPTION": "L'essentiel de nos Conditions de Vente, sans les petits caractères",
+            "QUESTIONS": {
+                "FREE": {
+                    "QUESTION": "Filo est-il gratuit ?",
+                    "ANSWER": "Oui. Filo est gratuit, mais nous proposons également un plan d'abonnement premium qui débloque des fonctionnalités supplémentaires."
+                },
+                "CANCEL": {
+                    "QUESTION": "Puis-je résilier quand je veux ?",
+                    "ANSWER": "Oui. Les abonnements peuvent être résiliés à tout moment et vous continuerez à avoir accès au service jusqu'à la fin de la période d'abonnement."
+                },
+                "RENEWAL": {
+                    "QUESTION": "L'abonnement se renouvelle-t-il tout seul ?",
+                    "ANSWER": "Oui. Les abonnements sont automatiquement renouvelés pour la même période que la durée initiale de l'abonnement, sauf si vous résiliez avant la fin de la période en cours."
+                },
+                "REFUND": {
+                    "QUESTION": "Puis-je demander un remboursement ?",
+                    "ANSWER": "Les abonnements peuvent être remboursés dans les 5 jours suivant la date d'achat. Les remboursements ne sont pas garantis et sont soumis à la seule discrétion de Filo."
+                }
+            },
+            "TERMS_NOTE": "Tous les dons sont soumis aux <strong><a href=\"/terms-of-sales\">Conditions de Vente</a></strong>."
+        },
+        "CLOSING": {
+            "TITLE": "Encore des questions ?",
+            "DESCRIPTION": "Écrivez-nous ou passez sur notre serveur Discord : nous vous aiderons à choisir"
+        }
+    },
     "CALCULATOR": {
         "TITLE": "Calculateur de permissions de Filo",
         "VIEW_CASES": "Voir les cas",
@@ -211,7 +277,8 @@
         "IMPORTANT_LINKS": "Liens Importants",
         "ABOUT_FILO": "À Propos de Filo",
         "ABOUT_FILO_DESCRIPTION": "Filo est un puissant bot Discord polyvalent au service des serveurs Discord depuis 2019. Doté d'un large éventail de modules d'administration et de modération pour vous faciliter la tâche.",
-        "COPYRIGHT": "Filobot © {{year}}. Tous droits réservés"
+        "COPYRIGHT": "Filobot © {{year}}. Tous droits réservés",
+        "FILO": "Filo"
     },
     "GENERAL": {
         "BLOG": "Blog",
@@ -321,7 +388,8 @@
             "THIRD_PARAGRAPH": "For example, while Cookies can be used on both web and mobile browsers, it would be inaccurate to talk about Cookies in the context of mobile apps as they are a browser-based Tracker. For this reason, within this document, the term Cookies is only used where it is specifically meant to indicate that particular type of Tracker.",
             "FOURTH_PARAGRAPH": "Some of the purposes for which Trackers are used may also require the User's consent. Whenever consent is given, it can be freely withdrawn at any time following the instructions provided in this document.",
             "FIFTH_PARAGRAPH": "This Website only uses Trackers that enable services provided by a third-party (so-called \"third-party\" Trackers). Unless otherwise specified within this document, third-party providers may access their Trackers.",
-            "SIXTH_PARAGRAPH": "The validity and expiration periods of third-party Cookies and other similar Trackers may vary depending on the lifetime set by the relevant provider."
+            "SIXTH_PARAGRAPH": "The validity and expiration periods of third-party Cookies and other similar Trackers may vary depending on the lifetime set by the relevant provider.",
+            "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner."
         },
         "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner.",
         "ACTIVITIES_STRICTLY_NECESSARY": {
@@ -605,14 +673,205 @@
             "THIRD_PARAGRAPH": "Les remboursements sont une offre unique. Si vous demandez un remboursement pour un abonnement, vous ne pourrez pas demander à nouveau un remboursement pour le même abonnement."
         }
     },
+    "ABOUT": {
+        "DESCRIPTION": "Au service des communautés Discord depuis {{year}}",
+        "MODULES": "Personnalisable, disponible en plusieurs langues, signalements, logs, messages de bienvenue et d'au revoir, compteur de membres, anti-invitations, auto-mod et anti-évasion.",
+        "FIGURES": {
+            "TITLE": "Filo en chiffres",
+            "SINCE": "Depuis"
+        },
+        "TEAM": {
+            "TITLE": "L'équipe",
+            "DESCRIPTION": "Les personnes qui se cachent derrière Filo"
+        },
+        "CLOSING": {
+            "TITLE": "Envie d'en savoir plus ?",
+            "DESCRIPTION": "Écrivez-nous : nous adorons échanger avec les communautés qui utilisent Filo"
+        }
+    },
+    "FEATURE_DETAIL": {
+        "BREADCRUMB": "Fil d'Ariane",
+        "HOW_IT_WORKS": "Comment ça marche",
+        "PLAY_VIDEO": "Lire la vidéo",
+        "MORE_FEATURES": "Plus de fonctionnalités",
+        "RELATED": {
+            "TITLE": "Protections associées",
+            "LABEL": "Fonctionnalités associées"
+        },
+        "GALLERY": {
+            "TITLE": "Voici à quoi ça ressemble",
+            "DESCRIPTION": "Captures d'écran des paramètres et de Filo en action"
+        },
+        "AUTO_MODERATION": {
+            "HOW_IT_WORKS": "Filo vous permet de personnaliser ses paramètres de modération pour les aligner sur les règles et exigences de votre communauté. Vous pouvez affiner les filtres et les paramètres pour maintenir un environnement sûr et accueillant.",
+            "RELATED_DESCRIPTION": "D'autres fonctionnalités de Filo qui complètent la modération automatique",
+            "STEPS": {
+                "INVITE": "<strong>Invitez Filo</strong> dans votre communauté et suivez les étapes.",
+                "FILTERS": "<strong>Choisissez les filtres</strong> adaptés à vos règles.",
+                "SETTINGS": "<strong>Ajustez les paramètres</strong> chaque fois que votre communauté évolue."
+            }
+        }
+    },
+    "BRAND": {
+        "TITLE": "Marque",
+        "DESCRIPTION": "Tout ce qu'il vous faut pour parler de Filo : logo, symbole, couleurs et typographie, prêts à l'emploi.",
+        "DOWNLOAD_KIT": "Télécharger le kit",
+        "DOWNLOAD_LOGO": "Télécharger le logo",
+        "ANIMATION": "Le symbole de Filo qui se dessine",
+        "VARIANTS": {
+            "SKY_ON_DARK": "Bleu clair sur fond sombre",
+            "WHITE_ON_SKY": "Blanc sur fond bleu clair",
+            "DARK_ON_WHITE": "Bleu foncé sur fond blanc",
+            "BLACK_ON_WHITE": "Noir sur fond blanc",
+            "WHITE_ON_BLACK": "Blanc sur fond noir"
+        },
+        "LOGO": {
+            "TITLE": "Notre logo",
+            "DESCRIPTION": "La version principale de la marque. Utilisez-la dès que l'espace le permet",
+            "ALT": "Logo de Filo",
+            "DOWNLOAD": "Télécharger le logo ({{variant}}) au format PNG"
+        },
+        "MARK": {
+            "TITLE": "Notre symbole",
+            "DESCRIPTION": "La version réduite, pour les avatars, les icônes d'application et les petits espaces",
+            "ALT": "Symbole de Filo",
+            "DOWNLOAD": "Télécharger le symbole ({{variant}}) au format PNG"
+        },
+        "SPACING": {
+            "TITLE": "Espacement",
+            "DESCRIPTION": "Laissez toujours libre la zone délimitée autour de la marque. Ni texte, ni image, ni bordure ne doivent y pénétrer",
+            "LOGO_ALT": "Le logo de Filo avec sa zone de protection",
+            "MARK_ALT": "Le symbole de Filo avec sa zone de protection",
+            "MEASURE": "<strong>x</strong> = {{measure}}"
+        },
+        "COLORS": {
+            "TITLE": "Couleurs",
+            "DESCRIPTION": "Appuyez sur une couleur pour copier son code",
+            "DESCRIPTION_STATIC": "Les couleurs de la marque et leurs codes",
+            "COPIED": "{{name}} {{hex}} copié",
+            "COPY_FAILED": "Impossible de copier la couleur {{name}}. Son code est {{hex}}",
+            "NAMES": {
+                "LIGHT_BLUE": "Bleu clair",
+                "DARK_BLUE": "Bleu foncé",
+                "WHITE": "Blanc",
+                "BLACK": "Noir"
+            },
+            "COPY": "Copier le code HEX"
+        },
+        "TYPOGRAPHY": {
+            "TITLE": "Typographie",
+            "DESCRIPTION": "Deux familles : l'une avec du caractère pour les titres, l'autre chaleureuse pour la lecture",
+            "HEADINGS": {
+                "LABEL": "Titres",
+                "WEIGHTS": "Graisses 900, 800 et 700"
+            },
+            "TEXT": {
+                "LABEL": "Texte",
+                "WEIGHTS": "Graisses 400 et 700"
+            }
+        },
+        "MISUSE": {
+            "TITLE": "À éviter",
+            "DESCRIPTION": "Pour que Filo soit toujours reconnu de la même façon",
+            "DISTORT": "Ne le déformez pas",
+            "ROTATE": "Ne le faites pas pivoter",
+            "RECOLOR": "Ne changez pas ses couleurs",
+            "LOW_CONTRAST": "Ne l'utilisez pas sur un fond peu contrasté"
+        }
+    },
+    "CONTACT": {
+        "TITLE": "Contact",
+        "DESCRIPTION": "Une question, une idée ou une proposition ? Écrivez-nous, nous vous lirons.",
+        "ASIDE": {
+            "TITLE": "On discute ?",
+            "DESCRIPTION": "Pour une réponse rapide, le mieux est de passer sur notre serveur Discord.",
+            "STATUS": "Voir le statut du service"
+        },
+        "FORM": {
+            "LABEL": "Formulaire de contact",
+            "REQUIRED_NOTE": "Tous les champs sont obligatoires, sauf ceux marqués comme facultatifs.",
+            "OPTIONAL": "(facultatif)",
+            "NAME": {
+                "LABEL": "Nom",
+                "PLACEHOLDER": "Comment vous appeler",
+                "ERROR": "Indiquez votre nom."
+            },
+            "DISCORD": {
+                "LABEL": "Nom d'utilisateur Discord",
+                "PLACEHOLDER": "votre_nom_utilisateur"
+            },
+            "EMAIL": {
+                "LABEL": "Adresse e-mail",
+                "PLACEHOLDER": "vous@example.com",
+                "ERROR": "Saisissez une adresse e-mail valide, par exemple vous@example.com."
+            },
+            "SUBJECT": {
+                "LABEL": "Objet",
+                "PLACEHOLDER": "Ce dont vous souhaitez parler",
+                "ERROR": "Dites-nous de quoi vous souhaitez parler."
+            },
+            "MESSAGE": {
+                "LABEL": "Message",
+                "PLACEHOLDER": "Prenez votre temps",
+                "ERROR": "Rédigez votre message."
+            },
+            "CONSENT": {
+                "LABEL": "J'ai lu et j'accepte la <strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>",
+                "ERROR": "Cochez la case pour pouvoir envoyer."
+            },
+            "SEND": "Envoyer",
+            "INVALID": "Message non envoyé : vérifiez les champs signalés.",
+            "SEND_FAILED": "Nous n'avons pas pu envoyer votre message. Votre texte est toujours là : réessayez ou écrivez-nous sur notre <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">serveur Discord</a>.",
+            "MAIL_FAILED": "Nous n'avons pas pu ouvrir votre application de messagerie. Votre texte est toujours là : écrivez à <a href=\"mailto:{{email}}\">{{email}}</a> ou passez sur notre <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">serveur Discord</a>."
+        },
+        "SENDING": "Envoi de votre message…",
+        "SENT": {
+            "TITLE": "Message envoyé !",
+            "DESCRIPTION": "Merci de nous avoir écrit. Nous avons bien reçu votre message.",
+            "AGAIN": "Envoyer un autre message"
+        },
+        "MAIL": {
+            "TITLE": "Votre application de messagerie s'est ouverte",
+            "DESCRIPTION": "Votre message vous y attend, prêt à partir. Rien n'a été envoyé depuis cette page : appuyez sur « Envoyer » dans votre application de messagerie pour terminer.",
+            "NOTHING": "Rien ne s'est ouvert ? Écrivez à <a href=\"mailto:{{email}}\">{{email}}</a> ou passez sur notre <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">serveur Discord</a>.",
+            "BACK": "Retour au formulaire"
+        },
+        "HELP": {
+            "TITLE": "La réponse existe peut-être déjà",
+            "DESCRIPTION": "Avant de nous écrire, jetez un œil à la documentation et aux questions fréquemment posées",
+            "FAQ": "Questions fréquemment posées"
+        }
+    },
     "BUTTON_LABELS": {
         "DISCORD_SERVER": "Serveur Discord",
         "GO_HOME": "Go home",
+        "CONTINUE": "Continuer",
         "FEATURES": "Fonctionnalités",
         "INVITE": "Inviter",
         "VIEW_MORE": "Voir plus",
         "GETTING_STARTED": "C'est parti",
         "DOCUMENTATION": "Documentation"
+    },
+    "A11Y": {
+        "SKIP_TO_CONTENT": "Aller au contenu",
+        "PAUSE_ANIMATIONS": "Mettre les animations en pause",
+        "RESUME_ANIMATIONS": "Reprendre les animations",
+        "LANGUAGE": "Langue",
+        "MENU": "Menu",
+        "CLOSE_MENU": "Fermer le menu",
+        "MAIN_NAVIGATION": "Principale",
+        "HOME_LOGO": "Filo.gg, accueil",
+        "LOADING": "Chargement",
+        "SKIP_LOADING": "Passer l'animation de chargement",
+        "INCLUDED": "Inclus",
+        "NOT_INCLUDED": "Non inclus",
+        "PREVIOUS": "Précédent",
+        "NEXT": "Suivant",
+        "PREVIOUS_REVIEW": "Avis précédent",
+        "NEXT_REVIEW": "Avis suivant"
+    },
+    "TOPBAR": {
+        "DISCORD_ONLINE": "Discord en ligne"
     },
     "HERO": {
         "TITLE": "Élevez votre communauté Discord",
@@ -821,7 +1080,12 @@
         "YOUTUBE": "YouTube",
         "CONTACT_US": "Nous contacter",
         "REVIEW": "Revoir",
-        "APP_DIRECTORY": "Répertoire des applications"
+        "APP_DIRECTORY": "Répertoire des applications",
+        "PLANS": "Plans",
+        "ABOUT": "À propos",
+        "BRAND": "Marque",
+        "SUPPORT": "Assistance",
+        "AUTO_MODERATION": "Auto Modération"
     },
     "META": {
         "DEFAULT": {
@@ -863,6 +1127,31 @@
             "DESCRIPTION": "Restez informé des dernières actualités, des nouveautés et des faits marquants de la communauté grâce au blog de Filo, votre source incontournable pour tout ce qui concerne Discord.",
             "ABSTRACT": "Restez informé des dernières nouvelles, des nouveautés et des faits marquants de la communauté avec le blog de Filo, votre source ultime pour tout ce qui concerne Discord.",
             "KEYWORDS": "discord news, feature releases, community highlights, discord bot updates, blog posts, discord community, discord bot features, discord bot news, discord bot community"
+        },
+        "PLANS": {
+            "DESCRIPTION": "Filo est gratuit. Comparez le plan gratuit à Filo Premium et découvrez ce que l'abonnement apporte à votre communauté Discord.",
+            "ABSTRACT": "Comparez le plan gratuit de Filo à l'abonnement premium et choisissez celui qui convient à votre communauté Discord.",
+            "KEYWORDS": "plans filo, filo premium, tarifs bot discord, bot discord gratuit, bot discord premium, abonnement bot de modération, abonnement filo"
+        },
+        "ABOUT": {
+            "DESCRIPTION": "Faites la connaissance de Filo, le bot Discord polyvalent au service des communautés Discord depuis 2019, doté d'un large éventail de modules d'administration et de modération.",
+            "ABSTRACT": "Découvrez ce qu'est Filo, combien de communautés et d'utilisateurs l'utilisent et comment contacter l'équipe qui se cache derrière.",
+            "KEYWORDS": "à propos de filo, bot filo, équipe filo, bot discord depuis 2019, bot discord polyvalent, bot de modération, communauté discord, statistiques filo"
+        },
+        "AUTO_MODERATION": {
+            "DESCRIPTION": "Automatisez la sécurité et le décorum de votre communauté Discord grâce à l'Auto Modération de Filo : choisissez les filtres adaptés à vos règles et maintenez un environnement accueillant.",
+            "ABSTRACT": "Découvrez comment l'Auto Modération de Filo applique automatiquement les directives de votre communauté et quelles fonctionnalités la complètent.",
+            "KEYWORDS": "auto modération filo, modération automatique discord, bot automod discord, filtres de modération, anti spam discord, sécurité communauté discord, bot de modération discord"
+        },
+        "BRAND": {
+            "DESCRIPTION": "Les ressources de marque de Filo : logo, symbole, couleurs et typographie, avec des conseils pour bien les utiliser.",
+            "ABSTRACT": "Retrouvez le logo, le symbole, les couleurs et les polices de la marque Filo, et apprenez à les utiliser correctement.",
+            "KEYWORDS": "marque filo, logo filo, symbole filo, charte graphique, couleurs de la marque, typographie filo, ressources de marque, identité visuelle bot discord"
+        },
+        "CONTACT": {
+            "DESCRIPTION": "Une question, une idée ou une proposition à propos de Filo ? Écrivez à l'équipe ou passez sur notre serveur Discord pour une réponse rapide.",
+            "ABSTRACT": "Contactez l'équipe de Filo : envoyez-nous un message ou rejoignez notre serveur Discord afin d'obtenir rapidement de l'aide pour votre communauté.",
+            "KEYWORDS": "contact filo, assistance filo, aide bot filo, support bot discord, serveur discord filo, e-mail filo, contact bot de modération"
         }
     },
     "FEATURED_COMMUNITIES": {
@@ -1098,7 +1387,10 @@
                 "SECOND_PARAGRAPH": "Depending on what is described below, third parties may provide registration and authentication services. In this case, Filo will be able to access some Data, stored by these third-party services, for registration or identification purposes.",
                 "DISCORD_AUTH": {
                     "TITLE": "Discord Authentication (Discord Inc.)",
-                    "FIST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network."
+                    "FIST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
+                    "FIRST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
+                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
                 }
             },
             "REMARKETING_AND_BEHAVIORAL_TARGETING": {
@@ -1135,7 +1427,9 @@
                 "SECOND_PARAGRAPH": "This results in the Users' Data flowing through these services, potentially resulting in the retention of this Data.",
                 "GOOGLE_TAG_MANAGER": {
                     "TITLE": "Google Tag Manager (Google LLC)",
-                    "FIRST_PARAGRAPH": "Google Tag Manager is a tag management service provided by Google LLC."
+                    "FIRST_PARAGRAPH": "Google Tag Manager is a tag management service provided by Google LLC.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
+                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
                 }
             },
             "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {

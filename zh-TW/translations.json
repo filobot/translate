@@ -165,6 +165,72 @@
         "GETTING_STARTED": "入門指南",
         "DESCRIPTION": "Invite Filo today to supercharge your Discord experience with powerful moderation and community-enhancing features"
     },
+    "PLANS": {
+        "TITLE": "方案",
+        "DESCRIPTION": "Filo 可免費使用。進階訂閱可解鎖更多功能，也能幫助我們讓 Filo 持續上線運作。",
+        "BILLING_PERIOD": "計費週期",
+        "MONTHLY": "月繳",
+        "YEARLY": "年繳",
+        "MOST_POPULAR": "最受歡迎",
+        "SUBSCRIBE": "訂閱",
+        "FREE": {
+            "NAME": "Filo",
+            "TAGLINE": "管理社群所需的一切",
+            "PRICE_NOTE": "免費"
+        },
+        "PREMIUM": {
+            "NAME": "Filo Premium",
+            "TAGLINE": "展示出您對 Filo 的支持",
+            "PER_MONTH": "每月 · 不含稅",
+            "PER_YEAR": "每年 · 不含稅",
+            "PRICE_PER_MONTH": "每月 {{price}}",
+            "PRICE_AT_CHECKOUT": "價格將於結帳時顯示"
+        },
+        "PERKS": {
+            "REPORTS_AND_LOGS": "檢舉與日誌",
+            "WELCOMES_AND_FAREWELLS": "歡迎與道別訊息",
+            "WELCOMES_AND_COUNTER": "歡迎與道別訊息、成員計數器",
+            "EVERYTHING_BEFORE": "本訂閱會包含前面等級的所有福利",
+            "ROLE": "伺服器的專屬徽章",
+            "NICKNAME": "在 Filo 官方伺服器更改暱稱",
+            "EMOJIS": "在我們的伺服器使用外部表情符號",
+            "MORE": "即將到來 Soon™"
+        },
+        "COMPARE": {
+            "TITLE": "方案比較",
+            "DESCRIPTION": "各方案包含的內容，一目瞭然",
+            "SWIPE": "左右滑動表格，即可查看兩個方案",
+            "FEATURES": "功能",
+            "PRICE": "價格"
+        },
+        "FAQ": {
+            "TITLE": "方案相關問題",
+            "DESCRIPTION": "銷售條款的重點整理，不必看密密麻麻的小字",
+            "QUESTIONS": {
+                "FREE": {
+                    "QUESTION": "Filo 是免費的嗎？",
+                    "ANSWER": "是的。Filo 可免費使用，但我們也提供進階訂閱方案，可解鎖更多功能。"
+                },
+                "CANCEL": {
+                    "QUESTION": "我可以隨時取消嗎？",
+                    "ANSWER": "可以。您可以隨時取消訂閱，並可繼續使用服務，直到訂閱期間結束為止。"
+                },
+                "RENEWAL": {
+                    "QUESTION": "訂閱會自動續訂嗎？",
+                    "ANSWER": "會。除非您在訂閱期間結束前取消，否則訂閱將自動續訂，續訂期間與原訂閱期間相同。"
+                },
+                "REFUND": {
+                    "QUESTION": "我可以申請退款嗎？",
+                    "ANSWER": "訂閱可於購買日起 5 天內退款。我們不保證一定退款，是否退款由 Filo 全權決定。"
+                }
+            },
+            "TERMS_NOTE": "所有捐款均受<strong><a href=\"/terms-of-sales\">銷售條款</a></strong>規範。"
+        },
+        "CLOSING": {
+            "TITLE": "還有其他問題嗎？",
+            "DESCRIPTION": "歡迎寫信給我們，或到我們的 Discord 伺服器走一趟，我們會協助您選擇"
+        }
+    },
     "CALCULATOR": {
         "TITLE": "Filo's 權限計算機",
         "VIEW_CASES": "查看",
@@ -211,7 +277,8 @@
         "IMPORTANT_LINKS": "公司",
         "ABOUT_FILO": "關於 Filo",
         "ABOUT_FILO_DESCRIPTION": "Filo is a powerful multipurpose Discord bot serving Discord guilds since 2019. Featuring a wide range of admin and moderation modules to make things easier for you",
-        "COPYRIGHT": "Filobot © {{year}}. All rights reserved"
+        "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
+        "FILO": "Filo"
     },
     "GENERAL": {
         "BLOG": "部落格",
@@ -249,6 +316,11 @@
         "CONTACT_US": "Contact us",
         "REVIEW": "Review",
         "APP_DIRECTORY": "App directory",
+        "PLANS": "方案",
+        "ABOUT": "關於我們",
+        "BRAND": "品牌",
+        "SUPPORT": "支援",
+        "AUTO_MODERATION": "自動審核",
         "FEATURES": "Features",
         "APPEAL": "Appeal",
         "CONGESTED_QUEUE": "Congested queue",
@@ -278,8 +350,30 @@
         "DOCUMENTATION": "Documentation",
         "DISCORD_SERVER": "Discord server",
         "GO_HOME": "Go home",
+        "CONTINUE": "繼續",
         "INVITE": "Invite",
         "FEATURES": "Features"
+    },
+    "A11Y": {
+        "SKIP_TO_CONTENT": "跳至主要內容",
+        "PAUSE_ANIMATIONS": "暫停動畫",
+        "RESUME_ANIMATIONS": "繼續播放動畫",
+        "LANGUAGE": "語言",
+        "MENU": "選單",
+        "CLOSE_MENU": "關閉選單",
+        "MAIN_NAVIGATION": "主要",
+        "HOME_LOGO": "Filo.gg，主頁",
+        "LOADING": "載入中",
+        "SKIP_LOADING": "略過載入動畫",
+        "INCLUDED": "已包含",
+        "NOT_INCLUDED": "未包含",
+        "PREVIOUS": "上一個",
+        "NEXT": "下一個",
+        "PREVIOUS_REVIEW": "上一則評論",
+        "NEXT_REVIEW": "下一則評論"
+    },
+    "TOPBAR": {
+        "DISCORD_ONLINE": "Discord 線上"
     },
     "HERO": {
         "TITLE": "Elevate your Discord community",
@@ -325,6 +419,31 @@
             "DESCRIPTION": "Stay updated on the latest news, feature releases, and community highlights with Filo's blog, your go-to source for all things Discord.",
             "ABSTRACT": "Stay informed about the latest news, feature releases, and community highlights with Filo's blog, your ultimate source for all things Discord.",
             "KEYWORDS": "discord news, feature releases, community highlights, discord bot updates, blog posts, discord community, discord bot features, discord bot news, discord bot community"
+        },
+        "PLANS": {
+            "DESCRIPTION": "Filo 可免費使用。比較免費方案與 Filo Premium，看看訂閱能為您的 Discord 社群帶來什麼。",
+            "ABSTRACT": "比較 Filo 的免費方案與進階訂閱，選出最適合您 Discord 社群的方案。",
+            "KEYWORDS": "filo 方案, filo premium, discord 機器人價格, 免費 discord 機器人, 付費 discord 機器人, 管理機器人訂閱, filo 訂閱"
+        },
+        "ABOUT": {
+            "DESCRIPTION": "認識 Filo：自 2019 年起持續服務 Discord 社群的多用途 Discord 機器人，擁有廣泛的管理和審核模組。",
+            "ABSTRACT": "了解 Filo 是什麼、服務了多少社群與使用者，以及如何聯絡背後的團隊。",
+            "KEYWORDS": "關於 filo, filo 機器人, filo 團隊, 2019 年成立的 discord 機器人, 多用途 discord 機器人, 管理機器人, discord 社群, filo 統計資料"
+        },
+        "AUTO_MODERATION": {
+            "DESCRIPTION": "透過 Filo 的自動審核功能，自動維護 Discord 社群的安全與秩序：選擇符合您規則的過濾器，維持友善的環境。",
+            "ABSTRACT": "了解 Filo 的自動審核如何自動落實您的社群守則，以及有哪些功能可以與它搭配使用。",
+            "KEYWORDS": "filo 自動審核, discord 自動審核, discord automod 機器人, 審核過濾器, discord 防洗版, discord 社群安全, discord 管理機器人"
+        },
+        "BRAND": {
+            "DESCRIPTION": "Filo 的品牌資源：標誌、圖形標誌、色彩與字型，並附上使用說明。",
+            "ABSTRACT": "取得 Filo 的標誌、圖形標誌、品牌色彩與字型，並了解正確的使用方式。",
+            "KEYWORDS": "filo 品牌, filo logo, filo 圖形標誌, 品牌規範, 品牌色彩, filo 字型, 品牌資源, discord 機器人品牌"
+        },
+        "CONTACT": {
+            "DESCRIPTION": "對 Filo 有任何問題、想法或提案嗎？歡迎寫信給團隊，或到我們的 Discord 伺服器走一趟，快速獲得解答。",
+            "ABSTRACT": "聯絡 Filo 團隊：傳訊息給我們，或加入我們的 Discord 伺服器，讓您的社群快速獲得協助。",
+            "KEYWORDS": "聯絡 filo, filo 支援, filo 機器人協助, discord 機器人支援, filo discord 伺服器, filo 電子郵件, 管理機器人聯絡方式"
         }
     },
     "ERROR": {
@@ -685,7 +804,10 @@
                 "SECOND_PARAGRAPH": "Depending on what is described below, third parties may provide registration and authentication services. In this case, Filo will be able to access some Data, stored by these third-party services, for registration or identification purposes.",
                 "DISCORD_AUTH": {
                     "TITLE": "Discord Authentication (Discord Inc.)",
-                    "FIST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network."
+                    "FIST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
+                    "FIRST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
+                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
                 }
             },
             "REMARKETING_AND_BEHAVIORAL_TARGETING": {
@@ -735,7 +857,9 @@
                 "SECOND_PARAGRAPH": "This results in the Users' Data flowing through these services, potentially resulting in the retention of this Data.",
                 "GOOGLE_TAG_MANAGER": {
                     "TITLE": "Google Tag Manager (Google LLC)",
-                    "FIRST_PARAGRAPH": "Google Tag Manager is a tag management service provided by Google LLC."
+                    "FIRST_PARAGRAPH": "Google Tag Manager is a tag management service provided by Google LLC.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
+                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
                 }
             }
         },
@@ -900,7 +1024,8 @@
             "THIRD_PARAGRAPH": "For example, while Cookies can be used on both web and mobile browsers, it would be inaccurate to talk about Cookies in the context of mobile apps as they are a browser-based Tracker. For this reason, within this document, the term Cookies is only used where it is specifically meant to indicate that particular type of Tracker.",
             "FOURTH_PARAGRAPH": "Some of the purposes for which Trackers are used may also require the User's consent. Whenever consent is given, it can be freely withdrawn at any time following the instructions provided in this document.",
             "FIFTH_PARAGRAPH": "This Website only uses Trackers that enable services provided by a third-party (so-called \"third-party\" Trackers). Unless otherwise specified within this document, third-party providers may access their Trackers.",
-            "SIXTH_PARAGRAPH": "The validity and expiration periods of third-party Cookies and other similar Trackers may vary depending on the lifetime set by the relevant provider."
+            "SIXTH_PARAGRAPH": "The validity and expiration periods of third-party Cookies and other similar Trackers may vary depending on the lifetime set by the relevant provider.",
+            "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner."
         },
         "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner.",
         "ACTIVITIES_STRICTLY_NECESSARY": {
@@ -1130,6 +1255,175 @@
             "FIRST_PARAGRAPH": "Subscriptions can be refunded within 5 days of the purchase date. Keep in mind that refunds are not guaranteed and are subject to the sole discretion of Filo.",
             "SECOND_PARAGRAPH": "Filo reserves the right to refuse a refund request if we find that the request is fraudulent or if we find that the user is abusing the refund policy.",
             "THIRD_PARAGRAPH": "Refunds are a One-Time-Only offer. If you request a refund for a subscription, you will not be able to request a refund for the same subscription again."
+        }
+    },
+    "ABOUT": {
+        "DESCRIPTION": "自 {{year}} 年起服務 Discord 社群",
+        "MODULES": "可自訂、多語言、檢舉、日誌、歡迎與道別訊息、成員計數器、防邀請連結、自動審核與防規避處分。",
+        "FIGURES": {
+            "TITLE": "從數字看 Filo",
+            "SINCE": "始於"
+        },
+        "TEAM": {
+            "TITLE": "團隊",
+            "DESCRIPTION": "打造 Filo 的幕後推手"
+        },
+        "CLOSING": {
+            "TITLE": "想了解更多嗎？",
+            "DESCRIPTION": "歡迎寫信給我們：我們很喜歡和使用 Filo 的社群聊聊"
+        }
+    },
+    "FEATURE_DETAIL": {
+        "BREADCRUMB": "麵包屑導覽",
+        "HOW_IT_WORKS": "運作方式",
+        "PLAY_VIDEO": "播放影片",
+        "MORE_FEATURES": "更多功能",
+        "RELATED": {
+            "TITLE": "相關防護功能",
+            "LABEL": "相關功能"
+        },
+        "GALLERY": {
+            "TITLE": "實際畫面一覽",
+            "DESCRIPTION": "設定畫面與 Filo 實際運作的螢幕截圖"
+        },
+        "AUTO_MODERATION": {
+            "HOW_IT_WORKS": "Filo 讓您自訂審核設定，以符合社群的規則與需求。您可以微調過濾器與各項設定，維持安全又友善的環境。",
+            "RELATED_DESCRIPTION": "其他可與自動審核搭配使用的 Filo 功能",
+            "STEPS": {
+                "INVITE": "<strong>邀請 Filo</strong> 加入您的社群，並依照步驟操作。",
+                "FILTERS": "依照您的規則<strong>選擇過濾器</strong>。",
+                "SETTINGS": "社群有所變化時，隨時<strong>調整設定</strong>。"
+            }
+        }
+    },
+    "BRAND": {
+        "TITLE": "品牌",
+        "DESCRIPTION": "介紹 Filo 時需要的一切：標誌、圖形標誌、色彩與字型，全都可以直接使用。",
+        "DOWNLOAD_KIT": "下載素材包",
+        "DOWNLOAD_LOGO": "下載標誌",
+        "ANIMATION": "Filo 圖形標誌逐筆描繪成形的動畫",
+        "VARIANTS": {
+            "SKY_ON_DARK": "深色底淺藍色",
+            "WHITE_ON_SKY": "淺藍底白色",
+            "DARK_ON_WHITE": "白底深藍色",
+            "BLACK_ON_WHITE": "白底黑色",
+            "WHITE_ON_BLACK": "黑底白色"
+        },
+        "LOGO": {
+            "TITLE": "我們的標誌",
+            "DESCRIPTION": "品牌的主要版本。只要空間足夠，請優先使用",
+            "ALT": "Filo 標誌",
+            "DOWNLOAD": "下載 PNG 格式的標誌（{{variant}}）"
+        },
+        "MARK": {
+            "TITLE": "我們的圖形標誌",
+            "DESCRIPTION": "精簡版本，適用於頭像、應用程式圖示與狹小空間",
+            "ALT": "Filo 圖形標誌",
+            "DOWNLOAD": "下載 PNG 格式的圖形標誌（{{variant}}）"
+        },
+        "SPACING": {
+            "TITLE": "安全空間",
+            "DESCRIPTION": "請務必讓標誌周圍標示的區域保持淨空，任何文字、圖片或邊框都不應進入這個範圍",
+            "LOGO_ALT": "Filo 標誌及其安全空間",
+            "MARK_ALT": "Filo 圖形標誌及其安全空間",
+            "MEASURE": "<strong>x</strong> = {{measure}}"
+        },
+        "COLORS": {
+            "TITLE": "色彩",
+            "DESCRIPTION": "點一下顏色即可複製色碼",
+            "DESCRIPTION_STATIC": "品牌色彩及其色碼",
+            "COPIED": "已複製{{name}} {{hex}}",
+            "COPY_FAILED": "無法複製{{name}}，其色碼為 {{hex}}",
+            "NAMES": {
+                "LIGHT_BLUE": "淺藍色",
+                "DARK_BLUE": "深藍色",
+                "WHITE": "白色",
+                "BLACK": "黑色"
+            },
+            "COPY": "複製 HEX 色碼"
+        },
+        "TYPOGRAPHY": {
+            "TITLE": "字型",
+            "DESCRIPTION": "兩個字型家族：一個個性鮮明，用於標題；一個親切易讀，用於內文",
+            "HEADINGS": {
+                "LABEL": "標題",
+                "WEIGHTS": "字重 900、800 與 700"
+            },
+            "TEXT": {
+                "LABEL": "內文",
+                "WEIGHTS": "字重 400 與 700"
+            }
+        },
+        "MISUSE": {
+            "TITLE": "應避免的用法",
+            "DESCRIPTION": "讓 Filo 在任何地方都能維持一致的辨識度",
+            "DISTORT": "請勿扭曲變形",
+            "ROTATE": "請勿旋轉",
+            "RECOLOR": "請勿更改顏色",
+            "LOW_CONTRAST": "請勿用在對比不足的背景上"
+        }
+    },
+    "CONTACT": {
+        "TITLE": "聯絡我們",
+        "DESCRIPTION": "有任何問題、想法或提案嗎？歡迎寫信給我們，每一則我們都會讀。",
+        "ASIDE": {
+            "TITLE": "要聊聊嗎？",
+            "DESCRIPTION": "想快速得到答覆，最好的方式就是到我們的 Discord 伺服器走一趟。",
+            "STATUS": "查看服務狀態"
+        },
+        "FORM": {
+            "LABEL": "聯絡表單",
+            "REQUIRED_NOTE": "除標示為選填的欄位外，其餘皆為必填。",
+            "OPTIONAL": "（選填）",
+            "NAME": {
+                "LABEL": "名字",
+                "PLACEHOLDER": "我們該怎麼稱呼您",
+                "ERROR": "請輸入您的名字。"
+            },
+            "DISCORD": {
+                "LABEL": "Discord 使用者名稱",
+                "PLACEHOLDER": "your_username"
+            },
+            "EMAIL": {
+                "LABEL": "電子郵件地址",
+                "PLACEHOLDER": "you@example.com",
+                "ERROR": "請輸入有效的電子郵件地址，例如 you@example.com。"
+            },
+            "SUBJECT": {
+                "LABEL": "主旨",
+                "PLACEHOLDER": "您想聊些什麼",
+                "ERROR": "請告訴我們您想聊些什麼。"
+            },
+            "MESSAGE": {
+                "LABEL": "訊息",
+                "PLACEHOLDER": "慢慢寫，不用急",
+                "ERROR": "請寫下您的訊息。"
+            },
+            "CONSENT": {
+                "LABEL": "我已閱讀並同意<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">隱私政策</a></strong>",
+                "ERROR": "請先勾選此項目才能送出。"
+            },
+            "SEND": "送出",
+            "INVALID": "尚未送出：請檢查標示的欄位。",
+            "SEND_FAILED": "我們無法送出您的訊息。您寫的內容還在這裡：請再試一次，或到我們的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 伺服器</a>留言給我們。",
+            "MAIL_FAILED": "我們無法開啟您的郵件應用程式。您寫的內容還在這裡：請寫信至 <a href=\"mailto:{{email}}\">{{email}}</a>，或到我們的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 伺服器</a>來找我們。"
+        },
+        "SENDING": "正在送出您的訊息…",
+        "SENT": {
+            "TITLE": "訊息已送出！",
+            "DESCRIPTION": "感謝您的來信，我們已收到您的訊息。",
+            "AGAIN": "再送出一則訊息"
+        },
+        "MAIL": {
+            "TITLE": "已開啟您的郵件應用程式",
+            "DESCRIPTION": "您的訊息已在那裡準備就緒，隨時可以寄出。本頁面並未送出任何內容：請在郵件應用程式中按下「傳送」，才算完成。",
+            "NOTHING": "什麼都沒開啟嗎？請寫信至 <a href=\"mailto:{{email}}\">{{email}}</a>，或到我們的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 伺服器</a>來找我們。",
+            "BACK": "返回表單"
+        },
+        "HELP": {
+            "TITLE": "也許問題早已有解答",
+            "DESCRIPTION": "來信之前，不妨先看看說明文件與常見問題",
+            "FAQ": "常見問題"
         }
     },
     "TERMS_OF_SERVICE": {

@@ -165,6 +165,72 @@
         "GETTING_STARTED": "Començant",
         "DESCRIPTION": "Invite Filo today to supercharge your Discord experience with powerful moderation and community-enhancing features"
     },
+    "PLANS": {
+        "TITLE": "Plans",
+        "DESCRIPTION": "Filo és gratuït. La subscripció premium desbloqueja funcions addicionals i ens ajuda a mantenir-lo en línia.",
+        "BILLING_PERIOD": "Període de facturació",
+        "MONTHLY": "Mensual",
+        "YEARLY": "Anual",
+        "MOST_POPULAR": "El més popular",
+        "SUBSCRIBE": "Subscriure-m'hi",
+        "FREE": {
+            "NAME": "Filo",
+            "TAGLINE": "Tot el que necessites per moderar la teva comunitat",
+            "PRICE_NOTE": "Gratuït"
+        },
+        "PREMIUM": {
+            "NAME": "Filo Premium",
+            "TAGLINE": "Mostra el teu suport a Filo",
+            "PER_MONTH": "al mes · IVA no inclòs",
+            "PER_YEAR": "a l'any · IVA no inclòs",
+            "PRICE_PER_MONTH": "{{price}} al mes",
+            "PRICE_AT_CHECKOUT": "El preu es mostra en el moment de pagar"
+        },
+        "PERKS": {
+            "REPORTS_AND_LOGS": "Informes i Registres",
+            "WELCOMES_AND_FAREWELLS": "Benvingudes i Comiats",
+            "WELCOMES_AND_COUNTER": "Benvingudes, Comiats i Comptador de Membres",
+            "EVERYTHING_BEFORE": "Tot el que inclou el pla anterior",
+            "ROLE": "Rol simbòlic al nostre servidor",
+            "NICKNAME": "Sobrenom personalitzable al nostre servidor",
+            "EMOJIS": "Ús d'emojis externs al nostre servidor",
+            "MORE": "Aviat™ més"
+        },
+        "COMPARE": {
+            "TITLE": "Compara els plans",
+            "DESCRIPTION": "Tot el que inclou cada pla, d'un cop d'ull",
+            "SWIPE": "Fes lliscar la taula per veure tots dos plans",
+            "FEATURES": "Característiques",
+            "PRICE": "Preu"
+        },
+        "FAQ": {
+            "TITLE": "Preguntes sobre els plans",
+            "DESCRIPTION": "L'essencial dels nostres Terminis de Venda, sense lletra petita",
+            "QUESTIONS": {
+                "FREE": {
+                    "QUESTION": "Filo és gratuït?",
+                    "ANSWER": "Sí. Filo és gratuït, però també oferim un pla de subscripció premium que desbloqueja funcions addicionals."
+                },
+                "CANCEL": {
+                    "QUESTION": "Puc cancel·lar quan vulgui?",
+                    "ANSWER": "Sí. Les subscripcions es poden cancel·lar en qualsevol moment, i mantindràs l'accés al servei fins al final del període de subscripció."
+                },
+                "RENEWAL": {
+                    "QUESTION": "La subscripció es renova sola?",
+                    "ANSWER": "Sí. Les subscripcions es renoven automàticament per un període igual al de la subscripció original, tret que la cancel·lis abans que s'acabi."
+                },
+                "REFUND": {
+                    "QUESTION": "Puc demanar un reemborsament?",
+                    "ANSWER": "Les subscripcions es poden reemborsar dins dels 5 dies següents a la data de compra. Els reemborsaments no estan garantits i estan subjectes a la discreció exclusiva de Filo."
+                }
+            },
+            "TERMS_NOTE": "Totes les donacions estan subjectes als <strong><a href=\"/terms-of-sales\">Terminis de Venda</a></strong>."
+        },
+        "CLOSING": {
+            "TITLE": "Encara tens dubtes?",
+            "DESCRIPTION": "Escriu-nos o passa pel nostre servidor de Discord i t'ajudarem a triar"
+        }
+    },
     "CALCULATOR": {
         "TITLE": "Calculadora de permisos de Filo",
         "VIEW_CASES": "Veure casos",
@@ -211,7 +277,8 @@
         "IMPORTANT_LINKS": "Enllaços Importants",
         "ABOUT_FILO": "Sobre Filo",
         "ABOUT_FILO_DESCRIPTION": "Filo is a powerful multipurpose Discord bot serving Discord guilds since 2019. Featuring a wide range of admin and moderation modules to make things easier for you",
-        "COPYRIGHT": "Filobot © {{year}}. All rights reserved"
+        "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
+        "FILO": "Filo"
     },
     "GENERAL": {
         "BLOG": "Bloc",
@@ -427,7 +494,10 @@
                 "SECOND_PARAGRAPH": "Depending on what is described below, third parties may provide registration and authentication services. In this case, Filo will be able to access some Data, stored by these third-party services, for registration or identification purposes.",
                 "DISCORD_AUTH": {
                     "TITLE": "Discord Authentication (Discord Inc.)",
-                    "FIST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network."
+                    "FIST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
+                    "FIRST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
+                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
                 }
             },
             "REMARKETING_AND_BEHAVIORAL_TARGETING": {
@@ -454,7 +524,9 @@
                 "SECOND_PARAGRAPH": "This results in the Users' Data flowing through these services, potentially resulting in the retention of this Data.",
                 "GOOGLE_TAG_MANAGER": {
                     "TITLE": "Google Tag Manager (Google LLC)",
-                    "FIRST_PARAGRAPH": "Google Tag Manager is a tag management service provided by Google LLC."
+                    "FIRST_PARAGRAPH": "Google Tag Manager is a tag management service provided by Google LLC.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
+                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
                 }
             },
             "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
@@ -822,6 +894,31 @@
             "DESCRIPTION": "Mantinguis al dia de les últimes notícies, novetats i el més destacat de la comunitat amb el blog de Filo, la teva font de referència per tot el relacionat amb discord.",
             "ABSTRACT": "Mantinguis informat sobre les últimes notícies, novetats i el més destacat de la comunitat amb el blog de Filo, la teva font definitiva per a tot el relacionat amb discord.",
             "KEYWORDS": "notícies de discord, novetats, notícies de la comunitat, actualitzacions del bot de discord, entrades del blog, comunitat de discord, funcions del bot de discord, notícies del bot de discord, comunitat del bot de discord"
+        },
+        "PLANS": {
+            "DESCRIPTION": "Filo és gratuït. Compara el pla gratuït amb Filo Premium i descobreix què aporta la subscripció a la teva comunitat de Discord.",
+            "ABSTRACT": "Compara el pla gratuït de Filo amb la subscripció premium i tria el que millor s'adapta a la teva comunitat de Discord.",
+            "KEYWORDS": "plans de filo, filo premium, preus bot de discord, bot de discord gratis, bot de discord premium, subscripció bot de moderació, subscripció de filo"
+        },
+        "ABOUT": {
+            "DESCRIPTION": "Coneix Filo, el bot de Discord multipropòsit que dona servei a les comunitats de Discord des del 2019 amb una àmplia gamma de mòduls d'administració i moderació.",
+            "ABSTRACT": "Descobreix què és Filo, a quantes comunitats i usuaris dona servei i com pots posar-te en contacte amb l'equip que hi ha al darrere.",
+            "KEYWORDS": "sobre filo, bot filo, equip de filo, bot de discord des del 2019, bot de discord multipropòsit, bot de moderació, comunitat de discord, estadístiques de filo"
+        },
+        "AUTO_MODERATION": {
+            "DESCRIPTION": "Automatitza la seguretat i la bona convivència de la teva comunitat de Discord amb l'Auto Moderació de Filo: tria els filtres que s'adapten a les teves normes i mantén un entorn acollidor.",
+            "ABSTRACT": "Descobreix com l'Auto Moderació de Filo fa complir automàticament les normes de la teva comunitat i quines característiques la complementen.",
+            "KEYWORDS": "auto moderació de filo, moderació automàtica discord, bot automod discord, filtres de moderació, anti spam discord, seguretat comunitat discord, bot de moderació discord"
+        },
+        "BRAND": {
+            "DESCRIPTION": "Recursos de marca de Filo: logotip, isotip, colors i tipografia, amb indicacions sobre com fer-los servir.",
+            "ABSTRACT": "Troba el logotip, l'isotip, els colors de marca i les tipografies de Filo, i aprèn a fer-los servir correctament.",
+            "KEYWORDS": "marca filo, logo de filo, isotip de filo, manual de marca, colors de marca, tipografia de filo, recursos de marca, imatge de marca bot de discord"
+        },
+        "CONTACT": {
+            "DESCRIPTION": "Tens una pregunta, una idea o una proposta sobre Filo? Escriu a l'equip o passa pel nostre servidor de Discord per rebre una resposta ràpida.",
+            "ABSTRACT": "Posa't en contacte amb l'equip de Filo: envia'ns un missatge o uneix-te al nostre servidor de Discord per rebre ajuda ràpida amb la teva comunitat.",
+            "KEYWORDS": "contactar amb filo, suport de filo, ajuda bot filo, suport bot de discord, servidor de discord de filo, correu de filo, contacte bot de moderació"
         }
     },
     "TITLE": {
@@ -854,7 +951,12 @@
         "YOUTUBE": "YouTube",
         "CONTACT_US": "Contacta'ns",
         "REVIEW": "Ressenya",
-        "APP_DIRECTORY": "Directori d'Aplicacions"
+        "APP_DIRECTORY": "Directori d'Aplicacions",
+        "PLANS": "Plans",
+        "ABOUT": "Sobre nosaltres",
+        "BRAND": "Marca",
+        "SUPPORT": "Suport",
+        "AUTO_MODERATION": "Auto Moderació"
     },
     "BUTTON_LABELS": {
         "FEATURES": "Característiques",
@@ -863,7 +965,29 @@
         "GETTING_STARTED": "Començant",
         "DOCUMENTATION": "Documentació",
         "DISCORD_SERVER": "Servidor de Discord",
-        "GO_HOME": "Tornar a l'inici"
+        "GO_HOME": "Tornar a l'inici",
+        "CONTINUE": "Continuar"
+    },
+    "A11Y": {
+        "SKIP_TO_CONTENT": "Saltar al contingut",
+        "PAUSE_ANIMATIONS": "Posar en pausa les animacions",
+        "RESUME_ANIMATIONS": "Reprendre les animacions",
+        "LANGUAGE": "Idioma",
+        "MENU": "Menú",
+        "CLOSE_MENU": "Tancar el menú",
+        "MAIN_NAVIGATION": "Principal",
+        "HOME_LOGO": "Filo.gg, inici",
+        "LOADING": "S'està carregant",
+        "SKIP_LOADING": "Ometre l'animació de càrrega",
+        "INCLUDED": "Inclòs",
+        "NOT_INCLUDED": "No inclòs",
+        "PREVIOUS": "Anterior",
+        "NEXT": "Següent",
+        "PREVIOUS_REVIEW": "Ressenya anterior",
+        "NEXT_REVIEW": "Ressenya següent"
+    },
+    "TOPBAR": {
+        "DISCORD_ONLINE": "Discord en línia"
     },
     "HERO": {
         "TITLE": "Eleva la teva comunitat de Discord",
@@ -1050,7 +1174,8 @@
             "THIRD_PARAGRAPH": "For example, while Cookies can be used on both web and mobile browsers, it would be inaccurate to talk about Cookies in the context of mobile apps as they are a browser-based Tracker. For this reason, within this document, the term Cookies is only used where it is specifically meant to indicate that particular type of Tracker.",
             "FOURTH_PARAGRAPH": "Some of the purposes for which Trackers are used may also require the User's consent. Whenever consent is given, it can be freely withdrawn at any time following the instructions provided in this document.",
             "FIFTH_PARAGRAPH": "This Website only uses Trackers that enable services provided by a third-party (so-called \"third-party\" Trackers). Unless otherwise specified within this document, third-party providers may access their Trackers.",
-            "SIXTH_PARAGRAPH": "The validity and expiration periods of third-party Cookies and other similar Trackers may vary depending on the lifetime set by the relevant provider."
+            "SIXTH_PARAGRAPH": "The validity and expiration periods of third-party Cookies and other similar Trackers may vary depending on the lifetime set by the relevant provider.",
+            "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner."
         },
         "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner.",
         "ACTIVITIES_STRICTLY_NECESSARY": {
@@ -1240,6 +1365,175 @@
             "FIRST_PARAGRAPH": "Subscriptions can be refunded within 5 days of the purchase date. Keep in mind that refunds are not guaranteed and are subject to the sole discretion of Filo.",
             "SECOND_PARAGRAPH": "Filo reserves the right to refuse a refund request if we find that the request is fraudulent or if we find that the user is abusing the refund policy.",
             "THIRD_PARAGRAPH": "Refunds are a One-Time-Only offer. If you request a refund for a subscription, you will not be able to request a refund for the same subscription again."
+        }
+    },
+    "ABOUT": {
+        "DESCRIPTION": "Al servei de les comunitats de Discord des del {{year}}",
+        "MODULES": "Personalitzable, diverses llengües, informes, registres, benvingudes i comiats, comptador de membres, anti-invitacions, auto-moderació i anti-evasió.",
+        "FIGURES": {
+            "TITLE": "Filo en xifres",
+            "SINCE": "Des del"
+        },
+        "TEAM": {
+            "TITLE": "L'equip",
+            "DESCRIPTION": "Les persones que hi ha darrere de Filo"
+        },
+        "CLOSING": {
+            "TITLE": "Vols saber-ne més?",
+            "DESCRIPTION": "Escriu-nos: ens encanta parlar amb les comunitats que fan servir Filo"
+        }
+    },
+    "FEATURE_DETAIL": {
+        "BREADCRUMB": "Fil d'Ariadna",
+        "HOW_IT_WORKS": "Com funciona",
+        "PLAY_VIDEO": "Reproduir el vídeo",
+        "MORE_FEATURES": "Més característiques",
+        "RELATED": {
+            "TITLE": "Protecció relacionada",
+            "LABEL": "Característiques relacionades"
+        },
+        "GALLERY": {
+            "TITLE": "Així es veu",
+            "DESCRIPTION": "Captures de pantalla de la configuració i de Filo en acció"
+        },
+        "AUTO_MODERATION": {
+            "HOW_IT_WORKS": "Filo et permet personalitzar la configuració de moderació per adaptar-la a les normes i els requisits de la teva comunitat. Pots afinar els filtres i les opcions per mantenir un entorn segur i acollidor.",
+            "RELATED_DESCRIPTION": "Altres característiques de Filo que complementen la moderació automàtica",
+            "STEPS": {
+                "INVITE": "<strong>Convida Filo</strong> a la teva comunitat i segueix els passos.",
+                "FILTERS": "<strong>Tria els filtres</strong> que s'adapten a les teves normes.",
+                "SETTINGS": "<strong>Ajusta la configuració</strong> sempre que la teva comunitat canviï."
+            }
+        }
+    },
+    "BRAND": {
+        "TITLE": "Marca",
+        "DESCRIPTION": "Tot el que necessites per parlar de Filo: logotip, isotip, colors i tipografia, a punt per fer servir.",
+        "DOWNLOAD_KIT": "Baixar el kit",
+        "DOWNLOAD_LOGO": "Baixar el logotip",
+        "ANIMATION": "L'isotip de Filo dibuixant-se tot sol",
+        "VARIANTS": {
+            "SKY_ON_DARK": "Blau clar sobre fosc",
+            "WHITE_ON_SKY": "Blanc sobre blau clar",
+            "DARK_ON_WHITE": "Blau fosc sobre blanc",
+            "BLACK_ON_WHITE": "Negre sobre blanc",
+            "WHITE_ON_BLACK": "Blanc sobre negre"
+        },
+        "LOGO": {
+            "TITLE": "El nostre logotip",
+            "DESCRIPTION": "La versió principal de la marca. Fes-la servir sempre que hi hagi prou espai",
+            "ALT": "Logotip de Filo",
+            "DOWNLOAD": "Baixar el logotip ({{variant}}) en PNG"
+        },
+        "MARK": {
+            "TITLE": "El nostre isotip",
+            "DESCRIPTION": "La versió reduïda, per a avatars, icones d'aplicacions i espais petits",
+            "ALT": "Isotip de Filo",
+            "DOWNLOAD": "Baixar l'isotip ({{variant}}) en PNG"
+        },
+        "SPACING": {
+            "TITLE": "Espai de respecte",
+            "DESCRIPTION": "Mantén sempre lliure la zona marcada al voltant de la marca. No hi ha d'entrar cap text, imatge ni vora",
+            "LOGO_ALT": "El logotip de Filo amb el seu espai de respecte",
+            "MARK_ALT": "L'isotip de Filo amb el seu espai de respecte",
+            "MEASURE": "<strong>x</strong> = {{measure}}"
+        },
+        "COLORS": {
+            "TITLE": "Colors",
+            "DESCRIPTION": "Prem un color per copiar-ne el codi",
+            "DESCRIPTION_STATIC": "Els colors de la marca i els seus codis",
+            "COPIED": "{{name}} {{hex}} copiat",
+            "COPY_FAILED": "No s'ha pogut copiar {{name}}. El seu codi és {{hex}}",
+            "NAMES": {
+                "LIGHT_BLUE": "Blau clar",
+                "DARK_BLUE": "Blau fosc",
+                "WHITE": "Blanc",
+                "BLACK": "Negre"
+            },
+            "COPY": "Copiar el codi HEX"
+        },
+        "TYPOGRAPHY": {
+            "TITLE": "Tipografia",
+            "DESCRIPTION": "Dues famílies: una amb caràcter per als títols i una d'amable per a la lectura",
+            "HEADINGS": {
+                "LABEL": "Títols",
+                "WEIGHTS": "Pesos 900, 800 i 700"
+            },
+            "TEXT": {
+                "LABEL": "Text",
+                "WEIGHTS": "Pesos 400 i 700"
+            }
+        },
+        "MISUSE": {
+            "TITLE": "Què cal evitar",
+            "DESCRIPTION": "Perquè Filo es reconegui sempre de la mateixa manera",
+            "DISTORT": "No el deformis",
+            "ROTATE": "No el giris",
+            "RECOLOR": "No en canviïs els colors",
+            "LOW_CONTRAST": "No el facis servir amb poc contrast"
+        }
+    },
+    "CONTACT": {
+        "TITLE": "Contactar",
+        "DESCRIPTION": "Tens una pregunta, una idea o una proposta? Escriu-nos i la llegirem.",
+        "ASIDE": {
+            "TITLE": "Parlem?",
+            "DESCRIPTION": "Si vols una resposta ràpida, el millor és passar pel nostre servidor de Discord.",
+            "STATUS": "Veure l'estat del servei"
+        },
+        "FORM": {
+            "LABEL": "Formulari de contacte",
+            "REQUIRED_NOTE": "Tots els camps són obligatoris, tret dels marcats com a opcionals.",
+            "OPTIONAL": "(opcional)",
+            "NAME": {
+                "LABEL": "Nom",
+                "PLACEHOLDER": "Com vols que et diguem",
+                "ERROR": "Escriu el teu nom."
+            },
+            "DISCORD": {
+                "LABEL": "Nom d'usuari de Discord",
+                "PLACEHOLDER": "el_teu_usuari"
+            },
+            "EMAIL": {
+                "LABEL": "Adreça electrònica",
+                "PLACEHOLDER": "tu@example.com",
+                "ERROR": "Escriu una adreça electrònica vàlida, com ara tu@example.com."
+            },
+            "SUBJECT": {
+                "LABEL": "Assumpte",
+                "PLACEHOLDER": "De què vols parlar",
+                "ERROR": "Digues-nos de què vols parlar."
+            },
+            "MESSAGE": {
+                "LABEL": "Missatge",
+                "PLACEHOLDER": "Pren-t'ho amb calma",
+                "ERROR": "Escriu el teu missatge."
+            },
+            "CONSENT": {
+                "LABEL": "He llegit i accepto la <strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Política de Privacitat</a></strong>",
+                "ERROR": "Marca la casella per poder enviar el missatge."
+            },
+            "SEND": "Enviar",
+            "INVALID": "No s'ha enviat: revisa els camps marcats.",
+            "SEND_FAILED": "No hem pogut enviar el teu missatge. El teu text continua aquí: torna-ho a provar o escriu-nos al nostre <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">servidor de Discord</a>.",
+            "MAIL_FAILED": "No hem pogut obrir la teva aplicació de correu. El teu text continua aquí: escriu a <a href=\"mailto:{{email}}\">{{email}}</a> o passa pel nostre <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">servidor de Discord</a>."
+        },
+        "SENDING": "S'està enviant el teu missatge…",
+        "SENT": {
+            "TITLE": "Missatge enviat!",
+            "DESCRIPTION": "Gràcies per escriure'ns. Hem rebut el teu missatge.",
+            "AGAIN": "Enviar un altre missatge"
+        },
+        "MAIL": {
+            "TITLE": "S'ha obert la teva aplicació de correu",
+            "DESCRIPTION": "El teu missatge t'hi espera, a punt per sortir. Des d'aquesta pàgina no s'ha enviat res: prem el botó d'enviar de la teva aplicació de correu per acabar.",
+            "NOTHING": "No s'ha obert res? Escriu a <a href=\"mailto:{{email}}\">{{email}}</a> o passa pel nostre <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">servidor de Discord</a>.",
+            "BACK": "Tornar al formulari"
+        },
+        "HELP": {
+            "TITLE": "Potser ja està resolt",
+            "DESCRIPTION": "Abans d'escriure, fes una ullada a la documentació i a les preguntes freqüents",
+            "FAQ": "Preguntes freqüents"
         }
     }
 }

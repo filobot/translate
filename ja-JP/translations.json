@@ -165,6 +165,72 @@
         "GETTING_STARTED": "入門編",
         "DESCRIPTION": "今すぐ Filo を招待して、強力なモデレーションとコミュニティ強化機能で Discord 体験をスーパーチャージしましょう"
     },
+    "PLANS": {
+        "TITLE": "プラン",
+        "DESCRIPTION": "Filo は無料で使用できます。プレミアムサブスクリプションでは追加機能がアンロックされ、Filo をオンラインに保つ支えにもなります。",
+        "BILLING_PERIOD": "請求期間",
+        "MONTHLY": "月払い",
+        "YEARLY": "年払い",
+        "MOST_POPULAR": "一番人気",
+        "SUBSCRIBE": "登録する",
+        "FREE": {
+            "NAME": "Filo",
+            "TAGLINE": "コミュニティのモデレーションに必要なすべて",
+            "PRICE_NOTE": "無料"
+        },
+        "PREMIUM": {
+            "NAME": "Filo Premium",
+            "TAGLINE": "Filo への支持を表明しましょう",
+            "PER_MONTH": "1 ヶ月あたり · 消費税別",
+            "PER_YEAR": "1 年あたり · 消費税別",
+            "PRICE_PER_MONTH": "1 ヶ月あたり {{price}}",
+            "PRICE_AT_CHECKOUT": "価格はお支払い時に表示されます"
+        },
+        "PERKS": {
+            "REPORTS_AND_LOGS": "レポートとログ",
+            "WELCOMES_AND_FAREWELLS": "歓迎とお別れ",
+            "WELCOMES_AND_COUNTER": "歓迎、お別れ、会員カウンター",
+            "EVERYTHING_BEFORE": "前のプランに含まれるすべて",
+            "ROLE": "私たちのサーバーでの象徴的なロール",
+            "NICKNAME": "私たちのサーバーでカスタマイズ可能なニックネーム",
+            "EMOJIS": "私たちのサーバーでの外部絵文字の使用",
+            "MORE": "近日™ さらに追加予定"
+        },
+        "COMPARE": {
+            "TITLE": "プランを比較",
+            "DESCRIPTION": "各プランに含まれる内容をひと目で",
+            "SWIPE": "表をスワイプすると両方のプランを確認できます",
+            "FEATURES": "機能",
+            "PRICE": "価格"
+        },
+        "FAQ": {
+            "TITLE": "プランについてのご質問",
+            "DESCRIPTION": "販売条件の要点を、細かい注意書き抜きでまとめました",
+            "QUESTIONS": {
+                "FREE": {
+                    "QUESTION": "Filo は無料ですか？",
+                    "ANSWER": "はい。Filo は無料で使用できますが、追加機能をアンロックするプレミアムサブスクリプションプランも提供しています。"
+                },
+                "CANCEL": {
+                    "QUESTION": "いつでもキャンセルできますか？",
+                    "ANSWER": "はい。サブスクリプションはいつでもキャンセルでき、サブスクリプション期間の終了までサービスに引き続きアクセスできます。"
+                },
+                "RENEWAL": {
+                    "QUESTION": "サブスクリプションは自動的に更新されますか？",
+                    "ANSWER": "はい。期間の終了前にキャンセルしない限り、サブスクリプションは元のサブスクリプション期間と同じ期間、自動的に更新されます。"
+                },
+                "REFUND": {
+                    "QUESTION": "返金をリクエストできますか？",
+                    "ANSWER": "サブスクリプションは購入日から 5 日以内であれば返金できます。返金は保証されず、Filo の独自の裁量に従います。"
+                }
+            },
+            "TERMS_NOTE": "すべての寄付は<strong><a href=\"/terms-of-sales\">販売条件</a></strong>に従うものとします。"
+        },
+        "CLOSING": {
+            "TITLE": "まだご質問がありますか？",
+            "DESCRIPTION": "メッセージをお送りいただくか、私たちの Discord サーバーにお立ち寄りいただければ、プラン選びをお手伝いします"
+        }
+    },
     "CALCULATOR": {
         "TITLE": "Filo のパーミッション計算機",
         "VIEW_CASES": "ケースを見る",
@@ -211,7 +277,8 @@
         "IMPORTANT_LINKS": "重要なリンク",
         "ABOUT_FILO": "Filo について",
         "ABOUT_FILO_DESCRIPTION": "Filo は、2019 年から Discord ギルドにサービスを提供している強力な多目的 Discord ボットです。あなたのために物事を簡単にするための幅広い管理およびモデレーションモジュールを備えています",
-        "COPYRIGHT": "Filobot ©{{year}} 。 すべての権利予約"
+        "COPYRIGHT": "Filobot ©{{year}} 。 すべての権利予約",
+        "FILO": "Filo"
     },
     "GENERAL": {
         "BLOG": "ブログ",
@@ -270,16 +337,43 @@
         "YOUTUBE": "YouTube",
         "CONTACT_US": "お問い合わせ",
         "REVIEW": "レビュー",
-        "APP_DIRECTORY": "アプリ一覧"
+        "APP_DIRECTORY": "アプリ一覧",
+        "PLANS": "プラン",
+        "ABOUT": "私たちについて",
+        "BRAND": "ブランド",
+        "SUPPORT": "サポート",
+        "AUTO_MODERATION": "オートモデレーション"
     },
     "BUTTON_LABELS": {
         "DISCORD_SERVER": "Discord サーバー",
         "GO_HOME": "家に帰る",
+        "CONTINUE": "続ける",
         "INVITE": "招待する",
         "VIEW_MORE": "もっと見る",
         "GETTING_STARTED": "スタート",
         "DOCUMENTATION": "ドキュメンテーション",
         "FEATURES": "特徴"
+    },
+    "A11Y": {
+        "SKIP_TO_CONTENT": "本文へスキップ",
+        "PAUSE_ANIMATIONS": "アニメーションを一時停止",
+        "RESUME_ANIMATIONS": "アニメーションを再開",
+        "LANGUAGE": "言語",
+        "MENU": "メニュー",
+        "CLOSE_MENU": "メニューを閉じる",
+        "MAIN_NAVIGATION": "メイン",
+        "HOME_LOGO": "Filo.gg、ホーム",
+        "LOADING": "読み込み中",
+        "SKIP_LOADING": "読み込みアニメーションをスキップ",
+        "INCLUDED": "含まれています",
+        "NOT_INCLUDED": "含まれていません",
+        "PREVIOUS": "前へ",
+        "NEXT": "次へ",
+        "PREVIOUS_REVIEW": "前のレビュー",
+        "NEXT_REVIEW": "次のレビュー"
+    },
+    "TOPBAR": {
+        "DISCORD_ONLINE": "Discord オンライン"
     },
     "HERO": {
         "TITLE": "Discord コミュニティのレベルアップ",
@@ -573,6 +667,175 @@
             "THIRD_PARAGRAPH": "払い戻しは1回限りです。払い戻しを請求された場合、再度同じサブスクリプションの払い戻しを請求することはできません。"
         }
     },
+    "ABOUT": {
+        "DESCRIPTION": "{{year}} 年から Discord コミュニティにサービスを提供しています",
+        "MODULES": "カスタマイズ可能、多言語対応、レポート、ログ、歓迎とお別れ、会員カウンター、アンチインビテーション、オートモデレーション、アンチエヴァージョン。",
+        "FIGURES": {
+            "TITLE": "数字で見る Filo",
+            "SINCE": "サービス開始"
+        },
+        "TEAM": {
+            "TITLE": "チーム",
+            "DESCRIPTION": "Filo を支えるメンバー"
+        },
+        "CLOSING": {
+            "TITLE": "もっと詳しく知りたいですか？",
+            "DESCRIPTION": "Filo を使っているコミュニティの皆さんとお話しするのが大好きなので、お気軽にご連絡ください"
+        }
+    },
+    "FEATURE_DETAIL": {
+        "BREADCRUMB": "パンくずリスト",
+        "HOW_IT_WORKS": "仕組み",
+        "PLAY_VIDEO": "動画を再生",
+        "MORE_FEATURES": "その他の機能",
+        "RELATED": {
+            "TITLE": "関連する保護機能",
+            "LABEL": "関連機能"
+        },
+        "GALLERY": {
+            "TITLE": "実際の画面はこちら",
+            "DESCRIPTION": "設定画面と、実際に動作している Filo のスクリーンショット"
+        },
+        "AUTO_MODERATION": {
+            "HOW_IT_WORKS": "Filo では、コミュニティのルールや要件に合わせてモデレーション設定をカスタマイズすることができます。フィルタと設定を微調整して、安全で居心地の良い環境を維持することができます。",
+            "RELATED_DESCRIPTION": "自動モデレーションと併せて使える Filo のその他の機能",
+            "STEPS": {
+                "INVITE": "<strong>Filo をコミュニティに招待</strong>し、手順に従ってください。",
+                "FILTERS": "ルールに合った<strong>フィルタを選択</strong>してください。",
+                "SETTINGS": "コミュニティに変化があれば、その都度<strong>設定を調整</strong>してください。"
+            }
+        }
+    },
+    "BRAND": {
+        "TITLE": "ブランド",
+        "DESCRIPTION": "Filo について発信するときに必要なものをすべてご用意しました。ロゴ、シンボルマーク、カラー、タイポグラフィをすぐにお使いいただけます。",
+        "DOWNLOAD_KIT": "キットをダウンロード",
+        "DOWNLOAD_LOGO": "ロゴをダウンロード",
+        "ANIMATION": "Filo のシンボルマークが描かれていく様子",
+        "VARIANTS": {
+            "SKY_ON_DARK": "ダーク背景にライトブルー",
+            "WHITE_ON_SKY": "ライトブルー背景にホワイト",
+            "DARK_ON_WHITE": "ホワイト背景にダークブルー",
+            "BLACK_ON_WHITE": "ホワイト背景にブラック",
+            "WHITE_ON_BLACK": "ブラック背景にホワイト"
+        },
+        "LOGO": {
+            "TITLE": "私たちのロゴ",
+            "DESCRIPTION": "ブランドのメインバージョンです。十分なスペースがある場合は、常にこちらをお使いください",
+            "ALT": "Filo のロゴ",
+            "DOWNLOAD": "ロゴ（{{variant}}）を PNG 形式でダウンロード"
+        },
+        "MARK": {
+            "TITLE": "私たちのシンボルマーク",
+            "DESCRIPTION": "アバター、アプリアイコン、小さなスペース向けの簡略版です",
+            "ALT": "Filo のシンボルマーク",
+            "DOWNLOAD": "シンボルマーク（{{variant}}）を PNG 形式でダウンロード"
+        },
+        "SPACING": {
+            "TITLE": "余白",
+            "DESCRIPTION": "ブランドの周囲に示された領域には、常に何も置かないでください。テキスト、画像、枠線がこの領域に入らないようにしてください",
+            "LOGO_ALT": "余白を示した Filo のロゴ",
+            "MARK_ALT": "余白を示した Filo のシンボルマーク",
+            "MEASURE": "<strong>x</strong> = {{measure}}"
+        },
+        "COLORS": {
+            "TITLE": "カラー",
+            "DESCRIPTION": "カラーを押すと、そのコードをコピーできます",
+            "DESCRIPTION_STATIC": "ブランドカラーとそのコード",
+            "COPIED": "{{name}} {{hex}} をコピーしました",
+            "COPY_FAILED": "{{name}} をコピーできませんでした。コードは {{hex}} です",
+            "NAMES": {
+                "LIGHT_BLUE": "ライトブルー",
+                "DARK_BLUE": "ダークブルー",
+                "WHITE": "ホワイト",
+                "BLACK": "ブラック"
+            },
+            "COPY": "HEX コードをコピー"
+        },
+        "TYPOGRAPHY": {
+            "TITLE": "タイポグラフィ",
+            "DESCRIPTION": "見出しには個性のある書体、本文には親しみやすい書体の 2 ファミリーを使用しています",
+            "HEADINGS": {
+                "LABEL": "見出し",
+                "WEIGHTS": "ウェイト 900、800、700"
+            },
+            "TEXT": {
+                "LABEL": "本文",
+                "WEIGHTS": "ウェイト 400、700"
+            }
+        },
+        "MISUSE": {
+            "TITLE": "避けていただきたいこと",
+            "DESCRIPTION": "Filo がいつでも同じように認識されるために",
+            "DISTORT": "変形させないでください",
+            "ROTATE": "回転させないでください",
+            "RECOLOR": "色を変えないでください",
+            "LOW_CONTRAST": "コントラストの低い背景で使用しないでください"
+        }
+    },
+    "CONTACT": {
+        "TITLE": "お問い合わせ",
+        "DESCRIPTION": "ご質問、アイデア、ご提案はありませんか？メッセージをお送りください。必ず目を通します。",
+        "ASIDE": {
+            "TITLE": "お話ししませんか？",
+            "DESCRIPTION": "すぐに答えが欲しいときは、私たちの Discord サーバーにお立ち寄りいただくのが一番です。",
+            "STATUS": "サービス状況を見る"
+        },
+        "FORM": {
+            "LABEL": "お問い合わせフォーム",
+            "REQUIRED_NOTE": "「任意」と記載のない項目はすべて必須です。",
+            "OPTIONAL": "（任意）",
+            "NAME": {
+                "LABEL": "お名前",
+                "PLACEHOLDER": "何とお呼びすればよいですか",
+                "ERROR": "お名前を入力してください。"
+            },
+            "DISCORD": {
+                "LABEL": "Discord ユーザー名",
+                "PLACEHOLDER": "yamada_taro"
+            },
+            "EMAIL": {
+                "LABEL": "メールアドレス",
+                "PLACEHOLDER": "taro@example.com",
+                "ERROR": "taro@example.com のような有効なメールアドレスを入力してください。"
+            },
+            "SUBJECT": {
+                "LABEL": "件名",
+                "PLACEHOLDER": "お話ししたいこと",
+                "ERROR": "お話ししたいことを教えてください。"
+            },
+            "MESSAGE": {
+                "LABEL": "メッセージ",
+                "PLACEHOLDER": "ごゆっくりどうぞ",
+                "ERROR": "メッセージを入力してください。"
+            },
+            "CONSENT": {
+                "LABEL": "<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">プライバシーポリシー</a></strong>を読み、同意します",
+                "ERROR": "送信するには、チェックボックスにチェックを入れてください。"
+            },
+            "SEND": "送信",
+            "INVALID": "まだ送信されていません。印の付いた項目をご確認ください。",
+            "SEND_FAILED": "メッセージを送信できませんでした。入力内容はそのまま残っています。もう一度お試しいただくか、私たちの <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord サーバー</a>でご連絡ください。",
+            "MAIL_FAILED": "メールアプリを開けませんでした。入力内容はそのまま残っています。<a href=\"mailto:{{email}}\">{{email}}</a> 宛てにメールを送るか、私たちの <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord サーバー</a>にお越しください。"
+        },
+        "SENDING": "メッセージを送信中…",
+        "SENT": {
+            "TITLE": "メッセージを送信しました！",
+            "DESCRIPTION": "ご連絡ありがとうございます。メッセージを確かに受け取りました。",
+            "AGAIN": "別のメッセージを送る"
+        },
+        "MAIL": {
+            "TITLE": "メールアプリを開きました",
+            "DESCRIPTION": "メッセージは、送信できる状態でメールアプリに用意されています。このページからはまだ何も送信されていません。メールアプリの送信ボタンを押して完了してください。",
+            "NOTHING": "何も開きませんでしたか？<a href=\"mailto:{{email}}\">{{email}}</a> 宛てにメールを送るか、私たちの <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord サーバー</a>にお越しください。",
+            "BACK": "フォームに戻る"
+        },
+        "HELP": {
+            "TITLE": "すでに解決済みかもしれません",
+            "DESCRIPTION": "お問い合わせの前に、ドキュメンテーションとよくある質問をご覧ください",
+            "FAQ": "よくある質問"
+        }
+    },
     "META": {
         "DEFAULT": {
             "DESCRIPTION": "パワフルでシームレスなモデレーションツールで、Discord コミュニティを向上させましょう。",
@@ -613,6 +876,31 @@
             "DESCRIPTION": "Discord に関するすべての情報源である Filo のブログで、最新ニュース、機能リリース、コミュニティ ハイライトの最新情報を入手してください。",
             "ABSTRACT": "Discord に関するすべての究極の情報源である Filo のブログで、最新ニュース、機能リリース、コミュニティのハイライトに関する最新情報を入手してください。",
             "KEYWORDS": "Discord ニュース, 機能リリース, コミュニティ ハイライト, Discord ボット更新, ブログ投稿, Discord コミュニティ, Discord ボット機能, Discord ボット ニュース, Discord ボット コミュニティ"
+        },
+        "PLANS": {
+            "DESCRIPTION": "Filo は無料で使用できます。無料プランと Filo Premium を比較して、サブスクリプションで Discord コミュニティに何が加わるかをご確認ください。",
+            "ABSTRACT": "Filo の無料プランとプレミアムサブスクリプションを比較して、あなたの Discord コミュニティに合ったプランをお選びください。",
+            "KEYWORDS": "filo プラン, filo premium, discord ボット 料金, discord ボット 無料, discord ボット プレミアム, モデレーションボット サブスクリプション, filo サブスクリプション"
+        },
+        "ABOUT": {
+            "DESCRIPTION": "幅広い管理およびモデレーションモジュールを備え、2019 年から Discord コミュニティにサービスを提供している多目的 Discord ボット、Filo をご紹介します。",
+            "ABSTRACT": "Filo とは何か、どれだけのコミュニティとユーザーに利用されているか、そして運営チームへの連絡方法をご覧ください。",
+            "KEYWORDS": "filo とは, filo ボット, filo チーム, 2019 年からの discord ボット, 多目的 discord ボット, モデレーションボット, discord コミュニティ, filo 統計"
+        },
+        "AUTO_MODERATION": {
+            "DESCRIPTION": "Filo のオートモデレーションで、Discord コミュニティのセキュリティと礼儀作法を自動化しましょう。ルールに合ったフィルタを選んで、快適な環境を維持できます。",
+            "ABSTRACT": "Filo のオートモデレーションがコミュニティのガイドラインをどのように自動で適用するのか、そして併せて使える機能をご覧ください。",
+            "KEYWORDS": "filo オートモデレーション, discord 自動モデレーション, discord automod ボット, モデレーション フィルタ, discord スパム対策, discord コミュニティ 安全, discord モデレーションボット"
+        },
+        "BRAND": {
+            "DESCRIPTION": "ロゴ、シンボルマーク、カラー、タイポグラフィなど、Filo のブランドリソースとその使い方をご紹介します。",
+            "ABSTRACT": "Filo のロゴ、シンボルマーク、ブランドカラー、書体と、その正しい使い方をご確認いただけます。",
+            "KEYWORDS": "filo ブランド, filo ロゴ, filo シンボルマーク, ブランドガイドライン, ブランドカラー, filo タイポグラフィ, ブランドリソース, discord ボット ブランディング"
+        },
+        "CONTACT": {
+            "DESCRIPTION": "Filo についてのご質問、アイデア、ご提案はありませんか？チームにメッセージを送るか、すぐに答えが欲しいときは私たちの Discord サーバーにお立ち寄りください。",
+            "ABSTRACT": "Filo チームにメッセージを送るか、私たちの Discord サーバーに参加して、コミュニティのお困りごとをすぐにご相談ください。",
+            "KEYWORDS": "filo お問い合わせ, filo サポート, filo ボット ヘルプ, discord ボット サポート, filo discord サーバー, filo メール, モデレーションボット お問い合わせ"
         }
     },
     "FEATURED_COMMUNITIES": {
@@ -848,7 +1136,10 @@
                 "SECOND_PARAGRAPH": "以下に説明する内容に応じて、サードパーティが登録および認証サービスを提供する場合があります。 この場合、Filo は登録または識別の目的で、これらのサードパーティのサービスによって保存された一部のデータにアクセスできるようになります。",
                 "DISCORD_AUTH": {
                     "TITLE": "Discord 認証 （Discord Inc.）",
-                    "FIST_PARAGRAPH": "Discord 認証 は、Discord Inc. が提供する、Discord ネットワークに接続された登録および認証サービスです。"
+                    "FIST_PARAGRAPH": "Discord 認証 は、Discord Inc. が提供する、Discord ネットワークに接続された登録および認証サービスです。",
+                    "FIRST_PARAGRAPH": "Discord 認証 は、Discord Inc. が提供する、Discord ネットワークに接続された登録および認証サービスです。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>収集される個人データ</strong>： サービスのプライバシーポリシーに明記されている様々な種類のデータ。",
+                    "PLACE_OF_PROCESSING": "<strong>処理場所</strong>： アメリカ <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">プライバシーポリシー</a></strong>."
                 }
             },
             "REMARKETING_AND_BEHAVIORAL_TARGETING": {
@@ -885,7 +1176,9 @@
                 "SECOND_PARAGRAPH": "その結果、利用者のデータがこれらのサービスを経由することになり、このデータが保持される可能性があります。",
                 "GOOGLE_TAG_MANAGER": {
                     "TITLE": "Google Tag Manager (Google LLC)",
-                    "FIRST_PARAGRAPH": "Google Tag Manager は、Google LLC が提供するタグ管理サービスです。"
+                    "FIRST_PARAGRAPH": "Google Tag Manager は、Google LLC が提供するタグ管理サービスです。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>収集される個人データ</strong>： クッキーと利用データ。",
+                    "PLACE_OF_PROCESSING": "<strong>加工場所</strong>： アメリカ – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">プライバシーポリシー</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">身を引く</a></strong>."
                 }
             },
             "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
@@ -1004,7 +1297,8 @@
             "THIRD_PARAGRAPH": "例えば、Cookie はウェブブラウザとモバイルブラウザの両方で使用できますが、モバイルアプリはブラウザベースのトラッカーであるため、Cookie についてモバイルアプリの文脈で語るのは不正確です。このため、本文書では、Cookies という用語は、特定のタイプの Tracker を示すために特別に意図された場合にのみ使用します。",
             "FOURTH_PARAGRAPH": "トラッカーが使用される目的の中には、利用者の同意を必要とするものもあります。同意がなされた場合はいつでも、この文書に記載された指示に従って自由に撤回することができます。",
             "FIFTH_PARAGRAPH": "本ウェブサイトでは、第三者が提供するサービスを可能にするトラッカー（いわゆる「第三者」トラッカー）のみを使用しています。本文書内に別段の定めがない限り、第三者提供者はそのトラッカーにアクセスすることができます。",
-            "SIXTH_PARAGRAPH": "サードパーティの Cookie およびその他類似のトラッカーの有効期間および有効期限は、関連するプロバイダが設定する有効期間によって異なる場合があります。"
+            "SIXTH_PARAGRAPH": "サードパーティの Cookie およびその他類似のトラッカーの有効期間および有効期限は、関連するプロバイダが設定する有効期間によって異なる場合があります。",
+            "SEVENTH_PARAGRAPH": "利用者は、以下の各カテゴリ内の説明に明記されていることに加え、各サードパーティプロバイダのリンク先のプライバシーポリシー、または管理者に連絡することにより、寿命仕様に関するより正確かつ最新の情報、およびその他の関連情報（他のトラッカーの存在など）を見つけることができます。"
         },
         "SEVENTH_PARAGRAPH": "利用者は、以下の各カテゴリ内の説明に明記されていることに加え、各サードパーティプロバイダのリンク先のプライバシーポリシー、または管理者に連絡することにより、寿命仕様に関するより正確かつ最新の情報、およびその他の関連情報（他のトラッカーの存在など）を見つけることができます。",
         "ACTIVITIES_STRICTLY_NECESSARY": {

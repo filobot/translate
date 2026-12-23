@@ -165,6 +165,72 @@
         "GETTING_STARTED": "Başlarken",
         "DESCRIPTION": "Discord deneyiminizi güçlü moderasyon ve topluluk geliştirme özellikleriyle güçlendirmek için Filo'yu bugün davet edin"
     },
+    "PLANS": {
+        "TITLE": "Planlar",
+        "DESCRIPTION": "Filo'yu kullanmak ücretsizdir. Premium abonelik ek özelliklerin kilidini açar ve Filo'yu çevrimiçi tutmamıza yardımcı olur.",
+        "BILLING_PERIOD": "Faturalandırma dönemi",
+        "MONTHLY": "Aylık",
+        "YEARLY": "Yıllık",
+        "MOST_POPULAR": "En popüler",
+        "SUBSCRIBE": "Abone Olun",
+        "FREE": {
+            "NAME": "Filo",
+            "TAGLINE": "Topluluğunuzun moderasyonu için ihtiyacınız olan her şey",
+            "PRICE_NOTE": "Ücretsiz"
+        },
+        "PREMIUM": {
+            "NAME": "Filo Premium",
+            "TAGLINE": "Filo'ya desteğinizi gösterin",
+            "PER_MONTH": "aylık · KDV dahil değildir",
+            "PER_YEAR": "yıllık · KDV dahil değildir",
+            "PRICE_PER_MONTH": "Aylık {{price}}",
+            "PRICE_AT_CHECKOUT": "Fiyat ödeme sayfasında gösterilir"
+        },
+        "PERKS": {
+            "REPORTS_AND_LOGS": "Raporlar ve Günlük Kayıtları",
+            "WELCOMES_AND_FAREWELLS": "Karşılamalar ve Vedalar",
+            "WELCOMES_AND_COUNTER": "Karşılamalar, Vedalar ve Üye Sayacı",
+            "EVERYTHING_BEFORE": "Önceki plandaki her şey",
+            "ROLE": "Sunucumuzdaki sembolik rol",
+            "NICKNAME": "Sunucumuzda özelleştirilebilir takma ad",
+            "EMOJIS": "Sunucumuzda harici emojilerin kullanımı",
+            "MORE": "Yakında™ daha fazla"
+        },
+        "COMPARE": {
+            "TITLE": "Planları karşılaştırın",
+            "DESCRIPTION": "Her planın sundukları tek bakışta",
+            "SWIPE": "İki planı da görmek için tabloyu kaydırın",
+            "FEATURES": "Özellikler",
+            "PRICE": "Fiyat"
+        },
+        "FAQ": {
+            "TITLE": "Planlar hakkında sorular",
+            "DESCRIPTION": "Satış Koşullarımızın özü, küçük puntolu yazılar olmadan",
+            "QUESTIONS": {
+                "FREE": {
+                    "QUESTION": "Filo ücretsiz mi?",
+                    "ANSWER": "Evet. Filo'yu kullanmak ücretsizdir, ancak ek özelliklerin kilidini açan bir premium abonelik planı da sunuyoruz."
+                },
+                "CANCEL": {
+                    "QUESTION": "İstediğim zaman iptal edebilir miyim?",
+                    "ANSWER": "Evet. Abonelikler herhangi bir zamanda iptal edilebilir ve abonelik süresinin sonuna kadar hizmete erişmeye devam edersiniz."
+                },
+                "RENEWAL": {
+                    "QUESTION": "Abonelik kendiliğinden yenilenir mi?",
+                    "ANSWER": "Evet. Dönem sona ermeden iptal etmezseniz abonelikler, orijinal abonelik dönemiyle aynı süre için otomatik olarak yenilenir."
+                },
+                "REFUND": {
+                    "QUESTION": "Para iadesi talep edebilir miyim?",
+                    "ANSWER": "Abonelikler, satın alma tarihinden itibaren 5 gün içinde iade edilebilir. Para iadeleri garanti edilmez ve tamamen Filo'nun takdirine bağlıdır."
+                }
+            },
+            "TERMS_NOTE": "Tüm bağışlar <strong><a href=\"/terms-of-sales\">Satış Koşulları</a></strong>'na tabidir."
+        },
+        "CLOSING": {
+            "TITLE": "Hâlâ sorularınız mı var?",
+            "DESCRIPTION": "Bize yazın ya da Discord sunucumuza uğrayın, seçim yapmanıza yardımcı olalım"
+        }
+    },
     "CALCULATOR": {
         "TITLE": "Filo'nun İzin Hesaplayıcısı",
         "VIEW_CASES": "Vakaları görüntüleyin",
@@ -211,7 +277,8 @@
         "IMPORTANT_LINKS": "Önemli bağlantılar",
         "ABOUT_FILO": "Filo Hakkında",
         "ABOUT_FILO_DESCRIPTION": "Filo, 2019'dan beri Discord loncalarına hizmet veren güçlü, çok amaçlı bir Discord botudur. İşlerinizi kolaylaştırmak için çok çeşitli yönetici ve moderasyon modüllerine sahiptir",
-        "COPYRIGHT": "Filobot © {{year}}. Tüm hakları saklıdır"
+        "COPYRIGHT": "Filobot © {{year}}. Tüm hakları saklıdır",
+        "FILO": "Filo"
     },
     "GENERAL": {
         "BLOG": "Blog",
@@ -380,6 +447,11 @@
         "CONTACT_US": "Bize ulaşın",
         "REVIEW": "İnceleme",
         "APP_DIRECTORY": "Uygulama dizini",
+        "PLANS": "Planlar",
+        "ABOUT": "Hakkımızda",
+        "BRAND": "Marka",
+        "SUPPORT": "Destek",
+        "AUTO_MODERATION": "Otomatik Moderasyon",
         "GENERIC": "{{title}} | Filo - Discord Botu",
         "GENERIC_ALT": "Filo - Discord Botu",
         "SERVICE_STATUS": "Hizmet durumu",
@@ -522,6 +594,175 @@
             "THIRD_PARAGRAPH": "Para iadeleri tek seferlik bir tekliftir. Bir abonelik için para iadesi talep ederseniz, aynı abonelik için tekrar para iadesi talep edemezsiniz."
         }
     },
+    "ABOUT": {
+        "DESCRIPTION": "{{year}} yılından beri Discord topluluklarının hizmetinde",
+        "MODULES": "Özelleştirilebilir, çoklu dil, raporlar, günlük kayıtları, karşılamalar ve vedalar, üye sayacı, anti-davet, otomatik moderasyon ve anti-kaçınma.",
+        "FIGURES": {
+            "TITLE": "Rakamlarla Filo",
+            "SINCE": "Kuruluş"
+        },
+        "TEAM": {
+            "TITLE": "Ekip",
+            "DESCRIPTION": "Filo'nun arkasındaki isimler"
+        },
+        "CLOSING": {
+            "TITLE": "Daha fazlasını öğrenmek ister misiniz?",
+            "DESCRIPTION": "Bize yazın: Filo'yu kullanan topluluklarla sohbet etmeyi çok seviyoruz"
+        }
+    },
+    "FEATURE_DETAIL": {
+        "BREADCRUMB": "Gezinti yolu",
+        "HOW_IT_WORKS": "Nasıl çalışır",
+        "PLAY_VIDEO": "Videoyu oynatın",
+        "MORE_FEATURES": "Daha fazla özellik",
+        "RELATED": {
+            "TITLE": "İlgili korumalar",
+            "LABEL": "İlgili özellikler"
+        },
+        "GALLERY": {
+            "TITLE": "İşte böyle görünüyor",
+            "DESCRIPTION": "Ayarların ve iş başındaki Filo'nun ekran görüntüleri"
+        },
+        "AUTO_MODERATION": {
+            "HOW_IT_WORKS": "Filo, moderasyon ayarlarını topluluğunuzun kuralları ve gereksinimleriyle uyumlu olacak şekilde özelleştirmenize olanak tanır. Güvenli ve sıcak bir ortam sağlamak için filtrelere ve ayarlara ince ayar yapabilirsiniz.",
+            "RELATED_DESCRIPTION": "Otomatik moderasyonla birlikte çalışan diğer Filo özellikleri",
+            "STEPS": {
+                "INVITE": "Topluluğunuza <strong>Filo'yu davet edin</strong> ve adımları takip edin.",
+                "FILTERS": "Kurallarınıza uyan <strong>filtreleri seçin</strong>.",
+                "SETTINGS": "Topluluğunuz değiştikçe <strong>ayarları düzenleyin</strong>."
+            }
+        }
+    },
+    "BRAND": {
+        "TITLE": "Marka",
+        "DESCRIPTION": "Filo'dan bahsetmek için ihtiyacınız olan her şey: kullanıma hazır logo, amblem, renkler ve tipografi.",
+        "DOWNLOAD_KIT": "Marka kitini indirin",
+        "DOWNLOAD_LOGO": "Logoyu indirin",
+        "ANIMATION": "Kendi kendini çizen Filo amblemi",
+        "VARIANTS": {
+            "SKY_ON_DARK": "Koyu zeminde açık mavi",
+            "WHITE_ON_SKY": "Açık mavi zeminde beyaz",
+            "DARK_ON_WHITE": "Beyaz zeminde koyu mavi",
+            "BLACK_ON_WHITE": "Beyaz zeminde siyah",
+            "WHITE_ON_BLACK": "Siyah zeminde beyaz"
+        },
+        "LOGO": {
+            "TITLE": "Logomuz",
+            "DESCRIPTION": "Markanın ana versiyonu. Yeterli alan olan her yerde bunu kullanın",
+            "ALT": "Filo logosu",
+            "DOWNLOAD": "Logoyu ({{variant}}) PNG olarak indirin"
+        },
+        "MARK": {
+            "TITLE": "Amblemimiz",
+            "DESCRIPTION": "Avatarlar, uygulama simgeleri ve küçük alanlar için sadeleştirilmiş versiyon",
+            "ALT": "Filo amblemi",
+            "DOWNLOAD": "Amblemi ({{variant}}) PNG olarak indirin"
+        },
+        "SPACING": {
+            "TITLE": "Güvenli alan",
+            "DESCRIPTION": "Markanın çevresindeki işaretli alanı her zaman boş bırakın. Bu alana hiçbir metin, görsel veya kenarlık girmemelidir",
+            "LOGO_ALT": "Güvenli alanıyla birlikte Filo logosu",
+            "MARK_ALT": "Güvenli alanıyla birlikte Filo amblemi",
+            "MEASURE": "<strong>x</strong> = {{measure}}"
+        },
+        "COLORS": {
+            "TITLE": "Renkler",
+            "DESCRIPTION": "Kodunu kopyalamak için bir renge tıklayın",
+            "DESCRIPTION_STATIC": "Markanın renkleri ve kodları",
+            "COPIED": "{{name}} {{hex}} kopyalandı",
+            "COPY_FAILED": "{{name}} kopyalanamadı. Kodu: {{hex}}",
+            "NAMES": {
+                "LIGHT_BLUE": "Açık mavi",
+                "DARK_BLUE": "Koyu mavi",
+                "WHITE": "Beyaz",
+                "BLACK": "Siyah"
+            },
+            "COPY": "HEX kodunu kopyalayın"
+        },
+        "TYPOGRAPHY": {
+            "TITLE": "Tipografi",
+            "DESCRIPTION": "İki yazı tipi ailesi: biri başlıklar için karakterli, diğeri okuma için samimi",
+            "HEADINGS": {
+                "LABEL": "Başlıklar",
+                "WEIGHTS": "Ağırlıklar: 900, 800 ve 700"
+            },
+            "TEXT": {
+                "LABEL": "Metin",
+                "WEIGHTS": "Ağırlıklar: 400 ve 700"
+            }
+        },
+        "MISUSE": {
+            "TITLE": "Kaçınılması gerekenler",
+            "DESCRIPTION": "Filo'nun her zaman aynı şekilde tanınması için",
+            "DISTORT": "Biçimini bozmayın",
+            "ROTATE": "Döndürmeyin",
+            "RECOLOR": "Renklerini değiştirmeyin",
+            "LOW_CONTRAST": "Düşük kontrastla kullanmayın"
+        }
+    },
+    "CONTACT": {
+        "TITLE": "İletişim",
+        "DESCRIPTION": "Bir sorunuz, fikriniz veya öneriniz mi var? Bize yazın, mutlaka okuruz.",
+        "ASIDE": {
+            "TITLE": "Konuşalım mı?",
+            "DESCRIPTION": "Hızlı bir yanıt için en iyisi Discord sunucumuza uğramak.",
+            "STATUS": "Hizmet durumunu görüntüleyin"
+        },
+        "FORM": {
+            "LABEL": "İletişim formu",
+            "REQUIRED_NOTE": "İsteğe bağlı olarak işaretlenmedikçe tüm alanlar zorunludur.",
+            "OPTIONAL": "(isteğe bağlı)",
+            "NAME": {
+                "LABEL": "Ad",
+                "PLACEHOLDER": "Size nasıl hitap edelim",
+                "ERROR": "Adınızı girin."
+            },
+            "DISCORD": {
+                "LABEL": "Discord kullanıcı adı",
+                "PLACEHOLDER": "kullanici_adiniz"
+            },
+            "EMAIL": {
+                "LABEL": "E-posta adresi",
+                "PLACEHOLDER": "adiniz@example.com",
+                "ERROR": "adiniz@example.com gibi geçerli bir e-posta adresi girin."
+            },
+            "SUBJECT": {
+                "LABEL": "Konu",
+                "PLACEHOLDER": "Ne hakkında konuşmak istiyorsunuz",
+                "ERROR": "Ne hakkında konuşmak istediğinizi bize yazın."
+            },
+            "MESSAGE": {
+                "LABEL": "Mesaj",
+                "PLACEHOLDER": "Acele etmeyin",
+                "ERROR": "Mesajınızı yazın."
+            },
+            "CONSENT": {
+                "LABEL": "<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Gizlilik Politikası</a></strong>'nı okudum ve kabul ediyorum",
+                "ERROR": "Gönderebilmek için kutuyu işaretleyin."
+            },
+            "SEND": "Gönderin",
+            "INVALID": "Gönderilmedi: İşaretli alanları kontrol edin.",
+            "SEND_FAILED": "Mesajınızı gönderemedik. Yazdıklarınız hâlâ burada: Tekrar deneyin veya <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord sunucumuzdan</a> bize yazın.",
+            "MAIL_FAILED": "E-posta uygulamanızı açamadık. Yazdıklarınız hâlâ burada: <a href=\"mailto:{{email}}\">{{email}}</a> adresine yazın veya <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord sunucumuza</a> uğrayın."
+        },
+        "SENDING": "Mesajınız gönderiliyor…",
+        "SENT": {
+            "TITLE": "Mesaj gönderildi!",
+            "DESCRIPTION": "Bize yazdığınız için teşekkürler. Mesajınızı aldık.",
+            "AGAIN": "Başka bir mesaj gönderin"
+        },
+        "MAIL": {
+            "TITLE": "E-posta uygulamanız açıldı",
+            "DESCRIPTION": "Mesajınız orada, gönderilmeye hazır bekliyor. Bu sayfadan hiçbir şey gönderilmedi: İşlemi tamamlamak için e-posta uygulamanızda gönder düğmesine basın.",
+            "NOTHING": "Hiçbir şey açılmadı mı? <a href=\"mailto:{{email}}\">{{email}}</a> adresine yazın veya <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord sunucumuza</a> uğrayın.",
+            "BACK": "Forma geri dönün"
+        },
+        "HELP": {
+            "TITLE": "Belki de çözüm zaten hazırdır",
+            "DESCRIPTION": "Yazmadan önce dokümantasyona ve sıkça sorulan sorulara göz atın",
+            "FAQ": "Sıkça sorulan sorular"
+        }
+    },
     "PRIVACY_POLICY": {
         "DESCRIPTION": "Gizliliğiniz bizim için önemlidir. Gizlilik Politikası sayfamız, Filo ile etkileşimde bulunduğunuzda verilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu özetlemektedir",
         "EFFECTIVE": "Etkili",
@@ -643,7 +884,10 @@
                 "SECOND_PARAGRAPH": "Aşağıda açıklananlara bağlı olarak, üçüncü taraflar kayıt ve kimlik doğrulama hizmetleri sağlayabilir. Bu durumda Filo, kayıt veya tanımlama amacıyla bu üçüncü taraf hizmetleri tarafından depolanan bazı Verilere erişebilecektir.",
                 "DISCORD_AUTH": {
                     "TITLE": "Discord Kimlik Doğrulama (Discord Inc.)",
-                    "FIST_PARAGRAPH": "Discord Authentication, Discord Inc. tarafından sağlanan bir kayıt ve kimlik doğrulama hizmetidir ve Discord ağına bağlıdır."
+                    "FIST_PARAGRAPH": "Discord Authentication, Discord Inc. tarafından sağlanan bir kayıt ve kimlik doğrulama hizmetidir ve Discord ağına bağlıdır.",
+                    "FIRST_PARAGRAPH": "Discord Authentication, Discord Inc. tarafından sağlanan bir kayıt ve kimlik doğrulama hizmetidir ve Discord ağına bağlıdır.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Toplanan Kişisel Veriler</strong>: hizmetin gizlilik politikasında belirtilen çeşitli Veri türleri.",
+                    "PLACE_OF_PROCESSING": "<strong>İşleme yeri</strong>: Amerika Birleşik Devletleri - <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Gizlilik Politikası</a></strong>."
                 }
             },
             "REMARKETING_AND_BEHAVIORAL_TARGETING": {
@@ -680,7 +924,9 @@
                 "SECOND_PARAGRAPH": "Bu, Kullanıcı Verilerinin bu hizmetler üzerinden akmasına ve potansiyel olarak bu Verilerin saklanmasına neden olur.",
                 "GOOGLE_TAG_MANAGER": {
                     "TITLE": "Google Tag Manager (Google LLC)",
-                    "FIRST_PARAGRAPH": "Google Tag Manager, Google LLC tarafından sağlanan bir etiket yönetimi hizmetidir."
+                    "FIRST_PARAGRAPH": "Google Tag Manager, Google LLC tarafından sağlanan bir etiket yönetimi hizmetidir.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Toplanan Kişisel Veriler</strong>: Çerezler ve Kullanım Verileri.",
+                    "PLACE_OF_PROCESSING": "<strong>İşleme yeri</strong>: Amerika Birleşik Devletleri - <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Gizlilik Politikası</a></strong> - <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
                 }
             },
             "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
@@ -931,6 +1177,31 @@
             "DESCRIPTION": "Discord ile ilgili her şey için başvuracağınız kaynak olan Filo'nun blogu ile en son haberler, özellik sürümleri ve toplulukta öne çıkan gelişmelerden haberdar olun.",
             "ABSTRACT": "Discord ile ilgili her şey için nihai kaynağınız olan Filo'nun blogu ile en son haberler, özellik sürümleri ve toplulukta öne çıkan konular hakkında bilgi sahibi olun.",
             "KEYWORDS": "discord haberleri, discord bot güncellemeleri, discord topluluğu, discord bot özellikleri, discord bot haberleri, discord bot topluluğu, özellik bültenleri, toplulukta öne çıkanlar"
+        },
+        "PLANS": {
+            "DESCRIPTION": "Filo'yu kullanmak ücretsizdir. Ücretsiz planı Filo Premium ile karşılaştırın ve aboneliğin Discord topluluğunuza neler kattığını görün.",
+            "ABSTRACT": "Filo'nun ücretsiz planını premium abonelikle karşılaştırın ve Discord topluluğunuza en uygun olanı seçin.",
+            "KEYWORDS": "filo planları, filo premium, discord bot fiyatları, ücretsiz discord botu, premium discord botu, moderasyon botu aboneliği, filo aboneliği"
+        },
+        "ABOUT": {
+            "DESCRIPTION": "2019'dan beri çok çeşitli yönetici ve moderasyon modülleriyle Discord topluluklarına hizmet veren çok amaçlı Discord botu Filo ile tanışın.",
+            "ABSTRACT": "Filo'nun ne olduğunu, kaç topluluğa ve kullanıcıya hizmet verdiğini ve arkasındaki ekiple nasıl iletişime geçebileceğinizi öğrenin.",
+            "KEYWORDS": "filo hakkında, filo bot, filo ekibi, 2019'dan beri discord botu, çok amaçlı discord botu, moderasyon botu, discord topluluğu, filo istatistikleri"
+        },
+        "AUTO_MODERATION": {
+            "DESCRIPTION": "Filo'nun Otomatik Moderasyon özelliğiyle Discord topluluğunuzun güvenliğini ve düzenini otomatikleştirin: Kurallarınıza uyan filtreleri seçin ve sıcak bir ortam sağlayın.",
+            "ABSTRACT": "Filo'nun Otomatik Moderasyon özelliğinin topluluk kurallarınızı otomatik olarak nasıl uyguladığını ve hangi özelliklerin onunla birlikte çalıştığını görün.",
+            "KEYWORDS": "filo otomatik moderasyon, discord otomatik moderasyon, discord automod botu, moderasyon filtreleri, discord anti spam, discord topluluk güvenliği, discord moderasyon botu"
+        },
+        "BRAND": {
+            "DESCRIPTION": "Filo'nun marka kaynakları: logo, amblem, renkler ve tipografi ile bunların nasıl kullanılacağına dair yönergeler.",
+            "ABSTRACT": "Filo'nun logosunu, amblemini, marka renklerini ve yazı tiplerini bulun; bunları doğru şekilde nasıl kullanacağınızı öğrenin.",
+            "KEYWORDS": "filo marka, filo logo, filo amblem, marka kılavuzu, marka renkleri, filo tipografi, marka kaynakları, discord bot marka kimliği"
+        },
+        "CONTACT": {
+            "DESCRIPTION": "Filo hakkında bir sorunuz, fikriniz veya öneriniz mi var? Ekibe yazın ya da hızlı bir yanıt için Discord sunucumuza uğrayın.",
+            "ABSTRACT": "Filo ekibiyle iletişime geçin: Bize bir mesaj gönderin veya topluluğunuzla ilgili hızlı yardım için Discord sunucumuza katılın.",
+            "KEYWORDS": "filo iletişim, filo destek, filo bot yardım, discord bot destek, filo discord sunucusu, filo e-posta, moderasyon botu iletişim"
         }
     },
     "FAQ": {
@@ -1088,7 +1359,29 @@
         "GETTING_STARTED": "Başlarken",
         "DOCUMENTATION": "Dokümantasyon",
         "DISCORD_SERVER": "Discord sunucusu",
-        "GO_HOME": "Evine git"
+        "GO_HOME": "Evine git",
+        "CONTINUE": "Devam edin"
+    },
+    "A11Y": {
+        "SKIP_TO_CONTENT": "İçeriğe geçin",
+        "PAUSE_ANIMATIONS": "Animasyonları duraklatın",
+        "RESUME_ANIMATIONS": "Animasyonları devam ettirin",
+        "LANGUAGE": "Dil",
+        "MENU": "Menü",
+        "CLOSE_MENU": "Menüyü kapatın",
+        "MAIN_NAVIGATION": "Ana",
+        "HOME_LOGO": "Filo.gg, ana sayfa",
+        "LOADING": "Yükleniyor",
+        "SKIP_LOADING": "Yükleme animasyonunu atlayın",
+        "INCLUDED": "Dahil",
+        "NOT_INCLUDED": "Dahil değil",
+        "PREVIOUS": "Önceki",
+        "NEXT": "Sonraki",
+        "PREVIOUS_REVIEW": "Önceki yorum",
+        "NEXT_REVIEW": "Sonraki yorum"
+    },
+    "TOPBAR": {
+        "DISCORD_ONLINE": "Discord çevrimiçi"
     },
     "HERO": {
         "TITLE": "Discord topluluğunuzu yükseltin",
@@ -1137,7 +1430,8 @@
             "THIRD_PARAGRAPH": "Örneğin, Çerezler hem web hem de mobil tarayıcılarda kullanılabilse de, tarayıcı tabanlı bir İzleyici oldukları için mobil uygulamalar bağlamında Çerezler hakkında konuşmak yanlış olacaktır. Bu nedenle, bu belgede Çerezler terimi yalnızca belirli bir İzleyici türünü belirtmek için özellikle kastedildiği yerlerde kullanılmaktadır.",
             "FOURTH_PARAGRAPH": "İzleyicilerin kullanıldığı bazı amaçlar için Kullanıcının onayı da gerekebilir. Onay verildiğinde, bu belgede sağlanan talimatlar izlenerek herhangi bir zamanda serbestçe geri çekilebilir.",
             "FIFTH_PARAGRAPH": "Bu Web Sitesi yalnızca bir üçüncü tarafça sağlanan hizmetleri etkinleştiren İzleyicileri (\"üçüncü taraf\" İzleyiciler olarak adlandırılır) kullanır. Bu belgede aksi belirtilmedikçe, üçüncü taraf sağlayıcılar İzleyicilerine erişebilir.",
-            "SIXTH_PARAGRAPH": "Üçüncü taraf Çerezlerin ve diğer benzer İzleyicilerin geçerlilik ve sona erme süreleri, ilgili sağlayıcı tarafından belirlenen kullanım ömrüne bağlı olarak değişebilir."
+            "SIXTH_PARAGRAPH": "Üçüncü taraf Çerezlerin ve diğer benzer İzleyicilerin geçerlilik ve sona erme süreleri, ilgili sağlayıcı tarafından belirlenen kullanım ömrüne bağlı olarak değişebilir.",
+            "SEVENTH_PARAGRAPH": "Aşağıdaki kategorilerin her birindeki açıklamalarda belirtilenlere ek olarak, Kullanıcılar, ilgili üçüncü taraf sağlayıcıların bağlantılı gizlilik politikalarında veya Sahibiyle iletişime geçerek ömür boyu spesifikasyonla ilgili daha kesin ve güncel bilgilerin yanı sıra diğer İzleyicilerin varlığı gibi diğer ilgili bilgileri de bulabilirler."
         },
         "SEVENTH_PARAGRAPH": "Aşağıdaki kategorilerin her birindeki açıklamalarda belirtilenlere ek olarak, Kullanıcılar, ilgili üçüncü taraf sağlayıcıların bağlantılı gizlilik politikalarında veya Sahibiyle iletişime geçerek ömür boyu spesifikasyonla ilgili daha kesin ve güncel bilgilerin yanı sıra diğer İzleyicilerin varlığı gibi diğer ilgili bilgileri de bulabilirler.",
         "THIRD_PARTY_TRACKER": {
