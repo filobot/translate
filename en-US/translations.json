@@ -113,8 +113,7 @@
     "DAYS_AGO": "{{days}} days ago",
     "TODAY": "Today",
     "DAY_DETAIL": "{{uptime}} available, {{ms}} usual latency",
-    "TUNE": "Customise",
-    "TUNED": "Close settings",
+    "TUNE": "Adjust",
     "TYPE": "Type of chart",
     "BAND": "Band",
     "LINE": "Lines",
@@ -126,7 +125,17 @@
     "CLUSTERS_DETAIL": "With more than {{count}}, the slowest ones.",
     "POINTS": "Points",
     "POINTS_DETAIL": "More points show more detail; fewer, a calmer line.",
-    "POINTS_AUTO": "Automatic"
+    "POINTS_AUTO": "Automatic",
+    "BOT": "Ping of the bot",
+    "BOT_DETAIL": "This is how everybody sees it: on the status page and in the console.",
+    "SERVICE": "Latency of the services",
+    "SERVICE_DETAIL": "This is how everybody sees the charts of the services and monitors: on the status page and in the console.",
+    "USUAL": "Reset",
+    "SAVE": "Save for everybody",
+    "SAVED": "Everybody sees the chart like this now",
+    "POINT_COUNT": "{{count}} points",
+    "OWN": "Its own settings",
+    "OWN_DETAIL": "Otherwise it looks like the rest of the charts."
   },
   "INCIDENT": {
     "INVESTIGATING": "Investigating",
@@ -419,7 +428,7 @@
     "REJECT": "Reject all",
     "CUSTOMISE": "Choose",
     "PREFERENCES": "Cookie preferences",
-    "SHARED": "Your answer applies to every Filo website. You can change it from the appearance button of the bar.",
+    "SHARED": "Your answer counts on every Filo website. You can change it whenever you like with the cookie button in the corner.",
     "NECESSARY": "Necessary",
     "NECESSARY_DETAIL": "They remember your language, whether you paused the animations and this answer.",
     "ANALYTICS": "Statistics",
@@ -566,7 +575,7 @@
     "METHOD": "Method",
     "EXPECT": "Expected code",
     "MATCH": "Content it must include",
-    "MATCH_HINT": "Optional. A text, or a condition on the JSON.",
+    "MATCH_HINT": "A text, or a condition on the JSON.",
     "RECORD": "Record",
     "INTERVAL": "Check every",
     "EVERY": "Every {{span}}",
@@ -587,12 +596,12 @@
     "HOST": "Host or file",
     "HEADER": "Header",
     "HEADER_HINT": "Only if the service asks for a key. It is stored on the server and never shown again.",
-    "OPTIONAL": "(optional)",
     "ADD_LANGUAGE": "Add a language",
     "DROP_LANGUAGE": "Remove this translation",
-    "UNTRANSLATED": "Optional. Whoever does not have a translation reads the English text.",
+    "UNTRANSLATED": "Whoever does not have a translation reads the English text.",
     "NEEDS_ENGLISH": "Write the English version too: it is the one everybody can read.",
-    "IN_ENGLISH": "(in English)"
+    "IN_ENGLISH": "(in English)",
+    "REQUIRED": "Required field"
   },
   "WRONG": {
     "ANY": "Check the marked fields",
@@ -704,7 +713,7 @@
     "URL": "Webhook address",
     "URL_HINT": "In Discord: channel settings, Integrations, Webhooks. Treat it like a password.",
     "MENTION": "Role to mention",
-    "MENTION_HINT": "Optional. Its ID; nobody else can be mentioned.",
+    "MENTION_HINT": "Its ID; nobody else can be mentioned.",
     "EVENTS": "What it announces",
     "SAVED": "Channel saved",
     "TEST": "Send a test",
@@ -823,7 +832,9 @@
     "SHARDS": "Shards, by cluster",
     "SHARDS_DETAIL": "Without it, visitors only see the clusters.",
     "ENDING": "End of every page",
-    "ENDING_DETAIL": "They close every public page, in this order, right above the footer."
+    "ENDING_DETAIL": "They close every public page, in this order, right above the footer.",
+    "CHARTS": "Charts",
+    "CHARTS_DETAIL": "They look the same for everybody. Visitors only choose the period."
   },
   "API": {
     "DETAIL": "Take data out, or send it in.",
@@ -1001,7 +1012,7 @@
     "EMAIL_PLACEHOLDER": "you@example.com",
     "EMAIL_WRONG": "That address doesn't look right.",
     "NAME": "Name",
-    "NAME_HINT": "Optional. It helps you tell them apart.",
+    "NAME_HINT": "It helps you tell them apart.",
     "PASSKEY_PLACEHOLDER": "My laptop",
     "TOTP_PLACEHOLDER": "My phone",
     "KEY_PLACEHOLDER": "Blue YubiKey",
@@ -1258,7 +1269,8 @@
     "PASSED": "Success!",
     "SAMPLE": "Sample",
     "NOTE": "The real Cloudflare Turnstile goes here.",
-    "WRONG": "Pass the check to send it."
+    "WRONG": "Pass the check to send it.",
+    "LABEL": "Security check"
   },
   "ROLE": {
     "OWNER": "Owner"
@@ -1357,7 +1369,7 @@
     "CANCEL_MAINTENANCE": "End or cancel",
     "VIEW_PAGE": "See the builder and the widgets",
     "MANAGE_COMPONENTS": "Name, order and hide services",
-    "MANAGE_PAGE": "Build and publish the page",
+    "MANAGE_PAGE": "Build and publish the page, and decide how the charts look",
     "MANAGE_WIDGETS": "Create and edit widgets",
     "VIEW_DATA": "See the private statistics",
     "PUBLISH_DATA": "Choose which ones are public",

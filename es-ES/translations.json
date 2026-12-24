@@ -113,8 +113,7 @@
     "DAYS_AGO": "Hace {{days}} días",
     "TODAY": "Hoy",
     "DAY_DETAIL": "{{uptime}} disponible, {{ms}} de latencia habitual",
-    "TUNE": "Personalizar",
-    "TUNED": "Cerrar ajustes",
+    "TUNE": "Ajustar",
     "TYPE": "Tipo de gráfico",
     "BAND": "Banda",
     "LINE": "Líneas",
@@ -126,7 +125,17 @@
     "CLUSTERS_DETAIL": "Si hay más de {{count}}, las de los más lentos.",
     "POINTS": "Puntos",
     "POINTS_DETAIL": "Con más puntos se ve más detalle; con menos, una línea más tranquila.",
-    "POINTS_AUTO": "Automático"
+    "POINTS_AUTO": "Automático",
+    "BOT": "Ping del bot",
+    "BOT_DETAIL": "Así lo ve todo el mundo: en la página de estado y en la consola.",
+    "SERVICE": "Latencia de los servicios",
+    "SERVICE_DETAIL": "Así ve todo el mundo las gráficas de los servicios y monitores: en la página de estado y en la consola.",
+    "USUAL": "Restablecer",
+    "SAVE": "Guardar para todos",
+    "SAVED": "Todo el mundo ve ya la gráfica así",
+    "POINT_COUNT": "{{count}} puntos",
+    "OWN": "Ajustes propios",
+    "OWN_DETAIL": "Si no, se ve como el resto de las gráficas."
   },
   "INCIDENT": {
     "INVESTIGATING": "Investigando",
@@ -419,7 +428,7 @@
     "REJECT": "Rechazar todas",
     "CUSTOMISE": "Elegir",
     "PREFERENCES": "Preferencias de cookies",
-    "SHARED": "Tu respuesta vale para todas las webs de Filo. Puedes cambiarla desde el botón de apariencia de la barra.",
+    "SHARED": "Tu respuesta vale para todas las webs de Filo. Puedes cambiarla cuando quieras con el botón de la galleta, en la esquina.",
     "NECESSARY": "Necesarias",
     "NECESSARY_DETAIL": "Recuerdan tu idioma, si has pausado las animaciones y esta respuesta.",
     "ANALYTICS": "Estadísticas",
@@ -566,7 +575,7 @@
     "METHOD": "Método",
     "EXPECT": "Código esperado",
     "MATCH": "Contenido que debe incluir",
-    "MATCH_HINT": "Opcional. Un texto o una condición sobre el JSON.",
+    "MATCH_HINT": "Un texto o una condición sobre el JSON.",
     "RECORD": "Registro",
     "INTERVAL": "Comprobar cada",
     "EVERY": "Cada {{span}}",
@@ -587,12 +596,12 @@
     "HOST": "Servidor o archivo",
     "HEADER": "Cabecera",
     "HEADER_HINT": "Solo si el servicio pide una clave. Se guarda en el servidor y no se vuelve a mostrar.",
-    "OPTIONAL": "(opcional)",
     "ADD_LANGUAGE": "Añadir idioma",
     "DROP_LANGUAGE": "Quitar esta traducción",
-    "UNTRANSLATED": "Opcional. Quien no tenga traducción leerá el texto en inglés.",
+    "UNTRANSLATED": "Quien no tenga traducción leerá el texto en inglés.",
     "NEEDS_ENGLISH": "Escribe también la versión en inglés: es la que puede leer todo el mundo.",
-    "IN_ENGLISH": "(en inglés)"
+    "IN_ENGLISH": "(en inglés)",
+    "REQUIRED": "Campo obligatorio"
   },
   "WRONG": {
     "ANY": "Revisa los campos marcados",
@@ -704,7 +713,7 @@
     "URL": "Dirección del webhook",
     "URL_HINT": "En Discord: ajustes del canal, Integraciones, Webhooks. Funciona como una contraseña.",
     "MENTION": "Rol que se menciona",
-    "MENTION_HINT": "Opcional. Su ID; no se puede mencionar a nadie más.",
+    "MENTION_HINT": "Su ID; no se puede mencionar a nadie más.",
     "EVENTS": "Qué anuncia",
     "SAVED": "Canal guardado",
     "TEST": "Enviar prueba",
@@ -823,7 +832,9 @@
     "SHARDS": "Shards, por clúster",
     "SHARDS_DETAIL": "Sin ella, los visitantes solo ven los clústeres.",
     "ENDING": "Final de todas las páginas",
-    "ENDING_DETAIL": "Cierran todas las páginas públicas, en este orden, justo encima del pie."
+    "ENDING_DETAIL": "Cierran todas las páginas públicas, en este orden, justo encima del pie.",
+    "CHARTS": "Gráficas",
+    "CHARTS_DETAIL": "Se ven igual para todo el mundo. Los visitantes solo eligen el periodo."
   },
   "API": {
     "DETAIL": "Para sacar datos o para enviarlos.",
@@ -1001,7 +1012,7 @@
     "EMAIL_PLACEHOLDER": "tu@ejemplo.com",
     "EMAIL_WRONG": "Esa dirección no parece correcta.",
     "NAME": "Nombre",
-    "NAME_HINT": "Opcional. Te ayuda a distinguirlas.",
+    "NAME_HINT": "Te ayuda a distinguirlas.",
     "PASSKEY_PLACEHOLDER": "Mi portátil",
     "TOTP_PLACEHOLDER": "Mi móvil",
     "KEY_PLACEHOLDER": "YubiKey azul",
@@ -1258,7 +1269,8 @@
     "PASSED": "¡Correcto!",
     "SAMPLE": "De muestra",
     "NOTE": "Aquí va el Cloudflare Turnstile de verdad.",
-    "WRONG": "Pasa la comprobación para poder enviar."
+    "WRONG": "Pasa la comprobación para poder enviar.",
+    "LABEL": "Comprobación de seguridad"
   },
   "ROLE": {
     "OWNER": "Propietario"
@@ -1357,7 +1369,7 @@
     "CANCEL_MAINTENANCE": "Terminar o cancelar",
     "VIEW_PAGE": "Ver el constructor y los widgets",
     "MANAGE_COMPONENTS": "Nombrar, ordenar y ocultar servicios",
-    "MANAGE_PAGE": "Montar y publicar la página",
+    "MANAGE_PAGE": "Montar y publicar la página, y decidir cómo se ven las gráficas",
     "MANAGE_WIDGETS": "Crear y editar widgets",
     "VIEW_DATA": "Ver las estadísticas privadas",
     "PUBLISH_DATA": "Elegir cuáles son públicas",
