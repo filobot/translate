@@ -38,7 +38,8 @@
     "DARK": "Dark",
     "PAUSE": "Pause animations",
     "PAUSE_DETAIL": "On every Filo website.",
-    "LANGUAGE_NOW": "Language: {{name}}"
+    "LANGUAGE_NOW": "Language: {{name}}",
+    "SAMPLE": "Saved in your account, so it follows you to every device."
   },
   "LEVEL": {
     "OPERATIONAL": "Operational",
@@ -58,7 +59,8 @@
     "SLOW": "Slow",
     "DOWN": "Down",
     "PAUSED": "Paused",
-    "MAINTENANCE": "Maintenance"
+    "MAINTENANCE": "Maintenance",
+    "PENDING": "No data yet"
   },
   "HOME": {
     "UPTIME": "Uptime, 90 days",
@@ -113,8 +115,7 @@
     "DAYS_AGO": "{{days}} days ago",
     "TODAY": "Today",
     "DAY_DETAIL": "{{uptime}} available, {{ms}} usual latency",
-    "TUNE": "Customise",
-    "TUNED": "Close settings",
+    "TUNE": "Adjust",
     "TYPE": "Type of chart",
     "BAND": "Band",
     "LINE": "Lines",
@@ -126,7 +127,18 @@
     "CLUSTERS_DETAIL": "With more than {{count}}, the slowest ones.",
     "POINTS": "Points",
     "POINTS_DETAIL": "More points show more detail; fewer, a calmer line.",
-    "POINTS_AUTO": "Automatic"
+    "POINTS_AUTO": "Automatic",
+    "BOT": "Ping of the bot",
+    "BOT_DETAIL": "This is how everybody sees it: on the status page and in the console.",
+    "SERVICE": "Latency of the services",
+    "SERVICE_DETAIL": "This is how everybody sees the charts of the services and monitors: on the status page and in the console.",
+    "USUAL": "Reset",
+    "SAVE": "Save for everybody",
+    "SAVED": "Everybody sees the chart like this now",
+    "POINT_COUNT": "{{count}} points",
+    "OWN": "Its own settings",
+    "OWN_DETAIL": "Otherwise it looks like the rest of the charts.",
+    "WAITING": "There is nothing to draw in this period yet."
   },
   "INCIDENT": {
     "INVESTIGATING": "Investigating",
@@ -134,7 +146,6 @@
     "MONITORING": "Watching",
     "RESOLVED": "Resolved",
     "OPEN": "See the whole incident",
-    "DRAFT": "Draft",
     "AUTO": "Automatic",
     "MANUAL": "Manual",
     "TITLE": "Title",
@@ -143,12 +154,10 @@
     "IMPACT": "Impact",
     "PHASE": "Phase",
     "MESSAGE": "What visitors will read",
-    "PUBLISH_NOW": "Publish now",
-    "PUBLISH_DETAIL": "If not, it stays as a draft that only the team sees.",
     "PUBLISH": "Publish incident",
-    "SAVE_DRAFT": "Save draft",
+    "SAVE_DRAFT": "Save as internal",
     "PUBLISHED_NOW": "Incident published",
-    "SAVED_DRAFT": "Draft saved",
+    "SAVED_DRAFT": "Saved for the team only",
     "PUBLIC": "See it as a visitor",
     "TIMELINE": "Timeline",
     "FACTS": "Details",
@@ -156,8 +165,7 @@
     "AUTO_DETAIL": "Opened by the rules",
     "MANUAL_DETAIL": "Opened by a person",
     "MONITOR": "See the monitor",
-    "VISIBLE": "Visible to everyone",
-    "VISIBLE_DETAIL": "On the page, in the API and in the RSS feed."
+    "DELETE": "Delete incident"
   },
   "MAINTENANCE": {
     "TITLE": "Planned maintenance",
@@ -212,7 +220,8 @@
     "STATS": "Figures",
     "GUILD": "Shard of a server",
     "STATIC": "Static file: it does not need the API",
-    "API": "Answered by Filo's API"
+    "API": "Answered by Filo's API",
+    "WAITING": "Nothing published yet."
   },
   "SUBJECT": {
     "SHARD": "Shards",
@@ -266,7 +275,8 @@
     "SOURCE": "According to {{host}}",
     "UP": "No problems",
     "SLOW": "With problems",
-    "DOWN": "Outage"
+    "DOWN": "Outage",
+    "PENDING": "No data yet"
   },
   "PERFORMANCE": {
     "OF": "Latency: {{name}}",
@@ -306,7 +316,8 @@
     "DATA_LINK": "Choose the figures",
     "COUNT": "How many records",
     "REMOVE": "Remove",
-    "DONE": "Done"
+    "DONE": "Done",
+    "CLOSED": "Not open yet"
   },
   "MISSING": {
     "TITLE": "You have fallen off the cloud",
@@ -340,7 +351,8 @@
     "SEARCH": "Search by name or place",
     "FILTER": "Filter the clusters",
     "ONLY": "Not running normally · {{count}}",
-    "NONE": "No cluster matches"
+    "NONE": "No cluster matches",
+    "EMPTY": "No cluster has reported yet."
   },
   "WHERE": {
     "CLUSTER": "{{name}} (cluster {{clusters}})",
@@ -408,18 +420,14 @@
     "CAUSE_PLACEHOLDER": "One machine ran out of memory after an update.",
     "NEXT_PLACEHOLDER": "We now watch the memory and leave more room."
   },
-  "ACCOUNT": {
-    "SAMPLE": "Your name",
-    "SAMPLE_USER": "your_username"
-  },
   "COOKIES": {
     "TITLE": "Cookies",
     "TEXT": "We use the ones this page needs and, if you agree, others that tell us how it is used.",
-    "ACCEPT": "Accept all",
-    "REJECT": "Reject all",
-    "CUSTOMISE": "Choose",
+    "ACCEPT": "Accept",
+    "REJECT": "Reject",
+    "CUSTOMISE": "Customise",
     "PREFERENCES": "Cookie preferences",
-    "SHARED": "Your answer applies to every Filo website. You can change it from the appearance button of the bar.",
+    "SHARED": "Your answer counts on every Filo website. You can change it whenever you like with the cookie button in the corner.",
     "NECESSARY": "Necessary",
     "NECESSARY_DETAIL": "They remember your language, whether you paused the animations and this answer.",
     "ANALYTICS": "Statistics",
@@ -441,13 +449,11 @@
     "PAGE": "Status page",
     "API": "API and RSS",
     "ACCESS": "Access",
-    "MORE": "More",
     "PUBLIC": "See the public page",
     "SIGN_OUT": "Sign out",
     "DATA": "Figures",
     "WIDGETS": "Widgets",
-    "PROFILE": "Your profile",
-    "MAINTENANCE_SHORT": "Maintenance"
+    "PROFILE": "Your profile"
   },
   "OVERVIEW": {
     "OPEN": "Open incident",
@@ -456,10 +462,16 @@
     "REPAIR": "Mean time to fix",
     "INCIDENTS": "Incidents, 30 days",
     "SHARDS": "See every shard",
-    "NEWS": "Latest news"
+    "CUSTOMISE": "Customise",
+    "CUSTOMISE_TITLE": "Customise your overview",
+    "CUSTOMISE_DETAIL": "Drag the cards to sort them and hide the ones you do not use. It only changes yours.",
+    "WIDTH": "Width of {{name}}",
+    "NARROW": "On narrow screens the cards go one below the other. Their widths are chosen on a computer.",
+    "EMPTY": "Your overview is empty",
+    "EMPTY_DETAIL": "Use “Customise” to choose what you want to see.",
+    "CUSTOMISE_WIDE": "Drag the cards to sort them, choose their width and hide the ones you do not use. It only changes yours."
   },
   "TASKS": {
-    "TITLE": "Needs attention",
     "NONE": "Nothing pending",
     "NONE_DETAIL": "Every monitor answers and there are no drafts.",
     "DOWN": "{{name}} is not responding",
@@ -470,7 +482,9 @@
     "QUIET": "No news for {{span}}",
     "CERTIFICATE": "The certificate expires in {{days}} days",
     "ALERTS": "Alerts are off",
-    "ALERTS_DETAIL": "Turn them on whenever you like."
+    "ALERTS_DETAIL": "Turn them on whenever you like.",
+    "PAGE": "Visitors cannot see the page yet",
+    "PAGE_DETAIL": "Prepare it and publish it when it is ready."
   },
   "KIND": {
     "HTTPS": "HTTPS",
@@ -535,12 +549,10 @@
     "PUSH": "How to report",
     "PUSH_DETAIL": "If {{span}} go by without a message, it counts as an outage.",
     "DELETE": "Delete monitor",
-    "DELETE_TITLE": "Delete {{name}}?",
-    "DELETE_DETAIL": "Its history goes with it. If you only want it quiet, pause it instead.",
-    "DELETED": "Monitor deleted",
     "MISSING": "This monitor doesn't exist",
     "MISSING_DETAIL": "It may have been deleted.",
-    "FIGURES_DETAIL": "The eye marks the ones visitors see."
+    "FIGURES_DETAIL": "The eye marks the ones visitors see.",
+    "NOTHING": "It has not answered yet"
   },
   "SCORE": {
     "PERFORMANCE": "Performance",
@@ -558,15 +570,14 @@
     "NAME_PLACEHOLDER": "API /ping",
     "TARGET": "Address",
     "SLUG": "Identifier",
-    "SHARD": "Cluster and shard number",
     "CONTAINER": "Container name",
-    "SHARD_DETAIL": "A shard that reports for the first time creates its own monitor; you only need this to prepare one.",
+    "SHARD_DETAIL": "The bot announces its shards by itself. Their limits are in the rules, and visitors see them on the page of the bot.",
     "HARDWARE_DETAIL": "The server needs a small agent that shares its figures.",
     "PORT": "Port",
     "METHOD": "Method",
     "EXPECT": "Expected code",
     "MATCH": "Content it must include",
-    "MATCH_HINT": "Optional. A text, or a condition on the JSON.",
+    "MATCH_HINT": "A text, or a condition on the JSON.",
     "RECORD": "Record",
     "INTERVAL": "Check every",
     "EVERY": "Every {{span}}",
@@ -576,9 +587,9 @@
     "SLOW_DETAIL": "It answers, but it counts as slow.",
     "COMPONENT": "Service it belongs to",
     "COMPONENT_DETAIL": "Its failures change the state visitors see.",
-    "NO_COMPONENT": "None, internal use",
+    "NO_COMPONENT": "None",
     "TAGS": "Tags",
-    "TAGS_HINT": "Separated by commas.",
+    "TAGS_HINT": "Enter takes the highlighted one.",
     "CREATE": "Create monitor",
     "CREATED": "Monitor created",
     "SAVED": "Changes saved",
@@ -587,12 +598,14 @@
     "HOST": "Host or file",
     "HEADER": "Header",
     "HEADER_HINT": "Only if the service asks for a key. It is stored on the server and never shown again.",
-    "OPTIONAL": "(optional)",
     "ADD_LANGUAGE": "Add a language",
     "DROP_LANGUAGE": "Remove this translation",
-    "UNTRANSLATED": "Optional. Whoever does not have a translation reads the English text.",
+    "UNTRANSLATED": "Whoever does not have a translation reads the English text.",
     "NEEDS_ENGLISH": "Write the English version too: it is the one everybody can read.",
-    "IN_ENGLISH": "(in English)"
+    "IN_ENGLISH": "(in English)",
+    "REQUIRED": "Required field",
+    "TAGS_PLACEHOLDER": "Search or create a tag",
+    "NO_COMPONENT_DETAIL": "Only the team sees it"
   },
   "WRONG": {
     "ANY": "Check the marked fields",
@@ -642,7 +655,7 @@
     "RESOLVED": "Everything works again. Thank you for your patience."
   },
   "NOTICE": {
-    "DRAFT": "A draft sends no alerts.",
+    "DRAFT": "Nothing is announced about internal things.",
     "OFF": "Alerts are off: nothing will be sent.",
     "NOBODY": "No channel follows this event.",
     "ON": "It will be announced in {{names}}."
@@ -676,7 +689,9 @@
     "ENDED": "Maintenance ended",
     "CANCELLED": "Maintenance cancelled",
     "MUTED": "Muted meanwhile",
-    "LOUD": "They keep going out"
+    "LOUD": "They keep going out",
+    "DELETE": "Delete maintenance",
+    "SAVED_INTERNAL": "Scheduled for the team only"
   },
   "ALERTS": {
     "DETAIL": "How the team finds out. Visitors cannot subscribe.",
@@ -690,7 +705,7 @@
     "LOG": "Sent",
     "LOG_DETAIL": "The latest messages and whether they went out.",
     "LOG_NONE": "No messages yet",
-    "LOG_NONE_DETAIL": "Use Demo to bring a shard down and one will appear here.",
+    "LOG_NONE_DETAIL": "They appear here as soon as something changes.",
     "SENT": "Sent",
     "HELD": "Not sent",
     "DELETED": "Deleted channel",
@@ -704,14 +719,15 @@
     "URL": "Webhook address",
     "URL_HINT": "In Discord: channel settings, Integrations, Webhooks. Treat it like a password.",
     "MENTION": "Role to mention",
-    "MENTION_HINT": "Optional. Its ID; nobody else can be mentioned.",
+    "MENTION_HINT": "Its ID; nobody else can be mentioned.",
     "EVENTS": "What it announces",
     "SAVED": "Channel saved",
     "TEST": "Send a test",
-    "TESTED": "Simulated test for {{name}}",
+    "TESTED": "Test sent to {{name}}",
     "DELETE": "Delete {{name}}",
     "DELETE_DETAIL": "This channel will stop receiving messages.",
-    "DELETED": "Channel deleted"
+    "DELETED": "Channel deleted",
+    "UNTESTED": "The test did not arrive: {{reason}}"
   },
   "EVENT": {
     "MONITOR_DOWN": "Monitor down",
@@ -788,7 +804,7 @@
     "OPEN": "Open an incident",
     "OPEN_DETAIL": "One per service: monitors that fail together share it.",
     "PUBLISH": "Publish it without asking",
-    "PUBLISH_DETAIL": "If not, it waits as a draft until somebody reviews it.",
+    "PUBLISH_DETAIL": "Otherwise it stays internal until somebody reviews it.",
     "RESOLVE": "Close it on its own",
     "RESOLVE_DETAIL": "When every monitor answers again.",
     "RECOVERY": "Good checks in a row to close it",
@@ -798,37 +814,40 @@
     "CLUSTER_SHARE": "Major outage from",
     "CLUSTER_SHARE_DETAIL": "Share of clusters in trouble. Below it, Filo is partially degraded. Maintenance counts the same way.",
     "SLOW": "A slow cluster counts too",
-    "SLOW_DETAIL": "If not, only the ones that are down or have an incident."
+    "SLOW_DETAIL": "If not, only the ones that are down or have an incident.",
+    "SHARD_SLOW": "A shard is slow from",
+    "SHARD_SLOW_DETAIL": "Ping with Discord's gateway.",
+    "SHARD_INTERVAL": "A shard has to report every",
+    "SHARD_INTERVAL_DETAIL": "After two missing reports in a row, it counts as down."
   },
   "PAGE": {
     "DETAIL": "Build the page with blocks. Visitors see nothing until you publish it.",
     "SERVICES": "Services",
-    "SERVICES_DETAIL": "A hidden service keeps being watched.",
+    "SERVICES_DETAIL": "What is internal is still watched, but only the team sees it.",
     "MONITOR": "{{count}} monitor",
     "MONITORS": "{{count}} monitors",
     "UP": "Move {{name}} up",
     "DOWN": "Move {{name}} down",
-    "RENAME": "Rename {{name}}",
     "HIDE": "Hide {{name}}",
     "SHOW": "Show {{name}}",
-    "RENAME_TITLE": "Name of the service",
-    "RENAMED": "Name changed",
     "BLOCKS": "Blocks",
     "BLOCKS_DETAIL": "Drag them to change the order.",
     "WITH_HISTORY": "with history",
     "ONLY_STATE": "only its state",
-    "SHOW_HISTORY": "Show the history of {{name}}",
-    "HIDE_HISTORY": "Hide the history of {{name}} and leave only its state",
+    "SHOW_HISTORY": "Show its history",
+    "HIDE_HISTORY": "Show only its state",
     "OTHERS": "Other pages",
     "SHARDS": "Shards, by cluster",
     "SHARDS_DETAIL": "Without it, visitors only see the clusters.",
     "ENDING": "End of every page",
-    "ENDING_DETAIL": "They close every public page, in this order, right above the footer."
+    "ENDING_DETAIL": "They close every public page, in this order, right above the footer.",
+    "CHARTS": "Charts",
+    "CHARTS_DETAIL": "They look the same for everybody. Visitors only choose the period."
   },
   "API": {
     "DETAIL": "Take data out, or send it in.",
     "SHARDS": "State of the bot",
-    "SHARDS_DETAIL": "Each cluster sends this every minute to api.filo.gg. What it sends today to /v4/statistics has no state or ping per shard, so both are new."
+    "SHARDS_DETAIL": "Every cluster sends it once a minute, with a key that can send data."
   },
   "KEYS": {
     "TITLE": "Keys",
@@ -840,7 +859,7 @@
     "PUSH_DETAIL": "For the bot and scheduled jobs. It can't read anything.",
     "READ": "Read",
     "READ_DETAIL": "Every monitor and its history, including internal ones.",
-    "ONCE": "Copy it now: it won't be shown again. In this prototype it opens nothing.",
+    "ONCE": "Copy it now: it will not be shown again.",
     "DONE": "I've copied it",
     "REVOKE": "Revoke {{name}}",
     "REVOKE_DETAIL": "Programs that use it will stop working at once.",
@@ -891,7 +910,8 @@
     "CLUSTERS": "Clusters",
     "CLUSTERS_DETAIL": "State of every part of the bot, with its location.",
     "REPORT": "Report form",
-    "REPORT_DETAIL": "Visitors tell you when something fails for them."
+    "REPORT_DETAIL": "Visitors tell you when something fails for them.",
+    "REPORT_CLOSED": "Closed: it needs an address that receives the messages, in Alerts, and a server that can send them."
   },
   "CRITERIA": {
     "TITLE": "What the answer means",
@@ -966,12 +986,13 @@
     "PASSKEY": "Use your fingerprint, your face or the PIN of your device.",
     "KEY": "Plug in your security key and touch it.",
     "CODES": "Type one of your recovery codes. Each one works once.",
-    "DM": "Your code to enter Filo Status is:",
     "OTHER": "Or use another method",
     "USE": "Use it now",
     "CONFIRM": "Confirm",
-    "SAMPLE_CODE": "In this prototype any code works.",
-    "SAMPLE_KEY": "In this prototype the device doesn't ask for anything."
+    "SENDING": "Sending you a code…",
+    "AGAIN": "Send another code",
+    "RESENT": "Another code is on its way",
+    "RECOVERY": "Recovery code"
   },
   "METHOD": {
     "PASSKEY": "Passkey",
@@ -994,14 +1015,13 @@
     "TYPE": "Type the code to check it",
     "CONFIRM": "Confirm",
     "USE": "Create it",
-    "SAVED": "I've saved them",
     "SEND_CODE": "Send code",
     "EMAIL": "E-mail address",
     "EMAIL_HINT": "We only use it to protect your account.",
     "EMAIL_PLACEHOLDER": "you@example.com",
     "EMAIL_WRONG": "That address doesn't look right.",
     "NAME": "Name",
-    "NAME_HINT": "Optional. It helps you tell them apart.",
+    "NAME_HINT": "It helps you tell them apart.",
     "PASSKEY_PLACEHOLDER": "My laptop",
     "TOTP_PLACEHOLDER": "My phone",
     "KEY_PLACEHOLDER": "Blue YubiKey",
@@ -1041,7 +1061,9 @@
     "CLOSED_OTHERS": "The other sessions are closed",
     "UNUSUAL": "Unusual",
     "MINE": "It was me",
-    "RECOGNISED": "Noted: we will not warn you about it"
+    "RECOGNISED": "Noted: we will not warn you about it",
+    "NEEDED": "Add a second step to continue",
+    "NEEDED_DETAIL": "Everybody on the team needs one. The rest of the console opens as soon as you add it."
   },
   "SCOPE": {
     "CLUSTERS": "Clusters",
@@ -1202,9 +1224,9 @@
     "RUNNING": "Running…",
     "VALUE": "Value: {{value}}",
     "RETURNS": "What it can return",
-    "CANNOT": "This device cannot run it in the prototype. With the real platform, the API runs it in an isolated process.",
     "TARGET": "A script needs no address: it opens the ones it wants.",
-    "LAST": "Last run: asked {{hosts}}."
+    "LAST": "Last run: asked {{hosts}}.",
+    "UNANSWERED": "It could not be tried."
   },
   "REPORT": {
     "TITLE": "Something not working?",
@@ -1214,7 +1236,7 @@
     "WHERE": "Where",
     "WHAT": "What happens",
     "NAME": "Name",
-    "NAME_HINT": "What we should call you",
+    "NAME_HINT": "What to call you",
     "NAME_WRONG": "Write your name.",
     "USER": "Discord username",
     "USER_HINT": "your_username",
@@ -1250,15 +1272,17 @@
     "THANKS_DETAIL": "The team already has it in its mailbox and will answer you at {{email}}. If it affects more people, it will appear on this page.",
     "ANOTHER": "Send another",
     "ACCEPT_PRIVACY": "I have read and accept the",
-    "ACCEPT_TERMS": "I have read and accept the"
+    "ACCEPT_TERMS": "I have read and accept the",
+    "CLOSED": "We cannot read messages here right now",
+    "CLOSED_DETAIL": "Write to us on Discord, or from our contact page.",
+    "CONTACT": "Go to the contact page",
+    "OUTSIDE": "The form is on the website",
+    "OUTSIDE_DETAIL": "Open it in your browser to write to the team.",
+    "OPEN_WEB": "Open it"
   },
   "CAPTCHA": {
-    "HUMAN": "Verify you are human",
-    "BUSY": "Verifying…",
-    "PASSED": "Success!",
-    "SAMPLE": "Sample",
-    "NOTE": "The real Cloudflare Turnstile goes here.",
-    "WRONG": "Pass the check to send it."
+    "WRONG": "Pass the check to send it.",
+    "BROKEN": "The check could not be loaded. See whether your browser blocks Cloudflare."
   },
   "ROLE": {
     "OWNER": "Owner"
@@ -1270,9 +1294,14 @@
   "LOGIN": {
     "TITLE": "Signing you in with Discord…",
     "DETAIL": "You do not need to press anything. If it is your first time, Discord will ask you to authorise Filo Status.",
-    "CHOOSE": "Which account do you use?",
-    "CHOOSE_DETAIL": "In the finished application Discord opens here. This prototype is not connected: choose an account to see what would happen.",
-    "STRANGER": "Without permission"
+    "STRANGER": "Without permission",
+    "CANCELLED": "You did not finish signing in",
+    "CANCELLED_DETAIL": "Discord sent you back without an answer.",
+    "EXPIRED": "That sign-in has expired",
+    "EXPIRED_DETAIL": "It has to be finished in the same browser and within a few minutes.",
+    "FAILED": "Discord does not answer",
+    "FAILED_DETAIL": "It may be having a bad time. Wait a moment and try again.",
+    "RETRY": "Try again"
   },
   "DENIED": {
     "TITLE": "You are not allowed in here",
@@ -1288,19 +1317,21 @@
   },
   "NOTICES": {
     "TITLE": "Unusual sign-ins",
-    "DETAIL": "We tell you when somebody signs in from a place or a device you do not normally use.",
+    "DETAIL": "We tell you by both ways when somebody signs in from a place or a device you do not normally use. For safety, nobody can turn it off.",
     "EMAIL": "By e-mail",
     "DISCORD": "By Discord",
     "DISCORD_DETAIL": "Filo sends you a direct message.",
     "SAMPLE_TITLE": "Is it you?",
     "SAMPLE": "Somebody signed in to Filo Status with {{device}} from {{place}} ({{ip}}), {{time}}.",
-    "SAMPLE_ACTION": "If it was not you, close that session."
+    "SAMPLE_ACTION": "If it was not you, close that session.",
+    "ALWAYS": "Always on"
   },
   "ACCESS": {
     "DETAIL": "Who can open the console and what each person can do.",
     "MEMBERS": "People with access",
     "MEMBERS_DETAIL": "Accounts whose flags or roles open the console.",
-    "YOU": "It is you"
+    "YOU": "It is you",
+    "UNKNOWN": "Has not signed in yet"
   },
   "ROLES": {
     "TITLE": "Roles",
@@ -1342,7 +1373,7 @@
     "VIEW_CONSOLE": "Open the console",
     "ADMINISTRATOR": "Administrator: everything, now and later",
     "VIEW_MONITORS": "See the monitors",
-    "MANAGE_MONITORS": "Create and edit monitors",
+    "MANAGE_MONITORS": "Create, edit and hide monitors",
     "PAUSE_MONITORS": "Check now, pause and resume",
     "DELETE_MONITORS": "Delete monitors",
     "EXECUTE_SCRIPTS": "Write and run JavaScript",
@@ -1353,11 +1384,11 @@
     "WRITE_POSTMORTEMS": "Write what was learnt",
     "VIEW_MAINTENANCE": "See the maintenance",
     "CREATE_MAINTENANCE": "Schedule maintenance",
-    "UPDATE_MAINTENANCE": "Write updates",
+    "UPDATE_MAINTENANCE": "Write updates, show and hide",
     "CANCEL_MAINTENANCE": "End or cancel",
     "VIEW_PAGE": "See the builder and the widgets",
-    "MANAGE_COMPONENTS": "Name, order and hide services",
-    "MANAGE_PAGE": "Build and publish the page",
+    "MANAGE_COMPONENTS": "Create, edit, order, hide and delete services",
+    "MANAGE_PAGE": "Build and publish the page, and decide how the charts look",
     "MANAGE_WIDGETS": "Create and edit widgets",
     "VIEW_DATA": "See the private statistics",
     "PUBLISH_DATA": "Choose which ones are public",
@@ -1370,7 +1401,9 @@
     "VIEW_API": "See the API page and its keys",
     "MANAGE_KEYS": "Create and revoke keys",
     "VIEW_ACCESS": "See roles, people and rejected attempts",
-    "MANAGE_ROLES": "Create and edit roles"
+    "MANAGE_ROLES": "Create and edit roles",
+    "DELETE_INCIDENTS": "Delete incidents",
+    "DELETE_MAINTENANCE": "Delete maintenance"
   },
   "ATTEMPTS": {
     "TITLE": "Rejected attempts",
@@ -1417,7 +1450,8 @@
     "LAST": "The one you have just sent",
     "SUBJECT": "[Status] {{about}}: report by {{name}}",
     "SERVER": "Server",
-    "SAMPLE": "Commands have been taking almost ten seconds to answer for a while."
+    "SAMPLE": "Commands have been taking almost ten seconds to answer for a while.",
+    "IMPOSSIBLE": "The server cannot receive them yet: its e-mail or its Turnstile keys are missing."
   },
   "SERIES": {
     "MEDIAN": "Usual (median)",
@@ -1427,5 +1461,209 @@
     "P99": "Rare peaks (p99)",
     "MIN": "Fastest",
     "MAX": "Slowest"
+  },
+  "MANAGE": {
+    "ACTIONS": "Actions for {{name}}",
+    "HIDE": "Hide from visitors",
+    "SHOW": "Show to visitors",
+    "HIDDEN": "{{name}} is now for the team only",
+    "SHOWN": "Visitors can see {{name}} now",
+    "INTERNAL": "Internal",
+    "INTERNAL_INCIDENT": "Internal",
+    "PUBLIC": "Visible to visitors",
+    "OPEN": {
+      "MONITOR": "It counts towards the state of its service and has its place on the page.",
+      "SERVICE": "It is on the page, in the API, in the RSS and in the widgets.",
+      "INCIDENT": "On the page, in the API and in the RSS.",
+      "MAINTENANCE": "It is announced on the page, in the API and in the RSS."
+    },
+    "CLOSED": {
+      "MONITOR": "Only the team sees it. It is still checked and still sends alerts.",
+      "SERVICE": "Only the team sees it. Its monitors are still checked and still send alerts.",
+      "INCIDENT": "Only the team sees it.",
+      "MAINTENANCE": "Only the team sees it. If something stops answering meanwhile, visitors see a failure instead of planned work."
+    },
+    "NOTE": {
+      "ALONE": "It belongs to no service, so visitors do not see it.",
+      "SERVICE": "Its service is internal, so visitors do not see it.",
+      "MONITORS": "All of its monitors are internal, so visitors do not see it."
+    },
+    "REMOVE_TITLE": "Delete {{name}}?",
+    "REMOVE": {
+      "MONITOR": "Its history is lost too and it cannot be undone. If you only want to keep it from visitors, hide it; if you want it to stop checking, pause it.",
+      "SERVICE": "It leaves the page and the widgets for good. Its monitors stay, without a service. If you only want to keep it from visitors, hide it.",
+      "INCIDENT": "It leaves the page, the API and the RSS with its whole timeline, and it cannot be undone. Availability does not change. If you only want to keep it from visitors, hide it.",
+      "MAINTENANCE": "It leaves the page, the API and the RSS for good, with every repetition. If it is going on, failures count again from now on."
+    },
+    "REMOVE_ALIVE": "The problem goes on: the rules will not open another incident until the service recovers and fails again.",
+    "REMOVED": "Deleted: {{name}}"
+  },
+  "SERVICE": {
+    "NEW": "New service",
+    "EDIT": "Edit {{name}}",
+    "DESCRIPTION": "Description",
+    "DESCRIPTION_PLACEHOLDER": "What it does, in one line",
+    "GROUP": "Group",
+    "MONITORS": "Monitors",
+    "MONITORS_PLACEHOLDER": "Search for a monitor",
+    "MONITORS_HINT": "A monitor belongs to one service at most: choosing it here takes it from the other one.",
+    "MONITORS_NONE": "Without monitors its state depends on the incidents you open.",
+    "HISTORY": "Show its history",
+    "HISTORY_DETAIL": "The bars of the last 90 days, below its name.",
+    "CREATED": "Service created",
+    "SAVED": "Service saved",
+    "DELETE": "Delete this service",
+    "CHANGE": "Edit this service"
+  },
+  "TAGS": {
+    "OFFERS": "Suggestions",
+    "CREATE": "Create “{{name}}”"
+  },
+  "CODES": {
+    "TITLE": "Keep your recovery codes",
+    "DETAIL": "If you lose your phone or your key, they are the only way back in. You cannot go on without keeping them.",
+    "RENEW_DETAIL": "These replace the ones you had, which stop working as soon as you confirm.",
+    "ONCE": "Each one works once and we will not show them again.",
+    "SAFE": "I have kept them somewhere safe.",
+    "DONE": "Go on",
+    "ENTER": "Enter the console",
+    "RENEW": "Renew the codes",
+    "KEPT": "Recovery codes kept",
+    "REQUIRED": "Mandatory"
+  },
+  "WIDTH": {
+    "2": "A third",
+    "3": "Half",
+    "4": "Two thirds",
+    "6": "Full width"
+  },
+  "TILE": {
+    "FIGURES": "Main figures",
+    "ATTENTION": "Needs attention",
+    "CHART": "Response time",
+    "NEWS": "Latest news",
+    "CLUSTERS": "Clusters",
+    "ACTIONS": "Create",
+    "SERVICES": "Services",
+    "WINDOWS": "Planned maintenance",
+    "ALERTS": "Latest alerts",
+    "NEWS_NONE": "Nothing has happened yet"
+  },
+  "BAR": {
+    "TITLE": "Customise the bottom bar",
+    "DETAIL": "Choose up to five shortcuts and drag them to sort them. The menu always has every section, whatever you put here.",
+    "EMPTY": "Without shortcuts the bar is not shown.",
+    "ADD": "Add a shortcut",
+    "ADD_ONE": "Add {{name}}",
+    "FULL": "There are already {{most}}: remove one to add another",
+    "RESET": "As it was at first",
+    "DONE": "Done",
+    "SETTING": "Bottom bar on phones",
+    "ARRANGE": "Customize",
+    "NONE": "It has no shortcuts, so it is not shown."
+  },
+  "SHORTCUT": {
+    "CREATE": "Create",
+    "CREATE_SHORT": "Create",
+    "NEW_INCIDENT": "New incident",
+    "NEW_INCIDENT_SHORT": "Incident",
+    "NEW_MAINTENANCE": "New maintenance",
+    "NEW_MAINTENANCE_SHORT": "Work",
+    "NEW_MONITOR": "New monitor",
+    "NEW_MONITOR_SHORT": "Monitor",
+    "NEW_SERVICE": "New service",
+    "NEW_SERVICE_SHORT": "Service",
+    "OVERVIEW": "Overview",
+    "OVERVIEW_SHORT": "Overview",
+    "MONITORS": "Monitors",
+    "MONITORS_SHORT": "Monitors",
+    "INCIDENTS": "Incidents",
+    "INCIDENTS_SHORT": "Incidents",
+    "MAINTENANCE": "Maintenance",
+    "MAINTENANCE_SHORT": "Works",
+    "ALERTS": "Alerts",
+    "ALERTS_SHORT": "Alerts",
+    "PAGE": "Status page",
+    "PAGE_SHORT": "Page",
+    "WIDGETS": "Widgets",
+    "WIDGETS_SHORT": "Widgets",
+    "DATA": "Figures",
+    "DATA_SHORT": "Figures",
+    "RULES": "Automatic rules",
+    "RULES_SHORT": "Rules",
+    "API": "API and RSS",
+    "API_SHORT": "API",
+    "ACCESS": "Access",
+    "ACCESS_SHORT": "Access",
+    "PROFILE": "Your profile",
+    "PROFILE_SHORT": "Profile",
+    "PUBLIC": "See the public page",
+    "PUBLIC_SHORT": "Public"
+  },
+  "CONNECTION": {
+    "LOADING": "Looking at how everything is…",
+    "LOST": "We cannot read the status",
+    "LOST_DETAIL": "This page does not answer, which says nothing about Filo. We keep trying; check your connection meanwhile.",
+    "STALE": "Last news from {{time}}. We are trying to connect again.",
+    "RETRY": "Try again",
+    "BLANK": "This page is not open yet",
+    "BLANK_DETAIL": "It will show how everything is as soon as the team sets it up."
+  },
+  "PROBLEM": {
+    "OTHER": "It could not be done ({{code}})",
+    "FIELD": "This value is not right: {{field}}",
+    "OFFLINE": "There is no connection",
+    "UNAVAILABLE": "The server does not answer. Try again in a moment.",
+    "TOO_MANY_REQUESTS": "Too many requests. Wait a moment.",
+    "AUTHENTICATION_REQUIRED": "Your session has ended. Sign in again.",
+    "DEVICE_CANCELLED": "The device did not confirm it",
+    "DEVICE_KNOWN": "This device is already in your account",
+    "DEVICE_UNAVAILABLE": "Passkeys and security keys only work in the browser",
+    "STATUS_ACCESS_DENIED": "Your account has no access",
+    "STATUS_BODY_INVALID": "Some value is not right",
+    "STATUS_CHALLENGE_FAILED": "The check did not pass. Repeat it and send it again.",
+    "STATUS_CHECK_UNAVAILABLE": "It cannot be checked right now",
+    "STATUS_CODES_REQUIRED": "Keep your recovery codes first",
+    "STATUS_CODE_WRONG": "That code is not right",
+    "STATUS_INTERNAL_RECORD": "It uses something internal, so it cannot be shown",
+    "STATUS_LIMIT_REACHED": "There is no room for more",
+    "STATUS_MAINTENANCE_FINISHED": "This maintenance has already finished",
+    "STATUS_MAINTENANCE_NOT_RUNNING": "This maintenance has not started",
+    "STATUS_MESSAGE_NOT_SENT": "The message could not be sent",
+    "STATUS_NOT_CONFIGURED": "The server is not configured for this yet",
+    "STATUS_ORIGIN_INVALID": "This address cannot change anything",
+    "STATUS_PERMISSION_MISSING": "You do not have permission for this",
+    "STATUS_RECORD_NOT_FOUND": "It no longer exists",
+    "STATUS_REPORTS_CLOSED": "The form is closed for now",
+    "STATUS_ROLE_OUT_OF_REACH": "You cannot give more permissions than you have",
+    "STATUS_SECOND_STEP_REQUIRED": "A second step is required. Add another one first.",
+    "STATUS_SERVICE_REQUIRED": "It needs a visible service",
+    "STATUS_SIGNIN_EXPIRED": "The sign-in has expired",
+    "STATUS_SIGNIN_UNAVAILABLE": "Signing in with Discord is not configured",
+    "STATUS_SIGNIN_UNFINISHED": "Finish signing in first",
+    "STATUS_STEP_EXPIRED": "The code has expired. Ask for another one.",
+    "STATUS_STEP_UNAVAILABLE": "That step is not available",
+    "STATUS_TOO_MANY_ATTEMPTS": "Too many attempts. Wait a few minutes."
+  },
+  "DELIVERY": {
+    "FAILED": "the other side refused it",
+    "OFF": "alerts are off",
+    "DEVELOPMENT": "nothing leaves this server in development"
+  },
+  "ACCOUNT": {
+    "NAMELESS": "Discord account"
+  },
+  "DEVICE": {
+    "TITLE": "Alerts on this device",
+    "DETAIL": "They arrive even with the page closed, when a channel sends them to you.",
+    "RECEIVE": "Receive notifications here",
+    "RECEIVE_DETAIL": "Only for your account and this browser.",
+    "REFUSED": "Your browser has them blocked for this site. Allow them in its settings and come back.",
+    "ON": "You will get the alerts here",
+    "OFF": "This device no longer gets alerts"
+  },
+  "FEATURES": {
+    "MISSING": "The server is not ready for this yet.",
+    "DEVICE": "Add it from a browser: this device cannot do it here."
   }
 }
