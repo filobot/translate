@@ -269,7 +269,9 @@
   },
   "REVIEWS": {
     "TITLE": "What our users are saying",
-    "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide"
+    "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide",
+    "READ_MORE": "Read more",
+    "CLOSE": "Close the review"
   },
   "READY": {
     "TITLE": "Ready to unlock the full potential of your community?",
@@ -1233,7 +1235,16 @@
     },
     "TEAM": {
       "TITLE": "The team",
-      "DESCRIPTION": "The people behind Filo"
+      "DESCRIPTION": "The people behind Filo",
+      "OTHERS": "The rest of the team",
+      "VIEW_PROFILE": "View profile",
+      "SINCE": "In the team since {{year}}",
+      "ROLES": {
+        "PENDING": "[Role]"
+      },
+      "BIOS": {
+        "PENDING": "[Short biography: who they are, what they do in Filo and what they enjoy.]"
+      }
     },
     "CLOSING": {
       "TITLE": "Want to know more?",
@@ -1340,7 +1351,11 @@
     },
     "FORM": {
       "LABEL": "Contact form",
-      "REQUIRED_NOTE": "All fields are required unless marked as optional.",
+      "REQUIRED_NOTE": "Required field",
+      "STEPS": {
+        "YOU": "You",
+        "MESSAGE": "Your message"
+      },
       "OPTIONAL": "(optional)",
       "NAME": {
         "LABEL": "Name",
@@ -1354,7 +1369,8 @@
       "EMAIL": {
         "LABEL": "Email address",
         "PLACEHOLDER": "you@example.com",
-        "ERROR": "Enter a valid email address, such as you@example.com."
+        "ERROR": "Enter a valid email address, such as you@example.com.",
+        "HINT": "We will answer you there."
       },
       "SUBJECT": {
         "LABEL": "Subject",
@@ -1370,6 +1386,16 @@
         "LABEL": "I have read and accept the <strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>",
         "ERROR": "Tick the box to be able to send."
       },
+      "TERMS": {
+        "LABEL": "I have read and accept the <strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Terms of Service</a></strong>",
+        "ERROR": "Tick the box to be able to send."
+      },
+      "CHALLENGE": {
+        "ERROR": "Pass the check to be able to send.",
+        "BROKEN": "The check could not be loaded. See whether your browser is blocking Cloudflare."
+      },
+      "NEXT": "Next",
+      "BACK": "Back",
       "SEND": "Send",
       "INVALID": "Not sent: check the marked fields.",
       "SEND_FAILED": "We could not send your message. Your text is still here: try again, or write to us on our <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord server</a>.",
@@ -1437,5 +1463,10 @@
     "ABOUT_FILO_DESCRIPTION": "Filo is a powerful multipurpose Discord bot serving Discord guilds since 2019. Featuring a wide range of admin and moderation modules to make things easier for you",
     "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
     "FILO": "Filo"
+  },
+  "PREFERENCES": {
+    "TITLE": "Preferences",
+    "ANIMATIONS": "Animations",
+    "ANIMATIONS_HINT": "Movement and effects of the website"
   }
 }

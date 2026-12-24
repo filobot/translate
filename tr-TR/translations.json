@@ -280,6 +280,11 @@
         "COPYRIGHT": "Filobot © {{year}}. Tüm hakları saklıdır",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "Tercihler",
+        "ANIMATIONS": "Animasyonlar",
+        "ANIMATIONS_HINT": "Web sitesindeki hareket ve efektler"
+    },
     "GENERAL": {
         "BLOG": "Blog",
         "DISCORD_SERVER": "Discord Sunucusu",
@@ -603,7 +608,16 @@
         },
         "TEAM": {
             "TITLE": "Ekip",
-            "DESCRIPTION": "Filo'nun arkasındaki isimler"
+            "DESCRIPTION": "Filo'nun arkasındaki isimler",
+            "OTHERS": "Ekibin geri kalanı",
+            "VIEW_PROFILE": "Profili görüntüleyin",
+            "SINCE": "{{year}} yılından beri ekipte",
+            "ROLES": {
+                "PENDING": "[Rol]"
+            },
+            "BIOS": {
+                "PENDING": "[Kısa biyografi: kim olduğu, Filo'da ne yaptığı ve nelerden hoşlandığı.]"
+            }
         },
         "CLOSING": {
             "TITLE": "Daha fazlasını öğrenmek ister misiniz?",
@@ -710,7 +724,11 @@
         },
         "FORM": {
             "LABEL": "İletişim formu",
-            "REQUIRED_NOTE": "İsteğe bağlı olarak işaretlenmedikçe tüm alanlar zorunludur.",
+            "REQUIRED_NOTE": "Zorunlu alan",
+            "STEPS": {
+                "YOU": "Siz",
+                "MESSAGE": "Mesajınız"
+            },
             "OPTIONAL": "(isteğe bağlı)",
             "NAME": {
                 "LABEL": "Ad",
@@ -724,7 +742,8 @@
             "EMAIL": {
                 "LABEL": "E-posta adresi",
                 "PLACEHOLDER": "adiniz@example.com",
-                "ERROR": "adiniz@example.com gibi geçerli bir e-posta adresi girin."
+                "ERROR": "adiniz@example.com gibi geçerli bir e-posta adresi girin.",
+                "HINT": "Size bu adresten yanıt vereceğiz."
             },
             "SUBJECT": {
                 "LABEL": "Konu",
@@ -740,6 +759,16 @@
                 "LABEL": "<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Gizlilik Politikası</a></strong>'nı okudum ve kabul ediyorum",
                 "ERROR": "Gönderebilmek için kutuyu işaretleyin."
             },
+            "TERMS": {
+                "LABEL": "<strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Hizmet Koşulları</a></strong>'nı okudum ve kabul ediyorum",
+                "ERROR": "Gönderebilmek için kutuyu işaretleyin."
+            },
+            "CHALLENGE": {
+                "ERROR": "Gönderebilmek için doğrulamayı tamamlayın.",
+                "BROKEN": "Doğrulama yüklenemedi. Tarayıcınızın Cloudflare'i engelleyip engellemediğine bakın."
+            },
+            "NEXT": "Sonraki",
+            "BACK": "Geri",
             "SEND": "Gönderin",
             "INVALID": "Gönderilmedi: İşaretli alanları kontrol edin.",
             "SEND_FAILED": "Mesajınızı gönderemedik. Yazdıklarınız hâlâ burada: Tekrar deneyin veya <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord sunucumuzdan</a> bize yazın.",
@@ -1430,7 +1459,9 @@
     },
     "REVIEWS": {
         "TITLE": "Kullanıcılarımız ne diyor",
-        "DESCRIPTION": "Memnun kullanıcılarımızın deneyimlerini keşfedin. Filo'nun dünya çapındaki Discord topluluklarını nasıl dönüştürdüğünü görmek için onların yorumlarını ve referanslarını okuyun"
+        "DESCRIPTION": "Memnun kullanıcılarımızın deneyimlerini keşfedin. Filo'nun dünya çapındaki Discord topluluklarını nasıl dönüştürdüğünü görmek için onların yorumlarını ve referanslarını okuyun",
+        "READ_MORE": "Devamını okuyun",
+        "CLOSE": "Yorumu kapatın"
     },
     "COOKIES_POLICY": {
         "ANALYTICS": {

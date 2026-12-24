@@ -905,6 +905,11 @@
         "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "Tùy chọn",
+        "ANIMATIONS": "Hiệu ứng động",
+        "ANIMATIONS_HINT": "Chuyển động và hiệu ứng của trang web"
+    },
     "META": {
         "DEFAULT": {
             "DESCRIPTION": "Elevate your Discord community with powerful and seamless moderation tools, available in multiple languages.",
@@ -1037,7 +1042,9 @@
     },
     "REVIEWS": {
         "TITLE": "What our users are saying",
-        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide"
+        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide",
+        "READ_MORE": "Đọc thêm",
+        "CLOSE": "Đóng đánh giá"
     },
     "READY": {
         "TITLE": "Ready to unlock the full potential of your community?",
@@ -1241,7 +1248,16 @@
         },
         "TEAM": {
             "TITLE": "Đội ngũ",
-            "DESCRIPTION": "Những con người đứng sau Filo"
+            "DESCRIPTION": "Những con người đứng sau Filo",
+            "OTHERS": "Các thành viên còn lại",
+            "VIEW_PROFILE": "Xem hồ sơ",
+            "SINCE": "Tham gia đội ngũ từ năm {{year}}",
+            "ROLES": {
+                "PENDING": "[Vai trò]"
+            },
+            "BIOS": {
+                "PENDING": "[Tiểu sử ngắn: họ là ai, làm gì tại Filo và yêu thích điều gì.]"
+            }
         },
         "CLOSING": {
             "TITLE": "Bạn muốn tìm hiểu thêm?",
@@ -1348,7 +1364,11 @@
         },
         "FORM": {
             "LABEL": "Biểu mẫu liên hệ",
-            "REQUIRED_NOTE": "Tất cả các trường đều bắt buộc, trừ khi được đánh dấu là không bắt buộc.",
+            "REQUIRED_NOTE": "Trường bắt buộc",
+            "STEPS": {
+                "YOU": "Bạn",
+                "MESSAGE": "Tin nhắn của bạn"
+            },
             "OPTIONAL": "(không bắt buộc)",
             "NAME": {
                 "LABEL": "Tên",
@@ -1362,7 +1382,8 @@
             "EMAIL": {
                 "LABEL": "Địa chỉ email",
                 "PLACEHOLDER": "tencuaban@example.com",
-                "ERROR": "Vui lòng nhập địa chỉ email hợp lệ, ví dụ: tencuaban@example.com."
+                "ERROR": "Vui lòng nhập địa chỉ email hợp lệ, ví dụ: tencuaban@example.com.",
+                "HINT": "Chúng tôi sẽ trả lời bạn qua địa chỉ này."
             },
             "SUBJECT": {
                 "LABEL": "Chủ đề",
@@ -1378,6 +1399,16 @@
                 "LABEL": "Tôi đã đọc và đồng ý với <strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Chính sách quyền riêng tư</a></strong>",
                 "ERROR": "Vui lòng đánh dấu vào ô này để có thể gửi."
             },
+            "TERMS": {
+                "LABEL": "Tôi đã đọc và đồng ý với <strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Điều khoản dịch vụ</a></strong>",
+                "ERROR": "Vui lòng đánh dấu vào ô này để có thể gửi."
+            },
+            "CHALLENGE": {
+                "ERROR": "Vui lòng hoàn tất bước kiểm tra để có thể gửi.",
+                "BROKEN": "Không tải được bước kiểm tra. Hãy xem trình duyệt của bạn có đang chặn Cloudflare hay không."
+            },
+            "NEXT": "Tiếp theo",
+            "BACK": "Quay lại",
             "SEND": "Gửi",
             "INVALID": "Chưa gửi được: hãy kiểm tra các trường được đánh dấu.",
             "SEND_FAILED": "Chúng tôi không gửi được tin nhắn của bạn. Nội dung bạn viết vẫn còn ở đây: hãy thử lại, hoặc nhắn cho chúng tôi qua <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">máy chủ Discord</a>.",

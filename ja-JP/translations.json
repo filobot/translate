@@ -280,6 +280,11 @@
         "COPYRIGHT": "Filobot ©{{year}} 。 すべての権利予約",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "設定",
+        "ANIMATIONS": "アニメーション",
+        "ANIMATIONS_HINT": "サイトの動きと効果"
+    },
     "GENERAL": {
         "BLOG": "ブログ",
         "DISCORD_SERVER": "Discord サーバー",
@@ -676,7 +681,16 @@
         },
         "TEAM": {
             "TITLE": "チーム",
-            "DESCRIPTION": "Filo を支えるメンバー"
+            "DESCRIPTION": "Filo を支えるメンバー",
+            "OTHERS": "ほかのメンバー",
+            "VIEW_PROFILE": "プロフィールを見る",
+            "SINCE": "{{year}} 年からチームに参加",
+            "ROLES": {
+                "PENDING": "[役割]"
+            },
+            "BIOS": {
+                "PENDING": "[短い紹介文：どんな人か、Filo で何をしているか、何が好きか。]"
+            }
         },
         "CLOSING": {
             "TITLE": "もっと詳しく知りたいですか？",
@@ -783,7 +797,11 @@
         },
         "FORM": {
             "LABEL": "お問い合わせフォーム",
-            "REQUIRED_NOTE": "「任意」と記載のない項目はすべて必須です。",
+            "REQUIRED_NOTE": "必須項目",
+            "STEPS": {
+                "YOU": "お客様情報",
+                "MESSAGE": "メッセージ"
+            },
             "OPTIONAL": "（任意）",
             "NAME": {
                 "LABEL": "お名前",
@@ -797,7 +815,8 @@
             "EMAIL": {
                 "LABEL": "メールアドレス",
                 "PLACEHOLDER": "taro@example.com",
-                "ERROR": "taro@example.com のような有効なメールアドレスを入力してください。"
+                "ERROR": "taro@example.com のような有効なメールアドレスを入力してください。",
+                "HINT": "このアドレスに返信します。"
             },
             "SUBJECT": {
                 "LABEL": "件名",
@@ -813,6 +832,16 @@
                 "LABEL": "<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">プライバシーポリシー</a></strong>を読み、同意します",
                 "ERROR": "送信するには、チェックボックスにチェックを入れてください。"
             },
+            "TERMS": {
+                "LABEL": "<strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">利用規約</a></strong>を読み、同意します",
+                "ERROR": "送信するには、チェックボックスにチェックを入れてください。"
+            },
+            "CHALLENGE": {
+                "ERROR": "送信するには、確認を完了してください。",
+                "BROKEN": "確認を読み込めませんでした。ブラウザが Cloudflare をブロックしていないかご確認ください。"
+            },
+            "NEXT": "次へ",
+            "BACK": "戻る",
             "SEND": "送信",
             "INVALID": "まだ送信されていません。印の付いた項目をご確認ください。",
             "SEND_FAILED": "メッセージを送信できませんでした。入力内容はそのまま残っています。もう一度お試しいただくか、私たちの <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord サーバー</a>でご連絡ください。",
@@ -946,7 +975,9 @@
     },
     "REVIEWS": {
         "TITLE": "ユーザーの声",
-        "DESCRIPTION": "当社の満足したユーザーの体験をご覧ください。ユーザーのレビューや体験談を読んで, Filo が世界中の Discord コミュニティをどのように変えたかをご覧ください"
+        "DESCRIPTION": "当社の満足したユーザーの体験をご覧ください。ユーザーのレビューや体験談を読んで, Filo が世界中の Discord コミュニティをどのように変えたかをご覧ください",
+        "READ_MORE": "続きを読む",
+        "CLOSE": "レビューを閉じる"
     },
     "PRIVACY_POLICY": {
         "TITLE": "プライバシーポリシー",

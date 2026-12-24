@@ -280,6 +280,11 @@
         "COPYRIGHT": "Filobot © {{year}}. Todos los derechos reservados",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "Preferencias",
+        "ANIMATIONS": "Animaciones",
+        "ANIMATIONS_HINT": "Movimiento y efectos de la web"
+    },
     "GENERAL": {
         "BLOG": "Blog",
         "DISCORD_SERVER": "Servidor de Discord",
@@ -1093,7 +1098,16 @@
         },
         "TEAM": {
             "TITLE": "El equipo",
-            "DESCRIPTION": "Las personas que hay detrás de Filo"
+            "DESCRIPTION": "Las personas que hay detrás de Filo",
+            "OTHERS": "El resto del equipo",
+            "VIEW_PROFILE": "Ver perfil",
+            "SINCE": "En el equipo desde {{year}}",
+            "ROLES": {
+                "PENDING": "[Rol]"
+            },
+            "BIOS": {
+                "PENDING": "[Biografía breve: quién es, qué hace en Filo y qué le gusta.]"
+            }
         },
         "CLOSING": {
             "TITLE": "¿Quieres saber más?",
@@ -1200,7 +1214,11 @@
         },
         "FORM": {
             "LABEL": "Formulario de contacto",
-            "REQUIRED_NOTE": "Todos los campos son obligatorios, salvo los marcados como opcionales.",
+            "REQUIRED_NOTE": "Campo obligatorio",
+            "STEPS": {
+                "YOU": "Tú",
+                "MESSAGE": "Tu mensaje"
+            },
             "OPTIONAL": "(opcional)",
             "NAME": {
                 "LABEL": "Nombre",
@@ -1214,7 +1232,8 @@
             "EMAIL": {
                 "LABEL": "Correo electrónico",
                 "PLACEHOLDER": "nombre@example.com",
-                "ERROR": "Escribe un correo electrónico válido, como nombre@example.com."
+                "ERROR": "Escribe un correo electrónico válido, como nombre@example.com.",
+                "HINT": "Te respondemos ahí."
             },
             "SUBJECT": {
                 "LABEL": "Asunto",
@@ -1230,6 +1249,16 @@
                 "LABEL": "He leído y acepto la <strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Política de Privacidad</a></strong>",
                 "ERROR": "Marca la casilla para poder enviar."
             },
+            "TERMS": {
+                "LABEL": "He leído y acepto los <strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Términos del Servicio</a></strong>",
+                "ERROR": "Marca la casilla para poder enviar."
+            },
+            "CHALLENGE": {
+                "ERROR": "Pasa la comprobación para poder enviar.",
+                "BROKEN": "La comprobación no se ha podido cargar. Mira si tu navegador bloquea a Cloudflare."
+            },
+            "NEXT": "Siguiente",
+            "BACK": "Atrás",
             "SEND": "Enviar",
             "INVALID": "No se ha enviado: revisa los campos marcados.",
             "SEND_FAILED": "No hemos podido enviar tu mensaje. Tu texto sigue aquí: inténtalo de nuevo o escríbenos en nuestro <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">servidor de Discord</a>.",
@@ -1571,6 +1600,8 @@
     },
     "REVIEWS": {
         "TITLE": "Qué dicen nuestros usuarios",
-        "DESCRIPTION": "Descubre las experiencias de nuestros usuarios satisfechos. Lee sus reseñas y testimonios para ver cómo Filo ha transformado las comunidades de Discord en todo el mundo"
+        "DESCRIPTION": "Descubre las experiencias de nuestros usuarios satisfechos. Lee sus reseñas y testimonios para ver cómo Filo ha transformado las comunidades de Discord en todo el mundo",
+        "READ_MORE": "Leer más",
+        "CLOSE": "Cerrar la reseña"
     }
 }

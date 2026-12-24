@@ -280,6 +280,11 @@
         "COPYRIGHT": "Filobot © {{year}}。保留所有权利",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "偏好设置",
+        "ANIMATIONS": "动画",
+        "ANIMATIONS_HINT": "网站的动态和特效"
+    },
     "GENERAL": {
         "BLOG": "博客",
         "DISCORD_SERVER": "Discord服务器",
@@ -893,7 +898,9 @@
     },
     "REVIEWS": {
         "TITLE": "用户心声",
-        "DESCRIPTION": "了解我们满意用户的经验。阅读他们的评论和推荐，了解 Filo 如何改变了全球的 Discord 社区"
+        "DESCRIPTION": "了解我们满意用户的经验。阅读他们的评论和推荐，了解 Filo 如何改变了全球的 Discord 社区",
+        "READ_MORE": "阅读全文",
+        "CLOSE": "关闭评论"
     },
     "COOKIES_POLICY": {
         "ANALYTICS": {
@@ -1376,7 +1383,16 @@
         },
         "TEAM": {
             "TITLE": "团队",
-            "DESCRIPTION": "Filo 背后的人"
+            "DESCRIPTION": "Filo 背后的人",
+            "OTHERS": "团队其他成员",
+            "VIEW_PROFILE": "查看资料",
+            "SINCE": "{{year}} 年加入团队",
+            "ROLES": {
+                "PENDING": "[职位]"
+            },
+            "BIOS": {
+                "PENDING": "[简短介绍：是谁、在 Filo 做什么、喜欢什么。]"
+            }
         },
         "CLOSING": {
             "TITLE": "想了解更多？",
@@ -1483,7 +1499,11 @@
         },
         "FORM": {
             "LABEL": "联系表单",
-            "REQUIRED_NOTE": "除标有“选填”的字段外，其余均为必填。",
+            "REQUIRED_NOTE": "必填项",
+            "STEPS": {
+                "YOU": "您的信息",
+                "MESSAGE": "您的留言"
+            },
             "OPTIONAL": "（选填）",
             "NAME": {
                 "LABEL": "名字",
@@ -1497,7 +1517,8 @@
             "EMAIL": {
                 "LABEL": "邮箱地址",
                 "PLACEHOLDER": "zhangsan@example.com",
-                "ERROR": "请输入有效的邮箱地址，例如 zhangsan@example.com。"
+                "ERROR": "请输入有效的邮箱地址，例如 zhangsan@example.com。",
+                "HINT": "我们会回复到这个邮箱。"
             },
             "SUBJECT": {
                 "LABEL": "主题",
@@ -1513,6 +1534,16 @@
                 "LABEL": "我已阅读并同意<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>",
                 "ERROR": "请先勾选此项，才能发送。"
             },
+            "TERMS": {
+                "LABEL": "我已阅读并同意<strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">服务条款</a></strong>",
+                "ERROR": "请先勾选此项，才能发送。"
+            },
+            "CHALLENGE": {
+                "ERROR": "请先通过验证，才能发送。",
+                "BROKEN": "验证未能加载。请检查您的浏览器是否拦截了 Cloudflare。"
+            },
+            "NEXT": "下一步",
+            "BACK": "返回",
             "SEND": "发送",
             "INVALID": "未发送：请检查标出的字段。",
             "SEND_FAILED": "您的留言没能发送出去。您填写的内容还在：请重试，或者到我们的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 服务器</a>联系我们。",

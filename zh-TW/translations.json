@@ -280,6 +280,11 @@
         "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "偏好設定",
+        "ANIMATIONS": "動畫",
+        "ANIMATIONS_HINT": "網站的動態與特效"
+    },
     "GENERAL": {
         "BLOG": "部落格",
         "DISCORD_SERVER": "Discord伺服器",
@@ -625,7 +630,9 @@
     },
     "REVIEWS": {
         "TITLE": "What our users are saying",
-        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide"
+        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide",
+        "READ_MORE": "閱讀全文",
+        "CLOSE": "關閉評論"
     },
     "PRIVACY_POLICY": {
         "TITLE": "Privacy Policy",
@@ -1266,7 +1273,16 @@
         },
         "TEAM": {
             "TITLE": "團隊",
-            "DESCRIPTION": "打造 Filo 的幕後推手"
+            "DESCRIPTION": "打造 Filo 的幕後推手",
+            "OTHERS": "團隊其他成員",
+            "VIEW_PROFILE": "查看個人檔案",
+            "SINCE": "{{year}} 年加入團隊",
+            "ROLES": {
+                "PENDING": "[職位]"
+            },
+            "BIOS": {
+                "PENDING": "[簡短介紹：是誰、在 Filo 做什麼、喜歡什麼。]"
+            }
         },
         "CLOSING": {
             "TITLE": "想了解更多嗎？",
@@ -1373,7 +1389,11 @@
         },
         "FORM": {
             "LABEL": "聯絡表單",
-            "REQUIRED_NOTE": "除標示為選填的欄位外，其餘皆為必填。",
+            "REQUIRED_NOTE": "必填欄位",
+            "STEPS": {
+                "YOU": "您的資料",
+                "MESSAGE": "您的訊息"
+            },
             "OPTIONAL": "（選填）",
             "NAME": {
                 "LABEL": "名字",
@@ -1387,7 +1407,8 @@
             "EMAIL": {
                 "LABEL": "電子郵件地址",
                 "PLACEHOLDER": "you@example.com",
-                "ERROR": "請輸入有效的電子郵件地址，例如 you@example.com。"
+                "ERROR": "請輸入有效的電子郵件地址，例如 you@example.com。",
+                "HINT": "我們會回覆到這個信箱。"
             },
             "SUBJECT": {
                 "LABEL": "主旨",
@@ -1403,6 +1424,16 @@
                 "LABEL": "我已閱讀並同意<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">隱私政策</a></strong>",
                 "ERROR": "請先勾選此項目才能送出。"
             },
+            "TERMS": {
+                "LABEL": "我已閱讀並同意<strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">服務條款</a></strong>",
+                "ERROR": "請先勾選此項目才能送出。"
+            },
+            "CHALLENGE": {
+                "ERROR": "請先通過驗證才能送出。",
+                "BROKEN": "驗證無法載入。請檢查您的瀏覽器是否封鎖了 Cloudflare。"
+            },
+            "NEXT": "下一步",
+            "BACK": "返回",
             "SEND": "送出",
             "INVALID": "尚未送出：請檢查標示的欄位。",
             "SEND_FAILED": "我們無法送出您的訊息。您寫的內容還在這裡：請再試一次，或到我們的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 伺服器</a>留言給我們。",
