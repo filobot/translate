@@ -796,16 +796,16 @@
         "BANNER": {
             "LABEL": "Çerez bildirimi",
             "TITLE": "Çerezler",
-            "DESCRIPTION": "Destek sohbeti, hizmet durumu bildirimleri ve analiz için çerezler ve benzeri teknolojiler kullanıyoruz. Siz izin verene kadar kapalı kalırlar."
+            "DESCRIPTION": "Bu web sitesinin ihtiyaç duyduğu çerezleri ve kabul ederseniz destek sohbeti, hizmet durumu bildirimleri ve analiz için başka çerezleri kullanıyoruz."
         },
-        "ACCEPT_ALL": "Tümünü kabul edin",
-        "REJECT_ALL": "Tümünü reddedin",
+        "ACCEPT_ALL": "Kabul edin",
+        "REJECT_ALL": "Reddedin",
         "CUSTOMIZE": "Özelleştirin",
         "PREFERENCES": {
             "TITLE": "Çerez tercihleri",
-            "DESCRIPTION": "Filo'nun bu cihazda neleri kullanabileceğini seçin. Seçimlerinizi her sayfanın altındaki çerez düğmesiyle istediğiniz zaman değiştirebilirsiniz.",
+            "DESCRIPTION": "Filo'nun bu cihazda neleri kullanabileceğini seçin. Seçimlerinizi köşedeki çerez düğmesiyle istediğiniz zaman değiştirebilirsiniz.",
             "ALWAYS_ACTIVE": "Her zaman etkin",
-            "SERVICES": "Hizmetler: {{services}}",
+            "SERVICES": "Kullananlar: {{services}}",
             "SAVE": "Seçimlerimi kaydedin",
             "CLOSE": "Çerez tercihlerini kapatın",
             "SAVED": "Çerez tercihleriniz kaydedildi."

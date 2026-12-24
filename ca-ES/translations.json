@@ -1571,16 +1571,16 @@
         "BANNER": {
             "LABEL": "Avís de cookies",
             "TITLE": "Cookies",
-            "DESCRIPTION": "Fem servir cookies i tecnologies similars per al xat de suport, els avisos d'estat del servei i l'analítica. Es mantenen desactivades fins que les permetis."
+            "DESCRIPTION": "Fem servir les que aquest web necessita i, si et sembla bé, d'altres per al xat de suport, els avisos d'estat del servei i l'analítica."
         },
-        "ACCEPT_ALL": "Acceptar totes",
-        "REJECT_ALL": "Rebutjar totes",
+        "ACCEPT_ALL": "Acceptar",
+        "REJECT_ALL": "Rebutjar",
         "CUSTOMIZE": "Personalitzar",
         "PREFERENCES": {
             "TITLE": "Preferències de cookies",
-            "DESCRIPTION": "Tria què pot fer servir Filo en aquest dispositiu. Pots canviar la teva elecció quan vulguis amb el botó de cookies que hi ha al peu de cada pàgina.",
+            "DESCRIPTION": "Tria què pot fer servir Filo en aquest dispositiu. Pots canviar la teva elecció quan vulguis amb el botó de cookies de la cantonada.",
             "ALWAYS_ACTIVE": "Sempre actives",
-            "SERVICES": "Serveis: {{services}}",
+            "SERVICES": "Les fan servir: {{services}}",
             "SAVE": "Desar la meva selecció",
             "CLOSE": "Tancar les preferències de cookies",
             "SAVED": "Les teves preferències de cookies s'han desat."

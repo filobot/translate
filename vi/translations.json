@@ -1436,16 +1436,16 @@
         "BANNER": {
             "LABEL": "Thông báo về cookie",
             "TITLE": "Cookie",
-            "DESCRIPTION": "Chúng tôi sử dụng cookie và các công nghệ tương tự cho trò chuyện hỗ trợ, thông báo trạng thái dịch vụ và phân tích. Chúng sẽ ở trạng thái tắt cho đến khi bạn cho phép."
+            "DESCRIPTION": "Chúng tôi sử dụng những cookie mà trang web này cần và, nếu bạn đồng ý, các cookie khác cho trò chuyện hỗ trợ, thông báo trạng thái dịch vụ và phân tích."
         },
-        "ACCEPT_ALL": "Chấp nhận tất cả",
-        "REJECT_ALL": "Từ chối tất cả",
+        "ACCEPT_ALL": "Chấp nhận",
+        "REJECT_ALL": "Từ chối",
         "CUSTOMIZE": "Tùy chỉnh",
         "PREFERENCES": {
             "TITLE": "Tùy chọn cookie",
-            "DESCRIPTION": "Hãy chọn những gì Filo được phép sử dụng trên thiết bị này. Bạn có thể thay đổi lựa chọn bất cứ lúc nào bằng nút cookie ở cuối mỗi trang.",
+            "DESCRIPTION": "Hãy chọn những gì Filo được phép sử dụng trên thiết bị này. Bạn có thể thay đổi lựa chọn bất cứ lúc nào bằng nút cookie ở góc màn hình.",
             "ALWAYS_ACTIVE": "Luôn bật",
-            "SERVICES": "Dịch vụ: {{services}}",
+            "SERVICES": "Được sử dụng bởi: {{services}}",
             "SAVE": "Lưu lựa chọn của tôi",
             "CLOSE": "Đóng tùy chọn cookie",
             "SAVED": "Đã lưu tùy chọn cookie của bạn."

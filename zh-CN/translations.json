@@ -1571,16 +1571,16 @@
         "BANNER": {
             "LABEL": "Cookie 提示",
             "TITLE": "Cookie",
-            "DESCRIPTION": "我们使用 Cookie 及类似技术来提供支持聊天、服务状态通知和分析。在您允许之前，它们将保持关闭。"
+            "DESCRIPTION": "我们使用本网站必需的 Cookie；如果您同意，还会使用其他 Cookie 来提供支持聊天、服务状态通知和分析。"
         },
-        "ACCEPT_ALL": "全部接受",
-        "REJECT_ALL": "全部拒绝",
+        "ACCEPT_ALL": "接受",
+        "REJECT_ALL": "拒绝",
         "CUSTOMIZE": "自定义",
         "PREFERENCES": {
             "TITLE": "Cookie 偏好设置",
-            "DESCRIPTION": "请选择 Filo 可以在此设备上使用的内容。您可以随时通过每个页面底部的 Cookie 按钮更改选择。",
+            "DESCRIPTION": "请选择 Filo 可以在此设备上使用的内容。您可以随时通过角落里的 Cookie 按钮更改选择。",
             "ALWAYS_ACTIVE": "始终启用",
-            "SERVICES": "服务：{{services}}",
+            "SERVICES": "使用方：{{services}}",
             "SAVE": "保存我的选择",
             "CLOSE": "关闭 Cookie 偏好设置",
             "SAVED": "您的 Cookie 偏好设置已保存。"

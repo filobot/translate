@@ -1423,16 +1423,16 @@
     "BANNER": {
       "LABEL": "Cookie notice",
       "TITLE": "Cookies",
-      "DESCRIPTION": "We use cookies and similar technologies for the support chat, the service status notices and analytics. These stay off until you allow them."
+      "DESCRIPTION": "We use the ones this website needs and, if you agree, others for the support chat, the service status notices and analytics."
     },
-    "ACCEPT_ALL": "Accept all",
-    "REJECT_ALL": "Reject all",
+    "ACCEPT_ALL": "Accept",
+    "REJECT_ALL": "Reject",
     "CUSTOMIZE": "Customize",
     "PREFERENCES": {
       "TITLE": "Cookie preferences",
-      "DESCRIPTION": "Choose what Filo may use on this device. You can change your choices at any time with the cookie button at the bottom of every page.",
+      "DESCRIPTION": "Choose what Filo may use on this device. You can change your choices at any time with the cookie button in the corner.",
       "ALWAYS_ACTIVE": "Always active",
-      "SERVICES": "Services: {{services}}",
+      "SERVICES": "Used by: {{services}}",
       "SAVE": "Save my choices",
       "CLOSE": "Close the cookie preferences",
       "SAVED": "Your cookie preferences have been saved."

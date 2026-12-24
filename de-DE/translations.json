@@ -1237,16 +1237,16 @@
         "BANNER": {
             "LABEL": "Cookie-Hinweis",
             "TITLE": "Cookies",
-            "DESCRIPTION": "Wir verwenden Cookies und ähnliche Technologien für den Support-Chat, die Hinweise zum Dienststatus und die Analyse. Sie bleiben deaktiviert, bis Sie sie erlauben."
+            "DESCRIPTION": "Wir verwenden die Cookies, die diese Website benötigt, und, wenn Sie einverstanden sind, weitere für den Support-Chat, die Hinweise zum Dienststatus und die Analyse."
         },
-        "ACCEPT_ALL": "Alle akzeptieren",
-        "REJECT_ALL": "Alle ablehnen",
+        "ACCEPT_ALL": "Akzeptieren",
+        "REJECT_ALL": "Ablehnen",
         "CUSTOMIZE": "Anpassen",
         "PREFERENCES": {
             "TITLE": "Cookie-Einstellungen",
-            "DESCRIPTION": "Wählen Sie, was Filo auf diesem Gerät verwenden darf. Sie können Ihre Auswahl jederzeit über die Cookie-Schaltfläche am unteren Rand jeder Seite ändern.",
+            "DESCRIPTION": "Wählen Sie, was Filo auf diesem Gerät verwenden darf. Sie können Ihre Auswahl jederzeit über die Cookie-Schaltfläche in der Ecke ändern.",
             "ALWAYS_ACTIVE": "Immer aktiv",
-            "SERVICES": "Dienste: {{services}}",
+            "SERVICES": "Verwendet von: {{services}}",
             "SAVE": "Auswahl speichern",
             "CLOSE": "Cookie-Einstellungen schließen",
             "SAVED": "Ihre Cookie-Einstellungen wurden gespeichert."

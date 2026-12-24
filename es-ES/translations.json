@@ -1286,17 +1286,17 @@
         "BANNER": {
             "LABEL": "Aviso de cookies",
             "TITLE": "Cookies",
-            "DESCRIPTION": "Usamos cookies y tecnologías similares para el chat de soporte, los avisos de estado del servicio y la analítica. Permanecen desactivadas hasta que las permitas."
+            "DESCRIPTION": "Usamos las que esta web necesita y, si te parece bien, otras para el chat de soporte, los avisos de estado del servicio y las estadísticas."
         },
-        "ACCEPT_ALL": "Aceptar todo",
-        "REJECT_ALL": "Rechazar todo",
+        "ACCEPT_ALL": "Aceptar",
+        "REJECT_ALL": "Rechazar",
         "CUSTOMIZE": "Personalizar",
         "PREFERENCES": {
             "TITLE": "Preferencias de cookies",
-            "DESCRIPTION": "Elige qué puede usar Filo en este dispositivo. Puedes cambiar tu elección cuando quieras con el botón de cookies que hay al pie de cada página.",
+            "DESCRIPTION": "Elige qué puede usar Filo en este dispositivo. Puedes cambiarlo cuando quieras con el botón de la galleta, en la esquina.",
             "ALWAYS_ACTIVE": "Siempre activas",
-            "SERVICES": "Servicios: {{services}}",
-            "SAVE": "Guardar mi selección",
+            "SERVICES": "Las usa: {{services}}",
+            "SAVE": "Guardar mi elección",
             "CLOSE": "Cerrar las preferencias de cookies",
             "SAVED": "Tus preferencias de cookies se han guardado."
         },
