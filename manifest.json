@@ -5,9 +5,7 @@
     "wikiCode": "en",
     "flag": "🇺🇸",
     "default": true,
-    "contributors": [
-      "266103595949096960"
-    ]
+    "contributors": ["266103595949096960"]
   },
   {
     "name": "es-ES",
@@ -15,9 +13,7 @@
     "wikiCode": "es",
     "flag": "🇪🇸",
     "default": false,
-    "contributors": [
-      "266103595949096960"
-    ]
+    "contributors": ["266103595949096960"]
   },
   {
     "name": "ja-JP",
@@ -25,9 +21,7 @@
     "wikiCode": null,
     "flag": "🇯🇵",
     "default": false,
-    "contributors": [
-      "266103595949096960"
-    ]
+    "contributors": ["266103595949096960"]
   },
   {
     "name": "ca-ES",
@@ -35,9 +29,7 @@
     "wikiCode": null,
     "flag": "🇪🇸",
     "default": false,
-    "contributors": [
-      "661241315891085314"
-    ]
+    "contributors": ["661241315891085314"]
   },
   {
     "name": "fr-FR",
@@ -45,10 +37,7 @@
     "wikiCode": null,
     "flag": "🇫🇷",
     "default": false,
-    "contributors": [
-      "510524491126800405",
-      "777947717024088106"
-    ]
+    "contributors": ["510524491126800405", "777947717024088106"]
   },
   {
     "name": "zh-CN",
@@ -56,9 +45,7 @@
     "wikiCode": null,
     "flag": "🇨🇳",
     "default": false,
-    "contributors": [
-      "266103595949096960"
-    ]
+    "contributors": ["266103595949096960"]
   },
   {
     "name": "de-DE",
@@ -66,8 +53,6 @@
     "wikiCode": null,
     "flag": "🇩🇪",
     "default": false,
-    "contributors": [
-      "266103595949096960"
-    ]
+    "contributors": ["266103595949096960"]
   }
 ]
