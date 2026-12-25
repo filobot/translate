@@ -14,5 +14,69 @@
     "flag": "🇪🇸",
     "default": false,
     "contributors": ["266103595949096960"]
+  },
+  {
+    "name": "ca-ES",
+    "nativeName": "Català",
+    "wikiCode": null,
+    "flag": "🇪🇸",
+    "default": false,
+    "contributors": ["266103595949096960"]
+  },
+  {
+    "name": "de-DE",
+    "nativeName": "Deutsch",
+    "wikiCode": null,
+    "flag": "🇩🇪",
+    "default": false,
+    "contributors": ["266103595949096960"]
+  },
+  {
+    "name": "fr-FR",
+    "nativeName": "Français",
+    "wikiCode": null,
+    "flag": "🇫🇷",
+    "default": false,
+    "contributors": ["266103595949096960"]
+  },
+  {
+    "name": "tr-TR",
+    "nativeName": "Türkçe",
+    "wikiCode": null,
+    "flag": "🇹🇷",
+    "default": false,
+    "contributors": ["266103595949096960"]
+  },
+  {
+    "name": "vi-VN",
+    "nativeName": "Tiếng Việt",
+    "wikiCode": null,
+    "flag": "🇻🇳",
+    "default": false,
+    "contributors": ["266103595949096960"]
+  },
+  {
+    "name": "ja-JP",
+    "nativeName": "日本語",
+    "wikiCode": null,
+    "flag": "🇯🇵",
+    "default": false,
+    "contributors": ["266103595949096960"]
+  },
+  {
+    "name": "zh-CN",
+    "nativeName": "简体中文",
+    "wikiCode": null,
+    "flag": "🇨🇳",
+    "default": false,
+    "contributors": ["266103595949096960"]
+  },
+  {
+    "name": "zh-TW",
+    "nativeName": "繁體中文",
+    "wikiCode": null,
+    "flag": "🇹🇼",
+    "default": false,
+    "contributors": ["266103595949096960"]
   }
 ]

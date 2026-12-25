@@ -23,12 +23,17 @@
     "ALL": "All",
     "MORE": "Show more",
     "LESS": "Decrease",
+    "INCREASE": "Increase",
     "BACK": "Back"
   },
   "TIME": {
     "MOMENT": "less than a minute",
     "NOW": "just now",
-    "AGO": "{{span}} ago"
+    "AGO": "{{span}} ago",
+    "DAYS": "{{count}} d",
+    "HOURS": "{{count}} h",
+    "MINUTES": "{{count}} min",
+    "SECONDS": "{{count}} s"
   },
   "PREFS": {
     "LANGUAGE": "Language",
@@ -1628,7 +1633,7 @@
     "STATUS_INTERNAL_RECORD": "It uses something internal, so it cannot be shown",
     "STATUS_LIMIT_REACHED": "There is no room for more",
     "STATUS_MAINTENANCE_FINISHED": "This maintenance has already finished",
-    "STATUS_MAINTENANCE_NOT_RUNNING": "This maintenance has not started",
+    "STATUS_MAINTENANCE_NOT_RUNNING": "That phase does not match the time of this maintenance",
     "STATUS_MESSAGE_NOT_SENT": "The message could not be sent",
     "STATUS_NOT_CONFIGURED": "The server is not configured for this yet",
     "STATUS_ORIGIN_INVALID": "This address cannot change anything",

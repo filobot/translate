@@ -23,12 +23,17 @@
     "ALL": "Todos",
     "MORE": "Ver más",
     "LESS": "Disminuir",
+    "INCREASE": "Aumentar",
     "BACK": "Atrás"
   },
   "TIME": {
     "MOMENT": "menos de un minuto",
     "NOW": "ahora mismo",
-    "AGO": "hace {{span}}"
+    "AGO": "hace {{span}}",
+    "DAYS": "{{count}} d",
+    "HOURS": "{{count}} h",
+    "MINUTES": "{{count}} min",
+    "SECONDS": "{{count}} s"
   },
   "PREFS": {
     "LANGUAGE": "Idioma",
@@ -1628,7 +1633,7 @@
     "STATUS_INTERNAL_RECORD": "Usa algo interno, así que no se puede mostrar",
     "STATUS_LIMIT_REACHED": "No caben más",
     "STATUS_MAINTENANCE_FINISHED": "Este mantenimiento ya ha terminado",
-    "STATUS_MAINTENANCE_NOT_RUNNING": "Este mantenimiento no ha empezado",
+    "STATUS_MAINTENANCE_NOT_RUNNING": "Esa fase no corresponde a la hora de este mantenimiento",
     "STATUS_MESSAGE_NOT_SENT": "No se ha podido enviar el mensaje",
     "STATUS_NOT_CONFIGURED": "El servidor aún no está configurado para esto",
     "STATUS_ORIGIN_INVALID": "Desde esta dirección no se puede cambiar nada",
