@@ -6,7 +6,29 @@
         "GETTING_STARTED": "Getting started",
         "DOCUMENTATION": "Documentation",
         "DISCORD_SERVER": "Discord server",
-        "GO_HOME": "Go home"
+        "GO_HOME": "Go home",
+        "CONTINUE": "Tiếp tục"
+    },
+    "A11Y": {
+        "SKIP_TO_CONTENT": "Chuyển đến nội dung",
+        "PAUSE_ANIMATIONS": "Tạm dừng hiệu ứng động",
+        "RESUME_ANIMATIONS": "Tiếp tục hiệu ứng động",
+        "LANGUAGE": "Ngôn ngữ",
+        "MENU": "Menu",
+        "CLOSE_MENU": "Đóng menu",
+        "MAIN_NAVIGATION": "Chính",
+        "HOME_LOGO": "Filo.gg, trang chủ",
+        "LOADING": "Đang tải",
+        "SKIP_LOADING": "Bỏ qua hiệu ứng tải trang",
+        "INCLUDED": "Có bao gồm",
+        "NOT_INCLUDED": "Không bao gồm",
+        "PREVIOUS": "Trước",
+        "NEXT": "Tiếp theo",
+        "PREVIOUS_REVIEW": "Đánh giá trước",
+        "NEXT_REVIEW": "Đánh giá tiếp theo"
+    },
+    "TOPBAR": {
+        "DISCORD_ONLINE": "Discord trực tuyến"
     },
     "FEATURES": {
         "ANTI_MASS_MENTIONS": {
@@ -377,7 +399,10 @@
                 "SECOND_PARAGRAPH": "Depending on what is described below, third parties may provide registration and authentication services. In this case, Filo will be able to access some Data, stored by these third-party services, for registration or identification purposes.",
                 "DISCORD_AUTH": {
                     "TITLE": "Discord Authentication (Discord Inc.)",
-                    "FIST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network."
+                    "FIST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
+                    "FIRST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
+                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
                 }
             },
             "REMARKETING_AND_BEHAVIORAL_TARGETING": {
@@ -404,7 +429,9 @@
                 "SECOND_PARAGRAPH": "This results in the Users' Data flowing through these services, potentially resulting in the retention of this Data.",
                 "GOOGLE_TAG_MANAGER": {
                     "TITLE": "Google Tag Manager (Google LLC)",
-                    "FIRST_PARAGRAPH": "Google Tag Manager is a tag management service provided by Google LLC."
+                    "FIRST_PARAGRAPH": "Google Tag Manager is a tag management service provided by Google LLC.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
+                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
                 }
             },
             "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
@@ -677,7 +704,8 @@
             "THIRD_PARAGRAPH": "For example, while Cookies can be used on both web and mobile browsers, it would be inaccurate to talk about Cookies in the context of mobile apps as they are a browser-based Tracker. For this reason, within this document, the term Cookies is only used where it is specifically meant to indicate that particular type of Tracker.",
             "FOURTH_PARAGRAPH": "Some of the purposes for which Trackers are used may also require the User's consent. Whenever consent is given, it can be freely withdrawn at any time following the instructions provided in this document.",
             "FIFTH_PARAGRAPH": "This Website only uses Trackers that enable services provided by a third-party (so-called \"third-party\" Trackers). Unless otherwise specified within this document, third-party providers may access their Trackers.",
-            "SIXTH_PARAGRAPH": "The validity and expiration periods of third-party Cookies and other similar Trackers may vary depending on the lifetime set by the relevant provider."
+            "SIXTH_PARAGRAPH": "The validity and expiration periods of third-party Cookies and other similar Trackers may vary depending on the lifetime set by the relevant provider.",
+            "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner."
         },
         "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner.",
         "ACTIVITIES_STRICTLY_NECESSARY": {
@@ -845,6 +873,7 @@
         "HOME": "Home",
         "INVITE": "Invite",
         "DOCUMENTATION": "Documentation",
+        "DOCS": "Tài liệu",
         "CONTACT": "Contact",
         "DISCORD_SERVER": "Discord server",
         "THANKS": "Thanks",
@@ -862,14 +891,25 @@
         "YOUTUBE": "YouTube",
         "CONTACT_US": "Contact us",
         "REVIEW": "Review",
-        "APP_DIRECTORY": "App directory"
+        "APP_DIRECTORY": "App directory",
+        "PLANS": "Gói dịch vụ",
+        "ABOUT": "Về chúng tôi",
+        "BRAND": "Thương hiệu",
+        "SUPPORT": "Hỗ trợ",
+        "AUTO_MODERATION": "Kiểm duyệt tự động"
     },
     "FOOTER": {
         "ABOUT_FILO": "About Filo",
         "HELPFUL_LINKS": "Helpful links",
         "IMPORTANT_LINKS": "Important links",
         "ABOUT_FILO_DESCRIPTION": "Filo is a powerful multipurpose Discord bot serving Discord guilds since 2019. Featuring a wide range of admin and moderation modules to make things easier for you",
-        "COPYRIGHT": "Filobot © {{year}}. All rights reserved"
+        "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
+        "FILO": "Filo"
+    },
+    "PREFERENCES": {
+        "TITLE": "Tùy chọn",
+        "ANIMATIONS": "Hiệu ứng động",
+        "ANIMATIONS_HINT": "Chuyển động và hiệu ứng của trang web"
     },
     "META": {
         "DEFAULT": {
@@ -911,6 +951,31 @@
             "DESCRIPTION": "Stay updated on the latest news, feature releases, and community highlights with Filo's blog, your go-to source for all things Discord.",
             "ABSTRACT": "Stay informed about the latest news, feature releases, and community highlights with Filo's blog, your ultimate source for all things Discord.",
             "KEYWORDS": "discord news, feature releases, community highlights, discord bot updates, blog posts, discord community, discord bot features, discord bot news, discord bot community"
+        },
+        "PLANS": {
+            "DESCRIPTION": "Bạn có thể dùng Filo miễn phí. Hãy so sánh gói miễn phí với Filo Premium và xem gói đăng ký mang lại thêm những gì cho cộng đồng Discord của bạn.",
+            "ABSTRACT": "So sánh gói miễn phí của Filo với gói đăng ký premium và chọn gói phù hợp với cộng đồng Discord của bạn.",
+            "KEYWORDS": "gói filo, filo premium, giá bot discord, bot discord miễn phí, bot discord premium, gói đăng ký bot kiểm duyệt, gói đăng ký filo"
+        },
+        "ABOUT": {
+            "DESCRIPTION": "Làm quen với Filo, bot Discord đa năng đã đồng hành cùng các cộng đồng Discord từ năm 2019 với hàng loạt mô-đun quản trị và kiểm duyệt.",
+            "ABSTRACT": "Tìm hiểu Filo là gì, đang phục vụ bao nhiêu cộng đồng và người dùng, và cách liên hệ với đội ngũ đứng sau Filo.",
+            "KEYWORDS": "về filo, bot filo, đội ngũ filo, bot discord từ 2019, bot discord đa năng, bot kiểm duyệt, cộng đồng discord, thống kê filo"
+        },
+        "AUTO_MODERATION": {
+            "DESCRIPTION": "Tự động hóa việc giữ an toàn và trật tự cho cộng đồng Discord của bạn với tính năng Kiểm duyệt tự động của Filo: chọn các bộ lọc phù hợp với nội quy và duy trì một môi trường thân thiện.",
+            "ABSTRACT": "Tìm hiểu cách tính năng Kiểm duyệt tự động của Filo thay bạn thực thi nguyên tắc cộng đồng và những tính năng nào phối hợp cùng tính năng này.",
+            "KEYWORDS": "kiểm duyệt tự động filo, kiểm duyệt tự động discord, bot automod discord, bộ lọc kiểm duyệt, chống spam discord, an toàn cộng đồng discord, bot kiểm duyệt discord"
+        },
+        "BRAND": {
+            "DESCRIPTION": "Tài nguyên thương hiệu của Filo: logo, biểu tượng, màu sắc và kiểu chữ, kèm hướng dẫn sử dụng.",
+            "ABSTRACT": "Khám phá logo, biểu tượng, màu thương hiệu và phông chữ của Filo, đồng thời tìm hiểu cách sử dụng cho đúng.",
+            "KEYWORDS": "thương hiệu filo, logo filo, biểu tượng filo, hướng dẫn thương hiệu, màu thương hiệu, phông chữ filo, tài nguyên thương hiệu, nhận diện thương hiệu bot discord"
+        },
+        "CONTACT": {
+            "DESCRIPTION": "Bạn có câu hỏi, ý tưởng hay đề xuất về Filo? Hãy nhắn cho đội ngũ Filo, hoặc ghé máy chủ Discord của chúng tôi để được trả lời nhanh.",
+            "ABSTRACT": "Liên hệ với đội ngũ Filo: hãy gửi tin nhắn hoặc tham gia máy chủ Discord của chúng tôi để được hỗ trợ nhanh cho cộng đồng của bạn.",
+            "KEYWORDS": "liên hệ filo, hỗ trợ filo, trợ giúp bot filo, hỗ trợ bot discord, server discord filo, email filo, liên hệ bot kiểm duyệt"
         }
     },
     "HERO": {
@@ -978,11 +1043,79 @@
     },
     "REVIEWS": {
         "TITLE": "What our users are saying",
-        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide"
+        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide",
+        "READ_MORE": "Đọc thêm",
+        "CLOSE": "Đóng đánh giá"
     },
     "READY": {
         "TITLE": "Ready to unlock the full potential of your community?",
         "DESCRIPTION": "Invite Filo today to supercharge your Discord experience with powerful moderation and community-enhancing features"
+    },
+    "PLANS": {
+        "TITLE": "Gói dịch vụ",
+        "DESCRIPTION": "Bạn có thể dùng Filo miễn phí. Gói đăng ký premium mở khóa thêm tính năng và giúp chúng tôi giữ cho Filo luôn hoạt động.",
+        "BILLING_PERIOD": "Chu kỳ thanh toán",
+        "MONTHLY": "Hằng tháng",
+        "YEARLY": "Hằng năm",
+        "MOST_POPULAR": "Phổ biến nhất",
+        "SUBSCRIBE": "Đăng ký",
+        "FREE": {
+            "NAME": "Filo",
+            "TAGLINE": "Mọi thứ bạn cần để kiểm duyệt cộng đồng của mình",
+            "PRICE_NOTE": "Miễn phí"
+        },
+        "PREMIUM": {
+            "NAME": "Filo Premium",
+            "TAGLINE": "Thể hiện sự ủng hộ của bạn dành cho Filo",
+            "PER_MONTH": "mỗi tháng · chưa bao gồm VAT",
+            "PER_YEAR": "mỗi năm · chưa bao gồm VAT",
+            "PRICE_PER_MONTH": "{{price}} mỗi tháng",
+            "PRICE_AT_CHECKOUT": "Giá sẽ hiển thị khi thanh toán"
+        },
+        "PERKS": {
+            "REPORTS_AND_LOGS": "Báo cáo và nhật ký",
+            "WELCOMES_AND_FAREWELLS": "Chào mừng và tạm biệt",
+            "WELCOMES_AND_COUNTER": "Chào mừng, tạm biệt và bộ đếm thành viên",
+            "EVERYTHING_BEFORE": "Mọi thứ có trong gói trước",
+            "ROLE": "Vai trò tượng trưng trong máy chủ của chúng tôi",
+            "NICKNAME": "Biệt danh tùy chỉnh trong máy chủ của chúng tôi",
+            "EMOJIS": "Sử dụng emoji bên ngoài trong máy chủ của chúng tôi",
+            "MORE": "Sớm thôi™ sẽ có thêm"
+        },
+        "COMPARE": {
+            "TITLE": "So sánh các gói",
+            "DESCRIPTION": "Nhìn qua là biết mỗi gói có những gì",
+            "SWIPE": "Vuốt ngang bảng để xem cả hai gói",
+            "FEATURES": "Tính năng",
+            "PRICE": "Giá"
+        },
+        "FAQ": {
+            "TITLE": "Câu hỏi về các gói",
+            "DESCRIPTION": "Những điểm chính trong Điều khoản bán hàng của chúng tôi, ngắn gọn và dễ hiểu",
+            "QUESTIONS": {
+                "FREE": {
+                    "QUESTION": "Filo có miễn phí không?",
+                    "ANSWER": "Có. Bạn có thể dùng Filo miễn phí, nhưng chúng tôi cũng có gói đăng ký premium giúp mở khóa thêm tính năng."
+                },
+                "CANCEL": {
+                    "QUESTION": "Tôi có thể hủy bất cứ lúc nào không?",
+                    "ANSWER": "Có. Bạn có thể hủy gói đăng ký bất cứ lúc nào và vẫn giữ quyền truy cập dịch vụ cho đến hết kỳ đăng ký."
+                },
+                "RENEWAL": {
+                    "QUESTION": "Gói đăng ký có tự gia hạn không?",
+                    "ANSWER": "Có. Gói đăng ký sẽ tự động gia hạn thêm một kỳ có cùng thời hạn với kỳ đăng ký ban đầu, trừ khi bạn hủy trước khi kỳ đăng ký kết thúc."
+                },
+                "REFUND": {
+                    "QUESTION": "Tôi có thể yêu cầu hoàn tiền không?",
+                    "ANSWER": "Gói đăng ký có thể được hoàn tiền trong vòng 5 ngày kể từ ngày mua. Việc hoàn tiền không được đảm bảo và do Filo toàn quyền quyết định."
+                }
+            },
+            "TERMS_NOTE": "Mọi khoản ủng hộ đều tuân theo <strong><a href=\"/terms-of-sales\">Điều khoản bán hàng</a></strong>."
+        },
+        "CLOSING": {
+            "TITLE": "Bạn vẫn còn thắc mắc?",
+            "DESCRIPTION": "Hãy nhắn cho chúng tôi hoặc ghé máy chủ Discord của Filo, chúng tôi sẽ giúp bạn lựa chọn"
+        }
     },
     "THANKS": {
         "TITLE": "Welcome to the Filo's community!",
@@ -1105,6 +1238,232 @@
             "FIRST_PARAGRAPH": "Subscriptions can be refunded within 5 days of the purchase date. Keep in mind that refunds are not guaranteed and are subject to the sole discretion of Filo.",
             "SECOND_PARAGRAPH": "Filo reserves the right to refuse a refund request if we find that the request is fraudulent or if we find that the user is abusing the refund policy.",
             "THIRD_PARAGRAPH": "Refunds are a One-Time-Only offer. If you request a refund for a subscription, you will not be able to request a refund for the same subscription again."
+        }
+    },
+    "ABOUT": {
+        "DESCRIPTION": "Đồng hành cùng các cộng đồng Discord từ năm {{year}}",
+        "MODULES": "Tùy chỉnh linh hoạt, đa ngôn ngữ, báo cáo, nhật ký, chào mừng và tạm biệt, bộ đếm thành viên, chống lời mời, kiểm duyệt tự động và chống lách luật.",
+        "FIGURES": {
+            "TITLE": "Filo qua những con số",
+            "SINCE": "Từ năm"
+        },
+        "TEAM": {
+            "TITLE": "Đội ngũ",
+            "DESCRIPTION": "Những con người đứng sau Filo",
+            "OTHERS": "Các thành viên còn lại",
+            "VIEW_PROFILE": "Xem hồ sơ",
+            "SINCE": "Tham gia đội ngũ từ năm {{year}}",
+            "ROLES": {
+                "PENDING": "[Vai trò]"
+            },
+            "BIOS": {
+                "PENDING": "[Tiểu sử ngắn: họ là ai, làm gì tại Filo và yêu thích điều gì.]"
+            }
+        },
+        "CLOSING": {
+            "TITLE": "Bạn muốn tìm hiểu thêm?",
+            "DESCRIPTION": "Hãy nhắn cho chúng tôi: chúng tôi rất thích trò chuyện với các cộng đồng đang dùng Filo"
+        }
+    },
+    "FEATURE_DETAIL": {
+        "BREADCRUMB": "Đường dẫn",
+        "HOW_IT_WORKS": "Cách hoạt động",
+        "PLAY_VIDEO": "Phát video",
+        "MORE_FEATURES": "Các tính năng khác",
+        "RELATED": {
+            "TITLE": "Các lớp bảo vệ liên quan",
+            "LABEL": "Tính năng liên quan"
+        },
+        "GALLERY": {
+            "TITLE": "Trông như thế này đây",
+            "DESCRIPTION": "Ảnh chụp màn hình phần cài đặt và Filo khi đang hoạt động"
+        },
+        "AUTO_MODERATION": {
+            "HOW_IT_WORKS": "Filo cho phép bạn tùy chỉnh cài đặt kiểm duyệt sao cho phù hợp với nội quy và nhu cầu của cộng đồng. Bạn có thể tinh chỉnh các bộ lọc và cài đặt để duy trì một môi trường an toàn và thân thiện.",
+            "RELATED_DESCRIPTION": "Các tính năng khác của Filo phối hợp cùng kiểm duyệt tự động",
+            "STEPS": {
+                "INVITE": "<strong>Mời Filo</strong> vào cộng đồng của bạn và làm theo các bước hướng dẫn.",
+                "FILTERS": "<strong>Chọn các bộ lọc</strong> phù hợp với nội quy của bạn.",
+                "SETTINGS": "<strong>Điều chỉnh cài đặt</strong> bất cứ khi nào cộng đồng của bạn thay đổi."
+            }
+        }
+    },
+    "BRAND": {
+        "TITLE": "Thương hiệu",
+        "DESCRIPTION": "Mọi thứ bạn cần khi nói về Filo: logo, biểu tượng, màu sắc và kiểu chữ, sẵn sàng để sử dụng.",
+        "DOWNLOAD_KIT": "Tải bộ nhận diện",
+        "DOWNLOAD_LOGO": "Tải logo",
+        "ANIMATION": "Biểu tượng Filo đang tự vẽ thành hình",
+        "VARIANTS": {
+            "SKY_ON_DARK": "Xanh dương nhạt trên nền tối",
+            "WHITE_ON_SKY": "Trắng trên nền xanh dương nhạt",
+            "DARK_ON_WHITE": "Xanh dương đậm trên nền trắng",
+            "BLACK_ON_WHITE": "Đen trên nền trắng",
+            "WHITE_ON_BLACK": "Trắng trên nền đen"
+        },
+        "LOGO": {
+            "TITLE": "Logo của chúng tôi",
+            "DESCRIPTION": "Phiên bản chính của thương hiệu. Hãy dùng bất cứ khi nào có đủ chỗ",
+            "ALT": "Logo Filo",
+            "DOWNLOAD": "Tải logo ({{variant}}) dạng PNG"
+        },
+        "MARK": {
+            "TITLE": "Biểu tượng của chúng tôi",
+            "DESCRIPTION": "Phiên bản thu gọn, dành cho ảnh đại diện, icon ứng dụng và những không gian nhỏ",
+            "ALT": "Biểu tượng Filo",
+            "DOWNLOAD": "Tải biểu tượng ({{variant}}) dạng PNG"
+        },
+        "SPACING": {
+            "TITLE": "Khoảng cách an toàn",
+            "DESCRIPTION": "Luôn để trống vùng được đánh dấu xung quanh logo và biểu tượng. Không để chữ, hình ảnh hay đường viền nào lấn vào vùng này",
+            "LOGO_ALT": "Logo Filo cùng vùng an toàn xung quanh",
+            "MARK_ALT": "Biểu tượng Filo cùng vùng an toàn xung quanh",
+            "MEASURE": "<strong>x</strong> = {{measure}}"
+        },
+        "COLORS": {
+            "TITLE": "Màu sắc",
+            "DESCRIPTION": "Nhấn vào một màu để sao chép mã màu",
+            "DESCRIPTION_STATIC": "Các màu của thương hiệu và mã màu tương ứng",
+            "COPIED": "Đã sao chép {{name}} {{hex}}",
+            "COPY_FAILED": "Không thể sao chép {{name}}. Mã màu là {{hex}}",
+            "NAMES": {
+                "LIGHT_BLUE": "Xanh dương nhạt",
+                "DARK_BLUE": "Xanh dương đậm",
+                "WHITE": "Trắng",
+                "BLACK": "Đen"
+            },
+            "COPY": "Sao chép mã HEX"
+        },
+        "TYPOGRAPHY": {
+            "TITLE": "Kiểu chữ",
+            "DESCRIPTION": "Hai họ phông chữ: một họ cá tính cho tiêu đề và một họ thân thiện, dễ đọc cho văn bản",
+            "HEADINGS": {
+                "LABEL": "Tiêu đề",
+                "WEIGHTS": "Độ đậm 900, 800 và 700"
+            },
+            "TEXT": {
+                "LABEL": "Văn bản",
+                "WEIGHTS": "Độ đậm 400 và 700"
+            }
+        },
+        "MISUSE": {
+            "TITLE": "Những điều cần tránh",
+            "DESCRIPTION": "Để Filo luôn được nhận diện một cách nhất quán",
+            "DISTORT": "Không làm biến dạng",
+            "ROTATE": "Không xoay",
+            "RECOLOR": "Không đổi màu",
+            "LOW_CONTRAST": "Không dùng khi độ tương phản thấp"
+        }
+    },
+    "CONTACT": {
+        "TITLE": "Liên hệ",
+        "DESCRIPTION": "Bạn có câu hỏi, ý tưởng hay đề xuất? Hãy nhắn cho chúng tôi, tin nhắn nào chúng tôi cũng đọc.",
+        "ASIDE": {
+            "TITLE": "Trò chuyện chút nhé?",
+            "DESCRIPTION": "Để được trả lời nhanh, tốt nhất bạn nên ghé máy chủ Discord của chúng tôi.",
+            "STATUS": "Xem trạng thái dịch vụ"
+        },
+        "FORM": {
+            "LABEL": "Biểu mẫu liên hệ",
+            "REQUIRED_NOTE": "Trường bắt buộc",
+            "STEPS": {
+                "YOU": "Bạn",
+                "MESSAGE": "Tin nhắn của bạn"
+            },
+            "OPTIONAL": "(không bắt buộc)",
+            "NAME": {
+                "LABEL": "Tên",
+                "PLACEHOLDER": "Chúng tôi nên gọi bạn là gì",
+                "ERROR": "Vui lòng nhập tên của bạn."
+            },
+            "DISCORD": {
+                "LABEL": "Tên người dùng Discord",
+                "PLACEHOLDER": "ten_cua_ban"
+            },
+            "EMAIL": {
+                "LABEL": "Địa chỉ email",
+                "PLACEHOLDER": "tencuaban@example.com",
+                "ERROR": "Vui lòng nhập địa chỉ email hợp lệ, ví dụ: tencuaban@example.com.",
+                "HINT": "Chúng tôi sẽ trả lời bạn qua địa chỉ này."
+            },
+            "SUBJECT": {
+                "LABEL": "Chủ đề",
+                "PLACEHOLDER": "Điều bạn muốn trao đổi",
+                "ERROR": "Hãy cho chúng tôi biết bạn muốn trao đổi về điều gì."
+            },
+            "MESSAGE": {
+                "LABEL": "Tin nhắn",
+                "PLACEHOLDER": "Cứ thong thả nhé",
+                "ERROR": "Vui lòng nhập nội dung tin nhắn."
+            },
+            "CONSENT": {
+                "LABEL": "Tôi đã đọc và đồng ý với <strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Chính sách quyền riêng tư</a></strong>",
+                "ERROR": "Vui lòng đánh dấu vào ô này để có thể gửi."
+            },
+            "TERMS": {
+                "LABEL": "Tôi đã đọc và đồng ý với <strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Điều khoản dịch vụ</a></strong>",
+                "ERROR": "Vui lòng đánh dấu vào ô này để có thể gửi."
+            },
+            "CHALLENGE": {
+                "ERROR": "Vui lòng hoàn tất bước kiểm tra để có thể gửi.",
+                "BROKEN": "Không tải được bước kiểm tra. Hãy xem trình duyệt của bạn có đang chặn Cloudflare hay không."
+            },
+            "NEXT": "Tiếp theo",
+            "BACK": "Quay lại",
+            "SEND": "Gửi",
+            "INVALID": "Chưa gửi được: hãy kiểm tra các trường được đánh dấu.",
+            "SEND_FAILED": "Chúng tôi không gửi được tin nhắn của bạn. Nội dung bạn viết vẫn còn ở đây: hãy thử lại, hoặc nhắn cho chúng tôi qua <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">máy chủ Discord</a>.",
+            "MAIL_FAILED": "Chúng tôi không mở được ứng dụng email của bạn. Nội dung bạn viết vẫn còn ở đây: hãy gửi email đến <a href=\"mailto:{{email}}\">{{email}}</a>, hoặc ghé <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">máy chủ Discord</a> của chúng tôi."
+        },
+        "SENDING": "Đang gửi tin nhắn của bạn…",
+        "SENT": {
+            "TITLE": "Đã gửi tin nhắn!",
+            "DESCRIPTION": "Cảm ơn bạn đã nhắn cho chúng tôi. Chúng tôi đã nhận được tin nhắn của bạn.",
+            "AGAIN": "Gửi tin nhắn khác"
+        },
+        "MAIL": {
+            "TITLE": "Đã mở ứng dụng email của bạn",
+            "DESCRIPTION": "Tin nhắn của bạn đã nằm sẵn ở đó, chỉ chờ gửi đi. Trang này chưa gửi đi bất cứ thứ gì: hãy nhấn gửi trong ứng dụng email của bạn để hoàn tất.",
+            "NOTHING": "Không thấy gì mở ra? Hãy gửi email đến <a href=\"mailto:{{email}}\">{{email}}</a>, hoặc ghé <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">máy chủ Discord</a> của chúng tôi.",
+            "BACK": "Quay lại biểu mẫu"
+        },
+        "HELP": {
+            "TITLE": "Biết đâu đã có sẵn câu trả lời",
+            "DESCRIPTION": "Trước khi nhắn, hãy xem qua tài liệu và các câu hỏi thường gặp",
+            "FAQ": "Câu hỏi thường gặp"
+        }
+    },
+    "CONSENT": {
+        "BANNER": {
+            "LABEL": "Thông báo về cookie",
+            "TITLE": "Cookie",
+            "DESCRIPTION": "Chúng tôi sử dụng những cookie mà trang web này cần và, nếu bạn đồng ý, các cookie khác cho thông báo trạng thái dịch vụ và phân tích."
+        },
+        "ACCEPT_ALL": "Chấp nhận",
+        "REJECT_ALL": "Từ chối",
+        "CUSTOMIZE": "Tùy chỉnh",
+        "PREFERENCES": {
+            "TITLE": "Tùy chọn cookie",
+            "DESCRIPTION": "Hãy chọn những gì Filo được phép sử dụng trên thiết bị này. Bạn có thể thay đổi lựa chọn bất cứ lúc nào bằng nút cookie ở góc màn hình.",
+            "ALWAYS_ACTIVE": "Luôn bật",
+            "SERVICES": "Được sử dụng bởi: {{services}}",
+            "SAVE": "Lưu lựa chọn của tôi",
+            "CLOSE": "Đóng tùy chọn cookie",
+            "SAVED": "Đã lưu tùy chọn cookie của bạn."
+        },
+        "CATEGORIES": {
+            "NECESSARY": {
+                "NAME": "Cần thiết",
+                "DESCRIPTION": "Giúp trang web hoạt động và được bảo vệ, đồng thời ghi nhớ ngôn ngữ, lựa chọn cookie và việc bạn có tạm dừng hiệu ứng động hay không. Không thể tắt."
+            },
+            "STATUS": {
+                "NAME": "Thông báo trạng thái dịch vụ",
+                "DESCRIPTION": "Hiển thị thông báo khi Filo gặp sự cố hoặc có lịch bảo trì."
+            },
+            "ANALYTICS": {
+                "NAME": "Phân tích",
+                "DESCRIPTION": "Đo lượt truy cập và cách trang web được sử dụng để chúng tôi có thể cải thiện."
+            }
         }
     }
 }
