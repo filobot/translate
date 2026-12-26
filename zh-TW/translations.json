@@ -343,6 +343,7 @@
         "HOME": "Home",
         "INVITE": "Invite",
         "DOCUMENTATION": "Documentation",
+        "DOCS": "文件",
         "CONTACT": "Contact",
         "DISCORD_SERVER": "Discord server",
         "THANKS": "Thanks",
@@ -1461,7 +1462,7 @@
         "BANNER": {
             "LABEL": "Cookie 通知",
             "TITLE": "Cookie",
-            "DESCRIPTION": "我們使用本網站必要的 Cookie；如果您同意，還會使用其他 Cookie 來提供支援聊天、服務狀態通知與分析。"
+            "DESCRIPTION": "我們使用本網站必要的 Cookie；如果您同意，還會使用其他 Cookie 來提供服務狀態通知與分析。"
         },
         "ACCEPT_ALL": "接受",
         "REJECT_ALL": "拒絕",
@@ -1479,10 +1480,6 @@
             "NECESSARY": {
                 "NAME": "必要",
                 "DESCRIPTION": "讓網站維持運作並受到保護，並記住您的語言、Cookie 選擇，以及您是否暫停了動畫。無法關閉。"
-            },
-            "CHAT": {
-                "NAME": "支援聊天",
-                "DESCRIPTION": "顯示即時聊天，方便您與我們的支援團隊交談。"
             },
             "STATUS": {
                 "NAME": "服務狀態通知",

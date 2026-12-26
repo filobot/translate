@@ -873,6 +873,7 @@
         "HOME": "Home",
         "INVITE": "Invite",
         "DOCUMENTATION": "Documentation",
+        "DOCS": "Tài liệu",
         "CONTACT": "Contact",
         "DISCORD_SERVER": "Discord server",
         "THANKS": "Thanks",
@@ -1436,7 +1437,7 @@
         "BANNER": {
             "LABEL": "Thông báo về cookie",
             "TITLE": "Cookie",
-            "DESCRIPTION": "Chúng tôi sử dụng những cookie mà trang web này cần và, nếu bạn đồng ý, các cookie khác cho trò chuyện hỗ trợ, thông báo trạng thái dịch vụ và phân tích."
+            "DESCRIPTION": "Chúng tôi sử dụng những cookie mà trang web này cần và, nếu bạn đồng ý, các cookie khác cho thông báo trạng thái dịch vụ và phân tích."
         },
         "ACCEPT_ALL": "Chấp nhận",
         "REJECT_ALL": "Từ chối",
@@ -1454,10 +1455,6 @@
             "NECESSARY": {
                 "NAME": "Cần thiết",
                 "DESCRIPTION": "Giúp trang web hoạt động và được bảo vệ, đồng thời ghi nhớ ngôn ngữ, lựa chọn cookie và việc bạn có tạm dừng hiệu ứng động hay không. Không thể tắt."
-            },
-            "CHAT": {
-                "NAME": "Trò chuyện hỗ trợ",
-                "DESCRIPTION": "Hiển thị khung trò chuyện trực tiếp để bạn trao đổi với đội ngũ hỗ trợ của chúng tôi."
             },
             "STATUS": {
                 "NAME": "Thông báo trạng thái dịch vụ",

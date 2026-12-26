@@ -875,7 +875,7 @@
         "BANNER": {
             "LABEL": "Avis sur les cookies",
             "TITLE": "Cookies",
-            "DESCRIPTION": "Nous utilisons ceux dont ce site a besoin et, si vous êtes d'accord, d'autres pour le chat d'assistance, les avis sur l'état du service et la mesure d'audience."
+            "DESCRIPTION": "Nous utilisons ceux dont ce site a besoin et, si vous êtes d'accord, d'autres pour les avis sur l'état du service et la mesure d'audience."
         },
         "ACCEPT_ALL": "Accepter",
         "REJECT_ALL": "Refuser",
@@ -893,10 +893,6 @@
             "NECESSARY": {
                 "NAME": "Nécessaires",
                 "DESCRIPTION": "Ils assurent le fonctionnement et la protection du site, et mémorisent votre langue, vos choix de cookies et la mise en pause des animations. Ils ne peuvent pas être désactivés."
-            },
-            "CHAT": {
-                "NAME": "Chat d'assistance",
-                "DESCRIPTION": "Affiche le chat en direct pour échanger avec notre équipe d'assistance."
             },
             "STATUS": {
                 "NAME": "Avis sur l'état du service",
@@ -1129,6 +1125,7 @@
         "HOME": "Accueil",
         "INVITE": "Inviter",
         "DOCUMENTATION": "Documentation",
+        "DOCS": "Docs",
         "CONTACT": "Contact",
         "DISCORD_SERVER": "Serveur Discord",
         "THANKS": "Remerciements",

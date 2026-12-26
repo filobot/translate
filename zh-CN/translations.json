@@ -703,6 +703,7 @@
         "VOTE": "投票",
         "BLOG": "博客",
         "DOCUMENTATION": "文件",
+        "DOCS": "文档",
         "LINK_SHORTENER": "链接缩短器",
         "FEATURES": "特点",
         "APPEAL": "上诉",
@@ -1571,7 +1572,7 @@
         "BANNER": {
             "LABEL": "Cookie 提示",
             "TITLE": "Cookie",
-            "DESCRIPTION": "我们使用本网站必需的 Cookie；如果您同意，还会使用其他 Cookie 来提供支持聊天、服务状态通知和分析。"
+            "DESCRIPTION": "我们使用本网站必需的 Cookie；如果您同意，还会使用其他 Cookie 来提供服务状态通知和分析。"
         },
         "ACCEPT_ALL": "接受",
         "REJECT_ALL": "拒绝",
@@ -1589,10 +1590,6 @@
             "NECESSARY": {
                 "NAME": "必要",
                 "DESCRIPTION": "保持网站正常运行并受到保护，并记住您的语言、Cookie 选择以及是否暂停了动画。无法关闭。"
-            },
-            "CHAT": {
-                "NAME": "支持聊天",
-                "DESCRIPTION": "显示在线聊天，以便您与我们的支持团队交流。"
             },
             "STATUS": {
                 "NAME": "服务状态通知",

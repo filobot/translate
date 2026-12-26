@@ -469,6 +469,7 @@
         "HOME": "Ev",
         "INVITE": "Davetiye",
         "DOCUMENTATION": "Dokümantasyon",
+        "DOCS": "Belgeler",
         "CONTACT": "İletişim",
         "DISCORD_SERVER": "Discord sunucusu",
         "THANKS": "Teşekkürler",
@@ -796,7 +797,7 @@
         "BANNER": {
             "LABEL": "Çerez bildirimi",
             "TITLE": "Çerezler",
-            "DESCRIPTION": "Bu web sitesinin ihtiyaç duyduğu çerezleri ve kabul ederseniz destek sohbeti, hizmet durumu bildirimleri ve analiz için başka çerezleri kullanıyoruz."
+            "DESCRIPTION": "Bu web sitesinin ihtiyaç duyduğu çerezleri ve kabul ederseniz hizmet durumu bildirimleri ve analiz için başka çerezleri kullanıyoruz."
         },
         "ACCEPT_ALL": "Kabul edin",
         "REJECT_ALL": "Reddedin",
@@ -814,10 +815,6 @@
             "NECESSARY": {
                 "NAME": "Gerekli",
                 "DESCRIPTION": "Web sitesinin çalışmasını ve korunmasını sağlar; dilinizi, çerez seçimlerinizi ve animasyonları duraklatıp duraklatmadığınızı hatırlar. Kapatılamazlar."
-            },
-            "CHAT": {
-                "NAME": "Destek sohbeti",
-                "DESCRIPTION": "Destek ekibimizle konuşabilmeniz için canlı sohbeti gösterir."
             },
             "STATUS": {
                 "NAME": "Hizmet durumu bildirimleri",

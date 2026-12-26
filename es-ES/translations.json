@@ -347,6 +347,7 @@
         "HOME": "Inicio",
         "INVITE": "Invitar",
         "DOCUMENTATION": "Documentación",
+        "DOCS": "Docs",
         "CONTACT": "Contactar"
     },
     "TERMS_OF_SERVICE": {
@@ -1286,7 +1287,7 @@
         "BANNER": {
             "LABEL": "Aviso de cookies",
             "TITLE": "Cookies",
-            "DESCRIPTION": "Usamos las que esta web necesita y, si te parece bien, otras para el chat de soporte, los avisos de estado del servicio y las estadísticas."
+            "DESCRIPTION": "Usamos las que esta web necesita y, si te parece bien, otras para los avisos de estado del servicio y las estadísticas."
         },
         "ACCEPT_ALL": "Aceptar",
         "REJECT_ALL": "Rechazar",
@@ -1304,10 +1305,6 @@
             "NECESSARY": {
                 "NAME": "Necesarias",
                 "DESCRIPTION": "Mantienen la web en funcionamiento y protegida, y recuerdan tu idioma, tus preferencias de cookies y si has pausado las animaciones. No se pueden desactivar."
-            },
-            "CHAT": {
-                "NAME": "Chat de soporte",
-                "DESCRIPTION": "Muestra el chat en vivo para hablar con nuestro equipo de soporte."
             },
             "STATUS": {
                 "NAME": "Avisos de estado del servicio",

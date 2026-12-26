@@ -342,6 +342,7 @@
         "HOME": "Startseite",
         "INVITE": "Einladen",
         "DOCUMENTATION": "Dokumentation",
+        "DOCS": "Doku",
         "CONTACT": "Kontakt",
         "DISCORD_SERVER": "Discord-Server",
         "THANKS": "Danke",
@@ -1237,7 +1238,7 @@
         "BANNER": {
             "LABEL": "Cookie-Hinweis",
             "TITLE": "Cookies",
-            "DESCRIPTION": "Wir verwenden die Cookies, die diese Website benötigt, und, wenn Sie einverstanden sind, weitere für den Support-Chat, die Hinweise zum Dienststatus und die Analyse."
+            "DESCRIPTION": "Wir verwenden die Cookies, die diese Website benötigt, und, wenn Sie einverstanden sind, weitere für die Hinweise zum Dienststatus und die Analyse."
         },
         "ACCEPT_ALL": "Akzeptieren",
         "REJECT_ALL": "Ablehnen",
@@ -1255,10 +1256,6 @@
             "NECESSARY": {
                 "NAME": "Notwendig",
                 "DESCRIPTION": "Halten die Website funktionsfähig und geschützt und merken sich Ihre Sprache, Ihre Cookie-Auswahl und ob Sie die Animationen pausiert haben. Sie können nicht deaktiviert werden."
-            },
-            "CHAT": {
-                "NAME": "Support-Chat",
-                "DESCRIPTION": "Zeigt den Live-Chat an, über den Sie mit unserem Support-Team sprechen können."
             },
             "STATUS": {
                 "NAME": "Hinweise zum Dienststatus",

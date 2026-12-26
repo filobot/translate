@@ -12,6 +12,7 @@
     "HOME": "Home",
     "INVITE": "Invite",
     "DOCUMENTATION": "Documentation",
+    "DOCS": "Docs",
     "CONTACT": "Contact",
     "DISCORD_SERVER": "Discord server",
     "THANKS": "Thanks",
@@ -1423,7 +1424,7 @@
     "BANNER": {
       "LABEL": "Cookie notice",
       "TITLE": "Cookies",
-      "DESCRIPTION": "We use the ones this website needs and, if you agree, others for the support chat, the service status notices and analytics."
+      "DESCRIPTION": "We use the ones this website needs and, if you agree, others for the service status notices and analytics."
     },
     "ACCEPT_ALL": "Accept",
     "REJECT_ALL": "Reject",
@@ -1441,10 +1442,6 @@
       "NECESSARY": {
         "NAME": "Necessary",
         "DESCRIPTION": "Keep the website working and protected, and remember your language, your cookie choices and whether you paused the animations. They cannot be switched off."
-      },
-      "CHAT": {
-        "NAME": "Support chat",
-        "DESCRIPTION": "Show the live chat to talk with our support team."
       },
       "STATUS": {
         "NAME": "Service status notices",

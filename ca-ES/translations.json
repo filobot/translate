@@ -939,6 +939,7 @@
         "HOME": "Inici",
         "INVITE": "Convidar",
         "DOCUMENTATION": "Documentació",
+        "DOCS": "Docs",
         "CONTACT": "Contactar",
         "DISCORD_SERVER": "Servidor de Discord",
         "THANKS": "Gràcies",
@@ -1571,7 +1572,7 @@
         "BANNER": {
             "LABEL": "Avís de cookies",
             "TITLE": "Cookies",
-            "DESCRIPTION": "Fem servir les que aquest web necessita i, si et sembla bé, d'altres per al xat de suport, els avisos d'estat del servei i l'analítica."
+            "DESCRIPTION": "Fem servir les que aquest web necessita i, si et sembla bé, d'altres per als avisos d'estat del servei i l'analítica."
         },
         "ACCEPT_ALL": "Acceptar",
         "REJECT_ALL": "Rebutjar",
@@ -1589,10 +1590,6 @@
             "NECESSARY": {
                 "NAME": "Necessàries",
                 "DESCRIPTION": "Mantenen el web en funcionament i protegit, i recorden el teu idioma, les teves preferències de cookies i si has posat en pausa les animacions. No es poden desactivar."
-            },
-            "CHAT": {
-                "NAME": "Xat de suport",
-                "DESCRIPTION": "Mostra el xat en viu per parlar amb el nostre equip de suport."
             },
             "STATUS": {
                 "NAME": "Avisos d'estat del servei",
