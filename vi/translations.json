@@ -32,72 +32,72 @@
     },
     "FEATURES": {
         "ANTI_MASS_MENTIONS": {
-            "TITLE": "Anti Mass Mentions",
-            "DESCRIPTION": "Protect your community from excessive mentions and disruptions. Enjoy a spam-free and focused community environment"
+            "TITLE": "Chống đề cập hàng loạt",
+            "DESCRIPTION": "Bảo vệ cộng đồng của bạn khỏi những lượt đề cập quá mức và sự quấy rầy. Tận hưởng một môi trường tập trung và không có spam"
         },
-        "TITLE": "Features",
-        "TITLE_ALTERNATIVE": "The best features",
-        "DESCRIPTION": "Discover a world of possibilities with Filo's extensive features",
-        "DESCRIPTION_ALTERNATIVE": "Explore the finest features for efficient community management with Filo",
+        "TITLE": "Tính năng",
+        "TITLE_ALTERNATIVE": "Những tính năng tốt nhất",
+        "DESCRIPTION": "Khám phá vô vàn khả năng với các tính năng phong phú của Filo",
+        "DESCRIPTION_ALTERNATIVE": "Khám phá những tính năng tốt nhất để quản lý cộng đồng hiệu quả cùng Filo",
         "MULTI_LANGUAGE": {
-            "TITLE": "Multi Language",
-            "DESCRIPTION": "Experience the beauty of bringing communities from different cultures and languages together. It's not just a feature; it's our mission!"
+            "TITLE": "Đa ngôn ngữ",
+            "DESCRIPTION": "Trải nghiệm vẻ đẹp của việc kết nối các cộng đồng thuộc nhiều nền văn hóa và ngôn ngữ khác nhau. Đây không chỉ là một tính năng; đó là sứ mệnh của chúng tôi!"
         },
         "REPORTS": {
-            "TITLE": "Reports",
-            "DESCRIPTION": "Enhance the security and transparency of your community by allowing your users to report inappropriate behavior"
+            "TITLE": "Báo cáo",
+            "DESCRIPTION": "Tăng cường sự an toàn và minh bạch cho cộng đồng của bạn bằng cách cho phép người dùng báo cáo những hành vi không phù hợp"
         },
         "AUTO_MODERATION": {
-            "TITLE": "Auto Moderation",
-            "DESCRIPTION": "Automate your community's security and decorum. Effortlessly enforce community guidelines and maintain a welcoming environment"
+            "TITLE": "Kiểm duyệt tự động",
+            "DESCRIPTION": "Tự động hóa việc giữ gìn an toàn và trật tự cho cộng đồng của bạn. Dễ dàng áp dụng nội quy và duy trì một môi trường thân thiện"
         },
         "ANTI_EVASION": {
-            "TITLE": "Anti Evasion",
-            "DESCRIPTION": "Stay one step ahead of disruptive users. Fortify your community's defenses against rule violators seeking to bypass moderation measures"
+            "TITLE": "Chống trốn tránh",
+            "DESCRIPTION": "Luôn đi trước những người dùng gây rối một bước. Củng cố hàng rào bảo vệ cộng đồng của bạn trước những người vi phạm nội quy muốn né tránh các biện pháp kiểm duyệt"
         },
         "ANTI_INVITES": {
-            "TITLE": "Anti Invites",
-            "DESCRIPTION": "Shield your community from unwanted invites. Keep your community focused and secure by preventing unauthorized invites sharing"
+            "TITLE": "Chống link mời",
+            "DESCRIPTION": "Bảo vệ cộng đồng của bạn khỏi những lời mời không mong muốn. Giữ cho cộng đồng tập trung và an toàn bằng cách ngăn việc chia sẻ lời mời trái phép"
         },
         "ANTI_BAD_WORDS": {
-            "TITLE": "Anti Bad Words",
-            "DESCRIPTION": "Maintain a clean and respectful environment in your community. Automatically filter and block inappropriate language, promoting a friendly and safety environment"
+            "TITLE": "Chống từ ngữ không phù hợp",
+            "DESCRIPTION": "Duy trì một môi trường trong sạch và tôn trọng trong cộng đồng của bạn. Tự động lọc và chặn ngôn từ không phù hợp, tạo nên một không gian thân thiện và an toàn"
         },
         "WELCOMES": {
-            "TITLE": "Welcomes",
-            "DESCRIPTION": "Create a welcoming atmosphere in your community. Greet new members, show your community's personality, and make everyone feel right at home"
+            "TITLE": "Chào mừng",
+            "DESCRIPTION": "Tạo bầu không khí thân thiện trong cộng đồng của bạn. Chào đón thành viên mới, thể hiện cá tính của cộng đồng và giúp mọi người cảm thấy như ở nhà"
         },
         "WELCOMES_ROLE": {
-            "TITLE": "Welcomes Role",
-            "DESCRIPTION": "Automatically assign roles to new members, ensuring they feel instantly at home in your community"
+            "TITLE": "Vai trò chào mừng",
+            "DESCRIPTION": "Tự động gán vai trò cho thành viên mới để họ cảm thấy như ở nhà ngay từ khi vào cộng đồng của bạn"
         },
         "FAREWELLS": {
-            "TITLE": "Farewells",
-            "DESCRIPTION": "Create a gracious exit for departing members. Bid farewell to members leaving your community and keep the community spirit alive"
+            "TITLE": "Tạm biệt",
+            "DESCRIPTION": "Dành một lời chia tay đẹp cho những thành viên rời đi. Tạm biệt những người rời khỏi cộng đồng của bạn và giữ cho tinh thần cộng đồng luôn sống mãi"
         },
         "MEMBER_COUNTER": {
-            "TITLE": "Member Counter",
-            "DESCRIPTION": "Display real-time member counts to celebrate milestones and monitor your community's progress"
+            "TITLE": "Bộ đếm thành viên",
+            "DESCRIPTION": "Hiển thị số thành viên theo thời gian thực để ăn mừng các cột mốc và theo dõi sự phát triển của cộng đồng bạn"
         },
         "LOGGING": {
-            "TITLE": "Logging",
-            "DESCRIPTION": "Keep track of your community's activity. Log important events and actions to maintain transparency and accountability"
+            "TITLE": "Nhật ký",
+            "DESCRIPTION": "Theo dõi hoạt động của cộng đồng bạn. Ghi lại các sự kiện và hành động quan trọng để duy trì sự minh bạch và trách nhiệm"
         },
         "ANTI_SPAM": {
-            "TITLE": "Anti Spam",
-            "DESCRIPTION": "Prevent spam from disrupting your community's activities. Enjoy a cleaner, more enjoyable community experience"
+            "TITLE": "Chống spam",
+            "DESCRIPTION": "Ngăn spam làm gián đoạn các hoạt động của cộng đồng bạn. Tận hưởng một không gian cộng đồng gọn gàng và dễ chịu hơn"
         },
         "ANTI_REPEATED_TEXT": {
-            "TITLE": "Anti Repeated Text",
-            "DESCRIPTION": "Say goodbye to repetitive and monotonous messages. Ensure more engaging and enjoyable conversation in your community"
+            "TITLE": "Chống văn bản lặp lại",
+            "DESCRIPTION": "Nói lời tạm biệt với những tin nhắn lặp đi lặp lại và đơn điệu. Mang đến những cuộc trò chuyện hấp dẫn và thú vị hơn cho cộng đồng của bạn"
         },
         "ANTI_EXTERNAL_LINKS": {
-            "TITLE": "Anti External Links",
-            "DESCRIPTION": "Keep your community safe from unwanted external links. Maintain a secure and focused community environment"
+            "TITLE": "Chống liên kết ngoài",
+            "DESCRIPTION": "Giữ cho cộng đồng của bạn an toàn trước những liên kết ngoài không mong muốn. Duy trì một môi trường an toàn và tập trung"
         },
         "ANTI_SCAM_LINKS": {
-            "TITLE": "Anti Scam Links",
-            "DESCRIPTION": "Protect your community from potential scams and fraudulent links. Keep your community safe and secure"
+            "TITLE": "Chống link lừa đảo",
+            "DESCRIPTION": "Bảo vệ cộng đồng của bạn khỏi các trò lừa đảo và những link gian lận. Giữ cho cộng đồng luôn an toàn"
         }
     },
     "ERROR": {
@@ -1435,7 +1435,7 @@
             },
             "WARNINGS": {
                 "QUESTION": "Cảnh cáo dùng để làm gì?",
-                "ANSWER": "Chúng được cộng dồn. Với Auto Moderation, Filo áp dụng hình phạt nặng hơn khi một thành viên đạt đến số lần cảnh cáo mà bạn chọn"
+                "ANSWER": "Chúng được cộng dồn. Với “Kiểm duyệt tự động”, Filo áp dụng hình phạt nặng hơn khi một thành viên đạt đến số lần cảnh cáo mà bạn chọn"
             }
         },
         "ANTI_SPAM": {
@@ -1544,8 +1544,8 @@
             },
             "QUESTIONS": {
                 "SCAM": {
-                    "QUESTION": "Tính năng này khác gì với Anti Scam Links?",
-                    "ANSWER": "Tính năng này gỡ bỏ mọi link mà bạn chưa cho phép. Anti Scam Links chỉ gỡ bỏ những link đã biết là lừa đảo và cho qua phần còn lại"
+                    "QUESTION": "Tính năng này khác gì với “Chống link lừa đảo”?",
+                    "ANSWER": "Tính năng này gỡ bỏ mọi link mà bạn chưa cho phép. “Chống link lừa đảo” chỉ gỡ bỏ những link đã biết là lừa đảo và cho qua phần còn lại"
                 }
             }
         },
@@ -1615,8 +1615,8 @@
             },
             "QUESTIONS": {
                 "SPAM": {
-                    "QUESTION": "Tính năng này khác gì với Anti Spam?",
-                    "ANSWER": "Anti Repeated Text xem xét bên trong một tin nhắn duy nhất. Anti Spam xem xét nhiều tin nhắn liên tiếp"
+                    "QUESTION": "Tính năng này khác gì với “Chống spam”?",
+                    "ANSWER": "“Chống văn bản lặp lại” xem xét bên trong một tin nhắn duy nhất. “Chống spam” xem xét nhiều tin nhắn liên tiếp"
                 }
             }
         },
@@ -1687,7 +1687,7 @@
                 },
                 "ROLE": {
                     "QUESTION": "Filo có thể gán cả vai trò không?",
-                    "ANSWER": "Có. Với Welcomes Role, Filo gán một vai trò cho tất cả những người tham gia"
+                    "ANSWER": "Có. Với “Vai trò chào mừng”, Filo gán một vai trò cho tất cả những người tham gia"
                 },
                 "PERMISSIONS": {
                     "QUESTION": "Filo cần những quyền nào?",

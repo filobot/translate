@@ -89,8 +89,8 @@
             "DESCRIPTION": "Has silenciat a diversos usuaris i ells han abandonat el servidor? No n'hi ha problema! Deixa que Filo els prohibeixi automàticament!"
         },
         "MEMBER_COUNTER": {
-            "TITLE": "Member Counter",
-            "DESCRIPTION": "Display real-time member counts to celebrate milestones and monitor your community's progress"
+            "TITLE": "Comptador de Membres",
+            "DESCRIPTION": "Mostra el nombre de membres en temps real per celebrar les fites i seguir el progrés de la teva comunitat"
         },
         "TITLE": "Característiques",
         "TITLE_ALTERNATIVE": "Les millors característiques",
@@ -100,28 +100,28 @@
             "DESCRIPTION": "Experimenta la bellesa d'unir comunitats de diferents cultures i llengües. No és només una característica; És la nostra missió!"
         },
         "WELCOMES": {
-            "TITLE": "Welcomes",
-            "DESCRIPTION": "Create a welcoming atmosphere in your community. Greet new members, show your community's personality, and make everyone feel right at home"
+            "TITLE": "Benvingudes",
+            "DESCRIPTION": "Crea un ambient acollidor a la teva comunitat. Saluda els nous membres, mostra la personalitat de la teva comunitat i fes que tothom se senti com a casa"
         },
         "WELCOMES_ROLE": {
-            "TITLE": "Welcomes Role",
-            "DESCRIPTION": "Automatically assign roles to new members, ensuring they feel instantly at home in your community"
+            "TITLE": "Rol de Benvinguda",
+            "DESCRIPTION": "Assigna rols automàticament als nous membres perquè se sentin com a casa a la teva comunitat des del primer moment"
         },
         "FAREWELLS": {
-            "TITLE": "Farewells",
-            "DESCRIPTION": "Create a gracious exit for departing members. Bid farewell to members leaving your community and keep the community spirit alive"
+            "TITLE": "Comiats",
+            "DESCRIPTION": "Ofereix una sortida elegant als membres que se'n van. Acomiada't dels qui deixen la teva comunitat i mantén viu el seu esperit"
         },
         "ANTI_MASS_MENTIONS": {
-            "TITLE": "Anti Mass Mentions",
-            "DESCRIPTION": "Protect your community from excessive mentions and disruptions. Enjoy a spam-free and focused community environment"
+            "TITLE": "Anti Mencions Massives",
+            "DESCRIPTION": "Protegeix la teva comunitat de les mencions excessives i les interrupcions. Gaudeix d'un entorn centrat i sense spam"
         },
         "ANTI_REPEATED_TEXT": {
-            "TITLE": "Anti Repeated Text",
-            "DESCRIPTION": "Say goodbye to repetitive and monotonous messages. Ensure more engaging and enjoyable conversation in your community"
+            "TITLE": "Anti Text Repetit",
+            "DESCRIPTION": "Digues adeu als missatges repetitius i monòtons. Aconsegueix converses més interessants i agradables a la teva comunitat"
         },
         "ANTI_EXTERNAL_LINKS": {
-            "TITLE": "Anti External Links",
-            "DESCRIPTION": "Keep your community safe from unwanted external links. Maintain a secure and focused community environment"
+            "TITLE": "Anti Enllaços Externs",
+            "DESCRIPTION": "Mantén la teva comunitat fora de perill dels enllaços externs no desitjats. Conserva un entorn segur i centrat"
         }
     },
     "STATISTICS": {
@@ -1679,7 +1679,7 @@
             },
             "QUESTIONS": {
                 "SCAM": {
-                    "QUESTION": "En què es diferencia de Anti Enllaços Enganyosos?",
+                    "QUESTION": "En què es diferencia d'Anti Enllaços Enganyosos?",
                     "ANSWER": "Aquesta elimina tots els enllaços que no hagis permès. Anti Enllaços Enganyosos només elimina els que se sap que són una estafa i deixa passar la resta"
                 }
             }
@@ -1750,8 +1750,8 @@
             },
             "QUESTIONS": {
                 "SPAM": {
-                    "QUESTION": "En què es diferencia de Anti Spam?",
-                    "ANSWER": "Anti Repeated Text mira dins d'un sol missatge. Anti Spam mira diversos missatges seguits"
+                    "QUESTION": "En què es diferencia d'Anti Spam?",
+                    "ANSWER": "Anti Text Repetit mira dins d'un sol missatge. Anti Spam mira diversos missatges seguits"
                 }
             }
         },
@@ -1822,7 +1822,7 @@
                 },
                 "ROLE": {
                     "QUESTION": "També pot donar un rol?",
-                    "ANSWER": "Sí. Amb Welcomes Role, Filo dona un rol a tothom qui entra"
+                    "ANSWER": "Sí. Amb Rol de Benvinguda, Filo dona un rol a tothom qui entra"
                 },
                 "PERMISSIONS": {
                     "QUESTION": "Quins permisos necessita Filo?",
