@@ -976,6 +976,81 @@
             "DESCRIPTION": "Bạn có câu hỏi, ý tưởng hay đề xuất về Filo? Hãy nhắn cho đội ngũ Filo, hoặc ghé máy chủ Discord của chúng tôi để được trả lời nhanh.",
             "ABSTRACT": "Liên hệ với đội ngũ Filo: hãy gửi tin nhắn hoặc tham gia máy chủ Discord của chúng tôi để được hỗ trợ nhanh cho cộng đồng của bạn.",
             "KEYWORDS": "liên hệ filo, hỗ trợ filo, trợ giúp bot filo, hỗ trợ bot discord, server discord filo, email filo, liên hệ bot kiểm duyệt"
+        },
+        "ANTI_SPAM": {
+            "DESCRIPTION": "Filo nhận ra khi ai đó gửi đi gửi lại cùng một tin nhắn, hoặc gửi quá nhiều tin nhắn liên tiếp, và chặn lại trước khi kênh bị lấp đầy.",
+            "ABSTRACT": "Ngăn spam làm gián đoạn các hoạt động của cộng đồng và tận hưởng một không gian gọn gàng, dễ chịu hơn.",
+            "KEYWORDS": "filo anti spam, chống spam discord, bot chống spam, ngăn spam trên discord, tin nhắn lặp lại, bot kiểm duyệt discord"
+        },
+        "ANTI_INVITES": {
+            "DESCRIPTION": "Filo tìm các lời mời đến server khác trong những gì thành viên của bạn viết và gỡ bỏ chúng, để không ai lợi dụng cộng đồng của bạn để quảng cáo cho mình.",
+            "ABSTRACT": "Ngăn những lời mời không mong muốn đến các server khác xuất hiện trong cộng đồng của bạn.",
+            "KEYWORDS": "filo anti invites, chống link mời discord, chặn lời mời discord, bot chống quảng cáo, bộ lọc lời mời, bot kiểm duyệt discord"
+        },
+        "ANTI_BAD_WORDS": {
+            "DESCRIPTION": "Filo so sánh từng tin nhắn với danh sách từ của bạn và hành động khi tìm thấy một từ, nhờ đó các cuộc trò chuyện luôn tôn trọng mà không cần ai đọc hết mọi thứ.",
+            "ABSTRACT": "Giữ cho các cuộc trò chuyện luôn tôn trọng bằng cách lọc những từ ngữ không phù hợp.",
+            "KEYWORDS": "filo anti bad words, bộ lọc từ ngữ discord, bot chống chửi thề, chặn từ trên discord, bộ lọc từ tục, bot kiểm duyệt discord"
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "DESCRIPTION": "Filo gỡ bỏ các link đến trang khác, trừ những link bạn cho phép. Bạn quyết định thành viên của mình có thể dẫn người khác đến đâu.",
+            "ABSTRACT": "Kiểm soát những link bên ngoài có thể được chia sẻ trong cộng đồng của bạn.",
+            "KEYWORDS": "filo anti external links, chặn link trên discord, bộ lọc link discord, bot chống link, link được phép, bot kiểm duyệt discord"
+        },
+        "ANTI_SCAM_LINKS": {
+            "DESCRIPTION": "Filo so sánh các link trong từng tin nhắn với danh sách các trang lừa đảo đã biết và gỡ bỏ những link nguy hiểm trước khi có ai mắc bẫy.",
+            "ABSTRACT": "Bảo vệ thành viên của bạn khỏi các link lừa đảo và những trang web nguy hiểm.",
+            "KEYWORDS": "filo anti scam links, link lừa đảo discord, bot chống lừa đảo, chặn lừa đảo trên discord, link nitro giả, bot bảo mật discord"
+        },
+        "ANTI_MASS_MENTIONS": {
+            "DESCRIPTION": "Filo đếm số thành viên được đề cập trong một tin nhắn và hành động khi có quá nhiều, để không ai làm phiền cả nửa server cùng một lúc.",
+            "ABSTRACT": "Ngăn các lượt đề cập hàng loạt làm phiền cộng đồng của bạn.",
+            "KEYWORDS": "filo anti mass mentions, đề cập hàng loạt discord, spam đề cập, giới hạn đề cập trên discord, bot chống ping, bot kiểm duyệt discord"
+        },
+        "ANTI_REPEATED_TEXT": {
+            "DESCRIPTION": "Filo nhận ra những tin nhắn lặp đi lặp lại cùng một từ chỉ để chiếm chỗ và gỡ chúng khỏi cuộc trò chuyện.",
+            "ABSTRACT": "Giữ cho các cuộc trò chuyện không bị lấp đầy bởi những tin nhắn lặp lại cùng một nội dung.",
+            "KEYWORDS": "filo anti repeated text, văn bản lặp lại trên discord, bộ lọc copypasta, spam văn bản, bộ lọc văn bản discord, bot kiểm duyệt discord"
+        },
+        "ANTI_EVASION": {
+            "DESCRIPTION": "Một số thành viên rời server khi đang bị mute rồi quay lại như chưa có chuyện gì xảy ra. Filo nhận ra khi họ rời đi và ban họ.",
+            "ABSTRACT": "Đi trước một bước so với những người tìm cách né tránh hình phạt trong cộng đồng của bạn.",
+            "KEYWORDS": "filo anti evasion, né mute discord, né ban, thoát server để tránh mute, hình phạt discord, bot kiểm duyệt discord"
+        },
+        "WELCOMES": {
+            "DESCRIPTION": "Khi có người tham gia, Filo chào họ trong kênh bạn chọn bằng tin nhắn do chính bạn viết.",
+            "ABSTRACT": "Tạo không khí thân thiện trong cộng đồng: chào thành viên mới và giúp mọi người cảm thấy như ở nhà.",
+            "KEYWORDS": "filo welcomes, bot chào mừng discord, tin nhắn chào mừng discord, chào thành viên mới, tin nhắn chào mừng tùy chỉnh, bot cộng đồng discord"
+        },
+        "WELCOMES_ROLE": {
+            "DESCRIPTION": "Filo gán một vai trò cho mỗi thành viên mới ngay khi họ tham gia, để họ có thể xem các kênh của mình mà không phải chờ ai.",
+            "ABSTRACT": "Tự động gán vai trò cho thành viên mới để họ hòa nhập với cộng đồng ngay từ đầu.",
+            "KEYWORDS": "filo welcomes role, tự động gán vai trò discord, bot auto role, vai trò cho thành viên mới, vai trò khi tham gia, bot cộng đồng discord"
+        },
+        "FAREWELLS": {
+            "DESCRIPTION": "Khi có người rời đi, Filo nói lời tạm biệt trong kênh bạn chọn, để cộng đồng biết và không ai ra đi trong im lặng.",
+            "ABSTRACT": "Nói lời tạm biệt với những thành viên rời đi và giữ gìn tinh thần của cộng đồng.",
+            "KEYWORDS": "filo farewells, bot tạm biệt discord, tin nhắn rời server discord, tin nhắn tạm biệt, tin nhắn tạm biệt tùy chỉnh, bot cộng đồng discord"
+        },
+        "MEMBER_COUNTER": {
+            "DESCRIPTION": "Filo ghi số thành viên vào tên của một kênh thoại, nơi mọi người đều nhìn thấy, và cập nhật khi có người tham gia hoặc rời đi.",
+            "ABSTRACT": "Hiển thị số thành viên của cộng đồng, ăn mừng các cột mốc và theo dõi sự phát triển.",
+            "KEYWORDS": "filo member counter, số thành viên discord, bot đếm thành viên, kênh số thành viên, thống kê server, bot cộng đồng discord"
+        },
+        "LOGGING": {
+            "DESCRIPTION": "Filo ghi lại những gì xảy ra trên server của bạn vào một kênh riêng tư, để đội ngũ của bạn biết điều gì đã thay đổi và khi nào.",
+            "ABSTRACT": "Theo dõi hoạt động của cộng đồng và ghi lại các sự kiện quan trọng để luôn minh bạch.",
+            "KEYWORDS": "filo logging, bot nhật ký discord, nhật ký kiểm tra discord, nhật ký tin nhắn đã xoá, nhật ký server, bot kiểm duyệt discord"
+        },
+        "REPORTS": {
+            "DESCRIPTION": "Thành viên của bạn báo cáo một tin nhắn hoặc một thành viên khác ngay từ menu của Discord, và báo cáo được gửi đến một kênh riêng tư để đội ngũ của bạn xem xét.",
+            "ABSTRACT": "Cho phép thành viên báo cáo các vấn đề để đội ngũ của bạn xử lý nhanh chóng.",
+            "KEYWORDS": "filo reports, bot báo cáo discord, báo cáo thành viên trên discord, báo cáo tin nhắn, đội ngũ kiểm duyệt, bot kiểm duyệt discord"
+        },
+        "MULTI_LANGUAGE": {
+            "DESCRIPTION": "Chọn ngôn ngữ cho server và Filo sẽ dùng ngôn ngữ đó trong mọi nội dung: câu trả lời, hình phạt, nhật ký và báo cáo.",
+            "ABSTRACT": "Dùng Filo bằng ngôn ngữ của cộng đồng bạn để mọi người đều hiểu.",
+            "KEYWORDS": "ngôn ngữ filo, bot discord đa ngôn ngữ, bot discord tiếng tây ban nha, bot discord tiếng việt, bot discord tiếng trung, dịch bot discord"
         }
     },
     "HERO": {
@@ -1272,7 +1347,10 @@
         "MORE_FEATURES": "Các tính năng khác",
         "RELATED": {
             "TITLE": "Các lớp bảo vệ liên quan",
-            "LABEL": "Tính năng liên quan"
+            "LABEL": "Tính năng liên quan",
+            "DESCRIPTION": "Các tính năng khác của Filo cùng tính năng này bảo vệ cộng đồng của bạn",
+            "COMMUNITY_TITLE": "Kết hợp tốt với",
+            "COMMUNITY_DESCRIPTION": "Các tính năng khác của Filo giúp bạn vận hành cộng đồng"
         },
         "GALLERY": {
             "TITLE": "Trông như thế này đây",
@@ -1285,6 +1363,552 @@
                 "INVITE": "<strong>Mời Filo</strong> vào cộng đồng của bạn và làm theo các bước hướng dẫn.",
                 "FILTERS": "<strong>Chọn các bộ lọc</strong> phù hợp với nội quy của bạn.",
                 "SETTINGS": "<strong>Điều chỉnh cài đặt</strong> bất cứ khi nào cộng đồng của bạn thay đổi."
+            }
+        },
+        "SCENE": {
+            "LABEL": "Ví dụ về tính năng này trên Discord",
+            "EXAMPLE": "Ví dụ",
+            "DELETED": "Tin nhắn đã bị Filo xoá",
+            "APPROVE": "Chấp nhận",
+            "DENY": "Từ chối",
+            "IGNORE": "Bỏ qua",
+            "CASE_ID": "ID vụ án",
+            "REASON": "Lý do",
+            "EVENT": "Sự kiện xảy ra",
+            "AUTHOR": "Tác giả",
+            "CHANNEL": "Kênh",
+            "MESSAGE": "Tin nhắn",
+            "MEMBER": "Thành viên",
+            "STATUS": "Trạng thái",
+            "SANCTIONS": {
+                "WARN": "<strong>kai</strong> đã bị cảnh cáo.",
+                "MUTE": "<strong>kai</strong> đã bị mute.",
+                "BAN": "<strong>kai</strong> đã bị ban tạm thời."
+            },
+            "KAI_LEFT": "<strong>kai</strong> đã rời server",
+            "LEO_LEFT": "<strong>leo</strong> đã rời server",
+            "NOA_JOINED": "<strong>noa</strong> đã vào server",
+            "CHANNELS": {
+                "GENERAL": "trò-chuyện",
+                "WELCOME": "chào-mừng",
+                "LOGS": "nhật-ký",
+                "EVENTS": "sự-kiện",
+                "LOUNGE": "Phòng chờ"
+            }
+        },
+        "OPTIONS": {
+            "TITLE": "Điều chỉnh cho hợp với cộng đồng của bạn",
+            "DESCRIPTION": "Mọi thứ đều được thay đổi ngay trên Discord bằng lệnh",
+            "DEFAULT": "Mặc định",
+            "EXCEPTIONS": {
+                "TITLE": "Kênh và vai trò được bỏ qua",
+                "DESCRIPTION": "Chọn tối đa <strong>100 kênh</strong> và <strong>100 vai trò</strong> mà bộ lọc này không kiểm tra."
+            }
+        },
+        "ACTIONS": {
+            "TITLE": "Filo sẽ làm gì",
+            "DESCRIPTION": "Chọn điều sẽ xảy ra với người vi phạm nội quy",
+            "CHOICES": {
+                "DELETE": "Xoá tin nhắn",
+                "WARN": "Cảnh cáo",
+                "DELETE_WARN": "Xoá và cảnh cáo",
+                "KICK": "Đá",
+                "MUTE": "Mute",
+                "TEMPMUTE": "Mute một thời gian",
+                "SOFTBAN": "Ban nhẹ",
+                "TEMPBAN": "Ban một thời gian",
+                "BAN": "Ban"
+            }
+        },
+        "QUESTIONS": {
+            "EXEMPT": {
+                "QUESTION": "Có ảnh hưởng đến người kiểm duyệt không?",
+                "ANSWER": "Không. Filo bỏ qua chủ server, các thành viên có quyền Quản trị viên hoặc Quản lý máy chủ, các thành viên có vai trò ngang bằng hoặc cao hơn vai trò của Filo, và bất kỳ ai được bạn cấp quyền tránh hình phạt của Filo"
+            },
+            "EDITED": {
+                "QUESTION": "Nếu ai đó chỉnh sửa tin nhắn sau khi gửi thì sao?",
+                "ANSWER": "Filo sẽ kiểm tra lại. Tin nhắn đã chỉnh sửa cũng đi qua bộ lọc giống như tin nhắn mới"
+            },
+            "PERMISSIONS": {
+                "QUESTION": "Filo cần những quyền nào?",
+                "ANSWER": "Xem kênh, Gửi tin nhắn, Nhúng liên kết và Quản lý tin nhắn. Nếu bạn chọn đá, mute hoặc ban, Filo cũng cần quyền tương ứng"
+            },
+            "WARNINGS": {
+                "QUESTION": "Cảnh cáo dùng để làm gì?",
+                "ANSWER": "Chúng được cộng dồn. Với Auto Moderation, Filo áp dụng hình phạt nặng hơn khi một thành viên đạt đến số lần cảnh cáo mà bạn chọn"
+            }
+        },
+        "ANTI_SPAM": {
+            "HOW_IT_WORKS": "Filo nhận ra khi ai đó gửi đi gửi lại cùng một tin nhắn, hoặc gửi quá nhiều tin nhắn liên tiếp, và chặn lại trước khi kênh bị lấp đầy.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/anti-spam enable</code>",
+                "LIMIT": "<strong>Đặt giới hạn</strong> tin nhắn giống nhau bằng <code>/anti-spam duplicates</code>",
+                "ACTION": "<strong>Chọn việc Filo sẽ làm</strong> bằng <code>/anti-spam action</code>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "Tin nhắn giống nhau",
+                    "DESCRIPTION": "Filo hành động ở <strong>tin nhắn giống nhau thứ tư</strong> trong vòng 5 giây. Bạn có thể đặt bất kỳ số nào từ 2 đến 60."
+                },
+                "FLOOD": {
+                    "TITLE": "Tin nhắn liên tiếp",
+                    "DESCRIPTION": "Filo cũng hành động khi có <strong>năm tin nhắn</strong> trong vòng 5 giây, dù mỗi tin một khác."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Tối nay có ai chơi game không?",
+                "BEFORE": "Quà miễn phí trên trang cá nhân của mình!!<br>Quà miễn phí trên trang cá nhân của mình!!<br>Quà miễn phí trên trang cá nhân của mình!!",
+                "LAST": "Quà miễn phí trên trang cá nhân của mình!!",
+                "REASON": "Tin nhắn bạn đã gửi rất giống với những tin nhắn trước."
+            }
+        },
+        "ANTI_INVITES": {
+            "HOW_IT_WORKS": "Filo tìm các lời mời đến server khác trong những gì thành viên của bạn viết và gỡ bỏ chúng, để không ai lợi dụng cộng đồng của bạn để quảng cáo cho mình.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/anti-invites enable</code>",
+                "ACTION": "<strong>Chọn việc Filo sẽ làm</strong> bằng <code>/anti-invites action</code>",
+                "ALLOW": "<strong>Cho phép các server thân thiết</strong> bằng <code>/anti-invites guild</code>"
+            },
+            "OPTIONS": {
+                "SERVERS": {
+                    "TITLE": "Server được phép",
+                    "DESCRIPTION": "Thêm tối đa <strong>100 server</strong> có thể được chia sẻ lời mời. Lời mời đến server của chính bạn luôn được phép."
+                },
+                "OFFICIAL": {
+                    "TITLE": "Server chính thức",
+                    "DESCRIPTION": "Lời mời đến các server chính thức của Discord và của Filo được phép <strong>theo mặc định</strong>. Bạn có thể thay đổi điều này."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Mọi người thấy sự kiện mới chưa?",
+                "INVITE": "Vào server của mình đi, vui hơn nhiều! <a>discord.gg/example</a>",
+                "REASON": "Tin nhắn bạn đã gửi có bao gồm một link mời."
+            },
+            "QUESTIONS": {
+                "LINKS": {
+                    "QUESTION": "Filo nhận ra những lời mời nào?",
+                    "ANSWER": "Những lời mời bắt đầu bằng discord.gg, discord.com/invite và discordapp.com/invite"
+                }
+            }
+        },
+        "ANTI_BAD_WORDS": {
+            "HOW_IT_WORKS": "Filo so sánh từng tin nhắn với danh sách từ của bạn và hành động khi tìm thấy một từ, nhờ đó các cuộc trò chuyện luôn tôn trọng mà không cần ai đọc hết mọi thứ.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/anti-bad-words enable</code>",
+                "WORDS": "<strong>Thêm từ của bạn</strong> bằng <code>/anti-bad-words word</code>",
+                "ACTION": "<strong>Chọn việc Filo sẽ làm</strong> bằng <code>/anti-bad-words action</code>"
+            },
+            "OPTIONS": {
+                "WORDS": {
+                    "TITLE": "Danh sách của riêng bạn",
+                    "DESCRIPTION": "Có sẵn một danh sách <strong>từ tiếng Anh</strong> để bắt đầu. Thêm hoặc bớt tùy ý, tối đa 100 từ."
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "Bộ lọc mạnh",
+                    "DESCRIPTION": "Tìm cả những từ <strong>ẩn bên trong từ khác</strong>. Bộ lọc này bắt được nhiều hơn, nhưng cũng dễ nhầm hơn."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Mình nghĩ đội kia chơi hay hơn",
+                "INSULT": "Câm đi, đồ ******",
+                "REASON": "Tin nhắn bạn đã gửi có bao gồm những từ ngữ không phù hợp."
+            },
+            "QUESTIONS": {
+                "LANGUAGES": {
+                    "QUESTION": "Có dùng được với ngôn ngữ khác không?",
+                    "ANSWER": "Có. Danh sách có sẵn là tiếng Anh, nhưng bạn có thể thêm từ bằng bất kỳ ngôn ngữ nào"
+                }
+            }
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "HOW_IT_WORKS": "Filo gỡ bỏ các link đến trang khác, trừ những link bạn cho phép. Bạn quyết định thành viên của mình có thể dẫn người khác đến đâu.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/anti-external-links enable</code>",
+                "ALLOW": "<strong>Cho phép các trang bạn tin tưởng</strong> bằng <code>/anti-external-links link</code>",
+                "ACTION": "<strong>Chọn việc Filo sẽ làm</strong> bằng <code>/anti-external-links action</code>"
+            },
+            "OPTIONS": {
+                "LINKS": {
+                    "TITLE": "Link được phép",
+                    "DESCRIPTION": "Tối đa <strong>100 link</strong>. Bạn có thể cho phép cả một trang web, một phần của trang hoặc chỉ một trang duy nhất."
+                },
+                "OFFICIAL": {
+                    "TITLE": "Link của Discord và Filo",
+                    "DESCRIPTION": "Chúng được phép <strong>theo mặc định</strong>. Bạn có thể thay đổi điều này."
+                }
+            },
+            "SCENE": {
+                "LINK": "Tài khoản giá rẻ ở đây: <a>https://shop.example</a>",
+                "REASON": "Tin nhắn bạn đã gửi có bao gồm một link.",
+                "ALLOWED": "Mình tìm thấy ở <a>https://docs.filo.gg</a>"
+            },
+            "QUESTIONS": {
+                "SCAM": {
+                    "QUESTION": "Tính năng này khác gì với Anti Scam Links?",
+                    "ANSWER": "Tính năng này gỡ bỏ mọi link mà bạn chưa cho phép. Anti Scam Links chỉ gỡ bỏ những link đã biết là lừa đảo và cho qua phần còn lại"
+                }
+            }
+        },
+        "ANTI_SCAM_LINKS": {
+            "HOW_IT_WORKS": "Filo so sánh các link trong từng tin nhắn với danh sách các trang lừa đảo đã biết và gỡ bỏ những link nguy hiểm trước khi có ai mắc bẫy.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/anti-scam-links enable</code>",
+                "ACTION": "<strong>Chọn việc Filo sẽ làm</strong> bằng <code>/anti-scam-links action</code>",
+                "AGGRESSIVE": "<strong>Muốn bảo vệ nhiều hơn?</strong> Hãy bật <code>/anti-scam-links aggressive-filter</code>"
+            },
+            "OPTIONS": {
+                "LIST": {
+                    "TITLE": "Luôn được cập nhật",
+                    "DESCRIPTION": "Danh sách các trang lừa đảo được làm mới <strong>mỗi giờ</strong>. Bạn không cần phải tự cập nhật."
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "Bộ lọc mạnh",
+                    "DESCRIPTION": "Cũng gỡ bỏ những địa chỉ <strong>giả mạo các tên tuổi quen thuộc</strong>. Bộ lọc này có thể nhầm thường xuyên hơn."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Có ai thử bản cập nhật mới chưa?",
+                "LINK": "Nitro miễn phí cho mọi người! <a>https://free-gift.example</a>",
+                "REASON": "Tin nhắn bạn đã gửi bao gồm một link lừa đảo."
+            }
+        },
+        "ANTI_MASS_MENTIONS": {
+            "HOW_IT_WORKS": "Filo đếm số thành viên được đề cập trong một tin nhắn và hành động khi có quá nhiều, để không ai làm phiền cả nửa server cùng một lúc.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/anti-mass-mentions enable</code>",
+                "LIMIT": "<strong>Đặt giới hạn</strong> bằng <code>/anti-mass-mentions threshold</code>",
+                "ACTION": "<strong>Chọn việc Filo sẽ làm</strong> bằng <code>/anti-mass-mentions action</code>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "Số lần đề cập mỗi tin nhắn",
+                    "DESCRIPTION": "Có thể đề cập tối đa <strong>3 thành viên</strong> cùng lúc. Bạn có thể đặt bất kỳ số nào từ 2 đến 60."
+                },
+                "COUNT": {
+                    "TITLE": "Những gì không được tính",
+                    "DESCRIPTION": "Đề cập <strong>chính mình, một bot hoặc Filo</strong> không được tính vào giới hạn."
+                }
+            },
+            "SCENE": {
+                "HELLO": "<mark>@noa</mark> bạn có đến không?",
+                "MENTIONS": "<mark>@luna</mark> <mark>@noa</mark> <mark>@leo</mark> <mark>@mia</mark> xem cái này đi!!",
+                "REASON": "Tin nhắn bạn đã gửi bao gồm quá nhiều lần đề cập."
+            }
+        },
+        "ANTI_REPEATED_TEXT": {
+            "HOW_IT_WORKS": "Filo nhận ra những tin nhắn lặp đi lặp lại cùng một từ chỉ để chiếm chỗ và gỡ chúng khỏi cuộc trò chuyện.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/anti-repeated-text enable</code>",
+                "ACTION": "<strong>Chọn việc Filo sẽ làm</strong> bằng <code>/anti-repeated-text action</code>",
+                "ALLOW": "<strong>Bỏ qua các kênh</strong> đùa vui bằng <code>/anti-repeated-text channel</code>"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "Chỉ những tin nhắn dài",
+                    "DESCRIPTION": "Filo kiểm tra những tin nhắn <strong>dài hơn 7 từ</strong> mà gần như tất cả đều bị lặp lại. Một câu “ha ha ha” không bao giờ là vấn đề."
+                }
+            },
+            "SCENE": {
+                "HELLO": "ha ha ha hay quá",
+                "REPEATED": "chào chào chào chào chào chào chào chào chào chào",
+                "REASON": "Tin nhắn bạn đã gửi có bao gồm các từ ngữ lặp lại."
+            },
+            "QUESTIONS": {
+                "SPAM": {
+                    "QUESTION": "Tính năng này khác gì với Anti Spam?",
+                    "ANSWER": "Anti Repeated Text xem xét bên trong một tin nhắn duy nhất. Anti Spam xem xét nhiều tin nhắn liên tiếp"
+                }
+            }
+        },
+        "ANTI_EVASION": {
+            "HOW_IT_WORKS": "Một số thành viên rời server khi đang bị mute rồi quay lại như chưa có chuyện gì xảy ra. Filo nhận ra khi họ rời đi và ban họ.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/anti-evasion enable</code>",
+                "ACTION": "<strong>Chọn kiểu ban</strong>, tạm thời hoặc vĩnh viễn, bằng <code>/anti-evasion action</code>",
+                "REST": "<strong>Vậy là xong.</strong> Filo lo phần còn lại mỗi khi một thành viên đang bị mute rời đi"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "Thời hạn ban",
+                    "DESCRIPTION": "Mặc định là <strong>24 giờ</strong>. Chọn thời hạn khác hoặc ban vĩnh viễn."
+                },
+                "RECORD": {
+                    "TITLE": "Mọi thứ đều được ghi lại",
+                    "DESCRIPTION": "Lệnh ban có <strong>vụ án riêng</strong> kèm lý do, giống như mọi hình phạt khác của Filo."
+                }
+            },
+            "SCENE": {
+                "REASON": "Người dùng đó đã thoát khỏi server để tránh một hình phạt."
+            },
+            "QUESTIONS": {
+                "WHO": {
+                    "QUESTION": "Filo có ban tất cả những người rời đi không?",
+                    "ANSWER": "Không, chỉ những thành viên đang bị Filo mute khi họ rời đi. Những người khác có thể tự do rời đi và quay lại"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo cần những quyền nào?",
+                    "ANSWER": "Cấm thành viên"
+                }
+            },
+            "ACTIONS": {
+                "TITLE": "Filo sẽ làm gì",
+                "DESCRIPTION": "Chọn điều sẽ xảy ra với người rời đi khi đang bị mute",
+                "CHOICES": {
+                    "TEMPBAN": "Ban một thời gian",
+                    "BAN": "Ban vĩnh viễn"
+                }
+            }
+        },
+        "WELCOMES": {
+            "HOW_IT_WORKS": "Khi có người tham gia, Filo chào họ trong kênh bạn chọn bằng tin nhắn do chính bạn viết.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/welcomes enable module:Welcome message</code>",
+                "CHANNEL": "<strong>Chọn kênh</strong> bằng <code>/welcomes channel</code>",
+                "MESSAGE": "<strong>Viết tin nhắn của bạn</strong> bằng <code>/welcomes message</code>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "Tin nhắn của riêng bạn",
+                    "DESCRIPTION": "Hơn <strong>40 biến</strong> tự động được điền, chẳng hạn như <code>&#123;&#123;user.tag&#125;&#125;</code> hoặc <code>&#123;&#123;server.members&#125;&#125;</code>."
+                },
+                "TYPE": {
+                    "TITLE": "Đơn giản hoặc có khung",
+                    "DESCRIPTION": "Gửi dưới dạng tin nhắn thường hoặc dưới dạng <strong>embed</strong> với màu bạn chọn."
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "Chào mừng <mark>@noa</mark> đến với server <strong>Stargazers</strong>! 😉<br>Nhờ có bạn, chúng ta đã có tổng cộng <strong>1.284</strong> thành viên! 🎉",
+                "REPLY": "Chào noa! Rất vui vì có bạn ở đây 👋"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "Tôi có phải tự viết tin nhắn không?",
+                    "ANSWER": "Không. Filo có sẵn một tin nhắn bằng tiếng Anh và bạn có thể thay đổi bất cứ khi nào"
+                },
+                "ROLE": {
+                    "QUESTION": "Filo có thể gán cả vai trò không?",
+                    "ANSWER": "Có. Với Welcomes Role, Filo gán một vai trò cho tất cả những người tham gia"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo cần những quyền nào?",
+                    "ANSWER": "Xem kênh và Gửi tin nhắn trong kênh bạn chọn, cùng với Nhúng liên kết nếu tin nhắn là embed"
+                }
+            }
+        },
+        "WELCOMES_ROLE": {
+            "HOW_IT_WORKS": "Filo gán một vai trò cho mỗi thành viên mới ngay khi họ tham gia, để họ có thể xem các kênh của mình mà không phải chờ ai.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/welcomes enable module:Welcome role</code>",
+                "ROLE": "<strong>Chọn vai trò</strong> bằng <code>/welcomes role</code>",
+                "ORDER": "<strong>Đặt vai trò của Filo ở phía trên</strong> trong phần cài đặt server"
+            },
+            "OPTIONS": {
+                "ROLE": {
+                    "TITLE": "Vai trò bạn muốn",
+                    "DESCRIPTION": "Bất kỳ vai trò nào <strong>nằm dưới vai trò của Filo</strong>, trừ @everyone và những vai trò do ứng dụng khác quản lý."
+                },
+                "TOGETHER": {
+                    "TITLE": "Có hoặc không có tin nhắn",
+                    "DESCRIPTION": "Vai trò và tin nhắn chào mừng được bật <strong>riêng biệt</strong>. Dùng một trong hai hoặc cả hai."
+                }
+            },
+            "SCENE": {
+                "ROLE": "Nhà thám hiểm"
+            },
+            "QUESTIONS": {
+                "FAILS": {
+                    "QUESTION": "Tại sao Filo không gán vai trò?",
+                    "ANSWER": "Hãy kiểm tra xem Filo có quyền Quản lý vai trò không và vai trò của Filo có nằm trên vai trò bạn muốn gán không"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo cần những quyền nào?",
+                    "ANSWER": "Quản lý vai trò"
+                }
+            }
+        },
+        "FAREWELLS": {
+            "HOW_IT_WORKS": "Khi có người rời đi, Filo nói lời tạm biệt trong kênh bạn chọn, để cộng đồng biết và không ai ra đi trong im lặng.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/farewells enable</code>",
+                "CHANNEL": "<strong>Chọn kênh</strong> bằng <code>/farewells channel</code>",
+                "MESSAGE": "<strong>Viết tin nhắn của bạn</strong> bằng <code>/farewells message</code>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "Tin nhắn của riêng bạn",
+                    "DESCRIPTION": "Hơn <strong>40 biến</strong> tự động được điền, chẳng hạn như <code>&#123;&#123;user.tag&#125;&#125;</code> hoặc <code>&#123;&#123;server.members&#125;&#125;</code>."
+                },
+                "TYPE": {
+                    "TITLE": "Đơn giản hoặc có khung",
+                    "DESCRIPTION": "Gửi dưới dạng tin nhắn thường hoặc dưới dạng <strong>embed</strong> với màu bạn chọn."
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "Tạm biệt <strong>leo</strong>! 😧<br>Chúng tôi mong bạn sớm quay lại <strong>Stargazers</strong>. 👋",
+                "REPLY": "Mọi người sẽ nhớ bạn lắm, leo!"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "Tôi có phải tự viết tin nhắn không?",
+                    "ANSWER": "Không. Filo có sẵn một tin nhắn bằng tiếng Anh và bạn có thể thay đổi bất cứ khi nào"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo cần những quyền nào?",
+                    "ANSWER": "Xem kênh và Gửi tin nhắn trong kênh bạn chọn, cùng với Nhúng liên kết nếu tin nhắn là embed"
+                }
+            }
+        },
+        "MEMBER_COUNTER": {
+            "HOW_IT_WORKS": "Filo ghi số thành viên vào tên của một kênh thoại, nơi mọi người đều nhìn thấy, và cập nhật khi có người tham gia hoặc rời đi.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/member-counter enable</code>",
+                "CHANNEL": "<strong>Chọn kênh thoại</strong> bằng <code>/member-counter channel</code>",
+                "NAME": "<strong>Đổi nội dung</strong> bằng <code>/member-counter name</code>"
+            },
+            "OPTIONS": {
+                "NAME": {
+                    "TITLE": "Nội dung bạn muốn",
+                    "DESCRIPTION": "Tối đa <strong>100 ký tự</strong>. Đặt <code>&#123;&#123;members&#125;&#125;</code> vào vị trí của con số."
+                },
+                "NICKNAME": {
+                    "TITLE": "Cả trong biệt danh của Filo",
+                    "DESCRIPTION": "Bộ đếm có thể nằm trong <strong>biệt danh của Filo</strong>, với nội dung riêng dài tối đa 32 ký tự."
+                }
+            },
+            "SCENE": {
+                "COUNTER": "👥 Thành viên: 1.284"
+            },
+            "QUESTIONS": {
+                "DELAY": {
+                    "QUESTION": "Tại sao con số không thay đổi ngay?",
+                    "ANSWER": "Filo cập nhật nhanh nhất là 15 phút một lần"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo cần những quyền nào?",
+                    "ANSWER": "Xem kênh, Kết nối và Quản lý kênh, cùng với Đổi biệt danh nếu bạn dùng biệt danh"
+                }
+            }
+        },
+        "LOGGING": {
+            "HOW_IT_WORKS": "Filo ghi lại những gì xảy ra trên server của bạn vào một kênh riêng tư, để đội ngũ của bạn biết điều gì đã thay đổi và khi nào.",
+            "STEPS": {
+                "ENABLE": "<strong>Bật tính năng</strong> bằng <code>/logging enable</code>",
+                "EVENTS": "<strong>Chọn những gì được ghi lại</strong> bằng <code>/logging events</code>",
+                "CHANNEL": "<strong>Chọn nơi ghi</strong> bằng <code>/logging channel</code>"
+            },
+            "OPTIONS": {
+                "EVENTS": {
+                    "TITLE": "25 loại sự kiện",
+                    "DESCRIPTION": "Bật <strong>chỉ những sự kiện bạn cần</strong>, từ một tin nhắn được chỉnh sửa đến một vai trò mới."
+                },
+                "CHANNELS": {
+                    "TITLE": "Mỗi sự kiện một nơi",
+                    "DESCRIPTION": "Gửi tất cả vào một kênh hoặc <strong>mỗi sự kiện vào kênh riêng</strong>."
+                }
+            },
+            "SCENE": {
+                "MESSAGE_LOG": "Nhật ký tin nhắn",
+                "DELETED": "Tin nhắn được xoá.",
+                "TEXT": "Quên những gì mình vừa nói đi nhé",
+                "MEMBER_LOG": "Nhật ký thành viên",
+                "JOINED": "Thành viên đã vào server."
+            },
+            "QUESTIONS": {
+                "PRIVATE": {
+                    "QUESTION": "Ai có thể xem nhật ký?",
+                    "ANSWER": "Bất kỳ ai xem được kênh đó. Chúng tôi khuyên bạn nên dùng một kênh mà chỉ đội ngũ của bạn mở được"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo cần những quyền nào?",
+                    "ANSWER": "Quản lý webhook, vì đó là cách Filo viết vào kênh"
+                }
+            },
+            "KINDS": {
+                "TITLE": "Những gì có thể ghi lại",
+                "DESCRIPTION": "Thay đổi trong bất kỳ mục nào sau đây",
+                "CHOICES": {
+                    "MESSAGES": "Tin nhắn",
+                    "MEMBERS": "Thành viên",
+                    "CHANNELS": "Kênh",
+                    "ROLES": "Vai trò",
+                    "SANCTIONS": "Hình phạt",
+                    "BANS": "Lệnh ban",
+                    "INVITES": "Lời mời",
+                    "THREADS": "Chủ đề",
+                    "STAGES": "Sân khấu"
+                }
+            }
+        },
+        "REPORTS": {
+            "HOW_IT_WORKS": "Thành viên của bạn báo cáo một tin nhắn hoặc một thành viên khác ngay từ menu của Discord, và báo cáo được gửi đến một kênh riêng tư để đội ngũ của bạn xem xét.",
+            "STEPS": {
+                "ENABLE": "<strong>Mở phần cài đặt</strong> bằng <code>/setup</code> rồi vào Community modules → Reports",
+                "CHANNEL": "<strong>Chọn kênh</strong> nhận báo cáo",
+                "REVIEW": "<strong>Xem xét từng báo cáo</strong> bằng các nút: chấp nhận, từ chối hoặc bỏ qua"
+            },
+            "OPTIONS": {
+                "SEPARATE": {
+                    "TITLE": "Tin nhắn và thành viên",
+                    "DESCRIPTION": "Mỗi loại báo cáo có <strong>cài đặt riêng</strong> và kênh riêng."
+                },
+                "NOTIFY": {
+                    "TITLE": "Báo cho đội ngũ của bạn",
+                    "DESCRIPTION": "Đề cập tối đa <strong>5 vai trò</strong> khi có báo cáo mới."
+                },
+                "DETAIL": {
+                    "TITLE": "Báo cáo chất lượng hơn",
+                    "DESCRIPTION": "Đặt độ dài cần có của lý do và <strong>yêu cầu bằng chứng</strong> kèm link."
+                }
+            },
+            "SCENE": {
+                "INSULT": "Không ai muốn bạn ở đây đâu, đi đi",
+                "REPLY": "Trả lời",
+                "CHANNEL": "báo-cáo, kênh riêng tư của đội ngũ bạn",
+                "TITLE": "Nhật ký báo cáo",
+                "PENDING": "Đang chờ xử lý.",
+                "REASON": "Liên tục xúc phạm noa."
+            },
+            "QUESTIONS": {
+                "ABUSE": {
+                    "QUESTION": "Nếu ai đó gửi quá nhiều báo cáo thì sao?",
+                    "ANSWER": "Giữa hai báo cáo phải chờ một phút, và nút Bỏ qua sẽ gán cho thành viên đó vai trò mà bạn đã chọn để họ không thể báo cáo nữa"
+                },
+                "ANSWER": {
+                    "QUESTION": "Thành viên có biết kết quả không?",
+                    "ANSWER": "Nếu bạn muốn, Filo sẽ gửi cho họ một tin nhắn riêng khi bạn chấp nhận hoặc từ chối báo cáo"
+                }
+            }
+        },
+        "MULTI_LANGUAGE": {
+            "HOW_IT_WORKS": "Chọn ngôn ngữ cho server và Filo sẽ dùng ngôn ngữ đó trong mọi nội dung: câu trả lời, hình phạt, nhật ký và báo cáo.",
+            "STEPS": {
+                "ENABLE": "<strong>Mở phần cài đặt</strong> bằng <code>/setup</code>",
+                "MENU": "<strong>Vào</strong> Community modules → Language",
+                "CHOOSE": "<strong>Chọn ngôn ngữ</strong> và Filo bắt đầu sử dụng"
+            },
+            "OPTIONS": {
+                "SERVER": {
+                    "TITLE": "Một ngôn ngữ cho cả server",
+                    "DESCRIPTION": "Mọi người đều thấy Filo bằng <strong>cùng một ngôn ngữ</strong>, kể cả trong nhật ký và báo cáo của bạn."
+                },
+                "BACK": {
+                    "TITLE": "Thay đổi bất cứ khi nào bạn muốn",
+                    "DESCRIPTION": "Bạn có thể quay lại <strong>tiếng Anh</strong>, ngôn ngữ mặc định, bất cứ lúc nào."
+                }
+            },
+            "QUESTIONS": {
+                "MISSING": {
+                    "QUESTION": "Nếu ngôn ngữ của tôi chưa có hoặc chưa đầy đủ thì sao?",
+                    "ANSWER": "Bạn có thể giúp dịch Filo tại filo.gg/translate"
+                },
+                "OWN": {
+                    "QUESTION": "Có làm thay đổi những tin nhắn tôi đã viết không?",
+                    "ANSWER": "Không. Tin nhắn chào mừng và tạm biệt của bạn vẫn giữ nguyên như bạn đã viết"
+                }
+            },
+            "LANGUAGES": {
+                "TITLE": "Các ngôn ngữ hiện có",
+                "DESCRIPTION": "Filo nói những ngôn ngữ này trên Discord"
             }
         }
     },

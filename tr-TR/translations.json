@@ -632,7 +632,10 @@
         "MORE_FEATURES": "Daha fazla özellik",
         "RELATED": {
             "TITLE": "İlgili korumalar",
-            "LABEL": "İlgili özellikler"
+            "LABEL": "İlgili özellikler",
+            "DESCRIPTION": "Bu özellikle birlikte topluluğunuzu koruyan diğer Filo özellikleri",
+            "COMMUNITY_TITLE": "Bunlarla iyi gider",
+            "COMMUNITY_DESCRIPTION": "Topluluğunuzu yönetmenize yardımcı olan diğer Filo özellikleri"
         },
         "GALLERY": {
             "TITLE": "İşte böyle görünüyor",
@@ -645,6 +648,552 @@
                 "INVITE": "Topluluğunuza <strong>Filo'yu davet edin</strong> ve adımları takip edin.",
                 "FILTERS": "Kurallarınıza uyan <strong>filtreleri seçin</strong>.",
                 "SETTINGS": "Topluluğunuz değiştikçe <strong>ayarları düzenleyin</strong>."
+            }
+        },
+        "SCENE": {
+            "LABEL": "Bu özelliğin Discord'daki örneği",
+            "EXAMPLE": "Örnek",
+            "DELETED": "Mesaj Filo tarafından silindi",
+            "APPROVE": "Onayla",
+            "DENY": "Reddet",
+            "IGNORE": "Yok say",
+            "CASE_ID": "Vaka ID'si",
+            "REASON": "Sebep",
+            "EVENT": "Tetiklenen olay",
+            "AUTHOR": "Yazar",
+            "CHANNEL": "Kanal",
+            "MESSAGE": "Mesaj",
+            "MEMBER": "Üye",
+            "STATUS": "Durum",
+            "SANCTIONS": {
+                "WARN": "<strong>kai</strong> sunucuda uyarıldı.",
+                "MUTE": "<strong>kai</strong> sunucuda susturuldu.",
+                "BAN": "<strong>kai</strong> sunucudan geçici olarak yasaklandı."
+            },
+            "KAI_LEFT": "<strong>kai</strong> sunucudan ayrıldı",
+            "LEO_LEFT": "<strong>leo</strong> sunucudan ayrıldı",
+            "NOA_JOINED": "<strong>noa</strong> sunucuya katıldı",
+            "CHANNELS": {
+                "GENERAL": "genel",
+                "WELCOME": "hoş-geldiniz",
+                "LOGS": "günlükler",
+                "EVENTS": "etkinlikler",
+                "LOUNGE": "Dinlenme odası"
+            }
+        },
+        "OPTIONS": {
+            "TITLE": "Topluluğunuza göre ayarlayın",
+            "DESCRIPTION": "Her şey Discord'dan, komutlarla değiştirilir",
+            "DEFAULT": "Varsayılan",
+            "EXCEPTIONS": {
+                "TITLE": "Hariç tutulan kanallar ve roller",
+                "DESCRIPTION": "Bu filtrenin denetlemeyeceği en fazla <strong>100 kanal</strong> ve <strong>100 rol</strong> seçin."
+            }
+        },
+        "ACTIONS": {
+            "TITLE": "Filo ne yapar",
+            "DESCRIPTION": "Kuralı çiğneyene ne olacağını seçin",
+            "CHOICES": {
+                "DELETE": "Mesajı sil",
+                "WARN": "Uyar",
+                "DELETE_WARN": "Sil ve uyar",
+                "KICK": "At",
+                "MUTE": "Sustur",
+                "TEMPMUTE": "Bir süre sustur",
+                "SOFTBAN": "Softban",
+                "TEMPBAN": "Bir süre yasakla",
+                "BAN": "Yasakla"
+            }
+        },
+        "QUESTIONS": {
+            "EXEMPT": {
+                "QUESTION": "Moderatörleri de etkiler mi?",
+                "ANSWER": "Hayır. Filo; sunucu sahibini, Yönetici veya Sunucuyu Yönet izni olan üyeleri, rolü Filo'nunkiyle aynı seviyede ya da daha yukarıda olan üyeleri ve cezalardan muaf tutan Filo iznini verdiğiniz herkesi hariç tutar"
+            },
+            "EDITED": {
+                "QUESTION": "Biri mesajını sonradan düzenlerse ne olur?",
+                "ANSWER": "Filo mesajı yeniden denetler. Düzenlenen bir mesaj, yeni bir mesajla aynı filtreden geçer"
+            },
+            "PERMISSIONS": {
+                "QUESTION": "Filo'nun hangi izinlere ihtiyacı var?",
+                "ANSWER": "Kanalı Görüntüle, Mesaj Gönder, Bağlantı Yerleştir ve Mesajları Yönet. Atmayı, susturmayı veya yasaklamayı seçerseniz Filo'nun bunun iznine de ihtiyacı olur"
+            },
+            "WARNINGS": {
+                "QUESTION": "Uyarılar ne işe yarar?",
+                "ANSWER": "Birikirler. Otomatik Moderasyon ile Filo, bir üye seçtiğiniz uyarı sayısına ulaştığında daha ağır bir ceza uygular"
+            }
+        },
+        "ANTI_SPAM": {
+            "HOW_IT_WORKS": "Filo, biri aynı mesajı defalarca ya da art arda çok sayıda mesaj gönderdiğinde bunu fark eder ve kanal dolmadan durdurur.",
+            "STEPS": {
+                "ENABLE": "<code>/anti-spam enable</code> ile <strong>etkinleştirin</strong>",
+                "LIMIT": "<code>/anti-spam duplicates</code> ile aynı mesajlar için <strong>sınırı belirleyin</strong>",
+                "ACTION": "<code>/anti-spam action</code> ile <strong>Filo'nun ne yapacağını seçin</strong>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "Aynı mesajlar",
+                    "DESCRIPTION": "Filo, 5 saniye içindeki <strong>dördüncü aynı mesajda</strong> harekete geçer. 2 ile 60 arasında herhangi bir sayı belirleyebilirsiniz."
+                },
+                "FLOOD": {
+                    "TITLE": "Art arda mesajlar",
+                    "DESCRIPTION": "Her biri farklı olsa bile 5 saniye içindeki <strong>beş mesajda</strong> da harekete geçer."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Bu akşam oyuna var mısınız?",
+                "BEFORE": "Profilimde bedava hediyeler!!<br>Profilimde bedava hediyeler!!<br>Profilimde bedava hediyeler!!",
+                "LAST": "Profilimde bedava hediyeler!!",
+                "REASON": "Gönderdiğiniz mesaj öncekilere çok benziyor."
+            }
+        },
+        "ANTI_INVITES": {
+            "HOW_IT_WORKS": "Filo, üyelerinizin yazdıklarında başka sunucuların davetlerini bulup kaldırır. Böylece kimse topluluğunuzu kendi reklamı için kullanamaz.",
+            "STEPS": {
+                "ENABLE": "<code>/anti-invites enable</code> ile <strong>etkinleştirin</strong>",
+                "ACTION": "<code>/anti-invites action</code> ile <strong>Filo'nun ne yapacağını seçin</strong>",
+                "ALLOW": "<code>/anti-invites guild</code> ile <strong>dost sunuculara izin verin</strong>"
+            },
+            "OPTIONS": {
+                "SERVERS": {
+                    "TITLE": "İzin verilen sunucular",
+                    "DESCRIPTION": "Davetleri paylaşılabilecek en fazla <strong>100 sunucu</strong> ekleyin. Kendi sunucunuzun davetlerine her zaman izin verilir."
+                },
+                "OFFICIAL": {
+                    "TITLE": "Resmî sunucular",
+                    "DESCRIPTION": "Discord'un resmî sunucularının ve Filo sunucularının davetlerine <strong>varsayılan olarak</strong> izin verilir. Bunu değiştirebilirsiniz."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Yeni etkinliği gördünüz mü?",
+                "INVITE": "Benim sunucuma gelin, daha iyi! <a>discord.gg/example</a>",
+                "REASON": "Gönderdiğiniz mesaj bir sunucu daveti içeriyor."
+            },
+            "QUESTIONS": {
+                "LINKS": {
+                    "QUESTION": "Hangi davetleri tanır?",
+                    "ANSWER": "discord.gg, discord.com/invite ve discordapp.com/invite ile başlayanları"
+                }
+            }
+        },
+        "ANTI_BAD_WORDS": {
+            "HOW_IT_WORKS": "Filo her mesajı kelime listenizle karşılaştırır ve bir eşleşme bulduğunda harekete geçer. Böylece kimsenin her şeyi okumasına gerek kalmadan sohbetler saygılı kalır.",
+            "STEPS": {
+                "ENABLE": "<code>/anti-bad-words enable</code> ile <strong>etkinleştirin</strong>",
+                "WORDS": "<code>/anti-bad-words word</code> ile <strong>kelimelerinizi ekleyin</strong>",
+                "ACTION": "<code>/anti-bad-words action</code> ile <strong>Filo'nun ne yapacağını seçin</strong>"
+            },
+            "OPTIONS": {
+                "WORDS": {
+                    "TITLE": "Kendi listeniz",
+                    "DESCRIPTION": "Başlangıç için <strong>İngilizce kelimelerden</strong> oluşan bir listeyle gelir. İstediğinizi ekleyin veya çıkarın, en fazla 100."
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "Agresif filtre",
+                    "DESCRIPTION": "<strong>Başka kelimelerin içine gizlenmiş</strong> kelimeleri bulur. Daha fazlasını yakalar ama daha sık da yanılabilir."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Bence diğer takım daha iyi oynadı",
+                "INSULT": "Kapa çeneni ******",
+                "REASON": "Gönderdiğiniz mesaj kötü sözler içeriyor."
+            },
+            "QUESTIONS": {
+                "LANGUAGES": {
+                    "QUESTION": "Başka dillerde de çalışır mı?",
+                    "ANSWER": "Evet. Hazır gelen liste İngilizcedir ama istediğiniz dilde kelime ekleyebilirsiniz"
+                }
+            }
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "HOW_IT_WORKS": "Filo, izin verdikleriniz dışında başka sitelere giden bağlantıları kaldırır. Üyelerinizin başkalarını nereye yönlendirebileceğine siz karar verirsiniz.",
+            "STEPS": {
+                "ENABLE": "<code>/anti-external-links enable</code> ile <strong>etkinleştirin</strong>",
+                "ALLOW": "<code>/anti-external-links link</code> ile <strong>güvendiğiniz sitelere izin verin</strong>",
+                "ACTION": "<code>/anti-external-links action</code> ile <strong>Filo'nun ne yapacağını seçin</strong>"
+            },
+            "OPTIONS": {
+                "LINKS": {
+                    "TITLE": "İzin verilen bağlantılar",
+                    "DESCRIPTION": "En fazla <strong>100 bağlantı</strong>. Bir sitenin tamamına, bir bölümüne ya da tek bir sayfasına izin verebilirsiniz."
+                },
+                "OFFICIAL": {
+                    "TITLE": "Discord ve Filo bağlantıları",
+                    "DESCRIPTION": "Bunlara <strong>varsayılan olarak</strong> izin verilir. Bunu değiştirebilirsiniz."
+                }
+            },
+            "SCENE": {
+                "LINK": "Ucuz hesaplar burada: <a>https://shop.example</a>",
+                "REASON": "Gönderdiğiniz mesaj bir bağlantı içeriyor.",
+                "ALLOWED": "Bunu <a>https://docs.filo.gg</a> adresinde buldum"
+            },
+            "QUESTIONS": {
+                "SCAM": {
+                    "QUESTION": "Dolandırıcılık Karşıtı Bağlantılar özelliğinden farkı nedir?",
+                    "ANSWER": "Bu özellik, izin vermediğiniz tüm bağlantıları kaldırır. Dolandırıcılık Karşıtı Bağlantılar ise yalnızca dolandırıcılık olduğu bilinenleri kaldırır, geri kalanına dokunmaz"
+                }
+            }
+        },
+        "ANTI_SCAM_LINKS": {
+            "HOW_IT_WORKS": "Filo, her mesajdaki bağlantıları bilinen dolandırıcılık sitelerinin listesiyle karşılaştırır ve tehlikeli olanları kimse tuzağa düşmeden kaldırır.",
+            "STEPS": {
+                "ENABLE": "<code>/anti-scam-links enable</code> ile <strong>etkinleştirin</strong>",
+                "ACTION": "<code>/anti-scam-links action</code> ile <strong>Filo'nun ne yapacağını seçin</strong>",
+                "AGGRESSIVE": "<strong>Daha fazla koruma mı istiyorsunuz?</strong> <code>/anti-scam-links aggressive-filter</code> seçeneğini etkinleştirin"
+            },
+            "OPTIONS": {
+                "LIST": {
+                    "TITLE": "Her zaman güncel",
+                    "DESCRIPTION": "Dolandırıcılık sitelerinin listesi <strong>her saat</strong> yenilenir. Sizin güncellemeniz gerekmez."
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "Agresif filtre",
+                    "DESCRIPTION": "<strong>Bilinen adları taklit eden</strong> adresleri de kaldırır. Daha sık yanılabilir."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Yeni güncellemeyi deneyen oldu mu?",
+                "LINK": "Herkese bedava Nitro! <a>https://free-gift.example</a>",
+                "REASON": "Gönderdiğiniz mesaj bir dolandırıcılık bağlantısı içeriyor."
+            }
+        },
+        "ANTI_MASS_MENTIONS": {
+            "HOW_IT_WORKS": "Filo, bir mesajda bahsedilen üyeleri sayar ve sayı çok yükselince harekete geçer. Böylece kimse sunucunun yarısını bir anda rahatsız edemez.",
+            "STEPS": {
+                "ENABLE": "<code>/anti-mass-mentions enable</code> ile <strong>etkinleştirin</strong>",
+                "LIMIT": "<code>/anti-mass-mentions threshold</code> ile <strong>sınırı belirleyin</strong>",
+                "ACTION": "<code>/anti-mass-mentions action</code> ile <strong>Filo'nun ne yapacağını seçin</strong>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "Mesaj başına bahsetme",
+                    "DESCRIPTION": "Aynı anda en fazla <strong>3 üyeden</strong> bahsedilebilir. 2 ile 60 arasında herhangi bir sayı belirleyebilirsiniz."
+                },
+                "COUNT": {
+                    "TITLE": "Neler sayılmaz",
+                    "DESCRIPTION": "<strong>Kendinizden, bir bottan veya Filo'dan</strong> bahsetmek sınıra eklenmez."
+                }
+            },
+            "SCENE": {
+                "HELLO": "<mark>@noa</mark> geliyor musun?",
+                "MENTIONS": "<mark>@luna</mark> <mark>@noa</mark> <mark>@leo</mark> <mark>@mia</mark> şuna bakın!!",
+                "REASON": "Gönderdiğiniz mesaj çok fazla bahsetme içeriyor."
+            }
+        },
+        "ANTI_REPEATED_TEXT": {
+            "HOW_IT_WORKS": "Filo, sırf yer kaplamak için aynı kelimeleri tekrar tekrar yazan mesajları tanır ve sohbetten kaldırır.",
+            "STEPS": {
+                "ENABLE": "<code>/anti-repeated-text enable</code> ile <strong>etkinleştirin</strong>",
+                "ACTION": "<code>/anti-repeated-text action</code> ile <strong>Filo'nun ne yapacağını seçin</strong>",
+                "ALLOW": "<code>/anti-repeated-text channel</code> ile şaka <strong>kanallarını hariç tutun</strong>"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "Yalnızca uzun mesajlar",
+                    "DESCRIPTION": "<strong>7 kelimeden uzun</strong> ve neredeyse tüm kelimeleri tekrarlanan mesajları denetler. “Ha ha ha” hiçbir zaman sorun olmaz."
+                }
+            },
+            "SCENE": {
+                "HELLO": "ha ha ha çok iyiydi",
+                "REPEATED": "selam selam selam selam selam selam selam selam selam selam",
+                "REASON": "Gönderdiğiniz mesaj tekrarlanan metin içeriyor."
+            },
+            "QUESTIONS": {
+                "SPAM": {
+                    "QUESTION": "Anti Spam özelliğinden farkı nedir?",
+                    "ANSWER": "Tekrarlanan Metin Karşıtı tek bir mesajın içine bakar. Anti Spam ise art arda gelen birkaç mesaja bakar"
+                }
+            }
+        },
+        "ANTI_EVASION": {
+            "HOW_IT_WORKS": "Bazı üyeler susturulmuşken sunucudan ayrılır ve hiçbir şey olmamış gibi geri döner. Filo ayrıldıklarını fark eder ve onları yasaklar.",
+            "STEPS": {
+                "ENABLE": "<code>/anti-evasion enable</code> ile <strong>etkinleştirin</strong>",
+                "ACTION": "<code>/anti-evasion action</code> ile geçici veya kalıcı <strong>yasağı seçin</strong>",
+                "REST": "<strong>Hepsi bu.</strong> Susturulmuş bir üye ayrıldığında gerisini Filo halleder"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "Yasak ne kadar sürer",
+                    "DESCRIPTION": "Varsayılan olarak <strong>24 saat</strong>. Başka bir süre seçin ya da kalıcı yapın."
+                },
+                "RECORD": {
+                    "TITLE": "Her şey kayıt altında",
+                    "DESCRIPTION": "Yasağın, diğer tüm Filo cezaları gibi, sebebiyle birlikte <strong>kendi vakası</strong> olur."
+                }
+            },
+            "SCENE": {
+                "REASON": "Kullanıcı, etkin bir cezadan kaçmak için sunucudan ayrıldı."
+            },
+            "QUESTIONS": {
+                "WHO": {
+                    "QUESTION": "Ayrılan herkesi yasaklar mı?",
+                    "ANSWER": "Hayır, yalnızca ayrılırken Filo tarafından susturulmuş olan üyeleri. Diğer herkes özgürce ayrılıp geri dönebilir"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo'nun hangi izinlere ihtiyacı var?",
+                    "ANSWER": "Üyeleri Yasakla"
+                }
+            },
+            "ACTIONS": {
+                "TITLE": "Filo ne yapar",
+                "DESCRIPTION": "Susturulmuşken ayrılana ne olacağını seçin",
+                "CHOICES": {
+                    "TEMPBAN": "Bir süre yasakla",
+                    "BAN": "Kalıcı olarak yasakla"
+                }
+            }
+        },
+        "WELCOMES": {
+            "HOW_IT_WORKS": "Biri katıldığında Filo, seçtiğiniz kanalda onu sizin yazdığınız bir mesajla karşılar.",
+            "STEPS": {
+                "ENABLE": "<code>/welcomes enable module:Welcome message</code> ile <strong>etkinleştirin</strong>",
+                "CHANNEL": "<code>/welcomes channel</code> ile <strong>kanalı seçin</strong>",
+                "MESSAGE": "<code>/welcomes message</code> ile <strong>mesajınızı yazın</strong>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "Size özel bir mesaj",
+                    "DESCRIPTION": "<code>&#123;&#123;user.tag&#125;&#125;</code> veya <code>&#123;&#123;server.members&#125;&#125;</code> gibi <strong>40'tan fazla değişken</strong> kendiliğinden dolar."
+                },
+                "TYPE": {
+                    "TITLE": "Sade veya çerçeveli",
+                    "DESCRIPTION": "Normal bir mesaj olarak ya da seçtiğiniz renkte bir <strong>embed</strong> olarak gönderin."
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "<strong>Stargazers</strong> sunucusuna hoş geldin <mark>@noa</mark>! 😉<br>Seninle birlikte toplam <strong>1.284</strong> üye olduk! 🎉",
+                "REPLY": "Selam noa! Aramıza hoş geldin 👋"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "Mesajı benim yazmam gerekiyor mu?",
+                    "ANSWER": "Hayır. Filo İngilizce hazır bir mesajla gelir ve bunu istediğiniz zaman değiştirebilirsiniz"
+                },
+                "ROLE": {
+                    "QUESTION": "Rol de verebilir mi?",
+                    "ANSWER": "Evet. Rolü Karşılıyor ile Filo, katılan herkese bir rol verir"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo'nun hangi izinlere ihtiyacı var?",
+                    "ANSWER": "Seçtiğiniz kanalda Kanalı Görüntüle ve Mesaj Gönder, mesaj bir embed ise ayrıca Bağlantı Yerleştir"
+                }
+            }
+        },
+        "WELCOMES_ROLE": {
+            "HOW_IT_WORKS": "Filo, her yeni üyeye katılır katılmaz bir rol verir. Böylece kimseyi beklemeden kanallarını görebilirler.",
+            "STEPS": {
+                "ENABLE": "<code>/welcomes enable module:Welcome role</code> ile <strong>etkinleştirin</strong>",
+                "ROLE": "<code>/welcomes role</code> ile <strong>rolü seçin</strong>",
+                "ORDER": "Sunucu ayarlarında <strong>Filo'nun rolünü onun üstüne taşıyın</strong>"
+            },
+            "OPTIONS": {
+                "ROLE": {
+                    "TITLE": "İstediğiniz rol",
+                    "DESCRIPTION": "@everyone ve başka bir uygulamanın yönettikleri dışında, <strong>Filo'nun rolünün altındaki</strong> herhangi bir rol."
+                },
+                "TOGETHER": {
+                    "TITLE": "Mesajlı veya mesajsız",
+                    "DESCRIPTION": "Rol ve hoş geldin mesajı <strong>ayrı ayrı</strong> etkinleştirilir. Birini ya da ikisini birden kullanın."
+                }
+            },
+            "SCENE": {
+                "ROLE": "Kâşif"
+            },
+            "QUESTIONS": {
+                "FAILS": {
+                    "QUESTION": "Filo neden rolü vermiyor?",
+                    "ANSWER": "Filo'nun Rolleri Yönet izninin olduğunu ve rolünün, vermek istediğiniz rolün üstünde yer aldığını kontrol edin"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo'nun hangi izinlere ihtiyacı var?",
+                    "ANSWER": "Rolleri Yönet"
+                }
+            }
+        },
+        "FAREWELLS": {
+            "HOW_IT_WORKS": "Biri ayrıldığında Filo, seçtiğiniz kanalda ona veda eder. Böylece topluluğun haberi olur ve kimse sessizce gitmez.",
+            "STEPS": {
+                "ENABLE": "<code>/farewells enable</code> ile <strong>etkinleştirin</strong>",
+                "CHANNEL": "<code>/farewells channel</code> ile <strong>kanalı seçin</strong>",
+                "MESSAGE": "<code>/farewells message</code> ile <strong>mesajınızı yazın</strong>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "Size özel bir mesaj",
+                    "DESCRIPTION": "<code>&#123;&#123;user.tag&#125;&#125;</code> veya <code>&#123;&#123;server.members&#125;&#125;</code> gibi <strong>40'tan fazla değişken</strong> kendiliğinden dolar."
+                },
+                "TYPE": {
+                    "TITLE": "Sade veya çerçeveli",
+                    "DESCRIPTION": "Normal bir mesaj olarak ya da seçtiğiniz renkte bir <strong>embed</strong> olarak gönderin."
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "Güle güle <strong>leo</strong>! 😧<br><strong>Stargazers</strong> sunucusuna dönmeni dört gözle bekliyoruz. 👋",
+                "REPLY": "Seni özleyeceğiz, leo!"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "Mesajı benim yazmam gerekiyor mu?",
+                    "ANSWER": "Hayır. Filo İngilizce hazır bir mesajla gelir ve bunu istediğiniz zaman değiştirebilirsiniz"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo'nun hangi izinlere ihtiyacı var?",
+                    "ANSWER": "Seçtiğiniz kanalda Kanalı Görüntüle ve Mesaj Gönder, mesaj bir embed ise ayrıca Bağlantı Yerleştir"
+                }
+            }
+        },
+        "MEMBER_COUNTER": {
+            "HOW_IT_WORKS": "Filo, üye sayısını herkesin görebileceği bir ses kanalının adına yazar ve insanlar katılıp ayrıldıkça günceller.",
+            "STEPS": {
+                "ENABLE": "<code>/member-counter enable</code> ile <strong>etkinleştirin</strong>",
+                "CHANNEL": "<code>/member-counter channel</code> ile <strong>ses kanalını seçin</strong>",
+                "NAME": "<code>/member-counter name</code> ile <strong>metni değiştirin</strong>"
+            },
+            "OPTIONS": {
+                "NAME": {
+                    "TITLE": "İstediğiniz metin",
+                    "DESCRIPTION": "En fazla <strong>100 karakter</strong>. Sayının geleceği yere <code>&#123;&#123;members&#125;&#125;</code> yazın."
+                },
+                "NICKNAME": {
+                    "TITLE": "Filo'nun takma adında da",
+                    "DESCRIPTION": "Sayaç, en fazla 32 karakterlik kendi metniyle <strong>Filo'nun takma adında</strong> da yer alabilir."
+                }
+            },
+            "SCENE": {
+                "COUNTER": "👥 Üyeler: 1.284"
+            },
+            "QUESTIONS": {
+                "DELAY": {
+                    "QUESTION": "Sayı neden hemen değişmiyor?",
+                    "ANSWER": "Filo onu en sık 15 dakikada bir günceller"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo'nun hangi izinlere ihtiyacı var?",
+                    "ANSWER": "Kanalı Görüntüle, Bağlan ve Kanalları Yönet, takma adı kullanıyorsanız ayrıca Kullanıcı Adı Değiştir"
+                }
+            }
+        },
+        "LOGGING": {
+            "HOW_IT_WORKS": "Filo, sunucunuzda olanları özel bir kanala yazar. Böylece ekibiniz neyin ne zaman değiştiğini öğrenebilir.",
+            "STEPS": {
+                "ENABLE": "<code>/logging enable</code> ile <strong>etkinleştirin</strong>",
+                "EVENTS": "<code>/logging events</code> ile <strong>neyin kaydedileceğini seçin</strong>",
+                "CHANNEL": "<code>/logging channel</code> ile <strong>nereye kaydedileceğini seçin</strong>"
+            },
+            "OPTIONS": {
+                "EVENTS": {
+                    "TITLE": "25 olay türü",
+                    "DESCRIPTION": "Düzenlenen bir mesajdan yeni bir role kadar <strong>yalnızca ihtiyacınız olanları</strong> etkinleştirin."
+                },
+                "CHANNELS": {
+                    "TITLE": "Her biri kendi yerinde",
+                    "DESCRIPTION": "Her şeyi tek bir kanala ya da <strong>her olayı kendi kanalına</strong> gönderin."
+                }
+            },
+            "SCENE": {
+                "MESSAGE_LOG": "Mesaj günlüğü",
+                "DELETED": "Silinen mesaj.",
+                "TEXT": "Dediğimi unutun",
+                "MEMBER_LOG": "Üye günlüğü",
+                "JOINED": "Katılan üye."
+            },
+            "QUESTIONS": {
+                "PRIVATE": {
+                    "QUESTION": "Günlüğü kimler görebilir?",
+                    "ANSWER": "Kanalı görebilen herkes. Yalnızca ekibinizin açabildiği bir kanal öneririz"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo'nun hangi izinlere ihtiyacı var?",
+                    "ANSWER": "Webhook'ları Yönet, çünkü Filo kanala bu yolla yazar"
+                }
+            },
+            "KINDS": {
+                "TITLE": "Neleri kaydedebilir",
+                "DESCRIPTION": "Bunların herhangi birindeki değişiklikler",
+                "CHOICES": {
+                    "MESSAGES": "Mesajlar",
+                    "MEMBERS": "Üyeler",
+                    "CHANNELS": "Kanallar",
+                    "ROLES": "Roller",
+                    "SANCTIONS": "Cezalar",
+                    "BANS": "Yasaklar",
+                    "INVITES": "Davetler",
+                    "THREADS": "Alt başlıklar",
+                    "STAGES": "Sahneler"
+                }
+            }
+        },
+        "REPORTS": {
+            "HOW_IT_WORKS": "Üyeleriniz bir mesajı veya başka bir üyeyi doğrudan Discord'un menüsünden bildirir, rapor da ekibinizin incelediği özel bir kanala ulaşır.",
+            "STEPS": {
+                "ENABLE": "<code>/setup</code> ile <strong>ayarları açın</strong> ve Community modules → Reports bölümüne gidin",
+                "CHANNEL": "Raporların ulaşacağı <strong>kanalı seçin</strong>",
+                "REVIEW": "Düğmeleriyle <strong>her birini inceleyin</strong>: onaylayın, reddedin veya yok sayın"
+            },
+            "OPTIONS": {
+                "SEPARATE": {
+                    "TITLE": "Mesajlar ve üyeler",
+                    "DESCRIPTION": "Her rapor türünün <strong>kendi ayarları</strong> ve kendi kanalı vardır."
+                },
+                "NOTIFY": {
+                    "TITLE": "Ekibinize haber verin",
+                    "DESCRIPTION": "Bir rapor geldiğinde en fazla <strong>5 rolden</strong> bahsedin."
+                },
+                "DETAIL": {
+                    "TITLE": "Daha iyi raporlar",
+                    "DESCRIPTION": "Sebebin ne kadar uzun olması gerektiğini belirleyin ve bağlantılarla <strong>kanıt isteyin</strong>."
+                }
+            },
+            "SCENE": {
+                "INSULT": "Seni burada kimse istemiyor, git",
+                "REPLY": "Yanıtla",
+                "CHANNEL": "raporlar, ekibinizin özel kanalı",
+                "TITLE": "Rapor günlüğü",
+                "PENDING": "Beklemede.",
+                "REASON": "Sürekli noa'ya hakaret ediyor."
+            },
+            "QUESTIONS": {
+                "ABUSE": {
+                    "QUESTION": "Biri çok fazla rapor gönderirse ne olur?",
+                    "ANSWER": "Raporlar arasında bir dakika beklemek gerekir. Yok say düğmesi de o üyeye, rapor göndermesini engellemek için seçtiğiniz rolü verir"
+                },
+                "ANSWER": {
+                    "QUESTION": "Üye sonucu öğrenir mi?",
+                    "ANSWER": "İsterseniz Filo, raporu onayladığınızda veya reddettiğinizde ona özel mesaj gönderir"
+                }
+            }
+        },
+        "MULTI_LANGUAGE": {
+            "HOW_IT_WORKS": "Sunucunuzun dilini seçin, Filo da yazdığı her şeyde o dili kullansın: yanıtlar, cezalar, günlükler ve raporlar.",
+            "STEPS": {
+                "ENABLE": "<code>/setup</code> ile <strong>ayarları açın</strong>",
+                "MENU": "Community modules → Language bölümüne <strong>gidin</strong>",
+                "CHOOSE": "<strong>Dili seçin</strong>, Filo da onu kullanmaya başlasın"
+            },
+            "OPTIONS": {
+                "SERVER": {
+                    "TITLE": "Tüm sunucu için tek dil",
+                    "DESCRIPTION": "Günlükleriniz ve raporlarınız dahil, herkes Filo'yu <strong>aynı dilde</strong> görür."
+                },
+                "BACK": {
+                    "TITLE": "İstediğiniz zaman değiştirin",
+                    "DESCRIPTION": "Varsayılan dil olan <strong>İngilizceye</strong> istediğiniz zaman dönebilirsiniz."
+                }
+            },
+            "QUESTIONS": {
+                "MISSING": {
+                    "QUESTION": "Dilim yoksa veya eksikse ne olur?",
+                    "ANSWER": "filo.gg/translate adresinde Filo'nun çevrilmesine yardım edebilirsiniz"
+                },
+                "OWN": {
+                    "QUESTION": "Yazdığım mesajları değiştirir mi?",
+                    "ANSWER": "Hayır. Hoş geldin ve veda mesajlarınız yazdığınız gibi kalır"
+                }
+            },
+            "LANGUAGES": {
+                "TITLE": "Kullanılabilir diller",
+                "DESCRIPTION": "Filo, Discord'da bu dilleri konuşur"
             }
         }
     },
@@ -1265,6 +1814,81 @@
             "DESCRIPTION": "Filo hakkında bir sorunuz, fikriniz veya öneriniz mi var? Ekibe yazın ya da hızlı bir yanıt için Discord sunucumuza uğrayın.",
             "ABSTRACT": "Filo ekibiyle iletişime geçin: Bize bir mesaj gönderin veya topluluğunuzla ilgili hızlı yardım için Discord sunucumuza katılın.",
             "KEYWORDS": "filo iletişim, filo destek, filo bot yardım, discord bot destek, filo discord sunucusu, filo e-posta, moderasyon botu iletişim"
+        },
+        "ANTI_SPAM": {
+            "DESCRIPTION": "Filo, biri aynı mesajı defalarca ya da art arda çok sayıda mesaj gönderdiğinde bunu fark eder ve kanal dolmadan durdurur.",
+            "ABSTRACT": "Spam'in topluluğunuzun faaliyetlerini aksatmasını önleyin. Daha temiz, daha keyifli bir topluluk deneyiminin keyfini çıkarın.",
+            "KEYWORDS": "filo anti spam, discord anti spam, anti spam botu, discord'da spam'i durdurma, tekrarlanan mesajlar, discord moderasyon botu"
+        },
+        "ANTI_INVITES": {
+            "DESCRIPTION": "Filo, üyelerinizin yazdıklarında başka sunucuların davetlerini bulup kaldırır. Böylece kimse topluluğunuzu kendi reklamı için kullanamaz.",
+            "ABSTRACT": "Topluluğunuzu istenmeyen davetlerden koruyun. İzinsiz davet paylaşımını önleyerek topluluğunuzun odaklanmasını ve güvenliğini sağlayın.",
+            "KEYWORDS": "filo anti davetiyeler, discord davet engelleme, discord davetlerini engelleme, reklam engelleme botu, davet filtresi, discord moderasyon botu"
+        },
+        "ANTI_BAD_WORDS": {
+            "DESCRIPTION": "Filo her mesajı kelime listenizle karşılaştırır ve bir eşleşme bulduğunda harekete geçer. Böylece kimsenin her şeyi okumasına gerek kalmadan sohbetler saygılı kalır.",
+            "ABSTRACT": "Topluluğunuzda temiz ve saygılı bir ortam sağlayın. Uygunsuz dili otomatik olarak filtreleyip engelleyerek dostane ve güvenli bir ortamı teşvik edin.",
+            "KEYWORDS": "filo anti kötü sözler, discord küfür filtresi, küfür engelleme botu, discord'da kelime engelleme, hakaret filtresi, discord moderasyon botu"
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "DESCRIPTION": "Filo, izin verdikleriniz dışında başka sitelere giden bağlantıları kaldırır. Üyelerinizin başkalarını nereye yönlendirebileceğine siz karar verirsiniz.",
+            "ABSTRACT": "Topluluğunuzu istenmeyen dış bağlantılara karşı güvende tutun. Güvenli ve odaklanmış bir topluluk ortamı sağlayın.",
+            "KEYWORDS": "filo anti harici bağlantılar, discord'da bağlantı engelleme, discord bağlantı filtresi, bağlantı engelleme botu, izin verilen bağlantılar, discord moderasyon botu"
+        },
+        "ANTI_SCAM_LINKS": {
+            "DESCRIPTION": "Filo, her mesajdaki bağlantıları bilinen dolandırıcılık sitelerinin listesiyle karşılaştırır ve tehlikeli olanları kimse tuzağa düşmeden kaldırır.",
+            "ABSTRACT": "Topluluğunuzu olası dolandırıcılıklardan ve sahte bağlantılardan koruyun. Topluluğunuzu güvende ve emniyette tutun.",
+            "KEYWORDS": "filo dolandırıcılık karşıtı bağlantılar, discord dolandırıcılık bağlantıları, kimlik avı engelleme botu, discord'da dolandırıcılığı engelleme, sahte nitro bağlantıları, discord güvenlik botu"
+        },
+        "ANTI_MASS_MENTIONS": {
+            "DESCRIPTION": "Filo, bir mesajda bahsedilen üyeleri sayar ve sayı çok yükselince harekete geçer. Böylece kimse sunucunun yarısını bir anda rahatsız edemez.",
+            "ABSTRACT": "Topluluğunuzu aşırı bahsedenlerden ve kesintilerden koruyun. Spam içermeyen ve odaklanmış bir topluluk ortamının keyfini çıkarın.",
+            "KEYWORDS": "filo toplu bahsetme engelleme, discord toplu bahsetme, bahsetme spam'i, discord'da bahsetmeleri sınırlama, ping engelleme botu, discord moderasyon botu"
+        },
+        "ANTI_REPEATED_TEXT": {
+            "DESCRIPTION": "Filo, sırf yer kaplamak için aynı kelimeleri tekrar tekrar yazan mesajları tanır ve sohbetten kaldırır.",
+            "ABSTRACT": "Tekrarlayan ve monoton mesajlara elveda deyin. Topluluğunuzda daha ilgi çekici ve keyifli sohbetler sağlayın.",
+            "KEYWORDS": "filo tekrarlanan metin karşıtı, discord'da tekrarlanan metin, copypasta filtresi, metin spam'i, discord metin filtresi, discord moderasyon botu"
+        },
+        "ANTI_EVASION": {
+            "DESCRIPTION": "Bazı üyeler susturulmuşken sunucudan ayrılır ve hiçbir şey olmamış gibi geri döner. Filo ayrıldıklarını fark eder ve onları yasaklar.",
+            "ABSTRACT": "Yıkıcı kullanıcıların bir adım önünde olun. Denetim önlemlerini atlatmak isteyen kural ihlalcilerine karşı topluluğunuzun savunmasını güçlendirin.",
+            "KEYWORDS": "filo anti kaçınma, discord susturmadan kaçma, yasaktan kaçma, cezadan kaçmak için sunucudan ayrılma, discord cezaları, discord moderasyon botu"
+        },
+        "WELCOMES": {
+            "DESCRIPTION": "Biri katıldığında Filo, seçtiğiniz kanalda onu sizin yazdığınız bir mesajla karşılar.",
+            "ABSTRACT": "Topluluğunuzda sıcak bir atmosfer yaratın. Yeni üyeleri selamlayın, topluluğunuzun kişiliğini gösterin ve herkesin kendini evinde hissetmesini sağlayın.",
+            "KEYWORDS": "filo hoş geldiniz, discord karşılama botu, discord hoş geldin mesajı, yeni üyeleri karşılama, özel hoş geldin mesajı, discord topluluk botu"
+        },
+        "WELCOMES_ROLE": {
+            "DESCRIPTION": "Filo, her yeni üyeye katılır katılmaz bir rol verir. Böylece kimseyi beklemeden kanallarını görebilirler.",
+            "ABSTRACT": "Yeni üyelere otomatik olarak roller atayın ve topluluğunuzda kendilerini anında evlerinde hissetmelerini sağlayın.",
+            "KEYWORDS": "filo karşılama rolü, discord otomatik rol, otomatik rol botu, yeni üyelere rol, katılınca rol verme, discord topluluk botu"
+        },
+        "FAREWELLS": {
+            "DESCRIPTION": "Biri ayrıldığında Filo, seçtiğiniz kanalda ona veda eder. Böylece topluluğun haberi olur ve kimse sessizce gitmez.",
+            "ABSTRACT": "Ayrılan üyeler için nazik bir çıkış yaratın. Topluluğunuzdan ayrılan üyelere veda edin ve topluluk ruhunu canlı tutun.",
+            "KEYWORDS": "filo vedalar, discord veda botu, discord ayrılma mesajı, veda mesajı, özel veda mesajı, discord topluluk botu"
+        },
+        "MEMBER_COUNTER": {
+            "DESCRIPTION": "Filo, üye sayısını herkesin görebileceği bir ses kanalının adına yazar ve insanlar katılıp ayrıldıkça günceller.",
+            "ABSTRACT": "Kilometre taşlarını kutlamak ve topluluğunuzun ilerlemesini izlemek için gerçek zamanlı üye sayılarını görüntüleyin.",
+            "KEYWORDS": "filo üye sayacı, discord üye sayısı, üye sayacı botu, üye sayısı kanalı, sunucu istatistikleri, discord topluluk botu"
+        },
+        "LOGGING": {
+            "DESCRIPTION": "Filo, sunucunuzda olanları özel bir kanala yazar. Böylece ekibiniz neyin ne zaman değiştiğini öğrenebilir.",
+            "ABSTRACT": "Topluluğunuzun faaliyetlerini takip edin. Şeffaflığı ve hesap verebilirliği korumak için önemli olayları ve eylemleri kaydedin.",
+            "KEYWORDS": "filo günlük kaydı, discord günlük botu, discord denetim kaydı, silinen mesajların kaydı, sunucu günlükleri, discord moderasyon botu"
+        },
+        "REPORTS": {
+            "DESCRIPTION": "Üyeleriniz bir mesajı veya başka bir üyeyi doğrudan Discord'un menüsünden bildirir, rapor da ekibinizin incelediği özel bir kanala ulaşır.",
+            "ABSTRACT": "Kullanıcılarınızın uygunsuz davranışları bildirmesine olanak tanıyarak topluluğunuzun güvenliğini ve şeffaflığını artırın.",
+            "KEYWORDS": "filo raporlar, discord rapor botu, discord'da üye bildirme, mesaj bildirme, moderasyon ekibi, discord moderasyon botu"
+        },
+        "MULTI_LANGUAGE": {
+            "DESCRIPTION": "Sunucunuzun dilini seçin, Filo da yazdığı her şeyde o dili kullansın: yanıtlar, cezalar, günlükler ve raporlar.",
+            "ABSTRACT": "Farklı kültürlerden ve dillerden toplulukları bir araya getirmenin güzelliğini yaşayın. Bu sadece bir özellik değil; bu bizim misyonumuz!",
+            "KEYWORDS": "filo dilleri, çok dilli discord botu, ispanyolca discord botu, vietnamca discord botu, çince discord botu, discord botu çevirme"
         }
     },
     "FAQ": {
