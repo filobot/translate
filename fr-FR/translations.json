@@ -151,7 +151,7 @@
     "VOTE": {
         "TITLE": "Voter pour Filo",
         "SUBTITLE": "Montrez votre soutien à Filo en votant pour elle !",
-        "DESCRIPTION": "Help us grow and improve by voting for Filo"
+        "DESCRIPTION": "Aidez-nous à grandir et à nous améliorer en votant pour Filo"
     },
     "FRIENDLY_WEBSITES": {
         "TITLE": "Sites web conviviaux que nous recommandons",
@@ -1455,7 +1455,7 @@
     },
     "BUTTON_LABELS": {
         "DISCORD_SERVER": "Serveur Discord",
-        "GO_HOME": "Go home",
+        "GO_HOME": "Retour à l'accueil",
         "CONTINUE": "Continuer",
         "FEATURES": "Fonctionnalités",
         "INVITE": "Inviter",
@@ -1491,12 +1491,12 @@
     "FAQ": {
         "QUESTIONS": {
             "SECOND": {
-                "QUESTION": "How do I invite Filo to my Discord community?",
-                "ANSWER": "Inviting Filo is easy! Just click the \"Invite\" link in the navigation bar and follow the steps. You can customize its settings to fit your community's needs"
+                "QUESTION": "Comment inviter Filo dans ma communauté Discord ?",
+                "ANSWER": "Inviter Filo est facile ! Cliquez simplement sur le lien « Inviter » dans la barre de navigation et suivez les étapes. Vous pouvez personnaliser ses paramètres selon les besoins de votre communauté"
             },
             "FIRST": {
                 "QUESTION": "Qu'est-ce que Filo et que peut-il faire pour ma communauté Discord ?",
-                "ANSWER": "Filo is a powerful multipurpose Discord bot designed to simplify community moderation and administration"
+                "ANSWER": "Filo est un puissant bot Discord polyvalent conçu pour simplifier la modération et l'administration de votre communauté"
             },
             "THIRD": {
                 "QUESTION": "Comment puis-je obtenir de l'aide ou signaler un problème avec Filo ?",
@@ -1553,112 +1553,112 @@
             "DESCRIPTION": "Méthode Non Autorisée"
         },
         "407": {
-            "DESCRIPTION": "Proxy Authentication Required"
+            "DESCRIPTION": "Authentification Proxy Requise"
         },
         "408": {
-            "DESCRIPTION": "Request Timeout"
+            "DESCRIPTION": "Délai de la Requête Dépassé"
         },
         "409": {
-            "DESCRIPTION": "Conflict"
+            "DESCRIPTION": "Conflit"
         },
         "410": {
-            "DESCRIPTION": "Gone"
+            "DESCRIPTION": "N'existe Plus"
         },
         "411": {
-            "DESCRIPTION": "Length Required"
+            "DESCRIPTION": "Longueur Requise"
         },
         "412": {
-            "DESCRIPTION": "Precondition Failed"
+            "DESCRIPTION": "Condition Préalable Non Remplie"
         },
         "413": {
-            "DESCRIPTION": "Payload Too Large"
+            "DESCRIPTION": "Contenu Trop Volumineux"
         },
         "414": {
-            "DESCRIPTION": "Request-URI Too Long"
+            "DESCRIPTION": "Adresse de la Requête Trop Longue"
         },
         "415": {
-            "DESCRIPTION": "Unsupported Media Type"
+            "DESCRIPTION": "Type de Contenu Non Pris en Charge"
         },
         "416": {
-            "DESCRIPTION": "Requested Range Not Satisfiable"
+            "DESCRIPTION": "Plage Demandée Non Disponible"
         },
         "417": {
-            "DESCRIPTION": "Expectation Failed"
+            "DESCRIPTION": "Attente Non Satisfaite"
         },
         "418": {
-            "DESCRIPTION": "I'm a teapot"
+            "DESCRIPTION": "Je Suis une Théière"
         },
         "420": {
-            "DESCRIPTION": "Unsupported Browser"
+            "DESCRIPTION": "Navigateur Non Pris en Charge"
         },
         "421": {
-            "DESCRIPTION": "Misdirected Request"
+            "DESCRIPTION": "Requête Mal Dirigée"
         },
         "422": {
-            "DESCRIPTION": "Unprocessable Entity"
+            "DESCRIPTION": "Contenu Impossible à Traiter"
         },
         "423": {
-            "DESCRIPTION": "Locked"
+            "DESCRIPTION": "Verrouillé"
         },
         "424": {
-            "DESCRIPTION": "Failed Dependency"
+            "DESCRIPTION": "Échec d'une Dépendance"
         },
         "425": {
-            "DESCRIPTION": "Too Early"
+            "DESCRIPTION": "Trop Tôt"
         },
         "426": {
-            "DESCRIPTION": "Upgrade Required"
+            "DESCRIPTION": "Mise à Niveau Requise"
         },
         "428": {
-            "DESCRIPTION": "Precondition Required"
+            "DESCRIPTION": "Condition Préalable Requise"
         },
         "429": {
-            "DESCRIPTION": "Too Many Request"
+            "DESCRIPTION": "Trop de Requêtes"
         },
         "431": {
-            "DESCRIPTION": "Request Header Fields Too Large"
+            "DESCRIPTION": "En-têtes de la Requête Trop Volumineux"
         },
         "444": {
-            "DESCRIPTION": "Connection Closed Without Response"
+            "DESCRIPTION": "Connexion Fermée Sans Réponse"
         },
         "451": {
-            "DESCRIPTION": "Unavailable For Legal Reasons"
+            "DESCRIPTION": "Indisponible pour des Raisons Légales"
         },
         "500": {
-            "DESCRIPTION": "Internal Server Error"
+            "DESCRIPTION": "Erreur Interne du Serveur"
         },
         "501": {
-            "DESCRIPTION": "Not Implemented"
+            "DESCRIPTION": "Non Implémenté"
         },
         "502": {
-            "DESCRIPTION": "Bad Gateway"
+            "DESCRIPTION": "Mauvaise Passerelle"
         },
         "503": {
-            "DESCRIPTION": "Service Unavailable"
+            "DESCRIPTION": "Service Indisponible"
         },
         "504": {
-            "DESCRIPTION": "Gateway Timeout"
+            "DESCRIPTION": "Délai de la Passerelle Dépassé"
         },
         "505": {
-            "DESCRIPTION": "HTTP Version Not Supported"
+            "DESCRIPTION": "Version HTTP Non Prise en Charge"
         },
         "506": {
-            "DESCRIPTION": "Variant Also Negotiates"
+            "DESCRIPTION": "La Variante Négocie Aussi"
         },
         "507": {
-            "DESCRIPTION": "Insufficient Storage"
+            "DESCRIPTION": "Espace de Stockage Insuffisant"
         },
         "508": {
-            "DESCRIPTION": "Loop Detected"
+            "DESCRIPTION": "Boucle Détectée"
         },
         "510": {
-            "DESCRIPTION": "Not Extended"
+            "DESCRIPTION": "Non Étendu"
         },
         "511": {
-            "DESCRIPTION": "Network Authentication Required"
+            "DESCRIPTION": "Authentification Réseau Requise"
         },
         "599": {
-            "DESCRIPTION": "Network Connect Timeout Error"
+            "DESCRIPTION": "Délai de Connexion Réseau Dépassé"
         }
     },
     "TITLE": {
@@ -1718,27 +1718,27 @@
         "TERMS_OF_SERVICE": {
             "DESCRIPTION": "Découvrez les politiques d'utilisation acceptables, les règles de gestion de la communauté et les exigences de conformité pour garantir une expérience Discord respectueuse et sécurisée.",
             "ABSTRACT": "Explorez les détails de l'utilisation acceptable de vos données, les règles de gestion de communauté et les exigences de conformité pour un environnement en ligne harmonieux et sécurisé.",
-            "KEYWORDS": "terms of service, user agreement, discord bot usage, community guidelines, code of conduct, acceptable use, legal terms, agreement terms, community management rules, compliance requirements"
+            "KEYWORDS": "conditions d'utilisation, contrat d'utilisation, utilisation d'un bot discord, règles de la communauté, code de conduite, utilisation acceptable, mentions légales, termes du contrat, règles de gestion de la communauté, exigences de conformité"
         },
         "PRIVACY_POLICY": {
             "DESCRIPTION": "Découvrez notre engagement en matière de transparence, de gestion du consentement et de mesures strictes pour garantir la sécurité de vos informations conformément aux normes de protection des données.",
             "ABSTRACT": "Découvrez nos pratiques en matière de transparence, de gestion du consentement et de mesures de sécurité strictes, toutes alignées sur les normes de protection des données pour garantir votre confidentialité en ligne.",
-            "KEYWORDS": "privacy policy, data protection, user information, information security, consent management, personal data, transparency, online privacy, data processing, compliance measures"
+            "KEYWORDS": "politique de confidentialité, protection des données, informations des utilisateurs, sécurité des informations, gestion du consentement, données personnelles, transparence, vie privée en ligne, traitement des données, mesures de conformité"
         },
         "TERMS_OF_SALES": {
             "DESCRIPTION": "Découvrez nos politiques de facturation et de remboursement, nos contrats de licence et nos conditions de renouvellement pour prendre des décisions éclairées concernant vos abonnements.",
-            "ABSTRACT": "Uncover insights into billing, refund policies, license agreements, and renewal terms, empowering you to make informed decisions about your subscriptions.",
-            "KEYWORDS": "sales terms, pricing details, payment policies, subscription plans, billing information, refund policy, license agreements, premium features, renewal terms, transaction terms"
+            "ABSTRACT": "Découvrez en détail la facturation, les politiques de remboursement, les contrats de licence et les conditions de renouvellement pour prendre des décisions éclairées sur vos abonnements.",
+            "KEYWORDS": "conditions de vente, détails des prix, politiques de paiement, formules d'abonnement, informations de facturation, politique de remboursement, contrats de licence, fonctionnalités premium, conditions de renouvellement, conditions de transaction"
         },
         "SERVICE_STATUS": {
             "DESCRIPTION": "Restez informé de l'état du service de Filo, des calendriers de maintenance et des mises à jour pour garantir une expérience Discord transparente et ininterrompue.",
             "ABSTRACT": "Tenez-vous au courant de l'état du service, des calendriers de maintenance et des mises à jour de Filo pour garantir une expérience Discord fluide et ininterrompue.",
-            "KEYWORDS": "service status, maintenance schedules, service updates, discord bot status, discord bot maintenance, discord bot updates, service interruptions, discord service status"
+            "KEYWORDS": "statut du service, calendrier de maintenance, mises à jour du service, statut du bot discord, maintenance du bot discord, mises à jour du bot discord, interruptions de service, statut du service discord"
         },
         "BLOG": {
             "DESCRIPTION": "Restez informé des dernières actualités, des nouveautés et des faits marquants de la communauté grâce au blog de Filo, votre source incontournable pour tout ce qui concerne Discord.",
             "ABSTRACT": "Restez informé des dernières nouvelles, des nouveautés et des faits marquants de la communauté avec le blog de Filo, votre source ultime pour tout ce qui concerne Discord.",
-            "KEYWORDS": "discord news, feature releases, community highlights, discord bot updates, blog posts, discord community, discord bot features, discord bot news, discord bot community"
+            "KEYWORDS": "actualités discord, nouvelles fonctionnalités, temps forts de la communauté, mises à jour du bot discord, articles de blog, communauté discord, fonctionnalités de bot discord, actualités de bot discord, communauté de bot discord"
         },
         "PLANS": {
             "DESCRIPTION": "Filo est gratuit. Comparez le plan gratuit à Filo Premium et découvrez ce que l'abonnement apporte à votre communauté Discord.",

@@ -126,8 +126,8 @@
     },
     "STATISTICS": {
         "TITLE": "統計資料",
-        "SERVERS": "Servers",
-        "USERS": "Users"
+        "SERVERS": "伺服器",
+        "USERS": "使用者"
     },
     "DONATE": {
         "TITLE": "捐款給我們",
@@ -146,24 +146,24 @@
     "REVIEW": {
         "TITLE": "留個評論給我們吧！",
         "SUBTITLE": "顯示您對 Filo 有著多少的好感",
-        "DESCRIPTION": "Share your thoughts and experiences with Filo"
+        "DESCRIPTION": "分享您對 Filo 的想法與使用經驗"
     },
     "VOTE": {
         "TITLE": "為 Filo 投下寶貴的一票",
         "SUBTITLE": "每日投票即可獲得大量投票獎勵",
-        "DESCRIPTION": "Help us grow and improve by voting for Filo"
+        "DESCRIPTION": "投票支持 Filo，幫助我們成長與進步"
     },
     "FRIENDLY_WEBSITES": {
         "TITLE": "友情網站",
         "SUBTITLE": "他們都是讓 Filo 壯大的網站",
-        "DESCRIPTION": "Explore a curated list of websites that we consider friendly and valuable"
+        "DESCRIPTION": "探索我們精心挑選、認為友善且實用的網站"
     },
     "READY": {
-        "TITLE": "Ready to take the next step?",
+        "TITLE": "準備好發揮您社群的全部潛力了嗎？",
         "SUBTITLE": "Enhance the experience and professionalize your server with Filo today!",
         "INVITE": "Let's do it!",
         "GETTING_STARTED": "入門指南",
-        "DESCRIPTION": "Invite Filo today to supercharge your Discord experience with powerful moderation and community-enhancing features"
+        "DESCRIPTION": "立即邀請 Filo，用強大的管理與社群強化功能，讓您的 Discord 體驗更上一層樓"
     },
     "PLANS": {
         "TITLE": "方案",
@@ -270,14 +270,14 @@
         "TITLE": "感謝您邀請 Filo！",
         "SUBTITLE": "我們很高興你相信 Filo。",
         "DISCORD_REDIRECT_INFO": "您將被重新導向到邀請頁面.",
-        "DESCRIPTION": "We're thrilled you've added Filo to your community. Get ready to experience the power of Filo"
+        "DESCRIPTION": "很高興您將 Filo 加入您的社群。準備好體驗 Filo 的強大吧"
     },
     "FOOTER": {
         "HELPFUL_LINKS": "實用連結",
         "IMPORTANT_LINKS": "公司",
         "ABOUT_FILO": "關於 Filo",
-        "ABOUT_FILO_DESCRIPTION": "Filo is a powerful multipurpose Discord bot serving Discord guilds since 2019. Featuring a wide range of admin and moderation modules to make things easier for you",
-        "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
+        "ABOUT_FILO_DESCRIPTION": "Filo 是一款強大的多功能 Discord 機器人，自 2019 年起為 Discord 伺服器服務。提供豐富的行政與管理模組，讓您更輕鬆",
+        "COPYRIGHT": "Filobot © {{year}}。保留所有權利",
         "FILO": "Filo"
     },
     "PREFERENCES": {
@@ -308,57 +308,57 @@
         "LINK_SHORTENER": "Link Shortener"
     },
     "LINK_SHORTENER": {
-        "TITLE": "Redirecting",
+        "TITLE": "正在重新導向",
         "SUBTITLE": "You'll be redirected to the original link in a few seconds",
-        "DESCRIPTION": "We are preparing the stars that will guide you on your journey towards the definitive redirection!"
+        "DESCRIPTION": "我們正在準備星星，引領您踏上通往最終目的地的旅程！"
     },
     "TITLE": {
         "GITHUB": "GitHub",
-        "TRANSLATE": "Translate",
+        "TRANSLATE": "翻譯",
         "TWITTER": "Twitter",
         "TWITCH": "Twitch",
         "YOUTUBE": "YouTube",
-        "CONTACT_US": "Contact us",
-        "REVIEW": "Review",
-        "APP_DIRECTORY": "App directory",
+        "CONTACT_US": "聯絡我們",
+        "REVIEW": "評論",
+        "APP_DIRECTORY": "應用程式目錄",
         "PLANS": "方案",
         "ABOUT": "關於我們",
         "BRAND": "品牌",
         "SUPPORT": "支援",
         "AUTO_MODERATION": "自動審核",
-        "FEATURES": "Features",
-        "APPEAL": "Appeal",
-        "CONGESTED_QUEUE": "Congested queue",
-        "DONATE": "Donate",
-        "SYNC_ACCOUNT": "Sync account",
-        "GENERIC": "{{title}} | Filo — The Discord Bot",
-        "GENERIC_ALT": "Filo — The Discord Bot",
-        "SERVICE_STATUS": "Service status",
-        "VOTE": "Vote",
-        "BLOG": "Blog",
-        "TERMS_OF_SERVICE": "Terms of Service",
-        "PRIVACY_POLICY": "Privacy Policy",
-        "COOKIES_POLICY": "Cookies Policy",
-        "TERMS_OF_SALES": "Terms of Sales",
-        "HOME": "Home",
-        "INVITE": "Invite",
-        "DOCUMENTATION": "Documentation",
+        "FEATURES": "功能",
+        "APPEAL": "申訴",
+        "CONGESTED_QUEUE": "佇列壅塞",
+        "DONATE": "贊助",
+        "SYNC_ACCOUNT": "同步帳號",
+        "GENERIC": "{{title}} | Filo — Discord 機器人",
+        "GENERIC_ALT": "Filo — Discord 機器人",
+        "SERVICE_STATUS": "服務狀態",
+        "VOTE": "投票",
+        "BLOG": "部落格",
+        "TERMS_OF_SERVICE": "服務條款",
+        "PRIVACY_POLICY": "隱私權政策",
+        "COOKIES_POLICY": "Cookie 政策",
+        "TERMS_OF_SALES": "銷售條款",
+        "HOME": "首頁",
+        "INVITE": "邀請",
+        "DOCUMENTATION": "文件",
         "DOCS": "文件",
-        "CONTACT": "Contact",
-        "DISCORD_SERVER": "Discord server",
-        "THANKS": "Thanks",
-        "ERROR": "Error",
-        "LINK_SHORTENER": "Link shortener"
+        "CONTACT": "聯絡",
+        "DISCORD_SERVER": "Discord 伺服器",
+        "THANKS": "感謝",
+        "ERROR": "錯誤",
+        "LINK_SHORTENER": "短網址"
     },
     "BUTTON_LABELS": {
-        "VIEW_MORE": "View more",
-        "GETTING_STARTED": "Getting started",
-        "DOCUMENTATION": "Documentation",
-        "DISCORD_SERVER": "Discord server",
-        "GO_HOME": "Go home",
+        "VIEW_MORE": "查看更多",
+        "GETTING_STARTED": "開始使用",
+        "DOCUMENTATION": "文件",
+        "DISCORD_SERVER": "Discord 伺服器",
+        "GO_HOME": "返回首頁",
         "CONTINUE": "繼續",
-        "INVITE": "Invite",
-        "FEATURES": "Features"
+        "INVITE": "邀請",
+        "FEATURES": "功能"
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "跳至主要內容",
@@ -382,49 +382,49 @@
         "DISCORD_ONLINE": "Discord 線上"
     },
     "HERO": {
-        "TITLE": "Elevate your Discord community",
-        "DESCRIPTION": "Unlock powerful and seamless moderation tools, available in multiple languages, as well as containing multiple commands and purposes"
+        "TITLE": "提升您的 Discord 社群",
+        "DESCRIPTION": "解鎖強大又流暢的管理工具，支援多種語言，並提供適合各種用途的眾多指令"
     },
     "META": {
         "DEFAULT": {
-            "DESCRIPTION": "Elevate your Discord community with powerful and seamless moderation tools, available in multiple languages.",
-            "ABSTRACT": "Empower your Discord community with versatile, multilingual moderation solutions.",
-            "KEYWORDS": "filo bot, discord, discord bot, discord bots, moderation bot, multilingual bot, anime bot, best moderation bot discord, best discord bots for moderation, powerful discord bot"
+            "DESCRIPTION": "使用強大又流暢的管理工具提升您的 Discord 社群，並支援多種語言。",
+            "ABSTRACT": "以靈活且支援多語言的管理方案，為您的 Discord 社群注入力量。",
+            "KEYWORDS": "filo 機器人, discord, discord 機器人, discord bot, 管理機器人, 多語言機器人, 動漫機器人, 最佳 discord 管理機器人, 最佳管理用 discord 機器人, 強大的 discord 機器人"
         },
         "FEATURES": {
-            "DESCRIPTION": "Explore Filo's rich array of Discord bot features - from enhanced moderation to community engagement tools, unleash the full potential of your community management.",
-            "ABSTRACT": "Discover the full spectrum of features that Filo offers, empowering you to elevate your Discord community's management, moderation, and community engagement.",
-            "KEYWORDS": "discord bot, community management, moderation tools, community engagement, multilingual support, anti-spam, member counting, welcoming messages, security measures, customization options"
+            "DESCRIPTION": "探索 Filo 豐富的 Discord 機器人功能 - 從進階管理到社群互動工具，充分發揮您社群管理的潛力。",
+            "ABSTRACT": "探索 Filo 提供的所有功能，協助您提升 Discord 社群的經營、管理與互動。",
+            "KEYWORDS": "discord 機器人, 社群管理, 管理工具, 社群互動, 多語言支援, 防洗版, 成員計數, 歡迎訊息, 安全措施, 自訂選項"
         },
         "COOKIES_POLICY": {
-            "DESCRIPTION": "Learn how we prioritize your privacy, manage data tracking, and provide options for personalized online experiences through transparent cookie policies.",
-            "ABSTRACT": "Explore how we utilize cookies, respect user preferences, and prioritize data protection for a tailored online experience.",
-            "KEYWORDS": "cookies, data tracking, privacy settings, cookie policy, user preferences, website analytics, consent management, online experience, data protection, cookie usage"
+            "DESCRIPTION": "了解我們如何透過透明的 Cookie 政策重視您的隱私、管理資料追蹤，並提供個人化線上體驗的選項。",
+            "ABSTRACT": "了解我們如何使用 Cookie、尊重使用者的偏好，並優先保護資料，帶來量身打造的線上體驗。",
+            "KEYWORDS": "cookie, 資料追蹤, 隱私設定, cookie 政策, 使用者偏好, 網站分析, 同意管理, 線上體驗, 資料保護, cookie 使用"
         },
         "TERMS_OF_SERVICE": {
-            "DESCRIPTION": "Learn about acceptable use policies, community management rules, and compliance requirements to ensure a respectful and secure Discord experience.",
-            "ABSTRACT": "Explore the details of acceptable use, community management rules, and compliance requirements for a harmonious and secure online environment.",
-            "KEYWORDS": "terms of service, user agreement, discord bot usage, community guidelines, code of conduct, acceptable use, legal terms, agreement terms, community management rules, compliance requirements"
+            "DESCRIPTION": "了解可接受的使用政策、社群管理規則與遵循要求，確保互相尊重且安全的 Discord 體驗。",
+            "ABSTRACT": "了解可接受的使用方式、社群管理規則與遵循要求的詳細內容，共同維護和諧安全的線上環境。",
+            "KEYWORDS": "服務條款, 使用者協議, discord 機器人使用, 社群規範, 行為準則, 可接受的使用, 法律條款, 協議條款, 社群管理規則, 遵循要求"
         },
         "PRIVACY_POLICY": {
-            "DESCRIPTION": "Learn about our commitment to transparency, consent management, and stringent measures to ensure the security of your information in compliance with data protection standards.",
-            "ABSTRACT": "Discover our practices in transparency, consent management, and stringent security measures, all aligned with data protection standards to ensure your online privacy.",
-            "KEYWORDS": "privacy policy, data protection, user information, information security, consent management, personal data, transparency, online privacy, data processing, compliance measures"
+            "DESCRIPTION": "了解我們對透明度的承諾、同意管理，以及依照資料保護標準確保您資訊安全的嚴格措施。",
+            "ABSTRACT": "了解我們在透明度、同意管理與嚴格安全措施方面的做法，全部符合資料保護標準，確保您的線上隱私。",
+            "KEYWORDS": "隱私權政策, 資料保護, 使用者資訊, 資訊安全, 同意管理, 個人資料, 透明度, 線上隱私, 資料處理, 遵循措施"
         },
         "TERMS_OF_SALES": {
-            "DESCRIPTION": "Learn about our billing and refund policies, license agreements, and renewal terms to make informed decisions about your subscriptions.",
-            "ABSTRACT": "Uncover insights into billing, refund policies, license agreements, and renewal terms, empowering you to make informed decisions about your subscriptions.",
-            "KEYWORDS": "sales terms, pricing details, payment policies, subscription plans, billing information, refund policy, license agreements, premium features, renewal terms, transaction terms"
+            "DESCRIPTION": "了解我們的帳單與退款政策、授權協議與續訂條款，讓您在訂閱時做出明智的決定。",
+            "ABSTRACT": "深入了解帳單、退款政策、授權協議與續訂條款，協助您在訂閱時做出明智的決定。",
+            "KEYWORDS": "銷售條款, 價格資訊, 付款政策, 訂閱方案, 帳單資訊, 退款政策, 授權協議, 進階功能, 續訂條款, 交易條款"
         },
         "SERVICE_STATUS": {
-            "DESCRIPTION": "Stay informed about Filo's service status, maintenance schedules, and updates to ensure a seamless and uninterrupted Discord experience.",
-            "ABSTRACT": "Keep up to date with Filo's service status, maintenance schedules, and updates to ensure a smooth and uninterrupted Discord experience.",
-            "KEYWORDS": "service status, maintenance schedules, service updates, discord bot status, discord bot maintenance, discord bot updates, service interruptions, discord service status"
+            "DESCRIPTION": "隨時掌握 Filo 的服務狀態、維護時程與更新，確保順暢不中斷的 Discord 體驗。",
+            "ABSTRACT": "隨時了解 Filo 的服務狀態、維護時程與最新更新，享受順暢不中斷的 Discord 體驗。",
+            "KEYWORDS": "服務狀態, 維護時程, 服務更新, discord 機器人狀態, discord 機器人維護, discord 機器人更新, 服務中斷, discord 服務狀態"
         },
         "BLOG": {
-            "DESCRIPTION": "Stay updated on the latest news, feature releases, and community highlights with Filo's blog, your go-to source for all things Discord.",
-            "ABSTRACT": "Stay informed about the latest news, feature releases, and community highlights with Filo's blog, your ultimate source for all things Discord.",
-            "KEYWORDS": "discord news, feature releases, community highlights, discord bot updates, blog posts, discord community, discord bot features, discord bot news, discord bot community"
+            "DESCRIPTION": "透過 Filo 的部落格掌握最新消息、功能發布與社群亮點，一站了解 Discord 的大小事。",
+            "ABSTRACT": "透過 Filo 的部落格了解最新消息、功能發布與社群亮點，這裡是您掌握 Discord 一切資訊的最佳來源。",
+            "KEYWORDS": "discord 新聞, 功能發布, 社群亮點, discord 機器人更新, 部落格文章, discord 社群, discord 機器人功能, discord 機器人新聞, discord 機器人社群"
         },
         "PLANS": {
             "DESCRIPTION": "Filo 可免費使用。比較免費方案與 Filo Premium，看看訂閱能為您的 Discord 社群帶來什麼。",
@@ -529,184 +529,184 @@
     },
     "ERROR": {
         "422": {
-            "DESCRIPTION": "Unprocessable Entity"
+            "DESCRIPTION": "無法處理的內容"
         },
         "416": {
-            "DESCRIPTION": "Requested Range Not Satisfiable"
+            "DESCRIPTION": "無法滿足請求的範圍"
         },
         "417": {
-            "DESCRIPTION": "Expectation Failed"
+            "DESCRIPTION": "不符合預期"
         },
         "418": {
-            "DESCRIPTION": "I'm a teapot"
+            "DESCRIPTION": "我是一個茶壺"
         },
         "420": {
-            "DESCRIPTION": "Unsupported Browser"
+            "DESCRIPTION": "不支援的瀏覽器"
         },
         "421": {
-            "DESCRIPTION": "Misdirected Request"
+            "DESCRIPTION": "請求傳送到錯誤的伺服器"
         },
         "414": {
-            "DESCRIPTION": "Request-URI Too Long"
+            "DESCRIPTION": "請求網址過長"
         },
         "415": {
-            "DESCRIPTION": "Unsupported Media Type"
+            "DESCRIPTION": "不支援的媒體類型"
         },
-        "TITLE": "Error",
+        "TITLE": "錯誤",
         "200": {
             "DESCRIPTION": "OK"
         },
         "400": {
-            "DESCRIPTION": "Bad Request"
+            "DESCRIPTION": "錯誤的請求"
         },
         "401": {
-            "DESCRIPTION": "Unauthorized"
+            "DESCRIPTION": "未經授權"
         },
         "402": {
-            "DESCRIPTION": "Payment Required"
+            "DESCRIPTION": "需要付款"
         },
         "403": {
-            "DESCRIPTION": "Forbidden"
+            "DESCRIPTION": "禁止存取"
         },
         "404": {
-            "DESCRIPTION": "Not Found"
+            "DESCRIPTION": "找不到頁面"
         },
         "405": {
-            "DESCRIPTION": "Method Not Allowed"
+            "DESCRIPTION": "不允許的方法"
         },
         "406": {
-            "DESCRIPTION": "Not Acceptable"
+            "DESCRIPTION": "無法接受"
         },
         "407": {
-            "DESCRIPTION": "Proxy Authentication Required"
+            "DESCRIPTION": "需要代理伺服器驗證"
         },
         "408": {
-            "DESCRIPTION": "Request Timeout"
+            "DESCRIPTION": "請求逾時"
         },
         "409": {
-            "DESCRIPTION": "Conflict"
+            "DESCRIPTION": "衝突"
         },
         "410": {
-            "DESCRIPTION": "Gone"
+            "DESCRIPTION": "已不存在"
         },
         "411": {
-            "DESCRIPTION": "Length Required"
+            "DESCRIPTION": "需要內容長度"
         },
         "412": {
-            "DESCRIPTION": "Precondition Failed"
+            "DESCRIPTION": "先決條件失敗"
         },
         "413": {
-            "DESCRIPTION": "Payload Too Large"
+            "DESCRIPTION": "內容過大"
         },
         "423": {
-            "DESCRIPTION": "Locked"
+            "DESCRIPTION": "已鎖定"
         },
         "424": {
-            "DESCRIPTION": "Failed Dependency"
+            "DESCRIPTION": "相依的請求失敗"
         },
         "425": {
-            "DESCRIPTION": "Too Early"
+            "DESCRIPTION": "太早了"
         },
         "426": {
-            "DESCRIPTION": "Upgrade Required"
+            "DESCRIPTION": "需要升級通訊協定"
         },
         "428": {
-            "DESCRIPTION": "Precondition Required"
+            "DESCRIPTION": "需要先決條件"
         },
         "429": {
-            "DESCRIPTION": "Too Many Request"
+            "DESCRIPTION": "請求過多"
         },
         "431": {
-            "DESCRIPTION": "Request Header Fields Too Large"
+            "DESCRIPTION": "請求標頭過大"
         },
         "444": {
-            "DESCRIPTION": "Connection Closed Without Response"
+            "DESCRIPTION": "連線已關閉且沒有回應"
         },
         "451": {
-            "DESCRIPTION": "Unavailable For Legal Reasons"
+            "DESCRIPTION": "因法律因素無法提供"
         },
         "500": {
-            "DESCRIPTION": "Internal Server Error"
+            "DESCRIPTION": "伺服器內部錯誤"
         },
         "501": {
-            "DESCRIPTION": "Not Implemented"
+            "DESCRIPTION": "尚未實作"
         },
         "502": {
-            "DESCRIPTION": "Bad Gateway"
+            "DESCRIPTION": "錯誤的閘道"
         },
         "503": {
-            "DESCRIPTION": "Service Unavailable"
+            "DESCRIPTION": "服務無法使用"
         },
         "504": {
-            "DESCRIPTION": "Gateway Timeout"
+            "DESCRIPTION": "閘道逾時"
         },
         "505": {
-            "DESCRIPTION": "HTTP Version Not Supported"
+            "DESCRIPTION": "不支援的 HTTP 版本"
         },
         "506": {
-            "DESCRIPTION": "Variant Also Negotiates"
+            "DESCRIPTION": "變體也在協商"
         },
         "507": {
-            "DESCRIPTION": "Insufficient Storage"
+            "DESCRIPTION": "儲存空間不足"
         },
         "508": {
-            "DESCRIPTION": "Loop Detected"
+            "DESCRIPTION": "偵測到迴圈"
         },
         "510": {
-            "DESCRIPTION": "Not Extended"
+            "DESCRIPTION": "未擴充"
         },
         "511": {
-            "DESCRIPTION": "Network Authentication Required"
+            "DESCRIPTION": "需要網路驗證"
         },
         "599": {
-            "DESCRIPTION": "Network Connect Timeout Error"
+            "DESCRIPTION": "網路連線逾時"
         }
     },
     "FAQ": {
-        "DESCRIPTION": "Explore our FAQ section for quick solutions to common queries about Filo, Discord bot features, and much more",
+        "DESCRIPTION": "瀏覽常見問題，快速找到關於 Filo、Discord 機器人功能等常見疑問的解答",
         "QUESTIONS": {
             "FIRST": {
-                "QUESTION": "What is Filo, and what can it do for my Discord community?",
-                "ANSWER": "Filo is a powerful multipurpose Discord bot designed to simplify community moderation and administration"
+                "QUESTION": "Filo 是什麼？能為我的 Discord 社群做什麼？",
+                "ANSWER": "Filo 是一款強大的多功能 Discord 機器人，專為簡化社群的管理與行政工作而設計"
             },
             "SECOND": {
-                "QUESTION": "How do I invite Filo to my Discord community?",
-                "ANSWER": "Inviting Filo is easy! Just click the \"Invite\" link in the navigation bar and follow the steps. You can customize its settings to fit your community's needs"
+                "QUESTION": "如何邀請 Filo 加入我的 Discord 社群？",
+                "ANSWER": "邀請 Filo 很簡單！只要點擊導覽列上的「邀請」連結並依照步驟操作即可。您可以自訂設定，以符合您社群的需求"
             },
             "THIRD": {
-                "QUESTION": "How can I get support or report an issue with Filo?",
-                "ANSWER": "We're here to help! If you have any questions, concerns, or need assistance, you can join our support server or contact our team through the provided channels. We're committed to ensuring a smooth experience for our users"
+                "QUESTION": "如何取得支援或回報 Filo 的問題？",
+                "ANSWER": "我們很樂意協助！如果您有任何問題、疑慮或需要協助，可以加入我們的支援伺服器，或透過提供的管道聯絡我們的團隊。我們致力於為使用者帶來順暢的體驗"
             },
             "FOURTH": {
-                "QUESTION": "Does Filo have multilingual support for non-English-speaking communities?",
-                "ANSWER": "Yes, Filo offers multilingual support, making it accessible to a wide range of language communities. You can configure Filo to use your preferred language (must be available) for a more inclusive experience"
+                "QUESTION": "Filo 是否為非英語社群提供多語言支援？",
+                "ANSWER": "是的，Filo 提供多語言支援，讓使用各種語言的社群都能使用。您可以將 Filo 設定為您偏好的語言（須為可用語言），打造更包容的體驗"
             },
             "FIFTH": {
-                "QUESTION": "Can I customize Filo's moderation settings to suit my community's specific needs?",
-                "ANSWER": "Absolutely! Filo allows you to customize its moderation settings to align with your community's rules and requirements. You can fine-tune the filters and settings to maintain a safe and welcoming environment"
+                "QUESTION": "我可以依照社群的特定需求自訂 Filo 的管理設定嗎？",
+                "ANSWER": "當然可以！Filo 讓您依照社群的規則與需求自訂管理設定。您可以微調過濾器與設定，維持安全又友善的環境"
             },
             "SIXTH": {
-                "QUESTION": "What are some key features that Filo offers for community management?",
-                "ANSWER": "Filo provides a wide range of features, including automatic moderation, multilingual support, member counting, anti-spam measures, and more. These features enhance community functionality and safety"
+                "QUESTION": "Filo 為社群管理提供哪些主要功能？",
+                "ANSWER": "Filo 提供豐富的功能，包括自動審核、多語言支援、成員計數、防洗版措施等。這些功能讓社群運作得更好、更安全"
             },
             "SEVENTH": {
-                "QUESTION": "How can Filo help me maintain a safe and enjoyable environment in my community?",
-                "ANSWER": "Filo's features include tools to combat spam, protect against external links, and manage community security, ensuring a positive and secure Discord experience for your community"
+                "QUESTION": "Filo 如何協助我在社群中維持安全又愉快的環境？",
+                "ANSWER": "Filo 的功能包含對抗洗版、防範外部連結與管理社群安全的工具，為您的社群確保正面且安全的 Discord 體驗"
             },
             "EIGHTH": {
-                "QUESTION": "Can I integrate Filo's features seamlessly into my existing community setup, or is it a complex process?",
-                "ANSWER": "Filo is designed to be user-friendly and easy to integrate into your community. The setup process is straightforward and intuitive"
+                "QUESTION": "我可以把 Filo 的功能順利整合到現有的社群中嗎？過程會很複雜嗎？",
+                "ANSWER": "Filo 的設計簡單好用，很容易整合到您的社群中。設定過程簡單又直覺"
             }
         },
-        "TITLE": "Frequently asked questions"
+        "TITLE": "常見問題"
     },
     "FEATURED_COMMUNITIES": {
-        "TITLE": "Featured communities",
-        "DESCRIPTION": "Be inspired by our selection: featured communities who trust and work with Filo"
+        "TITLE": "精選社群",
+        "DESCRIPTION": "從我們的精選中獲得靈感：信任 Filo 並與 Filo 合作的社群"
     },
     "REVIEWS": {
-        "TITLE": "What our users are saying",
-        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide",
+        "TITLE": "使用者怎麼說",
+        "DESCRIPTION": "看看滿意的使用者有什麼體驗。閱讀他們的評論與心得，了解 Filo 如何改變了世界各地的 Discord 社群",
         "READ_MORE": "閱讀全文",
         "CLOSE": "關閉評論"
     },
