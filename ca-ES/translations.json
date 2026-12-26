@@ -924,6 +924,81 @@
             "DESCRIPTION": "Tens una pregunta, una idea o una proposta sobre Filo? Escriu a l'equip o passa pel nostre servidor de Discord per rebre una resposta ràpida.",
             "ABSTRACT": "Posa't en contacte amb l'equip de Filo: envia'ns un missatge o uneix-te al nostre servidor de Discord per rebre ajuda ràpida amb la teva comunitat.",
             "KEYWORDS": "contactar amb filo, suport de filo, ajuda bot filo, suport bot de discord, servidor de discord de filo, correu de filo, contacte bot de moderació"
+        },
+        "ANTI_SPAM": {
+            "DESCRIPTION": "Filo detecta quan algú envia el mateix missatge una vegada i una altra, o molts missatges seguits, i ho atura abans que ompli el canal.",
+            "ABSTRACT": "Cansat d'spammers? Els teus moderadors no són suficients? Deixa que Filo tracti amb aquesta classe d'usuaris i pren-te una mica de té mentrestant!",
+            "KEYWORDS": "anti spam de filo, anti spam discord, bot anti spam, aturar l'spam a discord, missatges repetits, bot de moderació discord"
+        },
+        "ANTI_INVITES": {
+            "DESCRIPTION": "Filo troba les invitacions a altres servidors en el que escriuen els teus membres i les elimina, perquè ningú faci servir la teva comunitat per anunciar la seva.",
+            "ABSTRACT": "Evita que els usuaris enviïn invitacions dels seus servidors en el seu sancionant-los automàticament!",
+            "KEYWORDS": "anti invitacions de filo, anti invitacions discord, bloquejar invitacions discord, bot anti publicitat, filtre d'invitacions, bot de moderació discord"
+        },
+        "ANTI_BAD_WORDS": {
+            "DESCRIPTION": "Filo compara cada missatge amb la teva llista de paraules i actua quan en troba una, així les converses es mantenen respectuoses sense que ningú ho hagi de llegir tot.",
+            "ABSTRACT": "Evita que els usuaris utilitzin paraules lletges en els seus missatges... A ningú l'hi agrada llegir aquestes paraules!",
+            "KEYWORDS": "anti paraules lletges de filo, filtre de paraules discord, bot anti insults, bloquejar paraules a discord, filtre d'insults, bot de moderació discord"
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "DESCRIPTION": "Filo elimina els enllaços a altres llocs, excepte els que permetis. Tu decideixes on poden enviar els altres els teus membres.",
+            "ABSTRACT": "Controla quins enllaços externs es poden compartir a la teva comunitat.",
+            "KEYWORDS": "anti enllaços externs de filo, bloquejar enllaços a discord, filtre d'enllaços discord, bot anti enllaços, enllaços permesos, bot de moderació discord"
+        },
+        "ANTI_SCAM_LINKS": {
+            "DESCRIPTION": "Filo compara els enllaços de cada missatge amb una llista de llocs d'estafa coneguts i elimina els perillosos abans que ningú hi caigui.",
+            "ABSTRACT": "Estafadors, quines persones més pesades... Ara Filo et pot ajudar a combatre contra aquest tipus de persones!",
+            "KEYWORDS": "anti enllaços enganyosos de filo, enllaços d'estafa discord, bot anti phishing, bloquejar estafes a discord, enllaços de nitro fals, bot de seguretat discord"
+        },
+        "ANTI_MASS_MENTIONS": {
+            "DESCRIPTION": "Filo compta els membres mencionats en un missatge i actua quan n'hi ha massa, perquè ningú molesti mig servidor de cop.",
+            "ABSTRACT": "Evita que ningú molesti la teva comunitat amb mencions massives.",
+            "KEYWORDS": "anti mencions massives de filo, mencions massives discord, spam de mencions, limitar mencions a discord, bot anti mencions, bot de moderació discord"
+        },
+        "ANTI_REPEATED_TEXT": {
+            "DESCRIPTION": "Filo reconeix els missatges que repeteixen les mateixes paraules una vegada i una altra només per ocupar espai i els treu de la conversa.",
+            "ABSTRACT": "Mantén les converses netes de missatges que repeteixen el mateix text.",
+            "KEYWORDS": "anti text repetit de filo, text repetit a discord, filtre de copypasta, spam de text, filtre de text discord, bot de moderació discord"
+        },
+        "ANTI_EVASION": {
+            "DESCRIPTION": "Alguns membres surten del servidor mentre estan silenciats i tornen com si res. Filo se n'adona quan surten i els bandeja.",
+            "ABSTRACT": "Has silenciat a diversos usuaris i ells han abandonat el servidor? No n'hi ha problema! Deixa que Filo els prohibeixi automàticament!",
+            "KEYWORDS": "anti evasió de filo, evasió de silenci discord, evasió de bandeig, sortir per evitar una sanció, sancions discord, bot de moderació discord"
+        },
+        "WELCOMES": {
+            "DESCRIPTION": "Quan algú entra, Filo el saluda al canal que triïs amb un missatge escrit per tu.",
+            "ABSTRACT": "Crea un ambient acollidor a la teva comunitat: saluda els nous membres i fes que tothom se senti com a casa.",
+            "KEYWORDS": "benvingudes de filo, bot de benvinguda discord, missatge de benvinguda discord, saludar els nous membres, benvinguda personalitzada, bot per a comunitats discord"
+        },
+        "WELCOMES_ROLE": {
+            "DESCRIPTION": "Filo dona un rol a cada membre nou de seguida que entra, perquè pugui veure els seus canals sense esperar ningú.",
+            "ABSTRACT": "Dona un rol als nous membres automàticament perquè formin part de la comunitat des del primer moment.",
+            "KEYWORDS": "rols de benvinguda de filo, auto rol discord, bot d'auto rol, rol per a nous membres, rol en entrar, bot per a comunitats discord"
+        },
+        "FAREWELLS": {
+            "DESCRIPTION": "Quan algú se'n va, Filo s'acomiada al canal que triïs, perquè la comunitat ho sàpiga i ningú marxi sense que es noti.",
+            "ABSTRACT": "Acomiada't dels membres que se'n van i mantén viu l'esperit de la teva comunitat.",
+            "KEYWORDS": "comiats de filo, bot de comiat discord, missatge de comiat discord, missatge en sortir, comiat personalitzat, bot per a comunitats discord"
+        },
+        "MEMBER_COUNTER": {
+            "DESCRIPTION": "Filo escriu el nombre de membres al nom d'un canal de veu, a la vista de tothom, i l'actualitza a mesura que la gent entra i surt.",
+            "ABSTRACT": "Mostra quants membres té la teva comunitat, celebra les fites i segueix-ne el progrés.",
+            "KEYWORDS": "comptador de membres de filo, nombre de membres discord, bot comptador de membres, canal amb el nombre de membres, estadístiques del servidor, bot per a comunitats discord"
+        },
+        "LOGGING": {
+            "DESCRIPTION": "Filo anota el que passa al teu servidor en un canal privat, perquè el teu equip pugui saber què ha canviat i quan.",
+            "ABSTRACT": "Registra totes les accions realitzades pels usuaris en el seu servidor en un canal, el qual permet revisar-les i filtrar-les fàcilment!",
+            "KEYWORDS": "registres de filo, bot de registres discord, registre d'auditoria discord, registre de missatges esborrats, logs del servidor, bot de moderació discord"
+        },
+        "REPORTS": {
+            "DESCRIPTION": "Els teus membres informen d'un missatge o d'un altre membre des del mateix menú de Discord, i l'informe arriba a un canal privat on el teu equip el revisa.",
+            "ABSTRACT": "Millora la seguretat i la transparència de la seva comunitat permetin als seus usuaris denunciar comportaments inapropiats.",
+            "KEYWORDS": "informes de filo, bot d'informes discord, denunciar membres a discord, denunciar missatges, equip de moderació, bot de moderació discord"
+        },
+        "MULTI_LANGUAGE": {
+            "DESCRIPTION": "Tria la llengua del teu servidor i Filo la fa servir en tot el que escriu: respostes, sancions, registres i informes.",
+            "ABSTRACT": "Experimenta la bellesa d'unir comunitats de diferents cultures i llengües. No és només una característica; És la nostra missió!",
+            "KEYWORDS": "llengües de filo, bot de discord multilingüe, bot de discord en espanyol, bot de discord en vietnamita, bot de discord en xinès, traduir bot de discord"
         }
     },
     "TITLE": {
@@ -1407,7 +1482,10 @@
         "MORE_FEATURES": "Més característiques",
         "RELATED": {
             "TITLE": "Protecció relacionada",
-            "LABEL": "Característiques relacionades"
+            "LABEL": "Característiques relacionades",
+            "DESCRIPTION": "Altres característiques de Filo que protegeixen la teva comunitat juntament amb aquesta",
+            "COMMUNITY_TITLE": "Combina bé amb",
+            "COMMUNITY_DESCRIPTION": "Altres característiques de Filo que t'ajuden a portar la teva comunitat"
         },
         "GALLERY": {
             "TITLE": "Així es veu",
@@ -1420,6 +1498,552 @@
                 "INVITE": "<strong>Convida Filo</strong> a la teva comunitat i segueix els passos.",
                 "FILTERS": "<strong>Tria els filtres</strong> que s'adapten a les teves normes.",
                 "SETTINGS": "<strong>Ajusta la configuració</strong> sempre que la teva comunitat canviï."
+            }
+        },
+        "SCENE": {
+            "LABEL": "Exemple d'aquesta característica a Discord",
+            "EXAMPLE": "Exemple",
+            "DELETED": "Missatge esborrat per Filo",
+            "APPROVE": "Aprova",
+            "DENY": "Denega",
+            "IGNORE": "Ignora",
+            "CASE_ID": "ID del cas",
+            "REASON": "Motiu",
+            "EVENT": "Esdeveniment emès",
+            "AUTHOR": "Autor",
+            "CHANNEL": "Canal",
+            "MESSAGE": "Missatge",
+            "MEMBER": "Membre",
+            "STATUS": "Estat",
+            "SANCTIONS": {
+                "WARN": "<strong>kai</strong> ha estat advertit al servidor.",
+                "MUTE": "<strong>kai</strong> ha estat silenciat al servidor.",
+                "BAN": "<strong>kai</strong> ha estat bandejat temporalment del servidor."
+            },
+            "KAI_LEFT": "<strong>kai</strong> ha sortit del servidor",
+            "LEO_LEFT": "<strong>leo</strong> ha sortit del servidor",
+            "NOA_JOINED": "<strong>noa</strong> s'ha unit al servidor",
+            "CHANNELS": {
+                "GENERAL": "general",
+                "WELCOME": "benvinguda",
+                "LOGS": "registres",
+                "EVENTS": "esdeveniments",
+                "LOUNGE": "Sala d'estar"
+            }
+        },
+        "OPTIONS": {
+            "TITLE": "Ajusta-la a la teva comunitat",
+            "DESCRIPTION": "Tot es canvia des de Discord, amb ordres",
+            "DEFAULT": "Per defecte",
+            "EXCEPTIONS": {
+                "TITLE": "Canals i rols exclosos",
+                "DESCRIPTION": "Tria fins a <strong>100 canals</strong> i <strong>100 rols</strong> que aquest filtre no revisa."
+            }
+        },
+        "ACTIONS": {
+            "TITLE": "Què fa Filo",
+            "DESCRIPTION": "Tria què li passa a qui incompleix la norma",
+            "CHOICES": {
+                "DELETE": "Esborrar el missatge",
+                "WARN": "Advertir",
+                "DELETE_WARN": "Esborrar i advertir",
+                "KICK": "Expulsar",
+                "MUTE": "Silenciar",
+                "TEMPMUTE": "Silenciar una estona",
+                "SOFTBAN": "Softban",
+                "TEMPBAN": "Bandejar un temps",
+                "BAN": "Bandejar"
+            }
+        },
+        "QUESTIONS": {
+            "EXEMPT": {
+                "QUESTION": "També afecta els moderadors?",
+                "ANSWER": "No. Filo deixa fora el propietari del servidor, els membres amb el permís d'Administrador o de Gestionar el servidor, els que tenen un rol a la mateixa altura que el de Filo o més amunt i qualsevol a qui donis el permís de Filo per evitar sancions"
+            },
+            "EDITED": {
+                "QUESTION": "I si algú edita un missatge després?",
+                "ANSWER": "Filo el torna a revisar. Un missatge editat passa pel mateix filtre que un de nou"
+            },
+            "PERMISSIONS": {
+                "QUESTION": "Quins permisos necessita Filo?",
+                "ANSWER": "Veure el canal, Enviar missatges, Inserir enllaços i Gestionar missatges. Si tries expulsar, silenciar o bandejar, Filo també necessita el permís corresponent"
+            },
+            "WARNINGS": {
+                "QUESTION": "Per a què serveixen els advertiments?",
+                "ANSWER": "Se sumen. Amb Auto Moderació, Filo aplica una sanció més forta quan un membre arriba al nombre d'advertiments que triïs"
+            }
+        },
+        "ANTI_SPAM": {
+            "HOW_IT_WORKS": "Filo detecta quan algú envia el mateix missatge una vegada i una altra, o molts missatges seguits, i ho atura abans que ompli el canal.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/anti-spam enable</code>",
+                "LIMIT": "<strong>Posa el límit</strong> de missatges idèntics amb <code>/anti-spam duplicates</code>",
+                "ACTION": "<strong>Tria què fa Filo</strong> amb <code>/anti-spam action</code>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "Missatges idèntics",
+                    "DESCRIPTION": "Filo actua al <strong>quart missatge idèntic</strong> en 5 segons. Pots posar qualsevol nombre del 2 al 60."
+                },
+                "FLOOD": {
+                    "TITLE": "Missatges seguits",
+                    "DESCRIPTION": "També actua amb <strong>cinc missatges</strong> en 5 segons, encara que siguin tots diferents."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Algú s'apunta a una partida aquesta nit?",
+                "BEFORE": "Regals gratis al meu perfil!!<br>Regals gratis al meu perfil!!<br>Regals gratis al meu perfil!!",
+                "LAST": "Regals gratis al meu perfil!!",
+                "REASON": "El missatge que has enviat és molt semblant als anteriors."
+            }
+        },
+        "ANTI_INVITES": {
+            "HOW_IT_WORKS": "Filo troba les invitacions a altres servidors en el que escriuen els teus membres i les elimina, perquè ningú faci servir la teva comunitat per anunciar la seva.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/anti-invites enable</code>",
+                "ACTION": "<strong>Tria què fa Filo</strong> amb <code>/anti-invites action</code>",
+                "ALLOW": "<strong>Permet servidors amics</strong> amb <code>/anti-invites guild</code>"
+            },
+            "OPTIONS": {
+                "SERVERS": {
+                    "TITLE": "Servidors permesos",
+                    "DESCRIPTION": "Afegeix fins a <strong>100 servidors</strong> les invitacions dels quals es poden compartir. Les del teu propi servidor sempre estan permeses."
+                },
+                "OFFICIAL": {
+                    "TITLE": "Servidors oficials",
+                    "DESCRIPTION": "Les invitacions als servidors oficials de Discord i als de Filo estan permeses <strong>per defecte</strong>. Ho pots canviar."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Heu vist el nou esdeveniment?",
+                "INVITE": "Veniu al meu servidor, que és millor! <a>discord.gg/example</a>",
+                "REASON": "El missatge que has enviat conté una invitació a un servidor."
+            },
+            "QUESTIONS": {
+                "LINKS": {
+                    "QUESTION": "Quines invitacions reconeix?",
+                    "ANSWER": "Les que comencen per discord.gg, discord.com/invite i discordapp.com/invite"
+                }
+            }
+        },
+        "ANTI_BAD_WORDS": {
+            "HOW_IT_WORKS": "Filo compara cada missatge amb la teva llista de paraules i actua quan en troba una, així les converses es mantenen respectuoses sense que ningú ho hagi de llegir tot.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/anti-bad-words enable</code>",
+                "WORDS": "<strong>Afegeix les teves paraules</strong> amb <code>/anti-bad-words word</code>",
+                "ACTION": "<strong>Tria què fa Filo</strong> amb <code>/anti-bad-words action</code>"
+            },
+            "OPTIONS": {
+                "WORDS": {
+                    "TITLE": "La teva pròpia llista",
+                    "DESCRIPTION": "Porta una llista de <strong>paraules en anglès</strong> per començar. Afegeix-ne o treu-ne les que vulguis, fins a 100."
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "Filtre agressiu",
+                    "DESCRIPTION": "Troba paraules <strong>amagades dins d'altres</strong>. N'atrapa més, però també es pot equivocar més sovint."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Crec que l'altre equip ha jugat millor",
+                "INSULT": "Calla, ******",
+                "REASON": "El missatge que has enviat conté paraules ofensives."
+            },
+            "QUESTIONS": {
+                "LANGUAGES": {
+                    "QUESTION": "Funciona en altres llengües?",
+                    "ANSWER": "Sí. La llista que porta és en anglès, però pots afegir paraules en qualsevol llengua"
+                }
+            }
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "HOW_IT_WORKS": "Filo elimina els enllaços a altres llocs, excepte els que permetis. Tu decideixes on poden enviar els altres els teus membres.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/anti-external-links enable</code>",
+                "ALLOW": "<strong>Permet els llocs de confiança</strong> amb <code>/anti-external-links link</code>",
+                "ACTION": "<strong>Tria què fa Filo</strong> amb <code>/anti-external-links action</code>"
+            },
+            "OPTIONS": {
+                "LINKS": {
+                    "TITLE": "Enllaços permesos",
+                    "DESCRIPTION": "Fins a <strong>100 enllaços</strong>. Pots permetre un lloc sencer, una part o una sola pàgina."
+                },
+                "OFFICIAL": {
+                    "TITLE": "Enllaços de Discord i de Filo",
+                    "DESCRIPTION": "Estan permesos <strong>per defecte</strong>. Ho pots canviar."
+                }
+            },
+            "SCENE": {
+                "LINK": "Comptes barats aquí: <a>https://shop.example</a>",
+                "REASON": "El missatge que has enviat conté un enllaç.",
+                "ALLOWED": "Ho he trobat a <a>https://docs.filo.gg</a>"
+            },
+            "QUESTIONS": {
+                "SCAM": {
+                    "QUESTION": "En què es diferencia de Anti Enllaços Enganyosos?",
+                    "ANSWER": "Aquesta elimina tots els enllaços que no hagis permès. Anti Enllaços Enganyosos només elimina els que se sap que són una estafa i deixa passar la resta"
+                }
+            }
+        },
+        "ANTI_SCAM_LINKS": {
+            "HOW_IT_WORKS": "Filo compara els enllaços de cada missatge amb una llista de llocs d'estafa coneguts i elimina els perillosos abans que ningú hi caigui.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/anti-scam-links enable</code>",
+                "ACTION": "<strong>Tria què fa Filo</strong> amb <code>/anti-scam-links action</code>",
+                "AGGRESSIVE": "<strong>Vols més protecció?</strong> Activa <code>/anti-scam-links aggressive-filter</code>"
+            },
+            "OPTIONS": {
+                "LIST": {
+                    "TITLE": "Sempre al dia",
+                    "DESCRIPTION": "La llista de llocs d'estafa s'actualitza <strong>cada hora</strong>. No cal que la mantinguis."
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "Filtre agressiu",
+                    "DESCRIPTION": "També elimina adreces que <strong>imiten noms coneguts</strong>. Es pot equivocar més sovint."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Algú ha provat l'actualització nova?",
+                "LINK": "Nitro gratis per a tothom! <a>https://free-gift.example</a>",
+                "REASON": "El missatge que has enviat conté un enllaç d'estafa."
+            }
+        },
+        "ANTI_MASS_MENTIONS": {
+            "HOW_IT_WORKS": "Filo compta els membres mencionats en un missatge i actua quan n'hi ha massa, perquè ningú molesti mig servidor de cop.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/anti-mass-mentions enable</code>",
+                "LIMIT": "<strong>Posa el límit</strong> amb <code>/anti-mass-mentions threshold</code>",
+                "ACTION": "<strong>Tria què fa Filo</strong> amb <code>/anti-mass-mentions action</code>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "Mencions per missatge",
+                    "DESCRIPTION": "Es poden mencionar fins a <strong>3 membres</strong> alhora. Pots posar qualsevol nombre del 2 al 60."
+                },
+                "COUNT": {
+                    "TITLE": "El que no compta",
+                    "DESCRIPTION": "Mencionar-te a <strong>tu mateix, un bot o Filo</strong> no suma per al límit."
+                }
+            },
+            "SCENE": {
+                "HELLO": "<mark>@noa</mark>, vens?",
+                "MENTIONS": "<mark>@luna</mark> <mark>@noa</mark> <mark>@leo</mark> <mark>@mia</mark> mireu això!!",
+                "REASON": "El missatge que has enviat conté massa mencions."
+            }
+        },
+        "ANTI_REPEATED_TEXT": {
+            "HOW_IT_WORKS": "Filo reconeix els missatges que repeteixen les mateixes paraules una vegada i una altra només per ocupar espai i els treu de la conversa.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/anti-repeated-text enable</code>",
+                "ACTION": "<strong>Tria què fa Filo</strong> amb <code>/anti-repeated-text action</code>",
+                "ALLOW": "<strong>Deixa fora els canals</strong> de bromes amb <code>/anti-repeated-text channel</code>"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "Només missatges llargs",
+                    "DESCRIPTION": "Revisa els missatges de <strong>més de 7 paraules</strong> en què gairebé totes es repeteixen. Un «ha ha ha» mai no és un problema."
+                }
+            },
+            "SCENE": {
+                "HELLO": "ha ha ha, ha estat boníssim",
+                "REPEATED": "hola hola hola hola hola hola hola hola hola hola",
+                "REASON": "El missatge que has enviat conté text repetit."
+            },
+            "QUESTIONS": {
+                "SPAM": {
+                    "QUESTION": "En què es diferencia de Anti Spam?",
+                    "ANSWER": "Anti Repeated Text mira dins d'un sol missatge. Anti Spam mira diversos missatges seguits"
+                }
+            }
+        },
+        "ANTI_EVASION": {
+            "HOW_IT_WORKS": "Alguns membres surten del servidor mentre estan silenciats i tornen com si res. Filo se n'adona quan surten i els bandeja.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/anti-evasion enable</code>",
+                "ACTION": "<strong>Tria el bandeig</strong>, temporal o permanent, amb <code>/anti-evasion action</code>",
+                "REST": "<strong>Ja està.</strong> Filo fa la resta cada vegada que surt un membre silenciat"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "Quant dura el bandeig",
+                    "DESCRIPTION": "<strong>24 hores</strong> per defecte. Tria una altra durada o fes-lo permanent."
+                },
+                "RECORD": {
+                    "TITLE": "Tot queda registrat",
+                    "DESCRIPTION": "El bandeig té <strong>el seu propi cas</strong>, amb el motiu, com qualsevol altra sanció de Filo."
+                }
+            },
+            "SCENE": {
+                "REASON": "L'usuari ha abandonat el servidor per evitar una sanció activa."
+            },
+            "QUESTIONS": {
+                "WHO": {
+                    "QUESTION": "Bandeja tothom qui surt?",
+                    "ANSWER": "No, només els membres que Filo té silenciats quan surten. La resta pot sortir i tornar lliurement"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Quins permisos necessita Filo?",
+                    "ANSWER": "Bandejar membres"
+                }
+            },
+            "ACTIONS": {
+                "TITLE": "Què fa Filo",
+                "DESCRIPTION": "Tria què li passa a qui surt mentre està silenciat",
+                "CHOICES": {
+                    "TEMPBAN": "Bandejar un temps",
+                    "BAN": "Bandejar permanentment"
+                }
+            }
+        },
+        "WELCOMES": {
+            "HOW_IT_WORKS": "Quan algú entra, Filo el saluda al canal que triïs amb un missatge escrit per tu.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/welcomes enable module:Welcome message</code>",
+                "CHANNEL": "<strong>Tria el canal</strong> amb <code>/welcomes channel</code>",
+                "MESSAGE": "<strong>Escriu el teu missatge</strong> amb <code>/welcomes message</code>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "Un missatge a la teva manera",
+                    "DESCRIPTION": "Més de <strong>40 variables</strong> s'omplen soles, com ara <code>&#123;&#123;user.tag&#125;&#125;</code> o <code>&#123;&#123;server.members&#125;&#125;</code>."
+                },
+                "TYPE": {
+                    "TITLE": "Normal o amb marc",
+                    "DESCRIPTION": "Envia'l com a missatge normal o com a <strong>embed</strong> amb el color que triïs."
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "Et donem la benvinguda a <strong>Stargazers</strong>, <mark>@noa</mark>! 😉<br>Gràcies a tu ja som <strong>1.284</strong> membres en total! 🎉",
+                "REPLY": "Hola, noa! Que bé tenir-te aquí 👋"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "He d'escriure el missatge?",
+                    "ANSWER": "No. Filo en porta un de preparat, en anglès, i el pots canviar quan vulguis"
+                },
+                "ROLE": {
+                    "QUESTION": "També pot donar un rol?",
+                    "ANSWER": "Sí. Amb Welcomes Role, Filo dona un rol a tothom qui entra"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Quins permisos necessita Filo?",
+                    "ANSWER": "Veure el canal i Enviar missatges al canal que triïs, i també Inserir enllaços si el missatge és un embed"
+                }
+            }
+        },
+        "WELCOMES_ROLE": {
+            "HOW_IT_WORKS": "Filo dona un rol a cada membre nou de seguida que entra, perquè pugui veure els seus canals sense esperar ningú.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/welcomes enable module:Welcome role</code>",
+                "ROLE": "<strong>Tria el rol</strong> amb <code>/welcomes role</code>",
+                "ORDER": "<strong>Posa el rol de Filo per sobre</strong> a la configuració del servidor"
+            },
+            "OPTIONS": {
+                "ROLE": {
+                    "TITLE": "El rol que vulguis",
+                    "DESCRIPTION": "Qualsevol rol <strong>per sota del de Filo</strong>, excepte @everyone i els que gestiona una altra aplicació."
+                },
+                "TOGETHER": {
+                    "TITLE": "Amb missatge o sense",
+                    "DESCRIPTION": "El rol i el missatge de benvinguda s'activen <strong>per separat</strong>. Fes servir un o tots dos."
+                }
+            },
+            "SCENE": {
+                "ROLE": "Explorador"
+            },
+            "QUESTIONS": {
+                "FAILS": {
+                    "QUESTION": "Per què Filo no dona el rol?",
+                    "ANSWER": "Comprova que Filo té el permís Gestionar rols i que el seu rol està per sobre del que vols donar"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Quins permisos necessita Filo?",
+                    "ANSWER": "Gestionar rols"
+                }
+            }
+        },
+        "FAREWELLS": {
+            "HOW_IT_WORKS": "Quan algú se'n va, Filo s'acomiada al canal que triïs, perquè la comunitat ho sàpiga i ningú marxi sense que es noti.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/farewells enable</code>",
+                "CHANNEL": "<strong>Tria el canal</strong> amb <code>/farewells channel</code>",
+                "MESSAGE": "<strong>Escriu el teu missatge</strong> amb <code>/farewells message</code>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "Un missatge a la teva manera",
+                    "DESCRIPTION": "Més de <strong>40 variables</strong> s'omplen soles, com ara <code>&#123;&#123;user.tag&#125;&#125;</code> o <code>&#123;&#123;server.members&#125;&#125;</code>."
+                },
+                "TYPE": {
+                    "TITLE": "Normal o amb marc",
+                    "DESCRIPTION": "Envia'l com a missatge normal o com a <strong>embed</strong> amb el color que triïs."
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "Adeu, <strong>leo</strong>! 😧<br>Esperem que tornis aviat a <strong>Stargazers</strong>. 👋",
+                "REPLY": "Et trobarem a faltar, leo!"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "He d'escriure el missatge?",
+                    "ANSWER": "No. Filo en porta un de preparat, en anglès, i el pots canviar quan vulguis"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Quins permisos necessita Filo?",
+                    "ANSWER": "Veure el canal i Enviar missatges al canal que triïs, i també Inserir enllaços si el missatge és un embed"
+                }
+            }
+        },
+        "MEMBER_COUNTER": {
+            "HOW_IT_WORKS": "Filo escriu el nombre de membres al nom d'un canal de veu, a la vista de tothom, i l'actualitza a mesura que la gent entra i surt.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/member-counter enable</code>",
+                "CHANNEL": "<strong>Tria el canal de veu</strong> amb <code>/member-counter channel</code>",
+                "NAME": "<strong>Canvia el text</strong> amb <code>/member-counter name</code>"
+            },
+            "OPTIONS": {
+                "NAME": {
+                    "TITLE": "El text que vulguis",
+                    "DESCRIPTION": "Fins a <strong>100 caràcters</strong>. Posa <code>&#123;&#123;members&#125;&#125;</code> on vagi el nombre."
+                },
+                "NICKNAME": {
+                    "TITLE": "També al sobrenom de Filo",
+                    "DESCRIPTION": "El comptador pot anar al <strong>sobrenom de Filo</strong>, amb el seu propi text, de fins a 32 caràcters."
+                }
+            },
+            "SCENE": {
+                "COUNTER": "👥 Membres: 1.284"
+            },
+            "QUESTIONS": {
+                "DELAY": {
+                    "QUESTION": "Per què el nombre no canvia a l'instant?",
+                    "ANSWER": "Filo l'actualitza com a màxim cada 15 minuts"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Quins permisos necessita Filo?",
+                    "ANSWER": "Veure el canal, Connectar i Gestionar canals, i també Canviar el sobrenom si el fas servir"
+                }
+            }
+        },
+        "LOGGING": {
+            "HOW_IT_WORKS": "Filo anota el que passa al teu servidor en un canal privat, perquè el teu equip pugui saber què ha canviat i quan.",
+            "STEPS": {
+                "ENABLE": "<strong>Activa-la</strong> amb <code>/logging enable</code>",
+                "EVENTS": "<strong>Tria què es registra</strong> amb <code>/logging events</code>",
+                "CHANNEL": "<strong>Tria on</strong> amb <code>/logging channel</code>"
+            },
+            "OPTIONS": {
+                "EVENTS": {
+                    "TITLE": "25 tipus d'esdeveniment",
+                    "DESCRIPTION": "Activa <strong>només els que necessitis</strong>, des d'un missatge editat fins a un rol nou."
+                },
+                "CHANNELS": {
+                    "TITLE": "Cadascun al seu lloc",
+                    "DESCRIPTION": "Envia-ho tot a un canal o <strong>cada esdeveniment al seu</strong>."
+                }
+            },
+            "SCENE": {
+                "MESSAGE_LOG": "Registre de missatges",
+                "DELETED": "Missatge esborrat.",
+                "TEXT": "Oblideu el que he dit",
+                "MEMBER_LOG": "Registre de membres",
+                "JOINED": "Membre nou."
+            },
+            "QUESTIONS": {
+                "PRIVATE": {
+                    "QUESTION": "Qui pot veure el registre?",
+                    "ANSWER": "Qui pugui veure el canal. Recomanem un canal que només pugui obrir el teu equip"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Quins permisos necessita Filo?",
+                    "ANSWER": "Gestionar webhooks, que és com escriu al canal"
+                }
+            },
+            "KINDS": {
+                "TITLE": "Què pot registrar",
+                "DESCRIPTION": "Els canvis en qualsevol d'aquests",
+                "CHOICES": {
+                    "MESSAGES": "Missatges",
+                    "MEMBERS": "Membres",
+                    "CHANNELS": "Canals",
+                    "ROLES": "Rols",
+                    "SANCTIONS": "Sancions",
+                    "BANS": "Bandejos",
+                    "INVITES": "Invitacions",
+                    "THREADS": "Fils",
+                    "STAGES": "Escenaris"
+                }
+            }
+        },
+        "REPORTS": {
+            "HOW_IT_WORKS": "Els teus membres informen d'un missatge o d'un altre membre des del mateix menú de Discord, i l'informe arriba a un canal privat on el teu equip el revisa.",
+            "STEPS": {
+                "ENABLE": "<strong>Obre la configuració</strong> amb <code>/setup</code> i ves a Community modules → Reports",
+                "CHANNEL": "<strong>Tria el canal</strong> on arriben els informes",
+                "REVIEW": "<strong>Revisa'ls un per un</strong> amb els seus botons: aprovar, denegar o ignorar"
+            },
+            "OPTIONS": {
+                "SEPARATE": {
+                    "TITLE": "Missatges i membres",
+                    "DESCRIPTION": "Cada tipus d'informe té <strong>la seva pròpia configuració</strong> i el seu propi canal."
+                },
+                "NOTIFY": {
+                    "TITLE": "Avisa el teu equip",
+                    "DESCRIPTION": "Menciona fins a <strong>5 rols</strong> quan arriba un informe."
+                },
+                "DETAIL": {
+                    "TITLE": "Informes més bons",
+                    "DESCRIPTION": "Decideix com de llarg ha de ser el motiu i <strong>demana proves</strong> amb enllaços."
+                }
+            },
+            "SCENE": {
+                "INSULT": "Aquí no et vol ningú, ves-te'n",
+                "REPLY": "Respon",
+                "CHANNEL": "informes, el canal privat del teu equip",
+                "TITLE": "Registre d'informes",
+                "PENDING": "Pendent.",
+                "REASON": "No para d'insultar noa."
+            },
+            "QUESTIONS": {
+                "ABUSE": {
+                    "QUESTION": "I si algú envia massa informes?",
+                    "ANSWER": "Hi ha una espera d'un minut entre informes, i el botó Ignora dona a aquell membre el rol que hagis triat perquè no en pugui enviar més"
+                },
+                "ANSWER": {
+                    "QUESTION": "El membre s'assabenta del que ha passat?",
+                    "ANSWER": "Si vols, Filo li envia un missatge privat quan aproves o denegues l'informe"
+                }
+            }
+        },
+        "MULTI_LANGUAGE": {
+            "HOW_IT_WORKS": "Tria la llengua del teu servidor i Filo la fa servir en tot el que escriu: respostes, sancions, registres i informes.",
+            "STEPS": {
+                "ENABLE": "<strong>Obre la configuració</strong> amb <code>/setup</code>",
+                "MENU": "<strong>Ves a</strong> Community modules → Language",
+                "CHOOSE": "<strong>Tria la llengua</strong> i Filo comença a fer-la servir"
+            },
+            "OPTIONS": {
+                "SERVER": {
+                    "TITLE": "Una per a tot el servidor",
+                    "DESCRIPTION": "Tothom veu Filo en <strong>la mateixa llengua</strong>, també als teus registres i informes."
+                },
+                "BACK": {
+                    "TITLE": "Canvia-la quan vulguis",
+                    "DESCRIPTION": "Pots tornar a l'<strong>anglès</strong>, la llengua per defecte, en qualsevol moment."
+                }
+            },
+            "QUESTIONS": {
+                "MISSING": {
+                    "QUESTION": "I si la meva llengua no hi és o està incompleta?",
+                    "ANSWER": "Pots ajudar a traduir Filo a filo.gg/translate"
+                },
+                "OWN": {
+                    "QUESTION": "Canvia els missatges que he escrit jo?",
+                    "ANSWER": "No. Els teus missatges de benvinguda i de comiat es queden tal com els vas escriure"
+                }
+            },
+            "LANGUAGES": {
+                "TITLE": "Llengües disponibles",
+                "DESCRIPTION": "Filo parla aquestes llengües a Discord"
             }
         }
     },
