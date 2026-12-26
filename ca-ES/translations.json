@@ -280,6 +280,11 @@
         "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "Preferències",
+        "ANIMATIONS": "Animacions",
+        "ANIMATIONS_HINT": "Moviment i efectes del web"
+    },
     "GENERAL": {
         "BLOG": "Bloc",
         "DISCORD_SERVER": "Servidor de Discord",
@@ -934,6 +939,7 @@
         "HOME": "Inici",
         "INVITE": "Convidar",
         "DOCUMENTATION": "Documentació",
+        "DOCS": "Docs",
         "CONTACT": "Contactar",
         "DISCORD_SERVER": "Servidor de Discord",
         "THANKS": "Gràcies",
@@ -999,7 +1005,9 @@
     },
     "REVIEWS": {
         "TITLE": "What our users are saying",
-        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide"
+        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide",
+        "READ_MORE": "Llegir més",
+        "CLOSE": "Tancar la ressenya"
     },
     "TERMS_OF_SERVICE": {
         "RIGHTS_TO_USE_THE_SERVICE": {
@@ -1376,7 +1384,16 @@
         },
         "TEAM": {
             "TITLE": "L'equip",
-            "DESCRIPTION": "Les persones que hi ha darrere de Filo"
+            "DESCRIPTION": "Les persones que hi ha darrere de Filo",
+            "OTHERS": "La resta de l'equip",
+            "VIEW_PROFILE": "Veure el perfil",
+            "SINCE": "A l'equip des del {{year}}",
+            "ROLES": {
+                "PENDING": "[Rol]"
+            },
+            "BIOS": {
+                "PENDING": "[Biografia breu: qui és, què fa a Filo i què li agrada.]"
+            }
         },
         "CLOSING": {
             "TITLE": "Vols saber-ne més?",
@@ -1483,7 +1500,11 @@
         },
         "FORM": {
             "LABEL": "Formulari de contacte",
-            "REQUIRED_NOTE": "Tots els camps són obligatoris, tret dels marcats com a opcionals.",
+            "REQUIRED_NOTE": "Camp obligatori",
+            "STEPS": {
+                "YOU": "Tu",
+                "MESSAGE": "El teu missatge"
+            },
             "OPTIONAL": "(opcional)",
             "NAME": {
                 "LABEL": "Nom",
@@ -1497,7 +1518,8 @@
             "EMAIL": {
                 "LABEL": "Adreça electrònica",
                 "PLACEHOLDER": "tu@example.com",
-                "ERROR": "Escriu una adreça electrònica vàlida, com ara tu@example.com."
+                "ERROR": "Escriu una adreça electrònica vàlida, com ara tu@example.com.",
+                "HINT": "Et respondrem en aquesta adreça."
             },
             "SUBJECT": {
                 "LABEL": "Assumpte",
@@ -1513,6 +1535,16 @@
                 "LABEL": "He llegit i accepto la <strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Política de Privacitat</a></strong>",
                 "ERROR": "Marca la casella per poder enviar el missatge."
             },
+            "TERMS": {
+                "LABEL": "He llegit i accepto els <strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Termes del Servei</a></strong>",
+                "ERROR": "Marca la casella per poder enviar el missatge."
+            },
+            "CHALLENGE": {
+                "ERROR": "Supera la comprovació per poder enviar el missatge.",
+                "BROKEN": "La comprovació no s'ha pogut carregar. Mira si el teu navegador bloqueja Cloudflare."
+            },
+            "NEXT": "Següent",
+            "BACK": "Enrere",
             "SEND": "Enviar",
             "INVALID": "No s'ha enviat: revisa els camps marcats.",
             "SEND_FAILED": "No hem pogut enviar el teu missatge. El teu text continua aquí: torna-ho a provar o escriu-nos al nostre <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">servidor de Discord</a>.",
@@ -1540,16 +1572,16 @@
         "BANNER": {
             "LABEL": "Avís de cookies",
             "TITLE": "Cookies",
-            "DESCRIPTION": "Fem servir cookies i tecnologies similars per al xat de suport, els avisos d'estat del servei i l'analítica. Es mantenen desactivades fins que les permetis."
+            "DESCRIPTION": "Fem servir les que aquest web necessita i, si et sembla bé, d'altres per als avisos d'estat del servei i l'analítica."
         },
-        "ACCEPT_ALL": "Acceptar totes",
-        "REJECT_ALL": "Rebutjar totes",
+        "ACCEPT_ALL": "Acceptar",
+        "REJECT_ALL": "Rebutjar",
         "CUSTOMIZE": "Personalitzar",
         "PREFERENCES": {
             "TITLE": "Preferències de cookies",
-            "DESCRIPTION": "Tria què pot fer servir Filo en aquest dispositiu. Pots canviar la teva elecció quan vulguis amb el botó de cookies que hi ha al peu de cada pàgina.",
+            "DESCRIPTION": "Tria què pot fer servir Filo en aquest dispositiu. Pots canviar la teva elecció quan vulguis amb el botó de cookies de la cantonada.",
             "ALWAYS_ACTIVE": "Sempre actives",
-            "SERVICES": "Serveis: {{services}}",
+            "SERVICES": "Les fan servir: {{services}}",
             "SAVE": "Desar la meva selecció",
             "CLOSE": "Tancar les preferències de cookies",
             "SAVED": "Les teves preferències de cookies s'han desat."
@@ -1558,10 +1590,6 @@
             "NECESSARY": {
                 "NAME": "Necessàries",
                 "DESCRIPTION": "Mantenen el web en funcionament i protegit, i recorden el teu idioma, les teves preferències de cookies i si has posat en pausa les animacions. No es poden desactivar."
-            },
-            "CHAT": {
-                "NAME": "Xat de suport",
-                "DESCRIPTION": "Mostra el xat en viu per parlar amb el nostre equip de suport."
             },
             "STATUS": {
                 "NAME": "Avisos d'estat del servei",

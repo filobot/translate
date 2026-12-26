@@ -280,6 +280,11 @@
         "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "偏好設定",
+        "ANIMATIONS": "動畫",
+        "ANIMATIONS_HINT": "網站的動態與特效"
+    },
     "GENERAL": {
         "BLOG": "部落格",
         "DISCORD_SERVER": "Discord伺服器",
@@ -338,6 +343,7 @@
         "HOME": "Home",
         "INVITE": "Invite",
         "DOCUMENTATION": "Documentation",
+        "DOCS": "文件",
         "CONTACT": "Contact",
         "DISCORD_SERVER": "Discord server",
         "THANKS": "Thanks",
@@ -625,7 +631,9 @@
     },
     "REVIEWS": {
         "TITLE": "What our users are saying",
-        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide"
+        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide",
+        "READ_MORE": "閱讀全文",
+        "CLOSE": "關閉評論"
     },
     "PRIVACY_POLICY": {
         "TITLE": "Privacy Policy",
@@ -1266,7 +1274,16 @@
         },
         "TEAM": {
             "TITLE": "團隊",
-            "DESCRIPTION": "打造 Filo 的幕後推手"
+            "DESCRIPTION": "打造 Filo 的幕後推手",
+            "OTHERS": "團隊其他成員",
+            "VIEW_PROFILE": "查看個人檔案",
+            "SINCE": "{{year}} 年加入團隊",
+            "ROLES": {
+                "PENDING": "[職位]"
+            },
+            "BIOS": {
+                "PENDING": "[簡短介紹：是誰、在 Filo 做什麼、喜歡什麼。]"
+            }
         },
         "CLOSING": {
             "TITLE": "想了解更多嗎？",
@@ -1373,7 +1390,11 @@
         },
         "FORM": {
             "LABEL": "聯絡表單",
-            "REQUIRED_NOTE": "除標示為選填的欄位外，其餘皆為必填。",
+            "REQUIRED_NOTE": "必填欄位",
+            "STEPS": {
+                "YOU": "您的資料",
+                "MESSAGE": "您的訊息"
+            },
             "OPTIONAL": "（選填）",
             "NAME": {
                 "LABEL": "名字",
@@ -1387,7 +1408,8 @@
             "EMAIL": {
                 "LABEL": "電子郵件地址",
                 "PLACEHOLDER": "you@example.com",
-                "ERROR": "請輸入有效的電子郵件地址，例如 you@example.com。"
+                "ERROR": "請輸入有效的電子郵件地址，例如 you@example.com。",
+                "HINT": "我們會回覆到這個信箱。"
             },
             "SUBJECT": {
                 "LABEL": "主旨",
@@ -1403,6 +1425,16 @@
                 "LABEL": "我已閱讀並同意<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">隱私政策</a></strong>",
                 "ERROR": "請先勾選此項目才能送出。"
             },
+            "TERMS": {
+                "LABEL": "我已閱讀並同意<strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">服務條款</a></strong>",
+                "ERROR": "請先勾選此項目才能送出。"
+            },
+            "CHALLENGE": {
+                "ERROR": "請先通過驗證才能送出。",
+                "BROKEN": "驗證無法載入。請檢查您的瀏覽器是否封鎖了 Cloudflare。"
+            },
+            "NEXT": "下一步",
+            "BACK": "返回",
             "SEND": "送出",
             "INVALID": "尚未送出：請檢查標示的欄位。",
             "SEND_FAILED": "我們無法送出您的訊息。您寫的內容還在這裡：請再試一次，或到我們的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 伺服器</a>留言給我們。",
@@ -1430,16 +1462,16 @@
         "BANNER": {
             "LABEL": "Cookie 通知",
             "TITLE": "Cookie",
-            "DESCRIPTION": "我們使用 Cookie 及類似技術來提供支援聊天、服務狀態通知與分析。在您允許之前，這些功能會保持關閉。"
+            "DESCRIPTION": "我們使用本網站必要的 Cookie；如果您同意，還會使用其他 Cookie 來提供服務狀態通知與分析。"
         },
-        "ACCEPT_ALL": "全部接受",
-        "REJECT_ALL": "全部拒絕",
+        "ACCEPT_ALL": "接受",
+        "REJECT_ALL": "拒絕",
         "CUSTOMIZE": "自訂",
         "PREFERENCES": {
             "TITLE": "Cookie 偏好設定",
-            "DESCRIPTION": "請選擇 Filo 可以在此裝置上使用的項目。您可以隨時透過每個頁面底部的 Cookie 按鈕變更選擇。",
+            "DESCRIPTION": "請選擇 Filo 可以在此裝置上使用的項目。您可以隨時透過角落的 Cookie 按鈕變更選擇。",
             "ALWAYS_ACTIVE": "一律啟用",
-            "SERVICES": "服務：{{services}}",
+            "SERVICES": "使用方：{{services}}",
             "SAVE": "儲存我的選擇",
             "CLOSE": "關閉 Cookie 偏好設定",
             "SAVED": "您的 Cookie 偏好設定已儲存。"
@@ -1448,10 +1480,6 @@
             "NECESSARY": {
                 "NAME": "必要",
                 "DESCRIPTION": "讓網站維持運作並受到保護，並記住您的語言、Cookie 選擇，以及您是否暫停了動畫。無法關閉。"
-            },
-            "CHAT": {
-                "NAME": "支援聊天",
-                "DESCRIPTION": "顯示即時聊天，方便您與我們的支援團隊交談。"
             },
             "STATUS": {
                 "NAME": "服務狀態通知",

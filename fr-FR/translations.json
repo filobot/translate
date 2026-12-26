@@ -280,6 +280,11 @@
         "COPYRIGHT": "Filobot © {{year}}. Tous droits réservés",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "Préférences",
+        "ANIMATIONS": "Animations",
+        "ANIMATIONS_HINT": "Mouvements et effets du site"
+    },
     "GENERAL": {
         "BLOG": "Blog",
         "DISCORD_SERVER": "Serveur Discord",
@@ -682,7 +687,16 @@
         },
         "TEAM": {
             "TITLE": "L'équipe",
-            "DESCRIPTION": "Les personnes qui se cachent derrière Filo"
+            "DESCRIPTION": "Les personnes qui se cachent derrière Filo",
+            "OTHERS": "Le reste de l'équipe",
+            "VIEW_PROFILE": "Voir le profil",
+            "SINCE": "Dans l'équipe depuis {{year}}",
+            "ROLES": {
+                "PENDING": "[Rôle]"
+            },
+            "BIOS": {
+                "PENDING": "[Courte biographie : qui est cette personne, ce qu'elle fait chez Filo et ce qu'elle aime.]"
+            }
         },
         "CLOSING": {
             "TITLE": "Envie d'en savoir plus ?",
@@ -789,7 +803,11 @@
         },
         "FORM": {
             "LABEL": "Formulaire de contact",
-            "REQUIRED_NOTE": "Tous les champs sont obligatoires, sauf ceux marqués comme facultatifs.",
+            "REQUIRED_NOTE": "Champ obligatoire",
+            "STEPS": {
+                "YOU": "Vous",
+                "MESSAGE": "Votre message"
+            },
             "OPTIONAL": "(facultatif)",
             "NAME": {
                 "LABEL": "Nom",
@@ -803,7 +821,8 @@
             "EMAIL": {
                 "LABEL": "Adresse e-mail",
                 "PLACEHOLDER": "vous@example.com",
-                "ERROR": "Saisissez une adresse e-mail valide, par exemple vous@example.com."
+                "ERROR": "Saisissez une adresse e-mail valide, par exemple vous@example.com.",
+                "HINT": "Nous vous répondrons à cette adresse."
             },
             "SUBJECT": {
                 "LABEL": "Objet",
@@ -819,6 +838,16 @@
                 "LABEL": "J'ai lu et j'accepte la <strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>",
                 "ERROR": "Cochez la case pour pouvoir envoyer."
             },
+            "TERMS": {
+                "LABEL": "J'ai lu et j'accepte les <strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Conditions d'Utilisation</a></strong>",
+                "ERROR": "Cochez la case pour pouvoir envoyer."
+            },
+            "CHALLENGE": {
+                "ERROR": "Passez la vérification pour pouvoir envoyer.",
+                "BROKEN": "La vérification n'a pas pu être chargée. Regardez si votre navigateur bloque Cloudflare."
+            },
+            "NEXT": "Suivant",
+            "BACK": "Retour",
             "SEND": "Envoyer",
             "INVALID": "Message non envoyé : vérifiez les champs signalés.",
             "SEND_FAILED": "Nous n'avons pas pu envoyer votre message. Votre texte est toujours là : réessayez ou écrivez-nous sur notre <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">serveur Discord</a>.",
@@ -846,16 +875,16 @@
         "BANNER": {
             "LABEL": "Avis sur les cookies",
             "TITLE": "Cookies",
-            "DESCRIPTION": "Nous utilisons des cookies et des technologies similaires pour le chat d'assistance, les avis sur l'état du service et la mesure d'audience. Ils restent désactivés tant que vous ne les autorisez pas."
+            "DESCRIPTION": "Nous utilisons ceux dont ce site a besoin et, si vous êtes d'accord, d'autres pour les avis sur l'état du service et la mesure d'audience."
         },
-        "ACCEPT_ALL": "Tout accepter",
-        "REJECT_ALL": "Tout refuser",
+        "ACCEPT_ALL": "Accepter",
+        "REJECT_ALL": "Refuser",
         "CUSTOMIZE": "Personnaliser",
         "PREFERENCES": {
             "TITLE": "Préférences de cookies",
-            "DESCRIPTION": "Choisissez ce que Filo peut utiliser sur cet appareil. Vous pouvez modifier vos choix à tout moment avec le bouton des cookies situé en bas de chaque page.",
+            "DESCRIPTION": "Choisissez ce que Filo peut utiliser sur cet appareil. Vous pouvez modifier vos choix à tout moment avec le bouton des cookies situé dans le coin.",
             "ALWAYS_ACTIVE": "Toujours actifs",
-            "SERVICES": "Services : {{services}}",
+            "SERVICES": "Utilisés par : {{services}}",
             "SAVE": "Enregistrer mes choix",
             "CLOSE": "Fermer les préférences de cookies",
             "SAVED": "Vos préférences de cookies ont été enregistrées."
@@ -864,10 +893,6 @@
             "NECESSARY": {
                 "NAME": "Nécessaires",
                 "DESCRIPTION": "Ils assurent le fonctionnement et la protection du site, et mémorisent votre langue, vos choix de cookies et la mise en pause des animations. Ils ne peuvent pas être désactivés."
-            },
-            "CHAT": {
-                "NAME": "Chat d'assistance",
-                "DESCRIPTION": "Affiche le chat en direct pour échanger avec notre équipe d'assistance."
             },
             "STATUS": {
                 "NAME": "Avis sur l'état du service",
@@ -1100,6 +1125,7 @@
         "HOME": "Accueil",
         "INVITE": "Inviter",
         "DOCUMENTATION": "Documentation",
+        "DOCS": "Docs",
         "CONTACT": "Contact",
         "DISCORD_SERVER": "Serveur Discord",
         "THANKS": "Remerciements",
@@ -1197,7 +1223,9 @@
     },
     "REVIEWS": {
         "TITLE": "Ce que disent nos utilisateurs",
-        "DESCRIPTION": "Découvrez les expériences de nos utilisateurs satisfaits. Lisez leurs critiques et témoignages pour voir comment Filo a transformé les communautés Discord du monde entier"
+        "DESCRIPTION": "Découvrez les expériences de nos utilisateurs satisfaits. Lisez leurs critiques et témoignages pour voir comment Filo a transformé les communautés Discord du monde entier",
+        "READ_MORE": "Lire la suite",
+        "CLOSE": "Fermer l'avis"
     },
     "PRIVACY_POLICY": {
         "TITLE": "Politique de Confidentialité",
