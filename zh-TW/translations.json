@@ -54,74 +54,74 @@
         "SUBTITLE": "她擁有廣泛的管理和審核模塊，讓您工作更輕鬆"
     },
     "FEATURES": {
-        "DESCRIPTION": "The best features to improve your server!",
+        "DESCRIPTION": "透過 Filo 豐富的功能，探索無限可能",
         "MORE_INFO": "更多敘述",
         "REPORTS": {
-            "TITLE": "Reports",
-            "DESCRIPTION": "Enhance the experience and professionalize your server moderation by allowing users to report inappropriate behavior!"
+            "TITLE": "檢舉",
+            "DESCRIPTION": "讓使用者檢舉不當行為，提升您社群的安全性與透明度"
         },
         "LOGGING": {
-            "TITLE": "Logging",
-            "DESCRIPTION": "Log all actions performed by users in your server to a channel, allowing you to easily review and filter them!"
+            "TITLE": "記錄",
+            "DESCRIPTION": "掌握您社群的動態。記錄重要的事件與操作，維持透明與責任"
         },
         "ANTI_INVITES": {
-            "TITLE": "Anti Invites",
-            "DESCRIPTION": "Prevent users from sending invites from your servers to yours by automatically sanctioning them!"
+            "TITLE": "防邀請連結",
+            "DESCRIPTION": "保護您的社群不受不必要的邀請打擾。防止未經授權的邀請被分享，讓社群保持專注與安全"
         },
         "ANTI_SPAM": {
-            "TITLE": "Anti Spam",
-            "DESCRIPTION": "Tired of spammers? Are your moderators not enough? Let Filo deal with this class of users and have some tea in the meantime!"
+            "TITLE": "防洗版",
+            "DESCRIPTION": "防止洗版干擾您社群的活動。享受更乾淨、更愉快的社群體驗"
         },
         "ANTI_BAD_WORDS": {
-            "TITLE": "Anti Bad Words",
-            "DESCRIPTION": "Prevent users from using bad words in their messages... Nobody likes having to read those words!"
+            "TITLE": "防不當字詞",
+            "DESCRIPTION": "在您的社群中維持乾淨且互相尊重的環境。自動過濾並封鎖不當言語，打造友善又安全的空間"
         },
         "ANTI_SCAM_LINKS": {
-            "TITLE": "Anti Scam Links",
-            "DESCRIPTION": "Scammers, what tiresome people... Now Filo can help you fight these types of people!"
+            "TITLE": "防詐騙連結",
+            "DESCRIPTION": "保護您的社群遠離潛在的詐騙與欺詐連結。讓社群安全無虞"
         },
         "AUTO_MODERATION": {
-            "TITLE": "Auto Moderation",
-            "DESCRIPTION": "Don't allow conflicting users to exist on your server, this can negatively affect the experience of legitimate users!"
+            "TITLE": "自動審核",
+            "DESCRIPTION": "讓社群的安全與秩序自動運作。輕鬆落實社群規範，維持友善的環境"
         },
         "ANTI_EVASION": {
-            "TITLE": "Anti Evasion",
-            "DESCRIPTION": "Have you muted several users and they have left the server? No problem! Let Filo automatically ban these users!"
+            "TITLE": "防規避處分",
+            "DESCRIPTION": "比搗亂的使用者更快一步。鞏固您社群的防護，對抗想規避管理措施的違規者"
         },
-        "TITLE": "Features",
-        "TITLE_ALTERNATIVE": "The best features",
-        "DESCRIPTION_ALTERNATIVE": "Explore the finest features for efficient community management with Filo",
+        "TITLE": "功能",
+        "TITLE_ALTERNATIVE": "最棒的功能",
+        "DESCRIPTION_ALTERNATIVE": "探索 Filo 最出色的功能，更有效率地管理社群",
         "MULTI_LANGUAGE": {
-            "TITLE": "Multi Language",
-            "DESCRIPTION": "Experience the beauty of bringing communities from different cultures and languages together. It's not just a feature; it's our mission!"
+            "TITLE": "多語言",
+            "DESCRIPTION": "體驗將不同文化與語言的社群凝聚在一起的美好。這不只是一項功能，更是我們的使命！"
         },
         "WELCOMES": {
-            "TITLE": "Welcomes",
-            "DESCRIPTION": "Create a welcoming atmosphere in your community. Greet new members, show your community's personality, and make everyone feel right at home"
+            "TITLE": "歡迎",
+            "DESCRIPTION": "在您的社群中營造友善的氣氛。問候新成員，展現社群的個性，讓每個人都有回家的感覺"
         },
         "WELCOMES_ROLE": {
-            "TITLE": "Welcomes Role",
-            "DESCRIPTION": "Automatically assign roles to new members, ensuring they feel instantly at home in your community"
+            "TITLE": "歡迎身分組",
+            "DESCRIPTION": "自動給予新成員身分組，讓他們一加入您的社群就有回家的感覺"
         },
         "FAREWELLS": {
-            "TITLE": "Farewells",
-            "DESCRIPTION": "Create a gracious exit for departing members. Bid farewell to members leaving your community and keep the community spirit alive"
+            "TITLE": "道別",
+            "DESCRIPTION": "為離開的成員獻上溫暖的道別。向離開社群的成員說再見，讓社群的精神延續下去"
         },
         "MEMBER_COUNTER": {
-            "TITLE": "Member Counter",
-            "DESCRIPTION": "Display real-time member counts to celebrate milestones and monitor your community's progress"
+            "TITLE": "成員計數器",
+            "DESCRIPTION": "即時顯示成員人數，慶祝里程碑並掌握您社群的成長"
         },
         "ANTI_MASS_MENTIONS": {
-            "TITLE": "Anti Mass Mentions",
-            "DESCRIPTION": "Protect your community from excessive mentions and disruptions. Enjoy a spam-free and focused community environment"
+            "TITLE": "防大量提及",
+            "DESCRIPTION": "保護您的社群不受過多提及與干擾影響。享受沒有洗版、專注的社群環境"
         },
         "ANTI_REPEATED_TEXT": {
-            "TITLE": "Anti Repeated Text",
-            "DESCRIPTION": "Say goodbye to repetitive and monotonous messages. Ensure more engaging and enjoyable conversation in your community"
+            "TITLE": "防重複文字",
+            "DESCRIPTION": "告別重複又單調的訊息。讓您社群中的對話更有趣、更愉快"
         },
         "ANTI_EXTERNAL_LINKS": {
-            "TITLE": "Anti External Links",
-            "DESCRIPTION": "Keep your community safe from unwanted external links. Maintain a secure and focused community environment"
+            "TITLE": "防外部連結",
+            "DESCRIPTION": "保護您的社群遠離不必要的外部連結。維持安全且專注的社群環境"
         }
     },
     "STATISTICS": {
@@ -1460,7 +1460,7 @@
             },
             "WARNINGS": {
                 "QUESTION": "警告有什麼用途？",
-                "ANSWER": "警告會累積。搭配「Auto Moderation」，當成員達到您設定的警告次數時，Filo 就會給予更重的處分"
+                "ANSWER": "警告會累積。搭配「自動審核」，當成員達到您設定的警告次數時，Filo 就會給予更重的處分"
             }
         },
         "ANTI_SPAM": {
@@ -1569,8 +1569,8 @@
             },
             "QUESTIONS": {
                 "SCAM": {
-                    "QUESTION": "與「Anti Scam Links」有什麼不同？",
-                    "ANSWER": "這項功能會移除所有您未允許的連結。「Anti Scam Links」只移除已知的詐騙連結，其餘都會放行"
+                    "QUESTION": "與「防詐騙連結」有什麼不同？",
+                    "ANSWER": "這項功能會移除所有您未允許的連結。「防詐騙連結」只移除已知的詐騙連結，其餘都會放行"
                 }
             }
         },
@@ -1640,8 +1640,8 @@
             },
             "QUESTIONS": {
                 "SPAM": {
-                    "QUESTION": "與「Anti Spam」有什麼不同？",
-                    "ANSWER": "「Anti Repeated Text」檢查單一訊息的內容，「Anti Spam」檢查連續的多則訊息"
+                    "QUESTION": "與「防洗版」有什麼不同？",
+                    "ANSWER": "「防重複文字」檢查單一訊息的內容，「防洗版」檢查連續的多則訊息"
                 }
             }
         },
@@ -1712,7 +1712,7 @@
                 },
                 "ROLE": {
                     "QUESTION": "也能給予身分組嗎？",
-                    "ANSWER": "可以。使用「Welcomes Role」，Filo 會給每位加入的人一個身分組"
+                    "ANSWER": "可以。使用「歡迎身分組」，Filo 會給每位加入的人一個身分組"
                 },
                 "PERMISSIONS": {
                     "QUESTION": "Filo 需要哪些權限？",

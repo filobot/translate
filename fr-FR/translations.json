@@ -92,24 +92,24 @@
         "TITLE_ALTERNATIVE": "Les meilleures fonctionnalités",
         "DESCRIPTION_ALTERNATIVE": "Explorez les meilleures fonctionnalités pour une gestion de communauté efficace avec Filo",
         "MULTI_LANGUAGE": {
-            "TITLE": "Multi Language",
+            "TITLE": "Multilingue",
             "DESCRIPTION": "Découvrez la beauté de rassembler des communautés de cultures et de langues différentes. Ce n'est pas seulement une fonctionnalité ; c'est notre mission !"
         },
         "WELCOMES": {
-            "TITLE": "Welcomes",
+            "TITLE": "Bienvenue",
             "DESCRIPTION": "Créez une atmosphère accueillante dans votre communauté. Accueillez les nouveaux membres, montrez la personnalité de votre communauté et faites en sorte que chacun se sente comme chez lui"
         },
         "WELCOMES_ROLE": {
-            "TITLE": "Welcomes Role",
+            "TITLE": "Rôle de Bienvenue",
             "DESCRIPTION": "Attribuez automatiquement des rôles aux nouveaux membres, garantissant qu'ils se sentent instantanément à l'aise dans votre communauté"
         },
         "FAREWELLS": {
-            "TITLE": "Farewells",
-            "DESCRIPTION": "Create a gracious exit for departing members. Bid farewell to members leaving your community and keep the community spirit alive"
+            "TITLE": "Au Revoir",
+            "DESCRIPTION": "Offrez une belle sortie aux membres qui s'en vont. Dites au revoir à ceux qui quittent votre communauté et gardez son esprit vivant"
         },
         "MEMBER_COUNTER": {
-            "TITLE": "Member Counter",
-            "DESCRIPTION": "Display real-time member counts to celebrate milestones and monitor your community's progress"
+            "TITLE": "Compteur de Membres",
+            "DESCRIPTION": "Affichez le nombre de membres en temps réel pour fêter les étapes importantes et suivre l'évolution de votre communauté"
         },
         "ANTI_MASS_MENTIONS": {
             "TITLE": "Anti Mentions Excessives",
@@ -1050,7 +1050,7 @@
                 },
                 "ROLE": {
                     "QUESTION": "Filo peut-il aussi donner un rôle ?",
-                    "ANSWER": "Oui. Avec Welcomes Role, Filo donne un rôle à toutes les personnes qui arrivent"
+                    "ANSWER": "Oui. Avec Rôle de Bienvenue, Filo donne un rôle à toutes les personnes qui arrivent"
                 },
                 "PERMISSIONS": {
                     "QUESTION": "De quelles permissions Filo a-t-il besoin ?",
