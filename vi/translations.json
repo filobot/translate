@@ -873,6 +873,7 @@
         "HOME": "Home",
         "INVITE": "Invite",
         "DOCUMENTATION": "Documentation",
+        "DOCS": "Tài liệu",
         "CONTACT": "Contact",
         "DISCORD_SERVER": "Discord server",
         "THANKS": "Thanks",
@@ -904,6 +905,11 @@
         "ABOUT_FILO_DESCRIPTION": "Filo is a powerful multipurpose Discord bot serving Discord guilds since 2019. Featuring a wide range of admin and moderation modules to make things easier for you",
         "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
         "FILO": "Filo"
+    },
+    "PREFERENCES": {
+        "TITLE": "Tùy chọn",
+        "ANIMATIONS": "Hiệu ứng động",
+        "ANIMATIONS_HINT": "Chuyển động và hiệu ứng của trang web"
     },
     "META": {
         "DEFAULT": {
@@ -1037,7 +1043,9 @@
     },
     "REVIEWS": {
         "TITLE": "What our users are saying",
-        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide"
+        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide",
+        "READ_MORE": "Đọc thêm",
+        "CLOSE": "Đóng đánh giá"
     },
     "READY": {
         "TITLE": "Ready to unlock the full potential of your community?",
@@ -1241,7 +1249,16 @@
         },
         "TEAM": {
             "TITLE": "Đội ngũ",
-            "DESCRIPTION": "Những con người đứng sau Filo"
+            "DESCRIPTION": "Những con người đứng sau Filo",
+            "OTHERS": "Các thành viên còn lại",
+            "VIEW_PROFILE": "Xem hồ sơ",
+            "SINCE": "Tham gia đội ngũ từ năm {{year}}",
+            "ROLES": {
+                "PENDING": "[Vai trò]"
+            },
+            "BIOS": {
+                "PENDING": "[Tiểu sử ngắn: họ là ai, làm gì tại Filo và yêu thích điều gì.]"
+            }
         },
         "CLOSING": {
             "TITLE": "Bạn muốn tìm hiểu thêm?",
@@ -1348,7 +1365,11 @@
         },
         "FORM": {
             "LABEL": "Biểu mẫu liên hệ",
-            "REQUIRED_NOTE": "Tất cả các trường đều bắt buộc, trừ khi được đánh dấu là không bắt buộc.",
+            "REQUIRED_NOTE": "Trường bắt buộc",
+            "STEPS": {
+                "YOU": "Bạn",
+                "MESSAGE": "Tin nhắn của bạn"
+            },
             "OPTIONAL": "(không bắt buộc)",
             "NAME": {
                 "LABEL": "Tên",
@@ -1362,7 +1383,8 @@
             "EMAIL": {
                 "LABEL": "Địa chỉ email",
                 "PLACEHOLDER": "tencuaban@example.com",
-                "ERROR": "Vui lòng nhập địa chỉ email hợp lệ, ví dụ: tencuaban@example.com."
+                "ERROR": "Vui lòng nhập địa chỉ email hợp lệ, ví dụ: tencuaban@example.com.",
+                "HINT": "Chúng tôi sẽ trả lời bạn qua địa chỉ này."
             },
             "SUBJECT": {
                 "LABEL": "Chủ đề",
@@ -1378,6 +1400,16 @@
                 "LABEL": "Tôi đã đọc và đồng ý với <strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Chính sách quyền riêng tư</a></strong>",
                 "ERROR": "Vui lòng đánh dấu vào ô này để có thể gửi."
             },
+            "TERMS": {
+                "LABEL": "Tôi đã đọc và đồng ý với <strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Điều khoản dịch vụ</a></strong>",
+                "ERROR": "Vui lòng đánh dấu vào ô này để có thể gửi."
+            },
+            "CHALLENGE": {
+                "ERROR": "Vui lòng hoàn tất bước kiểm tra để có thể gửi.",
+                "BROKEN": "Không tải được bước kiểm tra. Hãy xem trình duyệt của bạn có đang chặn Cloudflare hay không."
+            },
+            "NEXT": "Tiếp theo",
+            "BACK": "Quay lại",
             "SEND": "Gửi",
             "INVALID": "Chưa gửi được: hãy kiểm tra các trường được đánh dấu.",
             "SEND_FAILED": "Chúng tôi không gửi được tin nhắn của bạn. Nội dung bạn viết vẫn còn ở đây: hãy thử lại, hoặc nhắn cho chúng tôi qua <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">máy chủ Discord</a>.",
@@ -1399,6 +1431,39 @@
             "TITLE": "Biết đâu đã có sẵn câu trả lời",
             "DESCRIPTION": "Trước khi nhắn, hãy xem qua tài liệu và các câu hỏi thường gặp",
             "FAQ": "Câu hỏi thường gặp"
+        }
+    },
+    "CONSENT": {
+        "BANNER": {
+            "LABEL": "Thông báo về cookie",
+            "TITLE": "Cookie",
+            "DESCRIPTION": "Chúng tôi sử dụng những cookie mà trang web này cần và, nếu bạn đồng ý, các cookie khác cho thông báo trạng thái dịch vụ và phân tích."
+        },
+        "ACCEPT_ALL": "Chấp nhận",
+        "REJECT_ALL": "Từ chối",
+        "CUSTOMIZE": "Tùy chỉnh",
+        "PREFERENCES": {
+            "TITLE": "Tùy chọn cookie",
+            "DESCRIPTION": "Hãy chọn những gì Filo được phép sử dụng trên thiết bị này. Bạn có thể thay đổi lựa chọn bất cứ lúc nào bằng nút cookie ở góc màn hình.",
+            "ALWAYS_ACTIVE": "Luôn bật",
+            "SERVICES": "Được sử dụng bởi: {{services}}",
+            "SAVE": "Lưu lựa chọn của tôi",
+            "CLOSE": "Đóng tùy chọn cookie",
+            "SAVED": "Đã lưu tùy chọn cookie của bạn."
+        },
+        "CATEGORIES": {
+            "NECESSARY": {
+                "NAME": "Cần thiết",
+                "DESCRIPTION": "Giúp trang web hoạt động và được bảo vệ, đồng thời ghi nhớ ngôn ngữ, lựa chọn cookie và việc bạn có tạm dừng hiệu ứng động hay không. Không thể tắt."
+            },
+            "STATUS": {
+                "NAME": "Thông báo trạng thái dịch vụ",
+                "DESCRIPTION": "Hiển thị thông báo khi Filo gặp sự cố hoặc có lịch bảo trì."
+            },
+            "ANALYTICS": {
+                "NAME": "Phân tích",
+                "DESCRIPTION": "Đo lượt truy cập và cách trang web được sử dụng để chúng tôi có thể cải thiện."
+            }
         }
     }
 }

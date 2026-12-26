@@ -280,6 +280,11 @@
         "COPYRIGHT": "Filobot © {{year}}. Alle Rechte vorbehalten",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "Einstellungen",
+        "ANIMATIONS": "Animationen",
+        "ANIMATIONS_HINT": "Bewegung und Effekte der Website"
+    },
     "GENERAL": {
         "BLOG": "Blog",
         "DISCORD_SERVER": "Diskord-Server",
@@ -337,6 +342,7 @@
         "HOME": "Startseite",
         "INVITE": "Einladen",
         "DOCUMENTATION": "Dokumentation",
+        "DOCS": "Doku",
         "CONTACT": "Kontakt",
         "DISCORD_SERVER": "Discord-Server",
         "THANKS": "Danke",
@@ -1044,7 +1050,16 @@
         },
         "TEAM": {
             "TITLE": "Das Team",
-            "DESCRIPTION": "Die Menschen hinter Filo"
+            "DESCRIPTION": "Die Menschen hinter Filo",
+            "OTHERS": "Der Rest des Teams",
+            "VIEW_PROFILE": "Profil ansehen",
+            "SINCE": "Im Team seit {{year}}",
+            "ROLES": {
+                "PENDING": "[Rolle]"
+            },
+            "BIOS": {
+                "PENDING": "[Kurze Biografie: wer die Person ist, was sie bei Filo macht und was ihr gefällt.]"
+            }
         },
         "CLOSING": {
             "TITLE": "Möchten Sie mehr erfahren?",
@@ -1151,7 +1166,11 @@
         },
         "FORM": {
             "LABEL": "Kontaktformular",
-            "REQUIRED_NOTE": "Alle Felder sind Pflichtfelder, sofern sie nicht als optional gekennzeichnet sind.",
+            "REQUIRED_NOTE": "Pflichtfeld",
+            "STEPS": {
+                "YOU": "Sie",
+                "MESSAGE": "Ihre Nachricht"
+            },
             "OPTIONAL": "(optional)",
             "NAME": {
                 "LABEL": "Name",
@@ -1165,7 +1184,8 @@
             "EMAIL": {
                 "LABEL": "E-Mail-Adresse",
                 "PLACEHOLDER": "name@example.com",
-                "ERROR": "Bitte geben Sie eine gültige E-Mail-Adresse ein, z. B. name@example.com."
+                "ERROR": "Bitte geben Sie eine gültige E-Mail-Adresse ein, z. B. name@example.com.",
+                "HINT": "Wir antworten Ihnen an diese Adresse."
             },
             "SUBJECT": {
                 "LABEL": "Betreff",
@@ -1181,6 +1201,16 @@
                 "LABEL": "Ich habe die <strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Datenschutzbestimmungen</a></strong> gelesen und akzeptiere sie",
                 "ERROR": "Bitte setzen Sie das Häkchen, um die Nachricht senden zu können."
             },
+            "TERMS": {
+                "LABEL": "Ich habe die <strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Nutzungsbedingungen</a></strong> gelesen und akzeptiere sie",
+                "ERROR": "Bitte setzen Sie das Häkchen, um die Nachricht senden zu können."
+            },
+            "CHALLENGE": {
+                "ERROR": "Bitte schließen Sie die Überprüfung ab, um die Nachricht senden zu können.",
+                "BROKEN": "Die Überprüfung konnte nicht geladen werden. Sehen Sie nach, ob Ihr Browser Cloudflare blockiert."
+            },
+            "NEXT": "Weiter",
+            "BACK": "Zurück",
             "SEND": "Senden",
             "INVALID": "Nicht gesendet: Bitte prüfen Sie die markierten Felder.",
             "SEND_FAILED": "Wir konnten Ihre Nachricht nicht senden. Ihr Text ist noch da: Versuchen Sie es erneut oder schreiben Sie uns auf unserem <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord-Server</a>.",
@@ -1202,6 +1232,39 @@
             "TITLE": "Vielleicht gibt es schon eine Lösung",
             "DESCRIPTION": "Werfen Sie vor dem Schreiben einen Blick in die Dokumentation und die häufig gestellten Fragen",
             "FAQ": "Häufig gestellte Fragen"
+        }
+    },
+    "CONSENT": {
+        "BANNER": {
+            "LABEL": "Cookie-Hinweis",
+            "TITLE": "Cookies",
+            "DESCRIPTION": "Wir verwenden die Cookies, die diese Website benötigt, und, wenn Sie einverstanden sind, weitere für die Hinweise zum Dienststatus und die Analyse."
+        },
+        "ACCEPT_ALL": "Akzeptieren",
+        "REJECT_ALL": "Ablehnen",
+        "CUSTOMIZE": "Anpassen",
+        "PREFERENCES": {
+            "TITLE": "Cookie-Einstellungen",
+            "DESCRIPTION": "Wählen Sie, was Filo auf diesem Gerät verwenden darf. Sie können Ihre Auswahl jederzeit über die Cookie-Schaltfläche in der Ecke ändern.",
+            "ALWAYS_ACTIVE": "Immer aktiv",
+            "SERVICES": "Verwendet von: {{services}}",
+            "SAVE": "Auswahl speichern",
+            "CLOSE": "Cookie-Einstellungen schließen",
+            "SAVED": "Ihre Cookie-Einstellungen wurden gespeichert."
+        },
+        "CATEGORIES": {
+            "NECESSARY": {
+                "NAME": "Notwendig",
+                "DESCRIPTION": "Halten die Website funktionsfähig und geschützt und merken sich Ihre Sprache, Ihre Cookie-Auswahl und ob Sie die Animationen pausiert haben. Sie können nicht deaktiviert werden."
+            },
+            "STATUS": {
+                "NAME": "Hinweise zum Dienststatus",
+                "DESCRIPTION": "Zeigt einen Hinweis an, wenn es bei Filo eine Störung oder eine geplante Wartung gibt."
+            },
+            "ANALYTICS": {
+                "NAME": "Analyse",
+                "DESCRIPTION": "Misst die Besuche und die Nutzung der Website, damit wir sie verbessern können."
+            }
         }
     },
     "BUTTON_LABELS": {
@@ -1283,7 +1346,9 @@
     },
     "REVIEWS": {
         "TITLE": "Was unsere Nutzer sagen",
-        "DESCRIPTION": "Entdecken Sie die Erfahrungen unserer zufriedenen Nutzer. Lesen Sie ihre Bewertungen und Erfahrungsberichte, um zu sehen, wie Filo Discord-Communities weltweit verändert hat"
+        "DESCRIPTION": "Entdecken Sie die Erfahrungen unserer zufriedenen Nutzer. Lesen Sie ihre Bewertungen und Erfahrungsberichte, um zu sehen, wie Filo Discord-Communities weltweit verändert hat",
+        "READ_MORE": "Mehr lesen",
+        "CLOSE": "Bewertung schließen"
     },
     "COOKIES_POLICY": {
         "OTHER_ACTIVITIES_INVOLVING_THE_USE_OF_TRACKERS": {

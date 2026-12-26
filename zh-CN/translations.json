@@ -280,6 +280,11 @@
         "COPYRIGHT": "Filobot © {{year}}。保留所有权利",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "偏好设置",
+        "ANIMATIONS": "动画",
+        "ANIMATIONS_HINT": "网站的动态和特效"
+    },
     "GENERAL": {
         "BLOG": "博客",
         "DISCORD_SERVER": "Discord服务器",
@@ -698,6 +703,7 @@
         "VOTE": "投票",
         "BLOG": "博客",
         "DOCUMENTATION": "文件",
+        "DOCS": "文档",
         "LINK_SHORTENER": "链接缩短器",
         "FEATURES": "特点",
         "APPEAL": "上诉",
@@ -893,7 +899,9 @@
     },
     "REVIEWS": {
         "TITLE": "用户心声",
-        "DESCRIPTION": "了解我们满意用户的经验。阅读他们的评论和推荐，了解 Filo 如何改变了全球的 Discord 社区"
+        "DESCRIPTION": "了解我们满意用户的经验。阅读他们的评论和推荐，了解 Filo 如何改变了全球的 Discord 社区",
+        "READ_MORE": "阅读全文",
+        "CLOSE": "关闭评论"
     },
     "COOKIES_POLICY": {
         "ANALYTICS": {
@@ -1376,7 +1384,16 @@
         },
         "TEAM": {
             "TITLE": "团队",
-            "DESCRIPTION": "Filo 背后的人"
+            "DESCRIPTION": "Filo 背后的人",
+            "OTHERS": "团队其他成员",
+            "VIEW_PROFILE": "查看资料",
+            "SINCE": "{{year}} 年加入团队",
+            "ROLES": {
+                "PENDING": "[职位]"
+            },
+            "BIOS": {
+                "PENDING": "[简短介绍：是谁、在 Filo 做什么、喜欢什么。]"
+            }
         },
         "CLOSING": {
             "TITLE": "想了解更多？",
@@ -1483,7 +1500,11 @@
         },
         "FORM": {
             "LABEL": "联系表单",
-            "REQUIRED_NOTE": "除标有“选填”的字段外，其余均为必填。",
+            "REQUIRED_NOTE": "必填项",
+            "STEPS": {
+                "YOU": "您的信息",
+                "MESSAGE": "您的留言"
+            },
             "OPTIONAL": "（选填）",
             "NAME": {
                 "LABEL": "名字",
@@ -1497,7 +1518,8 @@
             "EMAIL": {
                 "LABEL": "邮箱地址",
                 "PLACEHOLDER": "zhangsan@example.com",
-                "ERROR": "请输入有效的邮箱地址，例如 zhangsan@example.com。"
+                "ERROR": "请输入有效的邮箱地址，例如 zhangsan@example.com。",
+                "HINT": "我们会回复到这个邮箱。"
             },
             "SUBJECT": {
                 "LABEL": "主题",
@@ -1513,6 +1535,16 @@
                 "LABEL": "我已阅读并同意<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>",
                 "ERROR": "请先勾选此项，才能发送。"
             },
+            "TERMS": {
+                "LABEL": "我已阅读并同意<strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">服务条款</a></strong>",
+                "ERROR": "请先勾选此项，才能发送。"
+            },
+            "CHALLENGE": {
+                "ERROR": "请先通过验证，才能发送。",
+                "BROKEN": "验证未能加载。请检查您的浏览器是否拦截了 Cloudflare。"
+            },
+            "NEXT": "下一步",
+            "BACK": "返回",
             "SEND": "发送",
             "INVALID": "未发送：请检查标出的字段。",
             "SEND_FAILED": "您的留言没能发送出去。您填写的内容还在：请重试，或者到我们的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 服务器</a>联系我们。",
@@ -1534,6 +1566,39 @@
             "TITLE": "说不定问题已有答案",
             "DESCRIPTION": "写信之前，不妨先看看文档和常见问题",
             "FAQ": "常见问题"
+        }
+    },
+    "CONSENT": {
+        "BANNER": {
+            "LABEL": "Cookie 提示",
+            "TITLE": "Cookie",
+            "DESCRIPTION": "我们使用本网站必需的 Cookie；如果您同意，还会使用其他 Cookie 来提供服务状态通知和分析。"
+        },
+        "ACCEPT_ALL": "接受",
+        "REJECT_ALL": "拒绝",
+        "CUSTOMIZE": "自定义",
+        "PREFERENCES": {
+            "TITLE": "Cookie 偏好设置",
+            "DESCRIPTION": "请选择 Filo 可以在此设备上使用的内容。您可以随时通过角落里的 Cookie 按钮更改选择。",
+            "ALWAYS_ACTIVE": "始终启用",
+            "SERVICES": "使用方：{{services}}",
+            "SAVE": "保存我的选择",
+            "CLOSE": "关闭 Cookie 偏好设置",
+            "SAVED": "您的 Cookie 偏好设置已保存。"
+        },
+        "CATEGORIES": {
+            "NECESSARY": {
+                "NAME": "必要",
+                "DESCRIPTION": "保持网站正常运行并受到保护，并记住您的语言、Cookie 选择以及是否暂停了动画。无法关闭。"
+            },
+            "STATUS": {
+                "NAME": "服务状态通知",
+                "DESCRIPTION": "当 Filo 出现故障或计划维护时显示通知。"
+            },
+            "ANALYTICS": {
+                "NAME": "分析",
+                "DESCRIPTION": "统计访问量和网站的使用情况，以便我们改进网站。"
+            }
         }
     }
 }

@@ -280,6 +280,11 @@
         "COPYRIGHT": "Filobot © {{year}}. Todos los derechos reservados",
         "FILO": "Filo"
     },
+    "PREFERENCES": {
+        "TITLE": "Preferencias",
+        "ANIMATIONS": "Animaciones",
+        "ANIMATIONS_HINT": "Movimiento y efectos de la web"
+    },
     "GENERAL": {
         "BLOG": "Blog",
         "DISCORD_SERVER": "Servidor de Discord",
@@ -342,6 +347,7 @@
         "HOME": "Inicio",
         "INVITE": "Invitar",
         "DOCUMENTATION": "Documentación",
+        "DOCS": "Docs",
         "CONTACT": "Contactar"
     },
     "TERMS_OF_SERVICE": {
@@ -1093,7 +1099,16 @@
         },
         "TEAM": {
             "TITLE": "El equipo",
-            "DESCRIPTION": "Las personas que hay detrás de Filo"
+            "DESCRIPTION": "Las personas que hay detrás de Filo",
+            "OTHERS": "El resto del equipo",
+            "VIEW_PROFILE": "Ver perfil",
+            "SINCE": "En el equipo desde {{year}}",
+            "ROLES": {
+                "PENDING": "[Rol]"
+            },
+            "BIOS": {
+                "PENDING": "[Biografía breve: quién es, qué hace en Filo y qué le gusta.]"
+            }
         },
         "CLOSING": {
             "TITLE": "¿Quieres saber más?",
@@ -1200,7 +1215,11 @@
         },
         "FORM": {
             "LABEL": "Formulario de contacto",
-            "REQUIRED_NOTE": "Todos los campos son obligatorios, salvo los marcados como opcionales.",
+            "REQUIRED_NOTE": "Campo obligatorio",
+            "STEPS": {
+                "YOU": "Tú",
+                "MESSAGE": "Tu mensaje"
+            },
             "OPTIONAL": "(opcional)",
             "NAME": {
                 "LABEL": "Nombre",
@@ -1214,7 +1233,8 @@
             "EMAIL": {
                 "LABEL": "Correo electrónico",
                 "PLACEHOLDER": "nombre@example.com",
-                "ERROR": "Escribe un correo electrónico válido, como nombre@example.com."
+                "ERROR": "Escribe un correo electrónico válido, como nombre@example.com.",
+                "HINT": "Te respondemos ahí."
             },
             "SUBJECT": {
                 "LABEL": "Asunto",
@@ -1230,6 +1250,16 @@
                 "LABEL": "He leído y acepto la <strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Política de Privacidad</a></strong>",
                 "ERROR": "Marca la casilla para poder enviar."
             },
+            "TERMS": {
+                "LABEL": "He leído y acepto los <strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Términos del Servicio</a></strong>",
+                "ERROR": "Marca la casilla para poder enviar."
+            },
+            "CHALLENGE": {
+                "ERROR": "Pasa la comprobación para poder enviar.",
+                "BROKEN": "La comprobación no se ha podido cargar. Mira si tu navegador bloquea a Cloudflare."
+            },
+            "NEXT": "Siguiente",
+            "BACK": "Atrás",
             "SEND": "Enviar",
             "INVALID": "No se ha enviado: revisa los campos marcados.",
             "SEND_FAILED": "No hemos podido enviar tu mensaje. Tu texto sigue aquí: inténtalo de nuevo o escríbenos en nuestro <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">servidor de Discord</a>.",
@@ -1251,6 +1281,39 @@
             "TITLE": "Puede que ya esté resuelto",
             "DESCRIPTION": "Antes de escribir, echa un vistazo a la documentación y a las preguntas frecuentes",
             "FAQ": "Preguntas frecuentes"
+        }
+    },
+    "CONSENT": {
+        "BANNER": {
+            "LABEL": "Aviso de cookies",
+            "TITLE": "Cookies",
+            "DESCRIPTION": "Usamos las que esta web necesita y, si te parece bien, otras para los avisos de estado del servicio y las estadísticas."
+        },
+        "ACCEPT_ALL": "Aceptar",
+        "REJECT_ALL": "Rechazar",
+        "CUSTOMIZE": "Personalizar",
+        "PREFERENCES": {
+            "TITLE": "Preferencias de cookies",
+            "DESCRIPTION": "Elige qué puede usar Filo en este dispositivo. Puedes cambiarlo cuando quieras con el botón de la galleta, en la esquina.",
+            "ALWAYS_ACTIVE": "Siempre activas",
+            "SERVICES": "Las usa: {{services}}",
+            "SAVE": "Guardar mi elección",
+            "CLOSE": "Cerrar las preferencias de cookies",
+            "SAVED": "Tus preferencias de cookies se han guardado."
+        },
+        "CATEGORIES": {
+            "NECESSARY": {
+                "NAME": "Necesarias",
+                "DESCRIPTION": "Mantienen la web en funcionamiento y protegida, y recuerdan tu idioma, tus preferencias de cookies y si has pausado las animaciones. No se pueden desactivar."
+            },
+            "STATUS": {
+                "NAME": "Avisos de estado del servicio",
+                "DESCRIPTION": "Muestra un aviso cuando Filo tiene una incidencia o un mantenimiento programado."
+            },
+            "ANALYTICS": {
+                "NAME": "Analítica",
+                "DESCRIPTION": "Mide las visitas y el uso de la web para que podamos mejorarla."
+            }
         }
     },
     "ERROR": {
@@ -1534,6 +1597,8 @@
     },
     "REVIEWS": {
         "TITLE": "Qué dicen nuestros usuarios",
-        "DESCRIPTION": "Descubre las experiencias de nuestros usuarios satisfechos. Lee sus reseñas y testimonios para ver cómo Filo ha transformado las comunidades de Discord en todo el mundo"
+        "DESCRIPTION": "Descubre las experiencias de nuestros usuarios satisfechos. Lee sus reseñas y testimonios para ver cómo Filo ha transformado las comunidades de Discord en todo el mundo",
+        "READ_MORE": "Leer más",
+        "CLOSE": "Cerrar la reseña"
     }
 }
