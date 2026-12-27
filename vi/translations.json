@@ -11,8 +11,6 @@
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "Chuyển đến nội dung",
-        "PAUSE_ANIMATIONS": "Tạm dừng hiệu ứng động",
-        "RESUME_ANIMATIONS": "Tiếp tục hiệu ứng động",
         "LANGUAGE": "Ngôn ngữ",
         "MENU": "Menu",
         "CLOSE_MENU": "Đóng menu",
@@ -906,8 +904,7 @@
         "PLANS": "Gói dịch vụ",
         "ABOUT": "Về chúng tôi",
         "BRAND": "Thương hiệu",
-        "SUPPORT": "Hỗ trợ",
-        "AUTO_MODERATION": "Kiểm duyệt tự động"
+        "SUPPORT": "Hỗ trợ"
     },
     "FOOTER": {
         "ABOUT_FILO": "Về Filo",
@@ -2005,7 +2002,6 @@
                 "YOU": "Bạn",
                 "MESSAGE": "Tin nhắn của bạn"
             },
-            "OPTIONAL": "(không bắt buộc)",
             "NAME": {
                 "LABEL": "Tên",
                 "PLACEHOLDER": "Chúng tôi nên gọi bạn là gì",

@@ -721,8 +721,7 @@
         "PLANS": "订阅计划",
         "ABOUT": "关于我们",
         "BRAND": "品牌",
-        "SUPPORT": "支持",
-        "AUTO_MODERATION": "自动调节"
+        "SUPPORT": "支持"
     },
     "FAQ": {
         "TITLE": "常见问题",
@@ -1308,8 +1307,6 @@
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "跳至主要内容",
-        "PAUSE_ANIMATIONS": "暂停动画",
-        "RESUME_ANIMATIONS": "继续播放动画",
         "LANGUAGE": "语言",
         "MENU": "菜单",
         "CLOSE_MENU": "关闭菜单",
@@ -2140,7 +2137,6 @@
                 "YOU": "您的信息",
                 "MESSAGE": "您的留言"
             },
-            "OPTIONAL": "（选填）",
             "NAME": {
                 "LABEL": "名字",
                 "PLACEHOLDER": "我们该怎么称呼您",

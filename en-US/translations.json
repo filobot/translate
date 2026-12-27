@@ -34,8 +34,7 @@
     "PLANS": "Plans",
     "ABOUT": "About us",
     "BRAND": "Brand",
-    "SUPPORT": "Support",
-    "AUTO_MODERATION": "Auto Moderation"
+    "SUPPORT": "Support"
   },
   "META": {
     "DEFAULT": {
@@ -191,8 +190,6 @@
   },
   "A11Y": {
     "SKIP_TO_CONTENT": "Skip to content",
-    "PAUSE_ANIMATIONS": "Pause animations",
-    "RESUME_ANIMATIONS": "Resume animations",
     "LANGUAGE": "Language",
     "MENU": "Menu",
     "CLOSE_MENU": "Close menu",
@@ -1992,7 +1989,6 @@
         "YOU": "You",
         "MESSAGE": "Your message"
       },
-      "OPTIONAL": "(optional)",
       "NAME": {
         "LABEL": "Name",
         "PLACEHOLDER": "What should we call you",

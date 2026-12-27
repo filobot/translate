@@ -325,7 +325,6 @@
         "ABOUT": "關於我們",
         "BRAND": "品牌",
         "SUPPORT": "支援",
-        "AUTO_MODERATION": "自動審核",
         "FEATURES": "功能",
         "APPEAL": "申訴",
         "CONGESTED_QUEUE": "佇列壅塞",
@@ -362,8 +361,6 @@
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "跳至主要內容",
-        "PAUSE_ANIMATIONS": "暫停動畫",
-        "RESUME_ANIMATIONS": "繼續播放動畫",
         "LANGUAGE": "語言",
         "MENU": "選單",
         "CLOSE_MENU": "關閉選單",
@@ -2030,7 +2027,6 @@
                 "YOU": "您的資料",
                 "MESSAGE": "您的訊息"
             },
-            "OPTIONAL": "（選填）",
             "NAME": {
                 "LABEL": "名字",
                 "PLACEHOLDER": "我們該怎麼稱呼您",

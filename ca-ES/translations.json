@@ -1036,8 +1036,7 @@
         "PLANS": "Plans",
         "ABOUT": "Sobre nosaltres",
         "BRAND": "Marca",
-        "SUPPORT": "Suport",
-        "AUTO_MODERATION": "Auto Moderació"
+        "SUPPORT": "Suport"
     },
     "BUTTON_LABELS": {
         "FEATURES": "Característiques",
@@ -1051,8 +1050,6 @@
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "Saltar al contingut",
-        "PAUSE_ANIMATIONS": "Posar en pausa les animacions",
-        "RESUME_ANIMATIONS": "Reprendre les animacions",
         "LANGUAGE": "Idioma",
         "MENU": "Menú",
         "CLOSE_MENU": "Tancar el menú",
@@ -2140,7 +2137,6 @@
                 "YOU": "Tu",
                 "MESSAGE": "El teu missatge"
             },
-            "OPTIONAL": "(opcional)",
             "NAME": {
                 "LABEL": "Nom",
                 "PLACEHOLDER": "Com vols que et diguem",

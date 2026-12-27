@@ -335,7 +335,6 @@
         "ABOUT": "Sobre nosotros",
         "BRAND": "Marca",
         "SUPPORT": "Soporte",
-        "AUTO_MODERATION": "Auto Moderación",
         "GENERIC": "{{title}} | Filo — El Bot de Discord",
         "GENERIC_ALT": "Filo — El Bot de Discord",
         "SERVICE_STATUS": "Estado del servicio",
@@ -1769,7 +1768,6 @@
                 "YOU": "Tú",
                 "MESSAGE": "Tu mensaje"
             },
-            "OPTIONAL": "(opcional)",
             "NAME": {
                 "LABEL": "Nombre",
                 "PLACEHOLDER": "Cómo quieres que te llamemos",
@@ -2154,8 +2152,6 @@
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "Saltar al contenido",
-        "PAUSE_ANIMATIONS": "Pausar animaciones",
-        "RESUME_ANIMATIONS": "Reanudar animaciones",
         "LANGUAGE": "Idioma",
         "MENU": "Menú",
         "CLOSE_MENU": "Cerrar menú",

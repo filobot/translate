@@ -456,7 +456,6 @@
         "ABOUT": "Hakkımızda",
         "BRAND": "Marka",
         "SUPPORT": "Destek",
-        "AUTO_MODERATION": "Otomatik Moderasyon",
         "GENERIC": "{{title}} | Filo - Discord Botu",
         "GENERIC_ALT": "Filo - Discord Botu",
         "SERVICE_STATUS": "Hizmet durumu",
@@ -1279,7 +1278,6 @@
                 "YOU": "Siz",
                 "MESSAGE": "Mesajınız"
             },
-            "OPTIONAL": "(isteğe bağlı)",
             "NAME": {
                 "LABEL": "Ad",
                 "PLACEHOLDER": "Size nasıl hitap edelim",
@@ -2051,8 +2049,6 @@
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "İçeriğe geçin",
-        "PAUSE_ANIMATIONS": "Animasyonları duraklatın",
-        "RESUME_ANIMATIONS": "Animasyonları devam ettirin",
         "LANGUAGE": "Dil",
         "MENU": "Menü",
         "CLOSE_MENU": "Menüyü kapatın",

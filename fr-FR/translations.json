@@ -1357,7 +1357,6 @@
                 "YOU": "Vous",
                 "MESSAGE": "Votre message"
             },
-            "OPTIONAL": "(facultatif)",
             "NAME": {
                 "LABEL": "Nom",
                 "PLACEHOLDER": "Comment vous appeler",
@@ -1465,8 +1464,6 @@
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "Aller au contenu",
-        "PAUSE_ANIMATIONS": "Mettre les animations en pause",
-        "RESUME_ANIMATIONS": "Reprendre les animations",
         "LANGUAGE": "Langue",
         "MENU": "Menu",
         "CLOSE_MENU": "Fermer le menu",
@@ -1707,8 +1704,7 @@
         "PLANS": "Plans",
         "ABOUT": "À propos",
         "BRAND": "Marque",
-        "SUPPORT": "Assistance",
-        "AUTO_MODERATION": "Auto Modération"
+        "SUPPORT": "Assistance"
     },
     "META": {
         "DEFAULT": {

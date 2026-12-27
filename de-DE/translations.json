@@ -328,7 +328,6 @@
         "ABOUT": "Über uns",
         "BRAND": "Marke",
         "SUPPORT": "Support",
-        "AUTO_MODERATION": "Automatische Moderation",
         "APPEAL": "Berufung",
         "GENERIC": "{{title}} | Filo — Der Discord-Bot",
         "GENERIC_ALT": "Filo — Der Discord-Bot",
@@ -1795,7 +1794,6 @@
                 "YOU": "Sie",
                 "MESSAGE": "Ihre Nachricht"
             },
-            "OPTIONAL": "(optional)",
             "NAME": {
                 "LABEL": "Name",
                 "PLACEHOLDER": "Wie wir Sie nennen dürfen",
@@ -1903,8 +1901,6 @@
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "Zum Inhalt springen",
-        "PAUSE_ANIMATIONS": "Animationen pausieren",
-        "RESUME_ANIMATIONS": "Animationen fortsetzen",
         "LANGUAGE": "Sprache",
         "MENU": "Menü",
         "CLOSE_MENU": "Menü schließen",
