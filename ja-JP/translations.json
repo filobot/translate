@@ -705,7 +705,10 @@
         "MORE_FEATURES": "その他の機能",
         "RELATED": {
             "TITLE": "関連する保護機能",
-            "LABEL": "関連機能"
+            "LABEL": "関連機能",
+            "DESCRIPTION": "この機能と一緒にコミュニティを守る Filo のその他の機能",
+            "COMMUNITY_TITLE": "一緒に使いたい機能",
+            "COMMUNITY_DESCRIPTION": "コミュニティの運営に役立つ Filo のその他の機能"
         },
         "GALLERY": {
             "TITLE": "実際の画面はこちら",
@@ -718,6 +721,552 @@
                 "INVITE": "<strong>Filo をコミュニティに招待</strong>し、手順に従ってください。",
                 "FILTERS": "ルールに合った<strong>フィルタを選択</strong>してください。",
                 "SETTINGS": "コミュニティに変化があれば、その都度<strong>設定を調整</strong>してください。"
+            }
+        },
+        "SCENE": {
+            "LABEL": "Discord でのこの機能の例",
+            "EXAMPLE": "例",
+            "DELETED": "Filo がメッセージを削除しました",
+            "APPROVE": "承認",
+            "DENY": "却下",
+            "IGNORE": "無視",
+            "CASE_ID": "ケース ID",
+            "REASON": "理由",
+            "EVENT": "発生したイベント",
+            "AUTHOR": "投稿者",
+            "CHANNEL": "チャンネル",
+            "MESSAGE": "メッセージ",
+            "MEMBER": "メンバー",
+            "STATUS": "ステータス",
+            "SANCTIONS": {
+                "WARN": "<strong>kai</strong> がサーバーで警告を受けました。",
+                "MUTE": "<strong>kai</strong> がサーバーでミュートされました。",
+                "BAN": "<strong>kai</strong> がサーバーから一時的に BAN されました。"
+            },
+            "KAI_LEFT": "<strong>kai</strong> がサーバーを退出しました",
+            "LEO_LEFT": "<strong>leo</strong> がサーバーを退出しました",
+            "NOA_JOINED": "<strong>noa</strong> がサーバーに参加しました",
+            "CHANNELS": {
+                "GENERAL": "雑談",
+                "WELCOME": "ようこそ",
+                "LOGS": "ログ",
+                "EVENTS": "イベント",
+                "LOUNGE": "ラウンジ"
+            }
+        },
+        "OPTIONS": {
+            "TITLE": "コミュニティに合わせて調整",
+            "DESCRIPTION": "すべて Discord からコマンドで変更できます",
+            "DEFAULT": "初期設定",
+            "EXCEPTIONS": {
+                "TITLE": "除外するチャンネルとロール",
+                "DESCRIPTION": "このフィルタがチェックしない<strong>チャンネルを 100 個</strong>、<strong>ロールを 100 個</strong>まで選べます。"
+            }
+        },
+        "ACTIONS": {
+            "TITLE": "Filo の対応",
+            "DESCRIPTION": "ルールを破った人への対応を選べます",
+            "CHOICES": {
+                "DELETE": "メッセージを削除",
+                "WARN": "警告",
+                "DELETE_WARN": "削除して警告",
+                "KICK": "キック",
+                "MUTE": "ミュート",
+                "TEMPMUTE": "一定時間ミュート",
+                "SOFTBAN": "ソフト BAN",
+                "TEMPBAN": "一定期間 BAN",
+                "BAN": "BAN"
+            }
+        },
+        "QUESTIONS": {
+            "EXEMPT": {
+                "QUESTION": "モデレーターも対象になりますか？",
+                "ANSWER": "いいえ。サーバーの所有者、「管理者」または「サーバー管理」の権限を持つメンバー、Filo と同じかそれより上のロールを持つメンバー、そして処罰を免除する Filo の権限を与えた人は対象外です"
+            },
+            "EDITED": {
+                "QUESTION": "あとからメッセージを編集された場合は？",
+                "ANSWER": "Filo がもう一度チェックします。編集されたメッセージも、新しいメッセージと同じフィルタを通ります"
+            },
+            "PERMISSIONS": {
+                "QUESTION": "Filo にはどの権限が必要ですか？",
+                "ANSWER": "「チャンネルを見る」「メッセージを送信」「埋め込みリンク」「メッセージの管理」です。キック、ミュート、BAN を選んだ場合は、そのための権限も必要です"
+            },
+            "WARNINGS": {
+                "QUESTION": "警告にはどんな意味がありますか？",
+                "ANSWER": "警告は積み重なります。オートモデレーションを使うと、設定した警告回数に達したメンバーに、Filo がより重い処罰を与えます"
+            }
+        },
+        "ANTI_SPAM": {
+            "HOW_IT_WORKS": "同じメッセージが何度も送られたり、たくさんのメッセージが続けて送られたりすると、Filo が気づき、チャンネルが埋まる前に止めます。",
+            "STEPS": {
+                "ENABLE": "<code>/anti-spam enable</code> で<strong>有効にします</strong>",
+                "LIMIT": "<code>/anti-spam duplicates</code> で同じメッセージの<strong>上限を設定します</strong>",
+                "ACTION": "<code>/anti-spam action</code> で <strong>Filo の対応を選びます</strong>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "同じメッセージ",
+                    "DESCRIPTION": "5 秒以内に送られた<strong>同じメッセージの 4 通目</strong>で Filo が対応します。2 から 60 までの好きな数に変更できます。"
+                },
+                "FLOOD": {
+                    "TITLE": "連続したメッセージ",
+                    "DESCRIPTION": "内容がすべて違っていても、5 秒以内に <strong>5 通</strong>送られると対応します。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "今夜、一緒にゲームする人いる？",
+                "BEFORE": "プロフィールで無料プレゼント配布中！！<br>プロフィールで無料プレゼント配布中！！<br>プロフィールで無料プレゼント配布中！！",
+                "LAST": "プロフィールで無料プレゼント配布中！！",
+                "REASON": "送信されたメッセージは、前のメッセージとよく似ています。"
+            }
+        },
+        "ANTI_INVITES": {
+            "HOW_IT_WORKS": "メンバーの投稿に含まれる他のサーバーへの招待を Filo が見つけて削除します。コミュニティが宣伝に使われることはもうありません。",
+            "STEPS": {
+                "ENABLE": "<code>/anti-invites enable</code> で<strong>有効にします</strong>",
+                "ACTION": "<code>/anti-invites action</code> で <strong>Filo の対応を選びます</strong>",
+                "ALLOW": "<code>/anti-invites guild</code> で<strong>仲の良いサーバーを許可します</strong>"
+            },
+            "OPTIONS": {
+                "SERVERS": {
+                    "TITLE": "許可するサーバー",
+                    "DESCRIPTION": "招待を共有してもよいサーバーを <strong>100 個</strong>まで追加できます。自分のサーバーへの招待はいつでも許可されます。"
+                },
+                "OFFICIAL": {
+                    "TITLE": "公式サーバー",
+                    "DESCRIPTION": "Discord の公式サーバーと Filo のサーバーへの招待は、<strong>初期設定で</strong>許可されています。変更もできます。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "新しいイベント、もう見た？",
+                "INVITE": "うちのサーバーのほうが楽しいよ、おいで！ <a>discord.gg/example</a>",
+                "REASON": "送信されたメッセージには、サーバーへの招待が含まれています。"
+            },
+            "QUESTIONS": {
+                "LINKS": {
+                    "QUESTION": "どの招待を認識しますか？",
+                    "ANSWER": "discord.gg、discord.com/invite、discordapp.com/invite で始まるものです"
+                }
+            }
+        },
+        "ANTI_BAD_WORDS": {
+            "HOW_IT_WORKS": "Filo が各メッセージを単語リストと照らし合わせ、見つけると対応します。誰かがすべてを読まなくても、お互いを尊重した会話が保たれます。",
+            "STEPS": {
+                "ENABLE": "<code>/anti-bad-words enable</code> で<strong>有効にします</strong>",
+                "WORDS": "<code>/anti-bad-words word</code> で<strong>単語を追加します</strong>",
+                "ACTION": "<code>/anti-bad-words action</code> で <strong>Filo の対応を選びます</strong>"
+            },
+            "OPTIONS": {
+                "WORDS": {
+                    "TITLE": "自分だけのリスト",
+                    "DESCRIPTION": "最初から<strong>英語の単語</strong>のリストが入っています。100 語まで自由に追加や削除ができます。"
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "強力なフィルタ",
+                    "DESCRIPTION": "<strong>他の単語の中に隠れた</strong>単語も見つけます。より多く検出しますが、間違えることも増えます。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "相手チームのほうがうまかったと思う",
+                "INSULT": "黙れ、この******",
+                "REASON": "送信されたメッセージには、不適切な言葉が含まれています。"
+            },
+            "QUESTIONS": {
+                "LANGUAGES": {
+                    "QUESTION": "他の言語でも使えますか？",
+                    "ANSWER": "はい。最初から入っているリストは英語ですが、どの言語の単語でも追加できます"
+                }
+            }
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "HOW_IT_WORKS": "許可したもの以外の、他のサイトへのリンクを Filo が削除します。メンバーがどこへのリンクを貼れるかは、あなたが決められます。",
+            "STEPS": {
+                "ENABLE": "<code>/anti-external-links enable</code> で<strong>有効にします</strong>",
+                "ALLOW": "<code>/anti-external-links link</code> で<strong>信頼するサイトを許可します</strong>",
+                "ACTION": "<code>/anti-external-links action</code> で <strong>Filo の対応を選びます</strong>"
+            },
+            "OPTIONS": {
+                "LINKS": {
+                    "TITLE": "許可するリンク",
+                    "DESCRIPTION": "<strong>100 件</strong>まで。サイト全体、その一部、または 1 つのページだけを許可できます。"
+                },
+                "OFFICIAL": {
+                    "TITLE": "Discord と Filo のリンク",
+                    "DESCRIPTION": "<strong>初期設定で</strong>許可されています。変更もできます。"
+                }
+            },
+            "SCENE": {
+                "LINK": "格安アカウントはこちら： <a>https://shop.example</a>",
+                "REASON": "送信されたメッセージには、リンクが含まれています。",
+                "ALLOWED": "<a>https://docs.filo.gg</a> で見つけたよ"
+            },
+            "QUESTIONS": {
+                "SCAM": {
+                    "QUESTION": "「詐欺対策リンク集」との違いは何ですか？",
+                    "ANSWER": "この機能は、許可していないリンクをすべて削除します。「詐欺対策リンク集」は詐欺だとわかっているリンクだけを削除し、それ以外は通します"
+                }
+            }
+        },
+        "ANTI_SCAM_LINKS": {
+            "HOW_IT_WORKS": "Filo が各メッセージのリンクを既知の詐欺サイトのリストと照らし合わせ、誰かがだまされる前に危険なものを削除します。",
+            "STEPS": {
+                "ENABLE": "<code>/anti-scam-links enable</code> で<strong>有効にします</strong>",
+                "ACTION": "<code>/anti-scam-links action</code> で <strong>Filo の対応を選びます</strong>",
+                "AGGRESSIVE": "<strong>さらに保護を強めたいときは</strong> <code>/anti-scam-links aggressive-filter</code> を有効にします"
+            },
+            "OPTIONS": {
+                "LIST": {
+                    "TITLE": "いつも最新",
+                    "DESCRIPTION": "詐欺サイトのリストは <strong>1 時間ごと</strong>に更新されます。自分で管理する必要はありません。"
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "強力なフィルタ",
+                    "DESCRIPTION": "<strong>有名な名前をまねた</strong>アドレスも削除します。間違えることも増えます。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "新しいアップデート、もう試した人いる？",
+                "LINK": "全員に無料 Nitro！ <a>https://free-gift.example</a>",
+                "REASON": "送信されたメッセージには、詐欺リンクが含まれています。"
+            }
+        },
+        "ANTI_MASS_MENTIONS": {
+            "HOW_IT_WORKS": "Filo がメッセージ内のメンションの数を数え、多すぎると対応します。サーバーの半分に一度に通知を送るような迷惑を防ぎます。",
+            "STEPS": {
+                "ENABLE": "<code>/anti-mass-mentions enable</code> で<strong>有効にします</strong>",
+                "LIMIT": "<code>/anti-mass-mentions threshold</code> で<strong>上限を設定します</strong>",
+                "ACTION": "<code>/anti-mass-mentions action</code> で <strong>Filo の対応を選びます</strong>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "1 通あたりのメンション数",
+                    "DESCRIPTION": "一度にメンションできるのは <strong>3 人</strong>までです。2 から 60 までの好きな数に変更できます。"
+                },
+                "COUNT": {
+                    "TITLE": "数えないもの",
+                    "DESCRIPTION": "<strong>自分自身、ボット、Filo</strong> へのメンションは上限に数えません。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "<mark>@noa</mark> 来る？",
+                "MENTIONS": "<mark>@luna</mark> <mark>@noa</mark> <mark>@leo</mark> <mark>@mia</mark> これ見て！！",
+                "REASON": "送信されたメッセージには、メンションが多すぎます。"
+            }
+        },
+        "ANTI_REPEATED_TEXT": {
+            "HOW_IT_WORKS": "場所を取るためだけに同じ言葉を何度も繰り返すメッセージを Filo が見分け、会話から取り除きます。",
+            "STEPS": {
+                "ENABLE": "<code>/anti-repeated-text enable</code> で<strong>有効にします</strong>",
+                "ACTION": "<code>/anti-repeated-text action</code> で <strong>Filo の対応を選びます</strong>",
+                "ALLOW": "<code>/anti-repeated-text channel</code> で冗談用の<strong>チャンネルを除外します</strong>"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "長いメッセージだけ",
+                    "DESCRIPTION": "<strong>7 語を超える</strong>メッセージのうち、ほとんどの単語が繰り返しのものをチェックします。「ははは」が問題になることはありません。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "ははは、最高だった",
+                "REPEATED": "やあ やあ やあ やあ やあ やあ やあ やあ やあ やあ",
+                "REASON": "送信されたメッセージには、繰り返しのテキストが含まれています。"
+            },
+            "QUESTIONS": {
+                "SPAM": {
+                    "QUESTION": "「アンチスパム」との違いは何ですか？",
+                    "ANSWER": "「繰り返しテキスト対策」は 1 通のメッセージの中身を見ます。「アンチスパム」は連続した複数のメッセージを見ます"
+                }
+            }
+        },
+        "ANTI_EVASION": {
+            "HOW_IT_WORKS": "ミュート中にサーバーを抜け、何事もなかったかのように戻ってくるメンバーがいます。Filo は退出に気づき、そのメンバーを BAN します。",
+            "STEPS": {
+                "ENABLE": "<code>/anti-evasion enable</code> で<strong>有効にします</strong>",
+                "ACTION": "<code>/anti-evasion action</code> で一定期間か永久かの <strong>BAN の種類を選びます</strong>",
+                "REST": "<strong>これで完了です。</strong>ミュート中のメンバーが退出したら、あとは Filo におまかせください"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "BAN の期間",
+                    "DESCRIPTION": "初期設定は <strong>24 時間</strong>です。別の長さや永久も選べます。"
+                },
+                "RECORD": {
+                    "TITLE": "すべて記録に残ります",
+                    "DESCRIPTION": "Filo の他の処罰と同じように、BAN にも理由つきの<strong>専用のケース</strong>が作られます。"
+                }
+            },
+            "SCENE": {
+                "REASON": "ユーザーが、有効な処罰を逃れるためにサーバーを退出しました。"
+            },
+            "QUESTIONS": {
+                "WHO": {
+                    "QUESTION": "退出した人は全員 BAN されますか？",
+                    "ANSWER": "いいえ。退出したときに Filo によってミュートされていたメンバーだけです。それ以外の人は自由に出入りできます"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo にはどの権限が必要ですか？",
+                    "ANSWER": "「メンバーを BAN」です"
+                }
+            },
+            "ACTIONS": {
+                "TITLE": "Filo の対応",
+                "DESCRIPTION": "ミュート中に退出した人への対応を選べます",
+                "CHOICES": {
+                    "TEMPBAN": "一定期間 BAN",
+                    "BAN": "永久 BAN"
+                }
+            }
+        },
+        "WELCOMES": {
+            "HOW_IT_WORKS": "誰かが参加すると、選んだチャンネルで、あなたが書いたメッセージを使って Filo が挨拶します。",
+            "STEPS": {
+                "ENABLE": "<code>/welcomes enable module:Welcome message</code> で<strong>有効にします</strong>",
+                "CHANNEL": "<code>/welcomes channel</code> で<strong>チャンネルを選びます</strong>",
+                "MESSAGE": "<code>/welcomes message</code> で<strong>メッセージを書きます</strong>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "自分らしいメッセージ",
+                    "DESCRIPTION": "<code>&#123;&#123;user.tag&#125;&#125;</code> や <code>&#123;&#123;server.members&#125;&#125;</code> など、<strong>40 個以上の変数</strong>が自動で置き換わります。"
+                },
+                "TYPE": {
+                    "TITLE": "シンプルでも枠つきでも",
+                    "DESCRIPTION": "通常のメッセージとしても、好きな色の<strong>埋め込み</strong>としても送れます。"
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "<mark>@noa</mark> さん、<strong>Stargazers</strong> へようこそ！ 😉<br>これでメンバーは全部で <strong>1,284</strong> 人になりました！ 🎉",
+                "REPLY": "noa さん、こんにちは！来てくれてうれしい 👋"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "メッセージは自分で書く必要がありますか？",
+                    "ANSWER": "いいえ。英語のメッセージが用意されていて、いつでも変更できます"
+                },
+                "ROLE": {
+                    "QUESTION": "ロールも付けられますか？",
+                    "ANSWER": "はい。「歓迎される役割」を使うと、参加したすべての人に Filo がロールを付けます"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo にはどの権限が必要ですか？",
+                    "ANSWER": "選んだチャンネルでの「チャンネルを見る」と「メッセージを送信」です。メッセージが埋め込みの場合は「埋め込みリンク」も必要です"
+                }
+            }
+        },
+        "WELCOMES_ROLE": {
+            "HOW_IT_WORKS": "新しいメンバーが参加するとすぐに Filo がロールを付けるので、誰かを待たずに自分のチャンネルを見られます。",
+            "STEPS": {
+                "ENABLE": "<code>/welcomes enable module:Welcome role</code> で<strong>有効にします</strong>",
+                "ROLE": "<code>/welcomes role</code> で<strong>ロールを選びます</strong>",
+                "ORDER": "サーバー設定で、そのロールより<strong>上に Filo のロールを置きます</strong>"
+            },
+            "OPTIONS": {
+                "ROLE": {
+                    "TITLE": "好きなロール",
+                    "DESCRIPTION": "<strong>Filo のロールより下</strong>なら、どのロールでも選べます。@everyone と、他のアプリが管理しているロールは除きます。"
+                },
+                "TOGETHER": {
+                    "TITLE": "メッセージはあってもなくても",
+                    "DESCRIPTION": "ロールと歓迎メッセージは<strong>別々に</strong>有効にします。片方だけでも、両方でも使えます。"
+                }
+            },
+            "SCENE": {
+                "ROLE": "探検家"
+            },
+            "QUESTIONS": {
+                "FAILS": {
+                    "QUESTION": "Filo がロールを付けないのはなぜですか？",
+                    "ANSWER": "Filo に「ロールの管理」の権限があり、Filo のロールが付けたいロールより上にあるかを確認してください"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo にはどの権限が必要ですか？",
+                    "ANSWER": "「ロールの管理」です"
+                }
+            }
+        },
+        "FAREWELLS": {
+            "HOW_IT_WORKS": "誰かが退出すると、選んだチャンネルで Filo がお別れを伝えます。コミュニティのみんなに伝わり、気づかれずに去る人はいません。",
+            "STEPS": {
+                "ENABLE": "<code>/farewells enable</code> で<strong>有効にします</strong>",
+                "CHANNEL": "<code>/farewells channel</code> で<strong>チャンネルを選びます</strong>",
+                "MESSAGE": "<code>/farewells message</code> で<strong>メッセージを書きます</strong>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "自分らしいメッセージ",
+                    "DESCRIPTION": "<code>&#123;&#123;user.tag&#125;&#125;</code> や <code>&#123;&#123;server.members&#125;&#125;</code> など、<strong>40 個以上の変数</strong>が自動で置き換わります。"
+                },
+                "TYPE": {
+                    "TITLE": "シンプルでも枠つきでも",
+                    "DESCRIPTION": "通常のメッセージとしても、好きな色の<strong>埋め込み</strong>としても送れます。"
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "さようなら、<strong>leo</strong> さん！ 😧<br><strong>Stargazers</strong> にまた戻ってきてくれるのを楽しみにしています。 👋",
+                "REPLY": "leo さん、さみしくなるね！"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "メッセージは自分で書く必要がありますか？",
+                    "ANSWER": "いいえ。英語のメッセージが用意されていて、いつでも変更できます"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo にはどの権限が必要ですか？",
+                    "ANSWER": "選んだチャンネルでの「チャンネルを見る」と「メッセージを送信」です。メッセージが埋め込みの場合は「埋め込みリンク」も必要です"
+                }
+            }
+        },
+        "MEMBER_COUNTER": {
+            "HOW_IT_WORKS": "Filo が、みんなに見えるボイスチャンネルの名前にメンバー数を書き、参加や退出に合わせて更新します。",
+            "STEPS": {
+                "ENABLE": "<code>/member-counter enable</code> で<strong>有効にします</strong>",
+                "CHANNEL": "<code>/member-counter channel</code> で<strong>ボイスチャンネルを選びます</strong>",
+                "NAME": "<code>/member-counter name</code> で<strong>テキストを変更します</strong>"
+            },
+            "OPTIONS": {
+                "NAME": {
+                    "TITLE": "好きなテキスト",
+                    "DESCRIPTION": "<strong>100 文字</strong>まで。数字を入れたい場所に <code>&#123;&#123;members&#125;&#125;</code> を書きます。"
+                },
+                "NICKNAME": {
+                    "TITLE": "Filo のニックネームにも",
+                    "DESCRIPTION": "<strong>Filo のニックネーム</strong>にもカウンターを表示できます。テキストは別に設定でき、32 文字までです。"
+                }
+            },
+            "SCENE": {
+                "COUNTER": "👥 メンバー: 1,284"
+            },
+            "QUESTIONS": {
+                "DELAY": {
+                    "QUESTION": "数字がすぐに変わらないのはなぜですか？",
+                    "ANSWER": "Filo による更新は、最短でも 15 分に 1 回です"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo にはどの権限が必要ですか？",
+                    "ANSWER": "「チャンネルを見る」「接続」「チャンネルの管理」です。ニックネームを使う場合は「ニックネームの変更」も必要です"
+                }
+            }
+        },
+        "LOGGING": {
+            "HOW_IT_WORKS": "サーバーで起きたことを Filo が非公開チャンネルに記録するので、何がいつ変わったのかをチームで確認できます。",
+            "STEPS": {
+                "ENABLE": "<code>/logging enable</code> で<strong>有効にします</strong>",
+                "EVENTS": "<code>/logging events</code> で<strong>記録する内容を選びます</strong>",
+                "CHANNEL": "<code>/logging channel</code> で<strong>記録先を選びます</strong>"
+            },
+            "OPTIONS": {
+                "EVENTS": {
+                    "TITLE": "25 種類のイベント",
+                    "DESCRIPTION": "メッセージの編集から新しいロールまで、<strong>必要なものだけ</strong>を有効にできます。"
+                },
+                "CHANNELS": {
+                    "TITLE": "それぞれの場所へ",
+                    "DESCRIPTION": "すべてを 1 つのチャンネルに送ることも、<strong>イベントごとに別のチャンネル</strong>に送ることもできます。"
+                }
+            },
+            "SCENE": {
+                "MESSAGE_LOG": "メッセージログ",
+                "DELETED": "削除されたメッセージ。",
+                "TEXT": "今のは忘れて",
+                "MEMBER_LOG": "メンバーログ",
+                "JOINED": "参加したメンバー。"
+            },
+            "QUESTIONS": {
+                "PRIVATE": {
+                    "QUESTION": "ログは誰が見られますか？",
+                    "ANSWER": "そのチャンネルを見られる人です。チームだけが開けるチャンネルをおすすめします"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo にはどの権限が必要ですか？",
+                    "ANSWER": "「ウェブフックの管理」です。Filo はウェブフックを使ってチャンネルに書き込みます"
+                }
+            },
+            "KINDS": {
+                "TITLE": "記録できるもの",
+                "DESCRIPTION": "次のいずれかに関する変更",
+                "CHOICES": {
+                    "MESSAGES": "メッセージ",
+                    "MEMBERS": "メンバー",
+                    "CHANNELS": "チャンネル",
+                    "ROLES": "ロール",
+                    "SANCTIONS": "処罰",
+                    "BANS": "BAN",
+                    "INVITES": "招待",
+                    "THREADS": "スレッド",
+                    "STAGES": "ステージ"
+                }
+            }
+        },
+        "REPORTS": {
+            "HOW_IT_WORKS": "メンバーは Discord のメニューからメッセージや他のメンバーを通報でき、通報は非公開チャンネルに届いてチームが確認します。",
+            "STEPS": {
+                "ENABLE": "<code>/setup</code> で<strong>設定を開き</strong>、Community modules → Reports に進みます",
+                "CHANNEL": "通報が届く<strong>チャンネルを選びます</strong>",
+                "REVIEW": "承認、却下、無視のボタンで<strong>1 件ずつ確認します</strong>"
+            },
+            "OPTIONS": {
+                "SEPARATE": {
+                    "TITLE": "メッセージとメンバー",
+                    "DESCRIPTION": "通報の種類ごとに、<strong>専用の設定</strong>と専用のチャンネルがあります。"
+                },
+                "NOTIFY": {
+                    "TITLE": "チームに知らせる",
+                    "DESCRIPTION": "通報が届いたら、<strong>5 つまでのロール</strong>にメンションできます。"
+                },
+                "DETAIL": {
+                    "TITLE": "より良い通報に",
+                    "DESCRIPTION": "理由に必要な長さを決めたり、リンクで<strong>証拠を求めたり</strong>できます。"
+                }
+            },
+            "SCENE": {
+                "INSULT": "誰もお前なんかにいてほしくない、出ていけ",
+                "REPLY": "返信",
+                "CHANNEL": "通報（チーム専用の非公開チャンネル）",
+                "TITLE": "通報ログ",
+                "PENDING": "保留中。",
+                "REASON": "noa への悪口をやめません。"
+            },
+            "QUESTIONS": {
+                "ABUSE": {
+                    "QUESTION": "通報を送りすぎる人がいたら？",
+                    "ANSWER": "通報と通報の間には 1 分の待ち時間があります。また、「無視」ボタンを押すと、通報できないようにするために選んでおいたロールがそのメンバーに付きます"
+                },
+                "ANSWER": {
+                    "QUESTION": "メンバーは結果を知ることができますか？",
+                    "ANSWER": "希望すれば、通報を承認または却下したときに、Filo がそのメンバーにダイレクトメッセージを送ります"
+                }
+            }
+        },
+        "MULTI_LANGUAGE": {
+            "HOW_IT_WORKS": "サーバーの言語を選ぶと、返信、処罰、ログ、通報など、Filo が書くすべてのものにその言語が使われます。",
+            "STEPS": {
+                "ENABLE": "<code>/setup</code> で<strong>設定を開きます</strong>",
+                "MENU": "Community modules → Language に<strong>進みます</strong>",
+                "CHOOSE": "<strong>言語を選ぶ</strong>と、Filo がその言語を使い始めます"
+            },
+            "OPTIONS": {
+                "SERVER": {
+                    "TITLE": "サーバー全体で 1 つ",
+                    "DESCRIPTION": "ログや通報も含めて、全員に <strong>同じ言語</strong>の Filo が表示されます。"
+                },
+                "BACK": {
+                    "TITLE": "いつでも変更できます",
+                    "DESCRIPTION": "初期設定の言語である<strong>英語</strong>には、いつでも戻せます。"
+                }
+            },
+            "QUESTIONS": {
+                "MISSING": {
+                    "QUESTION": "自分の言語がない、または翻訳が途中の場合は？",
+                    "ANSWER": "filo.gg/translate で Filo の翻訳に協力できます"
+                },
+                "OWN": {
+                    "QUESTION": "自分で書いたメッセージも変わりますか？",
+                    "ANSWER": "いいえ。歓迎とお別れのメッセージは、書いたときのままです"
+                }
+            },
+            "LANGUAGES": {
+                "TITLE": "利用できる言語",
+                "DESCRIPTION": "Filo が Discord で話せる言語です"
             }
         }
     },
@@ -964,6 +1513,81 @@
             "DESCRIPTION": "Filo についてのご質問、アイデア、ご提案はありませんか？チームにメッセージを送るか、すぐに答えが欲しいときは私たちの Discord サーバーにお立ち寄りください。",
             "ABSTRACT": "Filo チームにメッセージを送るか、私たちの Discord サーバーに参加して、コミュニティのお困りごとをすぐにご相談ください。",
             "KEYWORDS": "filo お問い合わせ, filo サポート, filo ボット ヘルプ, discord ボット サポート, filo discord サーバー, filo メール, モデレーションボット お問い合わせ"
+        },
+        "ANTI_SPAM": {
+            "DESCRIPTION": "同じメッセージが何度も送られたり、たくさんのメッセージが続けて送られたりすると、Filo が気づき、チャンネルが埋まる前に止めます。",
+            "ABSTRACT": "スパムがコミュニティの活動を妨げるのを防ぎましょう。よりクリーンで楽しいコミュニティ体験を。",
+            "KEYWORDS": "filo スパム対策, discord スパム対策, アンチスパム ボット, discord スパム 防止, 連続投稿, discord モデレーションボット"
+        },
+        "ANTI_INVITES": {
+            "DESCRIPTION": "メンバーの投稿に含まれる他のサーバーへの招待を Filo が見つけて削除します。コミュニティが宣伝に使われることはもうありません。",
+            "ABSTRACT": "不要な招待からコミュニティを保護します。不正な招待の共有を防止することで、コミュニティの集中力と安全性を維持します。",
+            "KEYWORDS": "filo 招待対策, discord 招待リンク 対策, discord 招待 ブロック, 宣伝対策 ボット, 招待 フィルタ, discord モデレーションボット"
+        },
+        "ANTI_BAD_WORDS": {
+            "DESCRIPTION": "Filo が各メッセージを単語リストと照らし合わせ、見つけると対応します。誰かがすべてを読まなくても、お互いを尊重した会話が保たれます。",
+            "ABSTRACT": "コミュニティの清潔で礼儀正しい環境を維持します。不適切な言葉を自動的にフィルタリングしてブロックし、友好的で安全な環境を促進します。",
+            "KEYWORDS": "filo 悪口対策, discord ngワード, 暴言 フィルタ ボット, discord 単語 ブロック, 禁止ワード, discord モデレーションボット"
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "DESCRIPTION": "許可したもの以外の、他のサイトへのリンクを Filo が削除します。メンバーがどこへのリンクを貼れるかは、あなたが決められます。",
+            "ABSTRACT": "不要な外部リンクからコミュニティを安全に保つ。安全で集中できるコミュニティ環境を維持する。",
+            "KEYWORDS": "filo 外部リンク対策, discord リンク ブロック, discord リンク フィルタ, リンク対策 ボット, 許可リンク, discord モデレーションボット"
+        },
+        "ANTI_SCAM_LINKS": {
+            "DESCRIPTION": "Filo が各メッセージのリンクを既知の詐欺サイトのリストと照らし合わせ、誰かがだまされる前に危険なものを削除します。",
+            "ABSTRACT": "潜在的な詐欺や詐欺リンクからあなたのコミュニティを守りましょう。コミュニティを安全かつセキュアに保つ。",
+            "KEYWORDS": "filo 詐欺リンク対策, discord 詐欺リンク, フィッシング対策 ボット, discord 詐欺 ブロック, 偽 nitro リンク, discord セキュリティボット"
+        },
+        "ANTI_MASS_MENTIONS": {
+            "DESCRIPTION": "Filo がメッセージ内のメンションの数を数え、多すぎると対応します。サーバーの半分に一度に通知を送るような迷惑を防ぎます。",
+            "ABSTRACT": "過剰な言及や混乱からコミュニティを守る。スパムのない集中的なコミュニティ環境をお楽しみください。",
+            "KEYWORDS": "filo 大量メンション対策, discord 大量メンション, メンション スパム, discord メンション 制限, メンション対策 ボット, discord モデレーションボット"
+        },
+        "ANTI_REPEATED_TEXT": {
+            "DESCRIPTION": "場所を取るためだけに同じ言葉を何度も繰り返すメッセージを Filo が見分け、会話から取り除きます。",
+            "ABSTRACT": "繰り返しの単調なメッセージとはおさらばしましょう。コミュニティでの会話をより魅力的で楽しいものに。",
+            "KEYWORDS": "filo 繰り返しテキスト対策, discord 繰り返し テキスト, コピペ フィルタ, テキスト スパム, discord テキスト フィルタ, discord モデレーションボット"
+        },
+        "ANTI_EVASION": {
+            "DESCRIPTION": "ミュート中にサーバーを抜け、何事もなかったかのように戻ってくるメンバーがいます。Filo は退出に気づき、そのメンバーを BAN します。",
+            "ABSTRACT": "破壊的なユーザーの一歩先を行くモデレーション対策を迂回しようとするルール違反者に対するコミュニティの防御を強化する。",
+            "KEYWORDS": "filo 処罰逃れ対策, discord ミュート 逃れ, ban 逃れ, ミュート中 サーバー 退出, discord 処罰, discord モデレーションボット"
+        },
+        "WELCOMES": {
+            "DESCRIPTION": "誰かが参加すると、選んだチャンネルで、あなたが書いたメッセージを使って Filo が挨拶します。",
+            "ABSTRACT": "コミュニティに歓迎の雰囲気を作りましょう。新しい会員に挨拶し、コミュニティの個性を示し、誰もがくつろげるようにしましょう。",
+            "KEYWORDS": "filo 歓迎, discord 歓迎 ボット, discord ウェルカムメッセージ, 新規メンバー 挨拶, カスタム 歓迎メッセージ, discord コミュニティボット"
+        },
+        "WELCOMES_ROLE": {
+            "DESCRIPTION": "新しいメンバーが参加するとすぐに Filo がロールを付けるので、誰かを待たずに自分のチャンネルを見られます。",
+            "ABSTRACT": "新しいメンバーに自動的に役割を割り当て、コミュニティですぐにくつろげるようにします。",
+            "KEYWORDS": "filo 歓迎ロール, discord 自動ロール, オートロール ボット, 新規メンバー ロール, 参加時 ロール, discord コミュニティボット"
+        },
+        "FAREWELLS": {
+            "DESCRIPTION": "誰かが退出すると、選んだチャンネルで Filo がお別れを伝えます。コミュニティのみんなに伝わり、気づかれずに去る人はいません。",
+            "ABSTRACT": "退会する会員のために、礼儀正しい退会を演出しましょう。コミュニティを去る会員に別れを告げ、コミュニティ精神を維持する。",
+            "KEYWORDS": "filo お別れ, discord 退出 ボット, discord 退出メッセージ, お別れメッセージ, カスタム お別れメッセージ, discord コミュニティボット"
+        },
+        "MEMBER_COUNTER": {
+            "DESCRIPTION": "Filo が、みんなに見えるボイスチャンネルの名前にメンバー数を書き、参加や退出に合わせて更新します。",
+            "ABSTRACT": "リアルタイムの会員数を表示し、マイルストーンを祝い、コミュニティの進捗状況をモニターする。",
+            "KEYWORDS": "filo メンバーカウンター, discord メンバー数, メンバー数 ボット, メンバー数 チャンネル, サーバー 統計, discord コミュニティボット"
+        },
+        "LOGGING": {
+            "DESCRIPTION": "サーバーで起きたことを Filo が非公開チャンネルに記録するので、何がいつ変わったのかをチームで確認できます。",
+            "ABSTRACT": "コミュニティの活動を追跡重要なイベントや行動を記録し、透明性と説明責任を維持します。",
+            "KEYWORDS": "filo ログ, discord ログ ボット, discord 監査ログ, 削除メッセージ ログ, サーバー ログ, discord モデレーションボット"
+        },
+        "REPORTS": {
+            "DESCRIPTION": "メンバーは Discord のメニューからメッセージや他のメンバーを通報でき、通報は非公開チャンネルに届いてチームが確認します。",
+            "ABSTRACT": "ユーザーが不適切な行為を報告できるようにすることで、コミュニティのセキュリティと透明性を高めます。",
+            "KEYWORDS": "filo 通報, discord 通報 ボット, discord メンバー 通報, メッセージ 通報, モデレーションチーム, discord モデレーションボット"
+        },
+        "MULTI_LANGUAGE": {
+            "DESCRIPTION": "サーバーの言語を選ぶと、返信、処罰、ログ、通報など、Filo が書くすべてのものにその言語が使われます。",
+            "ABSTRACT": "異なる文化や言語のコミュニティーがひとつになることの素晴らしさを体験してください。それは単なる機能ではなく、私たちの使命なのです！",
+            "KEYWORDS": "filo 言語, 多言語 discord ボット, discord ボット スペイン語, discord ボット ベトナム語, discord ボット 中国語, discord ボット 翻訳"
         }
     },
     "FEATURED_COMMUNITIES": {

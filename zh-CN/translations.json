@@ -1219,6 +1219,81 @@
             "DESCRIPTION": "对 Filo 有疑问、想法或提议？欢迎写信给我们的团队，或者来我们的 Discord 服务器逛逛，很快就能得到答复。",
             "ABSTRACT": "联系 Filo 团队：给我们留言，或加入我们的 Discord 服务器，让您的社区快速获得帮助。",
             "KEYWORDS": "联系 filo, filo 支持, filo 机器人帮助, discord 机器人支持, filo discord 服务器, filo 邮箱, 管理机器人联系方式"
+        },
+        "ANTI_SPAM": {
+            "DESCRIPTION": "当有人反复发送同一条消息，或连续发送大量消息时，Filo 会及时发现，并在频道被刷屏之前加以阻止。",
+            "ABSTRACT": "防止垃圾邮件干扰社区活动。享受更干净、更愉快的社区体验。",
+            "KEYWORDS": "filo 反垃圾消息, discord 防刷屏, 防刷屏机器人, 阻止 discord 刷屏, 重复消息, discord 管理机器人"
+        },
+        "ANTI_INVITES": {
+            "DESCRIPTION": "Filo 会找出成员所发内容中其他服务器的邀请并将其移除，这样就没有人能利用您的社区为自己打广告。",
+            "ABSTRACT": "保护您的社区免受不必要的邀请。通过防止未经授权的邀请共享，让您的社区保持专注和安全。",
+            "KEYWORDS": "filo 反邀请, discord 反邀请, 屏蔽 discord 邀请, 反广告机器人, 邀请过滤, discord 管理机器人"
+        },
+        "ANTI_BAD_WORDS": {
+            "DESCRIPTION": "Filo 会将每条消息与您的词语列表进行比对，发现匹配时就采取行动，无需有人逐条阅读，也能让对话保持尊重。",
+            "ABSTRACT": "在您的社区中保持干净整洁、尊重他人的环境。自动过滤和屏蔽不恰当的语言，营造友好安全的环境。",
+            "KEYWORDS": "filo 反坏话, discord 敏感词过滤, 脏话过滤机器人, 屏蔽 discord 词语, 屏蔽词, discord 管理机器人"
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "DESCRIPTION": "除了您允许的链接之外，Filo 会移除指向其他网站的链接。成员可以把别人带到哪里，由您决定。",
+            "ABSTRACT": "确保您的社区安全，避免不必要的外部链接。维护安全、专注的社区环境。",
+            "KEYWORDS": "filo 反外部链接, 屏蔽 discord 链接, discord 链接过滤, 反链接机器人, 允许的链接, discord 管理机器人"
+        },
+        "ANTI_SCAM_LINKS": {
+            "DESCRIPTION": "Filo 会将每条消息中的链接与已知诈骗网站列表进行比对，在有人上当之前移除危险链接。",
+            "ABSTRACT": "保护您的社区免受潜在诈骗和欺诈链接的侵害。确保您的社区安全可靠。",
+            "KEYWORDS": "filo 反诈骗链接, discord 诈骗链接, 反钓鱼机器人, 阻止 discord 诈骗, 虚假 nitro 链接, discord 安全机器人"
+        },
+        "ANTI_MASS_MENTIONS": {
+            "DESCRIPTION": "Filo 会统计一条消息中提及的成员数量，过多时就采取行动，这样就没有人能一次打扰半个服务器。",
+            "ABSTRACT": "保护您的社区免受过度提及和干扰。享受无垃圾邮件和专注的社区环境。",
+            "KEYWORDS": "filo 反大量提及, discord 大量提及, 提及刷屏, 限制 discord 提及, 反 ping 机器人, discord 管理机器人"
+        },
+        "ANTI_REPEATED_TEXT": {
+            "DESCRIPTION": "Filo 能识别那些只为占地方而反复重复相同词语的消息，并将其从对话中移除。",
+            "ABSTRACT": "告别重复单调的信息。确保您的社区有更多吸引人和令人愉快的对话。",
+            "KEYWORDS": "filo 反重复文本, discord 重复文本, 复制粘贴过滤, 文本刷屏, discord 文本过滤, discord 管理机器人"
+        },
+        "ANTI_EVASION": {
+            "DESCRIPTION": "有些成员会在被禁言期间离开服务器，再若无其事地回来。Filo 会发现他们离开并将其封禁。",
+            "ABSTRACT": "领先破坏性用户一步。加强社区防御，防止违反规则者绕过审核措施。",
+            "KEYWORDS": "filo 反规避, 规避 discord 禁言, 规避封禁, 退出服务器逃避禁言, discord 处罚, discord 管理机器人"
+        },
+        "WELCOMES": {
+            "DESCRIPTION": "当有人加入时，Filo 会在您选择的频道中，用您写的消息向其问好。",
+            "ABSTRACT": "在社区营造欢迎氛围。问候新成员，展现社区个性，让每个人都有宾至如归的感觉。",
+            "KEYWORDS": "filo 欢迎, discord 欢迎机器人, discord 欢迎消息, 问候新成员, 自定义欢迎消息, discord 社区机器人"
+        },
+        "WELCOMES_ROLE": {
+            "DESCRIPTION": "新成员一加入，Filo 就会为其分配一个身份组，无需等待任何人就能看到自己的频道。",
+            "ABSTRACT": "自动为新成员分配角色，确保他们在社区中立即有宾至如归的感觉。",
+            "KEYWORDS": "filo 欢迎身份组, discord 自动身份组, 自动身份组机器人, 新成员身份组, 加入时分配身份组, discord 社区机器人"
+        },
+        "FAREWELLS": {
+            "DESCRIPTION": "当有人离开时，Filo 会在您选择的频道中道别，让社区知道，没有人会悄无声息地离开。",
+            "ABSTRACT": "为即将离开的成员营造一个亲切的离别氛围。向离开社区的成员道别，让社区精神永存。",
+            "KEYWORDS": "filo 告别, discord 告别机器人, discord 离开消息, 告别消息, 自定义告别消息, discord 社区机器人"
+        },
+        "MEMBER_COUNTER": {
+            "DESCRIPTION": "Filo 会把成员数写进一个所有人都能看到的语音频道的名称里，并随着人员进出而更新。",
+            "ABSTRACT": "显示实时会员人数，以庆祝里程碑并监控社区进展情况。",
+            "KEYWORDS": "filo 成员计数器, discord 成员数, 成员计数机器人, 成员数频道, 服务器统计, discord 社区机器人"
+        },
+        "LOGGING": {
+            "DESCRIPTION": "Filo 会把您服务器上发生的事记录在私密频道中，让您的团队知道什么时候发生了什么变化。",
+            "ABSTRACT": "跟踪社区活动。记录重要事件和行动，保持透明度和问责制。",
+            "KEYWORDS": "filo 记录, discord 日志机器人, discord 审核日志, 已删除消息记录, 服务器日志, discord 管理机器人"
+        },
+        "REPORTS": {
+            "DESCRIPTION": "成员可以直接从 Discord 的菜单中举报消息或其他成员，举报会送达一个私密频道，由您的团队审核。",
+            "ABSTRACT": "允许用户报告不当行为，提高社区的安全性和透明度。",
+            "KEYWORDS": "filo 举报, discord 举报机器人, 在 discord 举报成员, 举报消息, 管理团队, discord 管理机器人"
+        },
+        "MULTI_LANGUAGE": {
+            "DESCRIPTION": "选择您服务器的语言，Filo 会在其撰写的所有内容中使用该语言：回复、处罚、记录和举报。",
+            "ABSTRACT": "体验将不同文化和语言的社区汇聚在一起的美妙。这不仅是我们的特色，也是我们的使命！",
+            "KEYWORDS": "filo 语言, 多语言 discord 机器人, 西班牙语 discord 机器人, 越南语 discord 机器人, 中文 discord 机器人, 翻译 discord 机器人"
         }
     },
     "BUTTON_LABELS": {
@@ -1407,7 +1482,10 @@
         "MORE_FEATURES": "更多功能",
         "RELATED": {
             "TITLE": "相关防护",
-            "LABEL": "相关功能"
+            "LABEL": "相关功能",
+            "DESCRIPTION": "与此功能一起保护您社区的其他 Filo 功能",
+            "COMMUNITY_TITLE": "搭配使用效果更佳",
+            "COMMUNITY_DESCRIPTION": "帮助您运营社区的其他 Filo 功能"
         },
         "GALLERY": {
             "TITLE": "来看看实际效果",
@@ -1420,6 +1498,552 @@
                 "INVITE": "<strong>邀请 Filo</strong> 加入您的社区，然后按步骤操作。",
                 "FILTERS": "<strong>选择过滤器</strong>，让它们贴合您的规则。",
                 "SETTINGS": "<strong>调整设置</strong>，随时跟上社区的变化。"
+            }
+        },
+        "SCENE": {
+            "LABEL": "此功能在 Discord 上的示例",
+            "EXAMPLE": "示例",
+            "DELETED": "消息已被 Filo 删除",
+            "APPROVE": "批准",
+            "DENY": "拒绝",
+            "IGNORE": "忽略",
+            "CASE_ID": "案例 ID",
+            "REASON": "原因",
+            "EVENT": "触发的事件",
+            "AUTHOR": "作者",
+            "CHANNEL": "频道",
+            "MESSAGE": "消息",
+            "MEMBER": "成员",
+            "STATUS": "状态",
+            "SANCTIONS": {
+                "WARN": "<strong>kai</strong> 已在服务器中被警告。",
+                "MUTE": "<strong>kai</strong> 已在服务器中被禁言。",
+                "BAN": "<strong>kai</strong> 已被服务器临时封禁。"
+            },
+            "KAI_LEFT": "<strong>kai</strong> 离开了服务器",
+            "LEO_LEFT": "<strong>leo</strong> 离开了服务器",
+            "NOA_JOINED": "<strong>noa</strong> 加入了服务器",
+            "CHANNELS": {
+                "GENERAL": "综合",
+                "WELCOME": "欢迎",
+                "LOGS": "日志",
+                "EVENTS": "活动",
+                "LOUNGE": "休息室"
+            }
+        },
+        "OPTIONS": {
+            "TITLE": "按您的社区进行调整",
+            "DESCRIPTION": "一切都可以在 Discord 中用命令修改",
+            "DEFAULT": "默认",
+            "EXCEPTIONS": {
+                "TITLE": "排除的频道和身份组",
+                "DESCRIPTION": "最多可选择 <strong>100 个频道</strong>和 <strong>100 个身份组</strong>不受此过滤器检查。"
+            }
+        },
+        "ACTIONS": {
+            "TITLE": "Filo 会做什么",
+            "DESCRIPTION": "选择如何处理违反规则的人",
+            "CHOICES": {
+                "DELETE": "删除消息",
+                "WARN": "警告",
+                "DELETE_WARN": "删除并警告",
+                "KICK": "踢出",
+                "MUTE": "禁言",
+                "TEMPMUTE": "限时禁言",
+                "SOFTBAN": "软封禁",
+                "TEMPBAN": "限时封禁",
+                "BAN": "封禁"
+            }
+        },
+        "QUESTIONS": {
+            "EXEMPT": {
+                "QUESTION": "对管理员也有效吗？",
+                "ANSWER": "不会。Filo 会排除服务器所有者、拥有“管理员”或“管理服务器”权限的成员、身份组与 Filo 同级或更高的成员，以及任何由您授予 Filo 免受处罚权限的人"
+            },
+            "EDITED": {
+                "QUESTION": "如果有人事后编辑消息怎么办？",
+                "ANSWER": "Filo 会再次检查。编辑过的消息与新消息经过同样的过滤器"
+            },
+            "PERMISSIONS": {
+                "QUESTION": "Filo 需要哪些权限？",
+                "ANSWER": "查看频道、发送消息、嵌入链接和管理消息。如果您选择踢出、禁言或封禁，Filo 还需要相应的权限"
+            },
+            "WARNINGS": {
+                "QUESTION": "警告有什么用？",
+                "ANSWER": "警告会累积。使用“自动调节”后，当成员达到您设定的警告次数时，Filo 会给予更重的处罚"
+            }
+        },
+        "ANTI_SPAM": {
+            "HOW_IT_WORKS": "当有人反复发送同一条消息，或连续发送大量消息时，Filo 会及时发现，并在频道被刷屏之前加以阻止。",
+            "STEPS": {
+                "ENABLE": "用 <code>/anti-spam enable</code> <strong>启用</strong>",
+                "LIMIT": "用 <code>/anti-spam duplicates</code> <strong>设置</strong>相同消息的<strong>上限</strong>",
+                "ACTION": "用 <code>/anti-spam action</code> <strong>选择 Filo 的处理方式</strong>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "相同的消息",
+                    "DESCRIPTION": "Filo 会在 5 秒内出现<strong>第四条相同消息</strong>时采取行动。您可以设置 2 到 60 之间的任意数字。"
+                },
+                "FLOOD": {
+                    "TITLE": "连续的消息",
+                    "DESCRIPTION": "即使每条内容都不同，5 秒内出现<strong>五条消息</strong>时也会采取行动。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "今晚有人一起玩游戏吗？",
+                "BEFORE": "我的个人资料里有免费礼物！！<br>我的个人资料里有免费礼物！！<br>我的个人资料里有免费礼物！！",
+                "LAST": "我的个人资料里有免费礼物！！",
+                "REASON": "您发送的消息与之前的消息非常相似。"
+            }
+        },
+        "ANTI_INVITES": {
+            "HOW_IT_WORKS": "Filo 会找出成员所发内容中其他服务器的邀请并将其移除，这样就没有人能利用您的社区为自己打广告。",
+            "STEPS": {
+                "ENABLE": "用 <code>/anti-invites enable</code> <strong>启用</strong>",
+                "ACTION": "用 <code>/anti-invites action</code> <strong>选择 Filo 的处理方式</strong>",
+                "ALLOW": "用 <code>/anti-invites guild</code> <strong>允许友好服务器</strong>"
+            },
+            "OPTIONS": {
+                "SERVERS": {
+                    "TITLE": "允许的服务器",
+                    "DESCRIPTION": "最多可添加 <strong>100 个服务器</strong>，它们的邀请可以分享。您自己服务器的邀请始终允许。"
+                },
+                "OFFICIAL": {
+                    "TITLE": "官方服务器",
+                    "DESCRIPTION": "<strong>默认</strong>允许 Discord 官方服务器和 Filo 服务器的邀请。您可以更改。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "你们看到新活动了吗？",
+                "INVITE": "来我的服务器吧，这里更好玩！ <a>discord.gg/example</a>",
+                "REASON": "您发送的消息包含一个服务器邀请。"
+            },
+            "QUESTIONS": {
+                "LINKS": {
+                    "QUESTION": "它能识别哪些邀请？",
+                    "ANSWER": "以 discord.gg、discord.com/invite 和 discordapp.com/invite 开头的邀请"
+                }
+            }
+        },
+        "ANTI_BAD_WORDS": {
+            "HOW_IT_WORKS": "Filo 会将每条消息与您的词语列表进行比对，发现匹配时就采取行动，无需有人逐条阅读，也能让对话保持尊重。",
+            "STEPS": {
+                "ENABLE": "用 <code>/anti-bad-words enable</code> <strong>启用</strong>",
+                "WORDS": "用 <code>/anti-bad-words word</code> <strong>添加您的词语</strong>",
+                "ACTION": "用 <code>/anti-bad-words action</code> <strong>选择 Filo 的处理方式</strong>"
+            },
+            "OPTIONS": {
+                "WORDS": {
+                    "TITLE": "您自己的列表",
+                    "DESCRIPTION": "自带一份<strong>英文词语</strong>列表供您起步。您可以随意添加或移除，最多 100 个。"
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "强力过滤器",
+                    "DESCRIPTION": "能找出<strong>藏在其他词语中</strong>的词语。它能拦截更多内容，但也更容易误判。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "我觉得对面那队打得更好",
+                "INSULT": "闭嘴，你这个******",
+                "REASON": "您发送的消息包含不当词语。"
+            },
+            "QUESTIONS": {
+                "LANGUAGES": {
+                    "QUESTION": "支持其他语言吗？",
+                    "ANSWER": "支持。自带的列表是英文的，但您可以添加任何语言的词语"
+                }
+            }
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "HOW_IT_WORKS": "除了您允许的链接之外，Filo 会移除指向其他网站的链接。成员可以把别人带到哪里，由您决定。",
+            "STEPS": {
+                "ENABLE": "用 <code>/anti-external-links enable</code> <strong>启用</strong>",
+                "ALLOW": "用 <code>/anti-external-links link</code> <strong>允许您信任的网站</strong>",
+                "ACTION": "用 <code>/anti-external-links action</code> <strong>选择 Filo 的处理方式</strong>"
+            },
+            "OPTIONS": {
+                "LINKS": {
+                    "TITLE": "允许的链接",
+                    "DESCRIPTION": "最多 <strong>100 个链接</strong>。您可以允许整个网站、网站的一部分或单个页面。"
+                },
+                "OFFICIAL": {
+                    "TITLE": "Discord 和 Filo 的链接",
+                    "DESCRIPTION": "<strong>默认</strong>允许。您可以更改。"
+                }
+            },
+            "SCENE": {
+                "LINK": "便宜账号在这里： <a>https://shop.example</a>",
+                "REASON": "您发送的消息包含一个链接。",
+                "ALLOWED": "我是在 <a>https://docs.filo.gg</a> 找到的"
+            },
+            "QUESTIONS": {
+                "SCAM": {
+                    "QUESTION": "它与“反诈骗链接”有什么区别？",
+                    "ANSWER": "此功能会移除所有您未允许的链接。“反诈骗链接”只移除已知的诈骗链接，其余的都会放行"
+                }
+            }
+        },
+        "ANTI_SCAM_LINKS": {
+            "HOW_IT_WORKS": "Filo 会将每条消息中的链接与已知诈骗网站列表进行比对，在有人上当之前移除危险链接。",
+            "STEPS": {
+                "ENABLE": "用 <code>/anti-scam-links enable</code> <strong>启用</strong>",
+                "ACTION": "用 <code>/anti-scam-links action</code> <strong>选择 Filo 的处理方式</strong>",
+                "AGGRESSIVE": "<strong>想要更多保护？</strong>启用 <code>/anti-scam-links aggressive-filter</code>"
+            },
+            "OPTIONS": {
+                "LIST": {
+                    "TITLE": "始终保持最新",
+                    "DESCRIPTION": "诈骗网站列表<strong>每小时</strong>更新一次，无需您自己维护。"
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "强力过滤器",
+                    "DESCRIPTION": "还会移除<strong>模仿知名名称</strong>的网址，也更容易误判。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "有人试过新的更新吗？",
+                "LINK": "人人都有免费 Nitro！ <a>https://free-gift.example</a>",
+                "REASON": "您发送的消息包含一个诈骗链接。"
+            }
+        },
+        "ANTI_MASS_MENTIONS": {
+            "HOW_IT_WORKS": "Filo 会统计一条消息中提及的成员数量，过多时就采取行动，这样就没有人能一次打扰半个服务器。",
+            "STEPS": {
+                "ENABLE": "用 <code>/anti-mass-mentions enable</code> <strong>启用</strong>",
+                "LIMIT": "用 <code>/anti-mass-mentions threshold</code> <strong>设置上限</strong>",
+                "ACTION": "用 <code>/anti-mass-mentions action</code> <strong>选择 Filo 的处理方式</strong>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "每条消息的提及数",
+                    "DESCRIPTION": "一次最多可提及 <strong>3 名成员</strong>。您可以设置 2 到 60 之间的任意数字。"
+                },
+                "COUNT": {
+                    "TITLE": "哪些不计入",
+                    "DESCRIPTION": "提及<strong>自己、机器人或 Filo</strong> 不计入上限。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "<mark>@noa</mark> 你来吗？",
+                "MENTIONS": "<mark>@luna</mark> <mark>@noa</mark> <mark>@leo</mark> <mark>@mia</mark> 快看这个！！",
+                "REASON": "您发送的消息包含过多提及。"
+            }
+        },
+        "ANTI_REPEATED_TEXT": {
+            "HOW_IT_WORKS": "Filo 能识别那些只为占地方而反复重复相同词语的消息，并将其从对话中移除。",
+            "STEPS": {
+                "ENABLE": "用 <code>/anti-repeated-text enable</code> <strong>启用</strong>",
+                "ACTION": "用 <code>/anti-repeated-text action</code> <strong>选择 Filo 的处理方式</strong>",
+                "ALLOW": "用 <code>/anti-repeated-text channel</code> <strong>排除</strong>玩笑<strong>频道</strong>"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "仅检查长消息",
+                    "DESCRIPTION": "检查<strong>超过 7 个词</strong>且几乎全部重复的消息。“哈哈哈”永远不会有问题。"
+                }
+            },
+            "SCENE": {
+                "HELLO": "哈哈哈，太棒了",
+                "REPEATED": "你好 你好 你好 你好 你好 你好 你好 你好 你好 你好",
+                "REASON": "您发送的消息包含重复文本。"
+            },
+            "QUESTIONS": {
+                "SPAM": {
+                    "QUESTION": "它与“反垃圾邮件”有什么区别？",
+                    "ANSWER": "“反重复文本”检查单条消息的内容，“反垃圾邮件”检查连续的多条消息"
+                }
+            }
+        },
+        "ANTI_EVASION": {
+            "HOW_IT_WORKS": "有些成员会在被禁言期间离开服务器，再若无其事地回来。Filo 会发现他们离开并将其封禁。",
+            "STEPS": {
+                "ENABLE": "用 <code>/anti-evasion enable</code> <strong>启用</strong>",
+                "ACTION": "用 <code>/anti-evasion action</code> <strong>选择封禁方式</strong>：限时或永久",
+                "REST": "<strong>就这么简单。</strong>每当被禁言的成员离开时，剩下的都交给 Filo"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "封禁时长",
+                    "DESCRIPTION": "默认为 <strong>24 小时</strong>。您可以选择其他时长或设为永久。"
+                },
+                "RECORD": {
+                    "TITLE": "一切都有记录",
+                    "DESCRIPTION": "与 Filo 的其他处罚一样，封禁也有<strong>自己的案例</strong>和原因。"
+                }
+            },
+            "SCENE": {
+                "REASON": "该用户为了规避生效中的处罚而离开了服务器。"
+            },
+            "QUESTIONS": {
+                "WHO": {
+                    "QUESTION": "会封禁所有离开的人吗？",
+                    "ANSWER": "不会，只封禁离开时正被 Filo 禁言的成员。其他人可以自由离开和返回"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo 需要哪些权限？",
+                    "ANSWER": "封禁成员"
+                }
+            },
+            "ACTIONS": {
+                "TITLE": "Filo 会做什么",
+                "DESCRIPTION": "选择如何处理在禁言期间离开的人",
+                "CHOICES": {
+                    "TEMPBAN": "限时封禁",
+                    "BAN": "永久封禁"
+                }
+            }
+        },
+        "WELCOMES": {
+            "HOW_IT_WORKS": "当有人加入时，Filo 会在您选择的频道中，用您写的消息向其问好。",
+            "STEPS": {
+                "ENABLE": "用 <code>/welcomes enable module:Welcome message</code> <strong>启用</strong>",
+                "CHANNEL": "用 <code>/welcomes channel</code> <strong>选择频道</strong>",
+                "MESSAGE": "用 <code>/welcomes message</code> <strong>撰写您的消息</strong>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "属于您自己的消息",
+                    "DESCRIPTION": "超过 <strong>40 个变量</strong>会自动填充，例如 <code>&#123;&#123;user.tag&#125;&#125;</code> 或 <code>&#123;&#123;server.members&#125;&#125;</code>。"
+                },
+                "TYPE": {
+                    "TITLE": "普通或带边框",
+                    "DESCRIPTION": "可以作为普通消息发送，也可以作为<strong>嵌入消息</strong>以您选择的颜色发送。"
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "欢迎 <mark>@noa</mark> 来到 <strong>Stargazers</strong> 服务器！ 😉<br>有了你，我们现在共有 <strong>1,284</strong> 名成员！ 🎉",
+                "REPLY": "嗨，noa！很高兴你来了 👋"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "我必须自己写消息吗？",
+                    "ANSWER": "不必。Filo 自带一条英文消息，您可以随时更改"
+                },
+                "ROLE": {
+                    "QUESTION": "它还能分配身份组吗？",
+                    "ANSWER": "可以。使用“欢迎角色”，Filo 会为每个加入的人分配一个身份组"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo 需要哪些权限？",
+                    "ANSWER": "在您选择的频道中需要查看频道和发送消息权限；如果是嵌入消息，还需要嵌入链接权限"
+                }
+            }
+        },
+        "WELCOMES_ROLE": {
+            "HOW_IT_WORKS": "新成员一加入，Filo 就会为其分配一个身份组，无需等待任何人就能看到自己的频道。",
+            "STEPS": {
+                "ENABLE": "用 <code>/welcomes enable module:Welcome role</code> <strong>启用</strong>",
+                "ROLE": "用 <code>/welcomes role</code> <strong>选择身份组</strong>",
+                "ORDER": "在服务器设置中<strong>将 Filo 的身份组置于其上</strong>"
+            },
+            "OPTIONS": {
+                "ROLE": {
+                    "TITLE": "您想要的身份组",
+                    "DESCRIPTION": "任何<strong>低于 Filo</strong> 的身份组都可以，@everyone 和由其他应用管理的除外。"
+                },
+                "TOGETHER": {
+                    "TITLE": "有没有消息都行",
+                    "DESCRIPTION": "身份组和欢迎消息<strong>分别</strong>启用。可以只用其中一个，也可以两个都用。"
+                }
+            },
+            "SCENE": {
+                "ROLE": "探索者"
+            },
+            "QUESTIONS": {
+                "FAILS": {
+                    "QUESTION": "为什么 Filo 没有分配身份组？",
+                    "ANSWER": "请检查 Filo 是否拥有“管理身份组”权限，以及它的身份组是否高于您要分配的身份组"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo 需要哪些权限？",
+                    "ANSWER": "管理身份组"
+                }
+            }
+        },
+        "FAREWELLS": {
+            "HOW_IT_WORKS": "当有人离开时，Filo 会在您选择的频道中道别，让社区知道，没有人会悄无声息地离开。",
+            "STEPS": {
+                "ENABLE": "用 <code>/farewells enable</code> <strong>启用</strong>",
+                "CHANNEL": "用 <code>/farewells channel</code> <strong>选择频道</strong>",
+                "MESSAGE": "用 <code>/farewells message</code> <strong>撰写您的消息</strong>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "属于您自己的消息",
+                    "DESCRIPTION": "超过 <strong>40 个变量</strong>会自动填充，例如 <code>&#123;&#123;user.tag&#125;&#125;</code> 或 <code>&#123;&#123;server.members&#125;&#125;</code>。"
+                },
+                "TYPE": {
+                    "TITLE": "普通或带边框",
+                    "DESCRIPTION": "可以作为普通消息发送，也可以作为<strong>嵌入消息</strong>以您选择的颜色发送。"
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "再见，<strong>leo</strong>！ 😧<br>我们期待你重返 <strong>Stargazers</strong>。 👋",
+                "REPLY": "我们会想你的，leo！"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "我必须自己写消息吗？",
+                    "ANSWER": "不必。Filo 自带一条英文消息，您可以随时更改"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo 需要哪些权限？",
+                    "ANSWER": "在您选择的频道中需要查看频道和发送消息权限；如果是嵌入消息，还需要嵌入链接权限"
+                }
+            }
+        },
+        "MEMBER_COUNTER": {
+            "HOW_IT_WORKS": "Filo 会把成员数写进一个所有人都能看到的语音频道的名称里，并随着人员进出而更新。",
+            "STEPS": {
+                "ENABLE": "用 <code>/member-counter enable</code> <strong>启用</strong>",
+                "CHANNEL": "用 <code>/member-counter channel</code> <strong>选择语音频道</strong>",
+                "NAME": "用 <code>/member-counter name</code> <strong>更改文本</strong>"
+            },
+            "OPTIONS": {
+                "NAME": {
+                    "TITLE": "您想要的文本",
+                    "DESCRIPTION": "最多 <strong>100 个字符</strong>。在要显示数字的位置写上 <code>&#123;&#123;members&#125;&#125;</code>。"
+                },
+                "NICKNAME": {
+                    "TITLE": "也可以放在 Filo 的昵称里",
+                    "DESCRIPTION": "计数器可以显示在 <strong>Filo 的昵称</strong>中，使用自己的文本，最多 32 个字符。"
+                }
+            },
+            "SCENE": {
+                "COUNTER": "👥 成员：1,284"
+            },
+            "QUESTIONS": {
+                "DELAY": {
+                    "QUESTION": "为什么数字没有立即变化？",
+                    "ANSWER": "Filo 最快每 15 分钟更新一次"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo 需要哪些权限？",
+                    "ANSWER": "查看频道、连接和管理频道；如果使用昵称，还需要更改昵称"
+                }
+            }
+        },
+        "LOGGING": {
+            "HOW_IT_WORKS": "Filo 会把您服务器上发生的事记录在私密频道中，让您的团队知道什么时候发生了什么变化。",
+            "STEPS": {
+                "ENABLE": "用 <code>/logging enable</code> <strong>启用</strong>",
+                "EVENTS": "用 <code>/logging events</code> <strong>选择记录内容</strong>",
+                "CHANNEL": "用 <code>/logging channel</code> <strong>选择记录位置</strong>"
+            },
+            "OPTIONS": {
+                "EVENTS": {
+                    "TITLE": "25 种事件",
+                    "DESCRIPTION": "从编辑消息到新建身份组，<strong>只启用您需要的</strong>。"
+                },
+                "CHANNELS": {
+                    "TITLE": "各归其位",
+                    "DESCRIPTION": "可以把所有内容发送到一个频道，也可以<strong>让每种事件都有自己的频道</strong>。"
+                }
+            },
+            "SCENE": {
+                "MESSAGE_LOG": "消息记录",
+                "DELETED": "已删除的消息。",
+                "TEXT": "忘了我刚才说的吧",
+                "MEMBER_LOG": "成员记录",
+                "JOINED": "加入的成员。"
+            },
+            "QUESTIONS": {
+                "PRIVATE": {
+                    "QUESTION": "谁能看到记录？",
+                    "ANSWER": "能看到该频道的人。我们建议使用只有您的团队才能打开的频道"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Filo 需要哪些权限？",
+                    "ANSWER": "管理 Webhooks，因为 Filo 就是通过它在频道中写入内容的"
+                }
+            },
+            "KINDS": {
+                "TITLE": "可以记录什么",
+                "DESCRIPTION": "以下任何一项的变化",
+                "CHOICES": {
+                    "MESSAGES": "消息",
+                    "MEMBERS": "成员",
+                    "CHANNELS": "频道",
+                    "ROLES": "身份组",
+                    "SANCTIONS": "处罚",
+                    "BANS": "封禁",
+                    "INVITES": "邀请",
+                    "THREADS": "子区",
+                    "STAGES": "讲堂"
+                }
+            }
+        },
+        "REPORTS": {
+            "HOW_IT_WORKS": "成员可以直接从 Discord 的菜单中举报消息或其他成员，举报会送达一个私密频道，由您的团队审核。",
+            "STEPS": {
+                "ENABLE": "用 <code>/setup</code> <strong>打开设置</strong>，然后进入 Community modules → Reports",
+                "CHANNEL": "<strong>选择</strong>接收举报的<strong>频道</strong>",
+                "REVIEW": "用按钮<strong>逐一审核</strong>：批准、拒绝或忽略"
+            },
+            "OPTIONS": {
+                "SEPARATE": {
+                    "TITLE": "消息和成员",
+                    "DESCRIPTION": "每种举报都有<strong>自己的设置</strong>和自己的频道。"
+                },
+                "NOTIFY": {
+                    "TITLE": "通知您的团队",
+                    "DESCRIPTION": "收到举报时，最多可提及 <strong>5 个身份组</strong>。"
+                },
+                "DETAIL": {
+                    "TITLE": "更优质的举报",
+                    "DESCRIPTION": "设置原因需要多长，并<strong>要求</strong>用链接<strong>提供证据</strong>。"
+                }
+            },
+            "SCENE": {
+                "INSULT": "这里没人欢迎你，走开",
+                "REPLY": "回复",
+                "CHANNEL": "举报，您团队的私密频道",
+                "TITLE": "举报记录",
+                "PENDING": "待处理。",
+                "REASON": "一直在辱骂 noa。"
+            },
+            "QUESTIONS": {
+                "ABUSE": {
+                    "QUESTION": "如果有人提交过多举报怎么办？",
+                    "ANSWER": "每次举报之间需要等待一分钟，而且“忽略”按钮会给该成员分配您所选的身份组，使其无法再举报"
+                },
+                "ANSWER": {
+                    "QUESTION": "成员会知道处理结果吗？",
+                    "ANSWER": "如果您愿意，在您批准或拒绝举报时，Filo 会给该成员发送私信"
+                }
+            }
+        },
+        "MULTI_LANGUAGE": {
+            "HOW_IT_WORKS": "选择您服务器的语言，Filo 会在其撰写的所有内容中使用该语言：回复、处罚、记录和举报。",
+            "STEPS": {
+                "ENABLE": "用 <code>/setup</code> <strong>打开设置</strong>",
+                "MENU": "<strong>进入</strong> Community modules → Language",
+                "CHOOSE": "<strong>选择语言</strong>，Filo 就会开始使用"
+            },
+            "OPTIONS": {
+                "SERVER": {
+                    "TITLE": "整个服务器统一一种语言",
+                    "DESCRIPTION": "所有人看到的 Filo 都使用<strong>同一种语言</strong>，包括您的记录和举报。"
+                },
+                "BACK": {
+                    "TITLE": "随时更改",
+                    "DESCRIPTION": "您可以随时切换回默认语言<strong>英语</strong>。"
+                }
+            },
+            "QUESTIONS": {
+                "MISSING": {
+                    "QUESTION": "如果没有我的语言，或翻译不完整怎么办？",
+                    "ANSWER": "您可以在 filo.gg/translate 帮助翻译 Filo"
+                },
+                "OWN": {
+                    "QUESTION": "会改变我写的消息吗？",
+                    "ANSWER": "不会。您的欢迎和告别消息会保持原样"
+                }
+            },
+            "LANGUAGES": {
+                "TITLE": "可用语言",
+                "DESCRIPTION": "Filo 在 Discord 上会说这些语言"
             }
         }
     },

@@ -550,6 +550,81 @@
             "DESCRIPTION": "Haben Sie eine Frage, eine Idee oder einen Vorschlag zu Filo? Schreiben Sie dem Team oder schauen Sie für eine schnelle Antwort auf unserem Discord-Server vorbei.",
             "ABSTRACT": "Nehmen Sie Kontakt mit dem Filo-Team auf: Senden Sie uns eine Nachricht oder treten Sie unserem Discord-Server bei, um schnelle Hilfe für Ihre Community zu erhalten.",
             "KEYWORDS": "filo kontakt, filo support, filo bot hilfe, discord bot support, filo discord server, filo e-mail, moderations bot kontakt"
+        },
+        "ANTI_SPAM": {
+            "DESCRIPTION": "Filo erkennt, wenn jemand immer wieder dieselbe Nachricht oder viele Nachrichten hintereinander sendet, und stoppt das, bevor der Kanal überläuft.",
+            "ABSTRACT": "Verhindern Sie, dass Spam die Aktivitäten in Ihrer Community stört. Genießen Sie ein saubereres, angenehmeres Community-Erlebnis.",
+            "KEYWORDS": "filo anti spam, discord anti spam, anti spam bot, spam auf discord stoppen, wiederholte nachrichten, discord moderations bot"
+        },
+        "ANTI_INVITES": {
+            "DESCRIPTION": "Filo findet Einladungen zu anderen Servern in dem, was Ihre Mitglieder schreiben, und entfernt sie, damit niemand in Ihrer Community für die eigene wirbt.",
+            "ABSTRACT": "Schützen Sie Ihre Community vor unerwünschten Einladungen. Halten Sie Ihre Community fokussiert und sicher, indem Sie das Teilen von nicht autorisierten Einladungen verhindern.",
+            "KEYWORDS": "filo anti einladungen, discord anti einladungen, discord einladungen blockieren, anti werbung bot, einladungsfilter, discord moderations bot"
+        },
+        "ANTI_BAD_WORDS": {
+            "DESCRIPTION": "Filo vergleicht jede Nachricht mit Ihrer Wortliste und greift ein, wenn ein Wort daraus vorkommt. So bleiben Gespräche respektvoll, ohne dass jemand alles mitlesen muss.",
+            "ABSTRACT": "Sorgen Sie für ein sauberes und respektvolles Umfeld in Ihrer Community. Automatisches Filtern und Blockieren unangemessener Sprache zur Förderung eines freundlichen und sicheren Umfelds.",
+            "KEYWORDS": "filo anti schlechte worte, discord wortfilter, schimpfwort filter bot, wörter auf discord blockieren, beleidigungsfilter, discord moderations bot"
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "DESCRIPTION": "Filo entfernt Links zu anderen Websites, außer denen, die Sie erlauben. Sie entscheiden, wohin Ihre Mitglieder andere schicken dürfen.",
+            "ABSTRACT": "Schützen Sie Ihre Gemeinschaft vor unerwünschten externen Links. Pflegen Sie eine sichere und konzentrierte Community-Umgebung.",
+            "KEYWORDS": "filo anti externe links, links auf discord blockieren, discord linkfilter, anti link bot, erlaubte links, discord moderations bot"
+        },
+        "ANTI_SCAM_LINKS": {
+            "DESCRIPTION": "Filo vergleicht die Links in jeder Nachricht mit einer Liste bekannter Betrugsseiten und entfernt die gefährlichen, bevor jemand darauf hereinfällt.",
+            "ABSTRACT": "Schützen Sie Ihre Community vor potenziellen Betrügereien und betrügerischen Links. Halten Sie Ihre Community sicher und geschützt.",
+            "KEYWORDS": "filo anti betrugs links, discord betrugslinks, anti phishing bot, betrug auf discord blockieren, falsche nitro links, discord sicherheits bot"
+        },
+        "ANTI_MASS_MENTIONS": {
+            "DESCRIPTION": "Filo zählt die in einer Nachricht erwähnten Mitglieder und greift ein, wenn es zu viele sind, damit niemand den halben Server auf einmal stört.",
+            "ABSTRACT": "Schützen Sie Ihre Community vor übermäßigen Erwähnungen und Störungen. Genießen Sie eine spamfreie und konzentrierte Community-Umgebung.",
+            "KEYWORDS": "filo anti massen erwähnungen, discord massenerwähnungen, erwähnungs spam, erwähnungen auf discord begrenzen, anti ping bot, discord moderations bot"
+        },
+        "ANTI_REPEATED_TEXT": {
+            "DESCRIPTION": "Filo erkennt Nachrichten, die immer wieder dieselben Wörter wiederholen, nur um Platz einzunehmen, und entfernt sie aus der Unterhaltung.",
+            "ABSTRACT": "Verabschieden Sie sich von sich wiederholenden und eintönigen Nachrichten. Sorgen Sie für ansprechendere und angenehmere Gespräche in Ihrer Gemeinschaft.",
+            "KEYWORDS": "filo anti wiederholungstext, wiederholter text auf discord, copypasta filter, text spam, discord textfilter, discord moderations bot"
+        },
+        "ANTI_EVASION": {
+            "DESCRIPTION": "Manche Mitglieder verlassen den Server, während sie stummgeschaltet sind, und kommen zurück, als wäre nichts gewesen. Filo bemerkt, wenn sie gehen, und bannt sie.",
+            "ABSTRACT": "Bleiben Sie störenden Nutzern einen Schritt voraus. Verstärken Sie die Abwehrmaßnahmen Ihrer Community gegen Regelverletzer, die versuchen, die Moderationsmaßnahmen zu umgehen.",
+            "KEYWORDS": "filo anti ausweichmanöver, discord stummschaltung umgehen, bann umgehen, server verlassen um strafe zu umgehen, discord strafen, discord moderations bot"
+        },
+        "WELCOMES": {
+            "DESCRIPTION": "Wenn jemand beitritt, begrüßt Filo die Person im Kanal Ihrer Wahl mit einer Nachricht, die Sie geschrieben haben.",
+            "ABSTRACT": "Schaffen Sie eine einladende Atmosphäre in Ihrer Gemeinschaft. Begrüßen Sie neue Mitglieder, zeigen Sie die Persönlichkeit Ihrer Gemeinschaft, und sorgen Sie dafür, dass sich jeder wie zu Hause fühlt.",
+            "KEYWORDS": "filo begrüßungen, discord willkommens bot, discord willkommensnachricht, neue mitglieder begrüßen, eigene willkommensnachricht, discord community bot"
+        },
+        "WELCOMES_ROLE": {
+            "DESCRIPTION": "Filo gibt jedem neuen Mitglied gleich beim Beitritt eine Rolle, damit es seine Kanäle sehen kann, ohne auf jemanden zu warten.",
+            "ABSTRACT": "Weisen Sie neuen Mitgliedern automatisch Rollen zu, damit sie sich in Ihrer Community sofort zu Hause fühlen.",
+            "KEYWORDS": "filo willkommensrolle, discord auto rolle, auto rolle bot, rolle für neue mitglieder, rolle beim beitritt, discord community bot"
+        },
+        "FAREWELLS": {
+            "DESCRIPTION": "Wenn jemand geht, verabschiedet sich Filo im Kanal Ihrer Wahl. So weiß die Community Bescheid und niemand geht unbemerkt.",
+            "ABSTRACT": "Schaffen Sie einen würdigen Abschied für ausscheidende Mitglieder. Verabschieden Sie sich von Mitgliedern, die Ihre Gemeinschaft verlassen, und halten Sie den Gemeinschaftsgeist lebendig.",
+            "KEYWORDS": "filo verabschiedungen, discord abschieds bot, discord abschiedsnachricht, nachricht beim verlassen, eigene abschiedsnachricht, discord community bot"
+        },
+        "MEMBER_COUNTER": {
+            "DESCRIPTION": "Filo schreibt die Zahl der Mitglieder in den Namen eines Sprachkanals, für alle sichtbar, und aktualisiert sie, wenn Leute kommen und gehen.",
+            "ABSTRACT": "Anzeige der Mitgliederzahlen in Echtzeit, um Meilensteine zu feiern und die Fortschritte Ihrer Gemeinschaft zu überwachen.",
+            "KEYWORDS": "filo mitgliederzähler, discord mitgliederzahl, mitgliederzähler bot, kanal mit mitgliederzahl, server statistiken, discord community bot"
+        },
+        "LOGGING": {
+            "DESCRIPTION": "Filo hält in einem privaten Kanal fest, was auf Ihrem Server passiert, damit Ihr Team nachsehen kann, was sich wann geändert hat.",
+            "ABSTRACT": "Behalten Sie den Überblick über die Aktivitäten Ihrer Gemeinschaft. Protokollieren Sie wichtige Ereignisse und Aktionen, um Transparenz und Verantwortlichkeit zu wahren.",
+            "KEYWORDS": "filo protokollierung, discord logging bot, discord audit log, protokoll gelöschter nachrichten, server logs, discord moderations bot"
+        },
+        "REPORTS": {
+            "DESCRIPTION": "Ihre Mitglieder melden eine Nachricht oder ein anderes Mitglied direkt über das Menü von Discord, und die Meldung landet in einem privaten Kanal, wo Ihr Team sie prüft.",
+            "ABSTRACT": "Verbessern Sie die Sicherheit und Transparenz Ihrer Community, indem Sie Ihren Nutzern die Möglichkeit geben, unangemessenes Verhalten zu melden.",
+            "KEYWORDS": "filo berichte, discord meldungs bot, mitglieder auf discord melden, nachrichten melden, moderationsteam, discord moderations bot"
+        },
+        "MULTI_LANGUAGE": {
+            "DESCRIPTION": "Wählen Sie die Sprache Ihres Servers, und Filo verwendet sie in allem, was Filo schreibt: Antworten, Strafen, Protokolle und Meldungen.",
+            "ABSTRACT": "Erleben Sie, wie schön es ist, Gemeinschaften aus verschiedenen Kulturen und Sprachen zusammenzubringen. Das ist nicht nur eine Funktion, sondern unsere Mission!",
+            "KEYWORDS": "filo sprachen, mehrsprachiger discord bot, discord bot auf spanisch, discord bot auf vietnamesisch, discord bot auf chinesisch, discord bot übersetzen"
         }
     },
     "PRIVACY_POLICY": {
@@ -1073,7 +1148,10 @@
         "MORE_FEATURES": "Weitere Funktionen",
         "RELATED": {
             "TITLE": "Verwandte Schutzfunktionen",
-            "LABEL": "Verwandte Funktionen"
+            "LABEL": "Verwandte Funktionen",
+            "DESCRIPTION": "Weitere Funktionen von Filo, die Ihre Community zusammen mit dieser schützen",
+            "COMMUNITY_TITLE": "Passt gut zu",
+            "COMMUNITY_DESCRIPTION": "Weitere Funktionen von Filo, die Ihnen helfen, Ihre Community zu führen"
         },
         "GALLERY": {
             "TITLE": "So sieht es aus",
@@ -1086,6 +1164,552 @@
                 "INVITE": "<strong>Laden Sie Filo</strong> in Ihre Community ein und folgen Sie den Schritten.",
                 "FILTERS": "<strong>Wählen Sie die Filter</strong>, die zu Ihren Regeln passen.",
                 "SETTINGS": "<strong>Passen Sie die Einstellungen an</strong>, wann immer sich Ihre Community verändert."
+            }
+        },
+        "SCENE": {
+            "LABEL": "Beispiel für diese Funktion auf Discord",
+            "EXAMPLE": "Beispiel",
+            "DELETED": "Nachricht von Filo gelöscht",
+            "APPROVE": "Annehmen",
+            "DENY": "Ablehnen",
+            "IGNORE": "Ignorieren",
+            "CASE_ID": "Fall-ID",
+            "REASON": "Grund",
+            "EVENT": "Ausgelöstes Ereignis",
+            "AUTHOR": "Autor",
+            "CHANNEL": "Kanal",
+            "MESSAGE": "Nachricht",
+            "MEMBER": "Mitglied",
+            "STATUS": "Status",
+            "SANCTIONS": {
+                "WARN": "<strong>kai</strong> wurde auf dem Server verwarnt.",
+                "MUTE": "<strong>kai</strong> wurde auf dem Server stummgeschaltet.",
+                "BAN": "<strong>kai</strong> wurde vorübergehend vom Server gebannt."
+            },
+            "KAI_LEFT": "<strong>kai</strong> hat den Server verlassen",
+            "LEO_LEFT": "<strong>leo</strong> hat den Server verlassen",
+            "NOA_JOINED": "<strong>noa</strong> ist dem Server beigetreten",
+            "CHANNELS": {
+                "GENERAL": "allgemein",
+                "WELCOME": "willkommen",
+                "LOGS": "protokolle",
+                "EVENTS": "events",
+                "LOUNGE": "Lounge"
+            }
+        },
+        "OPTIONS": {
+            "TITLE": "An Ihre Community anpassen",
+            "DESCRIPTION": "Alles lässt sich auf Discord mit Befehlen ändern",
+            "DEFAULT": "Standard",
+            "EXCEPTIONS": {
+                "TITLE": "Ausgenommene Kanäle und Rollen",
+                "DESCRIPTION": "Wählen Sie bis zu <strong>100 Kanäle</strong> und <strong>100 Rollen</strong>, die dieser Filter nicht prüft."
+            }
+        },
+        "ACTIONS": {
+            "TITLE": "Was Filo unternimmt",
+            "DESCRIPTION": "Wählen Sie, was mit jemandem passiert, der gegen die Regel verstößt",
+            "CHOICES": {
+                "DELETE": "Nachricht löschen",
+                "WARN": "Verwarnen",
+                "DELETE_WARN": "Löschen und verwarnen",
+                "KICK": "Kicken",
+                "MUTE": "Stummschalten",
+                "TEMPMUTE": "Zeitweise stummschalten",
+                "SOFTBAN": "Softban",
+                "TEMPBAN": "Zeitweise bannen",
+                "BAN": "Bannen"
+            }
+        },
+        "QUESTIONS": {
+            "EXEMPT": {
+                "QUESTION": "Betrifft das auch Moderatoren?",
+                "ANSWER": "Nein. Filo nimmt den Serverbesitzer aus, Mitglieder mit der Berechtigung Administrator oder Server verwalten, Mitglieder, deren Rolle auf gleicher Höhe wie die von Filo oder darüber liegt, und alle, denen Sie Filos Berechtigung zum Umgehen von Strafen geben"
+            },
+            "EDITED": {
+                "QUESTION": "Was ist, wenn jemand eine Nachricht nachträglich bearbeitet?",
+                "ANSWER": "Filo prüft sie erneut. Eine bearbeitete Nachricht durchläuft denselben Filter wie eine neue"
+            },
+            "PERMISSIONS": {
+                "QUESTION": "Welche Berechtigungen braucht Filo?",
+                "ANSWER": "Kanal anzeigen, Nachrichten senden, Links einbetten und Nachrichten verwalten. Wenn Sie Kicken, Stummschalten oder Bannen wählen, braucht Filo auch die Berechtigung dafür"
+            },
+            "WARNINGS": {
+                "QUESTION": "Wofür sind die Verwarnungen da?",
+                "ANSWER": "Sie summieren sich. Mit der Funktion „Automatische Moderation“ verhängt Filo eine härtere Strafe, sobald ein Mitglied die von Ihnen gewählte Anzahl an Verwarnungen erreicht"
+            }
+        },
+        "ANTI_SPAM": {
+            "HOW_IT_WORKS": "Filo erkennt, wenn jemand immer wieder dieselbe Nachricht oder viele Nachrichten hintereinander sendet, und stoppt das, bevor der Kanal überläuft.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/anti-spam enable</code>",
+                "LIMIT": "<strong>Legen Sie das Limit</strong> für identische Nachrichten fest mit <code>/anti-spam duplicates</code>",
+                "ACTION": "<strong>Wählen Sie, was Filo unternimmt</strong>, mit <code>/anti-spam action</code>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "Identische Nachrichten",
+                    "DESCRIPTION": "Filo greift bei der <strong>vierten identischen Nachricht</strong> innerhalb von 5 Sekunden ein. Sie können jede Zahl von 2 bis 60 festlegen."
+                },
+                "FLOOD": {
+                    "TITLE": "Nachrichten hintereinander",
+                    "DESCRIPTION": "Filo greift auch bei <strong>fünf Nachrichten</strong> innerhalb von 5 Sekunden ein, selbst wenn jede anders ist."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Hat heute Abend jemand Lust auf eine Runde?",
+                "BEFORE": "Gratis-Geschenke in meinem Profil!!<br>Gratis-Geschenke in meinem Profil!!<br>Gratis-Geschenke in meinem Profil!!",
+                "LAST": "Gratis-Geschenke in meinem Profil!!",
+                "REASON": "Die von dir gesendete Nachricht ist den vorherigen sehr ähnlich."
+            }
+        },
+        "ANTI_INVITES": {
+            "HOW_IT_WORKS": "Filo findet Einladungen zu anderen Servern in dem, was Ihre Mitglieder schreiben, und entfernt sie, damit niemand in Ihrer Community für die eigene wirbt.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/anti-invites enable</code>",
+                "ACTION": "<strong>Wählen Sie, was Filo unternimmt</strong>, mit <code>/anti-invites action</code>",
+                "ALLOW": "<strong>Erlauben Sie befreundete Server</strong> mit <code>/anti-invites guild</code>"
+            },
+            "OPTIONS": {
+                "SERVERS": {
+                    "TITLE": "Erlaubte Server",
+                    "DESCRIPTION": "Fügen Sie bis zu <strong>100 Server</strong> hinzu, deren Einladungen geteilt werden dürfen. Einladungen zu Ihrem eigenen Server sind immer erlaubt."
+                },
+                "OFFICIAL": {
+                    "TITLE": "Offizielle Server",
+                    "DESCRIPTION": "Einladungen zu den offiziellen Servern von Discord und zu denen von Filo sind <strong>standardmäßig</strong> erlaubt. Sie können das ändern."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Habt ihr das neue Event gesehen?",
+                "INVITE": "Kommt auf meinen Server, der ist besser! <a>discord.gg/example</a>",
+                "REASON": "Die von dir gesendete Nachricht enthält eine Server-Einladung."
+            },
+            "QUESTIONS": {
+                "LINKS": {
+                    "QUESTION": "Welche Einladungen erkennt Filo?",
+                    "ANSWER": "Alle, die mit discord.gg, discord.com/invite und discordapp.com/invite beginnen"
+                }
+            }
+        },
+        "ANTI_BAD_WORDS": {
+            "HOW_IT_WORKS": "Filo vergleicht jede Nachricht mit Ihrer Wortliste und greift ein, wenn ein Wort daraus vorkommt. So bleiben Gespräche respektvoll, ohne dass jemand alles mitlesen muss.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/anti-bad-words enable</code>",
+                "WORDS": "<strong>Fügen Sie Ihre Wörter hinzu</strong> mit <code>/anti-bad-words word</code>",
+                "ACTION": "<strong>Wählen Sie, was Filo unternimmt</strong>, mit <code>/anti-bad-words action</code>"
+            },
+            "OPTIONS": {
+                "WORDS": {
+                    "TITLE": "Ihre eigene Liste",
+                    "DESCRIPTION": "Für den Anfang ist eine Liste mit <strong>englischen Wörtern</strong> dabei. Fügen Sie hinzu oder entfernen Sie, was Sie möchten, bis zu 100."
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "Aggressiver Filter",
+                    "DESCRIPTION": "Findet Wörter, die <strong>in anderen versteckt</strong> sind. Er erwischt mehr, kann sich aber auch öfter irren."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Ich finde, das andere Team hat besser gespielt",
+                "INSULT": "Halt die Klappe, du ******",
+                "REASON": "Die von dir gesendete Nachricht enthält Schimpfwörter."
+            },
+            "QUESTIONS": {
+                "LANGUAGES": {
+                    "QUESTION": "Funktioniert das auch in anderen Sprachen?",
+                    "ANSWER": "Ja. Die mitgelieferte Liste ist auf Englisch, aber Sie können Wörter in jeder Sprache hinzufügen"
+                }
+            }
+        },
+        "ANTI_EXTERNAL_LINKS": {
+            "HOW_IT_WORKS": "Filo entfernt Links zu anderen Websites, außer denen, die Sie erlauben. Sie entscheiden, wohin Ihre Mitglieder andere schicken dürfen.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/anti-external-links enable</code>",
+                "ALLOW": "<strong>Erlauben Sie Websites, denen Sie vertrauen</strong>, mit <code>/anti-external-links link</code>",
+                "ACTION": "<strong>Wählen Sie, was Filo unternimmt</strong>, mit <code>/anti-external-links action</code>"
+            },
+            "OPTIONS": {
+                "LINKS": {
+                    "TITLE": "Erlaubte Links",
+                    "DESCRIPTION": "Bis zu <strong>100 Links</strong>. Sie können eine ganze Website, einen Teil davon oder eine einzelne Seite erlauben."
+                },
+                "OFFICIAL": {
+                    "TITLE": "Links von Discord und Filo",
+                    "DESCRIPTION": "Sie sind <strong>standardmäßig</strong> erlaubt. Sie können das ändern."
+                }
+            },
+            "SCENE": {
+                "LINK": "Günstige Accounts hier: <a>https://shop.example</a>",
+                "REASON": "Die von dir gesendete Nachricht enthält einen Link.",
+                "ALLOWED": "Ich habe es auf <a>https://docs.filo.gg</a> gefunden"
+            },
+            "QUESTIONS": {
+                "SCAM": {
+                    "QUESTION": "Was ist der Unterschied zu „Anti-Betrugs-Links“?",
+                    "ANSWER": "Diese Funktion entfernt jeden Link, den Sie nicht erlaubt haben. „Anti-Betrugs-Links“ entfernt nur bekannte Betrugslinks und lässt den Rest durch"
+                }
+            }
+        },
+        "ANTI_SCAM_LINKS": {
+            "HOW_IT_WORKS": "Filo vergleicht die Links in jeder Nachricht mit einer Liste bekannter Betrugsseiten und entfernt die gefährlichen, bevor jemand darauf hereinfällt.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/anti-scam-links enable</code>",
+                "ACTION": "<strong>Wählen Sie, was Filo unternimmt</strong>, mit <code>/anti-scam-links action</code>",
+                "AGGRESSIVE": "<strong>Mehr Schutz gewünscht?</strong> Schalten Sie <code>/anti-scam-links aggressive-filter</code> ein"
+            },
+            "OPTIONS": {
+                "LIST": {
+                    "TITLE": "Immer aktuell",
+                    "DESCRIPTION": "Die Liste der Betrugsseiten wird <strong>stündlich</strong> aktualisiert. Sie müssen sie nicht pflegen."
+                },
+                "AGGRESSIVE": {
+                    "TITLE": "Aggressiver Filter",
+                    "DESCRIPTION": "Entfernt auch Adressen, die <strong>bekannte Namen nachahmen</strong>. Er kann sich öfter irren."
+                }
+            },
+            "SCENE": {
+                "HELLO": "Hat schon jemand das neue Update ausprobiert?",
+                "LINK": "Gratis Nitro für alle! <a>https://free-gift.example</a>",
+                "REASON": "Die von dir gesendete Nachricht enthält einen Betrugslink."
+            }
+        },
+        "ANTI_MASS_MENTIONS": {
+            "HOW_IT_WORKS": "Filo zählt die in einer Nachricht erwähnten Mitglieder und greift ein, wenn es zu viele sind, damit niemand den halben Server auf einmal stört.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/anti-mass-mentions enable</code>",
+                "LIMIT": "<strong>Legen Sie das Limit fest</strong> mit <code>/anti-mass-mentions threshold</code>",
+                "ACTION": "<strong>Wählen Sie, was Filo unternimmt</strong>, mit <code>/anti-mass-mentions action</code>"
+            },
+            "OPTIONS": {
+                "LIMIT": {
+                    "TITLE": "Erwähnungen pro Nachricht",
+                    "DESCRIPTION": "Bis zu <strong>3 Mitglieder</strong> können gleichzeitig erwähnt werden. Sie können jede Zahl von 2 bis 60 festlegen."
+                },
+                "COUNT": {
+                    "TITLE": "Was nicht zählt",
+                    "DESCRIPTION": "Wer <strong>sich selbst, einen Bot oder Filo</strong> erwähnt, kommt dem Limit nicht näher."
+                }
+            },
+            "SCENE": {
+                "HELLO": "<mark>@noa</mark> kommst du?",
+                "MENTIONS": "<mark>@luna</mark> <mark>@noa</mark> <mark>@leo</mark> <mark>@mia</mark> schaut euch das an!!",
+                "REASON": "Die von dir gesendete Nachricht enthält zu viele Erwähnungen."
+            }
+        },
+        "ANTI_REPEATED_TEXT": {
+            "HOW_IT_WORKS": "Filo erkennt Nachrichten, die immer wieder dieselben Wörter wiederholen, nur um Platz einzunehmen, und entfernt sie aus der Unterhaltung.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/anti-repeated-text enable</code>",
+                "ACTION": "<strong>Wählen Sie, was Filo unternimmt</strong>, mit <code>/anti-repeated-text action</code>",
+                "ALLOW": "<strong>Nehmen Sie Spaßkanäle aus</strong> mit <code>/anti-repeated-text channel</code>"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "Nur lange Nachrichten",
+                    "DESCRIPTION": "Geprüft werden Nachrichten mit <strong>mehr als 7 Wörtern</strong>, in denen sich fast alle wiederholen. Ein „ha ha ha“ ist nie ein Problem."
+                }
+            },
+            "SCENE": {
+                "HELLO": "ha ha ha, das war super",
+                "REPEATED": "hallo hallo hallo hallo hallo hallo hallo hallo hallo hallo",
+                "REASON": "Die von dir gesendete Nachricht enthält wiederholten Text."
+            },
+            "QUESTIONS": {
+                "SPAM": {
+                    "QUESTION": "Was ist der Unterschied zu „Anti-Spam“?",
+                    "ANSWER": "„Anti-Wiederholungstext“ prüft eine einzelne Nachricht. „Anti-Spam“ prüft mehrere Nachrichten hintereinander"
+                }
+            }
+        },
+        "ANTI_EVASION": {
+            "HOW_IT_WORKS": "Manche Mitglieder verlassen den Server, während sie stummgeschaltet sind, und kommen zurück, als wäre nichts gewesen. Filo bemerkt, wenn sie gehen, und bannt sie.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/anti-evasion enable</code>",
+                "ACTION": "<strong>Wählen Sie den Bann</strong>, zeitweise oder dauerhaft, mit <code>/anti-evasion action</code>",
+                "REST": "<strong>Das war's.</strong> Filo erledigt den Rest, sobald ein stummgeschaltetes Mitglied geht"
+            },
+            "OPTIONS": {
+                "LENGTH": {
+                    "TITLE": "Wie lange der Bann dauert",
+                    "DESCRIPTION": "Standardmäßig <strong>24 Stunden</strong>. Wählen Sie eine andere Dauer oder machen Sie ihn dauerhaft."
+                },
+                "RECORD": {
+                    "TITLE": "Alles wird festgehalten",
+                    "DESCRIPTION": "Der Bann bekommt <strong>einen eigenen Fall</strong> mit dem Grund, wie jede andere Strafe von Filo."
+                }
+            },
+            "SCENE": {
+                "REASON": "Der Benutzer hat den Server verlassen, um eine aktive Strafe zu umgehen."
+            },
+            "QUESTIONS": {
+                "WHO": {
+                    "QUESTION": "Wird jeder gebannt, der geht?",
+                    "ANSWER": "Nein, nur Mitglieder, die beim Verlassen von Filo stummgeschaltet sind. Alle anderen können frei gehen und wiederkommen"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Welche Berechtigungen braucht Filo?",
+                    "ANSWER": "Mitglieder bannen"
+                }
+            },
+            "ACTIONS": {
+                "TITLE": "Was Filo unternimmt",
+                "DESCRIPTION": "Wählen Sie, was mit jemandem passiert, der stummgeschaltet geht",
+                "CHOICES": {
+                    "TEMPBAN": "Zeitweise bannen",
+                    "BAN": "Dauerhaft bannen"
+                }
+            }
+        },
+        "WELCOMES": {
+            "HOW_IT_WORKS": "Wenn jemand beitritt, begrüßt Filo die Person im Kanal Ihrer Wahl mit einer Nachricht, die Sie geschrieben haben.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/welcomes enable module:Welcome message</code>",
+                "CHANNEL": "<strong>Wählen Sie den Kanal</strong> mit <code>/welcomes channel</code>",
+                "MESSAGE": "<strong>Schreiben Sie Ihre Nachricht</strong> mit <code>/welcomes message</code>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "Eine Nachricht nach Ihrem Geschmack",
+                    "DESCRIPTION": "Mehr als <strong>40 Variablen</strong> füllen sich von selbst aus, zum Beispiel <code>&#123;&#123;user.tag&#125;&#125;</code> oder <code>&#123;&#123;server.members&#125;&#125;</code>."
+                },
+                "TYPE": {
+                    "TITLE": "Schlicht oder gerahmt",
+                    "DESCRIPTION": "Senden Sie sie als normale Nachricht oder als <strong>Embed</strong> in der Farbe Ihrer Wahl."
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "Willkommen auf dem Server <strong>Stargazers</strong>, <mark>@noa</mark>! 😉<br>Dank dir sind wir jetzt insgesamt <strong>1.284</strong> Mitglieder! 🎉",
+                "REPLY": "Hi, noa! Schön, dass du da bist 👋"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "Muss ich die Nachricht selbst schreiben?",
+                    "ANSWER": "Nein. Filo bringt eine auf Englisch mit, und Sie können sie jederzeit ändern"
+                },
+                "ROLE": {
+                    "QUESTION": "Kann Filo auch eine Rolle vergeben?",
+                    "ANSWER": "Ja. Mit „Begrüßt Rolle“ gibt Filo allen, die beitreten, eine Rolle"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Welche Berechtigungen braucht Filo?",
+                    "ANSWER": "Kanal anzeigen und Nachrichten senden im Kanal Ihrer Wahl, dazu Links einbetten, falls die Nachricht ein Embed ist"
+                }
+            }
+        },
+        "WELCOMES_ROLE": {
+            "HOW_IT_WORKS": "Filo gibt jedem neuen Mitglied gleich beim Beitritt eine Rolle, damit es seine Kanäle sehen kann, ohne auf jemanden zu warten.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/welcomes enable module:Welcome role</code>",
+                "ROLE": "<strong>Wählen Sie die Rolle</strong> mit <code>/welcomes role</code>",
+                "ORDER": "<strong>Setzen Sie Filos Rolle darüber</strong> in den Servereinstellungen"
+            },
+            "OPTIONS": {
+                "ROLE": {
+                    "TITLE": "Die Rolle, die Sie möchten",
+                    "DESCRIPTION": "Jede Rolle <strong>unterhalb der von Filo</strong>, außer @everyone und denen, die eine andere App verwaltet."
+                },
+                "TOGETHER": {
+                    "TITLE": "Mit oder ohne Nachricht",
+                    "DESCRIPTION": "Die Rolle und die Willkommensnachricht werden <strong>getrennt</strong> eingeschaltet. Nutzen Sie eine davon oder beide."
+                }
+            },
+            "SCENE": {
+                "ROLE": "Entdecker"
+            },
+            "QUESTIONS": {
+                "FAILS": {
+                    "QUESTION": "Warum vergibt Filo die Rolle nicht?",
+                    "ANSWER": "Prüfen Sie, ob Filo die Berechtigung Rollen verwalten hat und ob seine Rolle über der liegt, die Sie vergeben möchten"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Welche Berechtigungen braucht Filo?",
+                    "ANSWER": "Rollen verwalten"
+                }
+            }
+        },
+        "FAREWELLS": {
+            "HOW_IT_WORKS": "Wenn jemand geht, verabschiedet sich Filo im Kanal Ihrer Wahl. So weiß die Community Bescheid und niemand geht unbemerkt.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/farewells enable</code>",
+                "CHANNEL": "<strong>Wählen Sie den Kanal</strong> mit <code>/farewells channel</code>",
+                "MESSAGE": "<strong>Schreiben Sie Ihre Nachricht</strong> mit <code>/farewells message</code>"
+            },
+            "OPTIONS": {
+                "MESSAGE": {
+                    "TITLE": "Eine Nachricht nach Ihrem Geschmack",
+                    "DESCRIPTION": "Mehr als <strong>40 Variablen</strong> füllen sich von selbst aus, zum Beispiel <code>&#123;&#123;user.tag&#125;&#125;</code> oder <code>&#123;&#123;server.members&#125;&#125;</code>."
+                },
+                "TYPE": {
+                    "TITLE": "Schlicht oder gerahmt",
+                    "DESCRIPTION": "Senden Sie sie als normale Nachricht oder als <strong>Embed</strong> in der Farbe Ihrer Wahl."
+                }
+            },
+            "SCENE": {
+                "MESSAGE": "Tschüss, <strong>leo</strong>! 😧<br>Wir freuen uns auf deine Rückkehr zu <strong>Stargazers</strong>. 👋",
+                "REPLY": "Wir werden dich vermissen, leo!"
+            },
+            "QUESTIONS": {
+                "DEFAULT": {
+                    "QUESTION": "Muss ich die Nachricht selbst schreiben?",
+                    "ANSWER": "Nein. Filo bringt eine auf Englisch mit, und Sie können sie jederzeit ändern"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Welche Berechtigungen braucht Filo?",
+                    "ANSWER": "Kanal anzeigen und Nachrichten senden im Kanal Ihrer Wahl, dazu Links einbetten, falls die Nachricht ein Embed ist"
+                }
+            }
+        },
+        "MEMBER_COUNTER": {
+            "HOW_IT_WORKS": "Filo schreibt die Zahl der Mitglieder in den Namen eines Sprachkanals, für alle sichtbar, und aktualisiert sie, wenn Leute kommen und gehen.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/member-counter enable</code>",
+                "CHANNEL": "<strong>Wählen Sie den Sprachkanal</strong> mit <code>/member-counter channel</code>",
+                "NAME": "<strong>Ändern Sie den Text</strong> mit <code>/member-counter name</code>"
+            },
+            "OPTIONS": {
+                "NAME": {
+                    "TITLE": "Der Text, den Sie möchten",
+                    "DESCRIPTION": "Bis zu <strong>100 Zeichen</strong>. Setzen Sie <code>&#123;&#123;members&#125;&#125;</code> dorthin, wo die Zahl stehen soll."
+                },
+                "NICKNAME": {
+                    "TITLE": "Auch in Filos Nickname",
+                    "DESCRIPTION": "Der Zähler kann auch in <strong>Filos Nickname</strong> stehen, mit eigenem Text von bis zu 32 Zeichen."
+                }
+            },
+            "SCENE": {
+                "COUNTER": "👥 Mitglieder: 1.284"
+            },
+            "QUESTIONS": {
+                "DELAY": {
+                    "QUESTION": "Warum ändert sich die Zahl nicht sofort?",
+                    "ANSWER": "Filo aktualisiert sie höchstens alle 15 Minuten"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Welche Berechtigungen braucht Filo?",
+                    "ANSWER": "Kanal anzeigen, Verbinden und Kanäle verwalten, dazu Nickname ändern, falls Sie den Nickname nutzen"
+                }
+            }
+        },
+        "LOGGING": {
+            "HOW_IT_WORKS": "Filo hält in einem privaten Kanal fest, was auf Ihrem Server passiert, damit Ihr Team nachsehen kann, was sich wann geändert hat.",
+            "STEPS": {
+                "ENABLE": "<strong>Schalten Sie sie ein</strong> mit <code>/logging enable</code>",
+                "EVENTS": "<strong>Wählen Sie, was protokolliert wird</strong>, mit <code>/logging events</code>",
+                "CHANNEL": "<strong>Wählen Sie, wo</strong>, mit <code>/logging channel</code>"
+            },
+            "OPTIONS": {
+                "EVENTS": {
+                    "TITLE": "25 Arten von Ereignissen",
+                    "DESCRIPTION": "Schalten Sie <strong>nur die ein, die Sie brauchen</strong>, von einer bearbeiteten Nachricht bis zu einer neuen Rolle."
+                },
+                "CHANNELS": {
+                    "TITLE": "Jedes an seinem Platz",
+                    "DESCRIPTION": "Senden Sie alles in einen Kanal oder <strong>jedes Ereignis in seinen eigenen</strong>."
+                }
+            },
+            "SCENE": {
+                "MESSAGE_LOG": "Nachrichtenprotokoll",
+                "DELETED": "Gelöschte Nachricht.",
+                "TEXT": "Vergesst, was ich gesagt habe",
+                "MEMBER_LOG": "Mitgliederprotokoll",
+                "JOINED": "Beigetretenes Mitglied."
+            },
+            "QUESTIONS": {
+                "PRIVATE": {
+                    "QUESTION": "Wer kann das Protokoll sehen?",
+                    "ANSWER": "Alle, die den Kanal sehen können. Wir empfehlen einen Kanal, den nur Ihr Team öffnen kann"
+                },
+                "PERMISSIONS": {
+                    "QUESTION": "Welche Berechtigungen braucht Filo?",
+                    "ANSWER": "Webhooks verwalten, denn darüber schreibt Filo in den Kanal"
+                }
+            },
+            "KINDS": {
+                "TITLE": "Was Filo protokollieren kann",
+                "DESCRIPTION": "Änderungen an allem, was hier steht",
+                "CHOICES": {
+                    "MESSAGES": "Nachrichten",
+                    "MEMBERS": "Mitglieder",
+                    "CHANNELS": "Kanäle",
+                    "ROLES": "Rollen",
+                    "SANCTIONS": "Strafen",
+                    "BANS": "Banns",
+                    "INVITES": "Einladungen",
+                    "THREADS": "Threads",
+                    "STAGES": "Stages"
+                }
+            }
+        },
+        "REPORTS": {
+            "HOW_IT_WORKS": "Ihre Mitglieder melden eine Nachricht oder ein anderes Mitglied direkt über das Menü von Discord, und die Meldung landet in einem privaten Kanal, wo Ihr Team sie prüft.",
+            "STEPS": {
+                "ENABLE": "<strong>Öffnen Sie die Einstellungen</strong> mit <code>/setup</code> und gehen Sie zu Community modules → Reports",
+                "CHANNEL": "<strong>Wählen Sie den Kanal</strong>, in dem die Meldungen ankommen",
+                "REVIEW": "<strong>Prüfen Sie jede einzelne</strong> mit ihren Schaltflächen: annehmen, ablehnen oder ignorieren"
+            },
+            "OPTIONS": {
+                "SEPARATE": {
+                    "TITLE": "Nachrichten und Mitglieder",
+                    "DESCRIPTION": "Jede Art von Meldung hat <strong>eigene Einstellungen</strong> und einen eigenen Kanal."
+                },
+                "NOTIFY": {
+                    "TITLE": "Informieren Sie Ihr Team",
+                    "DESCRIPTION": "Erwähnen Sie bis zu <strong>5 Rollen</strong>, wenn eine Meldung eingeht."
+                },
+                "DETAIL": {
+                    "TITLE": "Bessere Meldungen",
+                    "DESCRIPTION": "Legen Sie fest, wie lang der Grund sein muss, und <strong>verlangen Sie Beweise</strong> mit Links."
+                }
+            },
+            "SCENE": {
+                "INSULT": "Dich will hier niemand, hau ab",
+                "REPLY": "Antworten",
+                "CHANNEL": "meldungen, der private Kanal Ihres Teams",
+                "TITLE": "Meldungsprotokoll",
+                "PENDING": "Ausstehend.",
+                "REASON": "Beleidigt ständig noa."
+            },
+            "QUESTIONS": {
+                "ABUSE": {
+                    "QUESTION": "Was ist, wenn jemand zu viele Meldungen sendet?",
+                    "ANSWER": "Zwischen zwei Meldungen liegt eine Minute Wartezeit, und die Schaltfläche Ignorieren gibt diesem Mitglied die Rolle, die Sie dafür gewählt haben, damit es nichts mehr melden kann"
+                },
+                "ANSWER": {
+                    "QUESTION": "Erfährt das Mitglied, was daraus geworden ist?",
+                    "ANSWER": "Wenn Sie möchten, schickt Filo ihm eine Direktnachricht, sobald Sie die Meldung annehmen oder ablehnen"
+                }
+            }
+        },
+        "MULTI_LANGUAGE": {
+            "HOW_IT_WORKS": "Wählen Sie die Sprache Ihres Servers, und Filo verwendet sie in allem, was Filo schreibt: Antworten, Strafen, Protokolle und Meldungen.",
+            "STEPS": {
+                "ENABLE": "<strong>Öffnen Sie die Einstellungen</strong> mit <code>/setup</code>",
+                "MENU": "<strong>Gehen Sie zu</strong> Community modules → Language",
+                "CHOOSE": "<strong>Wählen Sie die Sprache</strong>, und Filo verwendet sie ab sofort"
+            },
+            "OPTIONS": {
+                "SERVER": {
+                    "TITLE": "Eine für den ganzen Server",
+                    "DESCRIPTION": "Alle sehen Filo in <strong>derselben Sprache</strong>, auch in Ihren Protokollen und Meldungen."
+                },
+                "BACK": {
+                    "TITLE": "Jederzeit änderbar",
+                    "DESCRIPTION": "Sie können jederzeit zu <strong>Englisch</strong>, der Standardsprache, zurückkehren."
+                }
+            },
+            "QUESTIONS": {
+                "MISSING": {
+                    "QUESTION": "Was ist, wenn meine Sprache fehlt oder unvollständig ist?",
+                    "ANSWER": "Unter filo.gg/translate können Sie helfen, Filo zu übersetzen"
+                },
+                "OWN": {
+                    "QUESTION": "Ändert das die Nachrichten, die ich geschrieben habe?",
+                    "ANSWER": "Nein. Ihre Willkommens- und Abschiedsnachrichten bleiben so, wie Sie sie geschrieben haben"
+                }
+            },
+            "LANGUAGES": {
+                "TITLE": "Verfügbare Sprachen",
+                "DESCRIPTION": "Diese Sprachen spricht Filo auf Discord"
             }
         }
     },
