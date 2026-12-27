@@ -1,2235 +1,2235 @@
 {
-    "ERROR_DESCRIPTIONS": {
-        "200": "确定",
-        "400": "糟糕的请求",
-        "401": "未经授权",
-        "402": "需要付款",
-        "403": "禁止",
-        "404": "未找到",
-        "405": "不允许的方法",
-        "406": "不可接受",
-        "407": "需要代理验证",
-        "408": "请求超时",
-        "409": "冲突",
-        "410": "走了",
-        "411": "所需长度",
-        "412": "先决条件失败",
-        "413": "有效载荷过大",
-        "414": "请求的 URI 太长",
-        "415": "不支持的介质类型",
-        "416": "要求的范围无法满足",
-        "417": "期望落空",
-        "418": "我是茶壶",
-        "420": "不支持的浏览器",
-        "421": "错误的请求",
-        "422": "无法处理的实体",
-        "423": "锁定",
-        "424": "失败的依赖关系",
-        "425": "为时过早",
-        "426": "需要升级",
-        "428": "所需前提条件",
-        "429": "请求太多",
-        "431": "请求标题字段过大",
-        "444": "连接关闭无响应",
-        "451": "因法律原因无法提供",
-        "500": "内部服务器错误",
-        "501": "未实施",
-        "502": "坏网关",
-        "503": "服务不可用",
-        "504": "网关超时",
-        "505": "不支持 HTTP 版本",
-        "506": "变体也可谈判",
-        "507": "存储空间不足",
-        "508": "检测到回路",
-        "510": "未扩展",
-        "511": "需要网络验证",
-        "599": "网络连接超时错误"
+  "ERROR_DESCRIPTIONS": {
+    "200": "确定",
+    "400": "糟糕的请求",
+    "401": "未经授权",
+    "402": "需要付款",
+    "403": "禁止",
+    "404": "未找到",
+    "405": "不允许的方法",
+    "406": "不可接受",
+    "407": "需要代理验证",
+    "408": "请求超时",
+    "409": "冲突",
+    "410": "走了",
+    "411": "所需长度",
+    "412": "先决条件失败",
+    "413": "有效载荷过大",
+    "414": "请求的 URI 太长",
+    "415": "不支持的介质类型",
+    "416": "要求的范围无法满足",
+    "417": "期望落空",
+    "418": "我是茶壶",
+    "420": "不支持的浏览器",
+    "421": "错误的请求",
+    "422": "无法处理的实体",
+    "423": "锁定",
+    "424": "失败的依赖关系",
+    "425": "为时过早",
+    "426": "需要升级",
+    "428": "所需前提条件",
+    "429": "请求太多",
+    "431": "请求标题字段过大",
+    "444": "连接关闭无响应",
+    "451": "因法律原因无法提供",
+    "500": "内部服务器错误",
+    "501": "未实施",
+    "502": "坏网关",
+    "503": "服务不可用",
+    "504": "网关超时",
+    "505": "不支持 HTTP 版本",
+    "506": "变体也可谈判",
+    "507": "存储空间不足",
+    "508": "检测到回路",
+    "510": "未扩展",
+    "511": "需要网络验证",
+    "599": "网络连接超时错误"
+  },
+  "FILO": {
+    "CLASSIC_DESCRIPTION": "Filo 是一款功能强大的多用途 Discord 机器人。可定制、多语言、报告、日志、欢迎和告别、会员计数器、反邀请、自动修改、反规避。+190 条命令。",
+    "DESCRIPTION": "自从2019以来，Filo 一款功能强大的多功能Discord机器人，为Discord公会提供服务. 具有广泛的管理和审核模块，使您的工作更轻松."
+  },
+  "MAIN_HEADER": {
+    "TITLE": "Filo 是一款功能强大的多用途 Discord 机器人",
+    "SUBTITLE": "具有广泛的管理和审核模块，使您的工作更轻松"
+  },
+  "FEATURES": {
+    "DESCRIPTION": "利用 Filo 丰富的功能，探索无限可能的世界",
+    "MORE_INFO": "更多信息关于这个特征",
+    "REPORTS": {
+      "TITLE": "报告",
+      "DESCRIPTION": "允许用户报告不当行为，提高社区的安全性和透明度"
     },
-    "FILO": {
-        "CLASSIC_DESCRIPTION": "Filo 是一款功能强大的多用途 Discord 机器人。可定制、多语言、报告、日志、欢迎和告别、会员计数器、反邀请、自动修改、反规避。+190 条命令。",
-        "DESCRIPTION": "自从2019以来，Filo 一款功能强大的多功能Discord机器人，为Discord公会提供服务. 具有广泛的管理和审核模块，使您的工作更轻松."
+    "LOGGING": {
+      "TITLE": "记录",
+      "DESCRIPTION": "跟踪社区活动。记录重要事件和行动，保持透明度和问责制"
     },
-    "MAIN_HEADER": {
-        "TITLE": "Filo 是一款功能强大的多用途 Discord 机器人",
-        "SUBTITLE": "具有广泛的管理和审核模块，使您的工作更轻松"
+    "ANTI_INVITES": {
+      "TITLE": "反邀请",
+      "DESCRIPTION": "保护您的社区免受不必要的邀请。通过防止未经授权的邀请共享，让您的社区保持专注和安全"
     },
-    "FEATURES": {
-        "DESCRIPTION": "利用 Filo 丰富的功能，探索无限可能的世界",
-        "MORE_INFO": "更多信息关于这个特征",
-        "REPORTS": {
-            "TITLE": "报告",
-            "DESCRIPTION": "允许用户报告不当行为，提高社区的安全性和透明度"
-        },
-        "LOGGING": {
-            "TITLE": "记录",
-            "DESCRIPTION": "跟踪社区活动。记录重要事件和行动，保持透明度和问责制"
-        },
-        "ANTI_INVITES": {
-            "TITLE": "反邀请",
-            "DESCRIPTION": "保护您的社区免受不必要的邀请。通过防止未经授权的邀请共享，让您的社区保持专注和安全"
-        },
-        "ANTI_SPAM": {
-            "TITLE": "反垃圾邮件",
-            "DESCRIPTION": "防止垃圾邮件干扰社区活动。享受更干净、更愉快的社区体验"
-        },
-        "ANTI_BAD_WORDS": {
-            "TITLE": "反坏话",
-            "DESCRIPTION": "在您的社区中保持干净整洁、尊重他人的环境。自动过滤和屏蔽不恰当的语言，营造友好安全的环境"
-        },
-        "ANTI_SCAM_LINKS": {
-            "TITLE": "反诈骗链接",
-            "DESCRIPTION": "保护您的社区免受潜在诈骗和欺诈链接的侵害。确保您的社区安全可靠"
-        },
-        "AUTO_MODERATION": {
-            "TITLE": "自动调节",
-            "DESCRIPTION": "实现社区安全和礼仪自动化。轻松执行社区准则，维护温馨环境"
-        },
-        "ANTI_EVASION": {
-            "TITLE": "反规避",
-            "DESCRIPTION": "领先破坏性用户一步。加强社区防御，防止违反规则者绕过审核措施"
-        },
-        "ANTI_REPEATED_TEXT": {
-            "TITLE": "反重复文本",
-            "DESCRIPTION": "告别重复单调的信息。确保您的社区有更多吸引人和令人愉快的对话"
-        },
-        "ANTI_EXTERNAL_LINKS": {
-            "TITLE": "反外部链接",
-            "DESCRIPTION": "确保您的社区安全，避免不必要的外部链接。维护安全、专注的社区环境"
-        },
-        "MEMBER_COUNTER": {
-            "DESCRIPTION": "显示实时会员人数，以庆祝里程碑并监控社区进展情况",
-            "TITLE": "会员计数器"
-        },
-        "ANTI_MASS_MENTIONS": {
-            "TITLE": "反大众提及",
-            "DESCRIPTION": "保护您的社区免受过度提及和干扰。享受无垃圾邮件和专注的社区环境"
-        },
-        "TITLE": "特点",
-        "TITLE_ALTERNATIVE": "最佳功能",
-        "DESCRIPTION_ALTERNATIVE": "利用 Filo 探索高效社区管理的最佳功能",
-        "MULTI_LANGUAGE": {
-            "TITLE": "多种语言",
-            "DESCRIPTION": "体验将不同文化和语言的社区汇聚在一起的美妙。这不仅是我们的特色，也是我们的使命！"
-        },
-        "WELCOMES": {
-            "TITLE": "欢迎",
-            "DESCRIPTION": "在社区营造欢迎氛围。问候新成员，展现社区个性，让每个人都有宾至如归的感觉"
-        },
-        "WELCOMES_ROLE": {
-            "TITLE": "欢迎角色",
-            "DESCRIPTION": "自动为新成员分配角色，确保他们在社区中立即有宾至如归的感觉"
-        },
-        "FAREWELLS": {
-            "TITLE": "告别",
-            "DESCRIPTION": "为即将离开的成员营造一个亲切的离别氛围。向离开社区的成员道别，让社区精神永存"
-        }
+    "ANTI_SPAM": {
+      "TITLE": "反垃圾邮件",
+      "DESCRIPTION": "防止垃圾邮件干扰社区活动。享受更干净、更愉快的社区体验"
     },
-    "STATISTICS": {
-        "TITLE": "统计资料",
-        "SERVERS": "服务器",
-        "USERS": "用户"
+    "ANTI_BAD_WORDS": {
+      "TITLE": "反坏话",
+      "DESCRIPTION": "在您的社区中保持干净整洁、尊重他人的环境。自动过滤和屏蔽不恰当的语言，营造友好安全的环境"
     },
-    "DONATE": {
-        "TITLE": "捐款给Filo",
-        "SUBTITLE": "用捐款帮助 Filo 继续在成长!",
-        "WARNING": "所有捐款受条款及细则约束.",
-        "PER_MONTH": "每月",
-        "VAT_NOT_INCLUDED": "不包括增值税",
-        "SUBSCRIBE": "订阅",
-        "ROLE_REWARD": "服务器上的象征的角色",
-        "FILO_SUPPORT": "表示你给 Filo 支持",
-        "SOON_MORE": "以后更多",
-        "PREVIOUS_PLAN_REWARD": "所有跟之前的计划",
-        "NICKNAME_REWARD": "我们服务器上可定制名称",
-        "EMOJIS_REWARD": "使用外部表情符号在我们的服务器里"
+    "ANTI_SCAM_LINKS": {
+      "TITLE": "反诈骗链接",
+      "DESCRIPTION": "保护您的社区免受潜在诈骗和欺诈链接的侵害。确保您的社区安全可靠"
     },
-    "REVIEW": {
-        "TITLE": "给我们留言",
-        "SUBTITLE": "展示你多喜欢 Filo 的服务!",
-        "DESCRIPTION": "分享您对 Filo 的看法和体验"
+    "AUTO_MODERATION": {
+      "TITLE": "自动调节",
+      "DESCRIPTION": "实现社区安全和礼仪自动化。轻松执行社区准则，维护温馨环境"
     },
-    "VOTE": {
-        "TITLE": "投 Filo 一票",
-        "SUBTITLE": "给 Filo 每天获得大量奖励!",
-        "DESCRIPTION": "为 Filo 投票，帮助我们成长和进步"
+    "ANTI_EVASION": {
+      "TITLE": "反规避",
+      "DESCRIPTION": "领先破坏性用户一步。加强社区防御，防止违反规则者绕过审核措施"
     },
-    "FRIENDLY_WEBSITES": {
-        "TITLE": "我们推荐的友好网站",
-        "SUBTITLE": "Filo 的有好网页帮助 Filo 继续在成长!",
-        "DESCRIPTION": "浏览我们认为友好和有价值的网站列表"
+    "ANTI_REPEATED_TEXT": {
+      "TITLE": "反重复文本",
+      "DESCRIPTION": "告别重复单调的信息。确保您的社区有更多吸引人和令人愉快的对话"
     },
-    "READY": {
-        "TITLE": "准备好释放社区的全部潜能了吗？",
-        "SUBTITLE": "现在就使用 Filo 来增强体验并使您的服务器专业化！",
-        "INVITE": "开始吧",
-        "GETTING_STARTED": "入门",
-        "DESCRIPTION": "立即邀请 Filo，利用强大的管理和社区增强功能提升您的 Discord 体验"
+    "ANTI_EXTERNAL_LINKS": {
+      "TITLE": "反外部链接",
+      "DESCRIPTION": "确保您的社区安全，避免不必要的外部链接。维护安全、专注的社区环境"
     },
-    "PLANS": {
-        "TITLE": "订阅计划",
-        "DESCRIPTION": "Filo 可免费使用。高级订阅可以解锁更多功能，还能帮助我们让 Filo 持续在线。",
-        "BILLING_PERIOD": "计费周期",
-        "MONTHLY": "按月",
-        "YEARLY": "按年",
-        "MOST_POPULAR": "最受欢迎",
-        "SUBSCRIBE": "订阅",
-        "FREE": {
-            "NAME": "Filo",
-            "TAGLINE": "管理社区所需的一切",
-            "PRICE_NOTE": "免费"
-        },
-        "PREMIUM": {
-            "NAME": "Filo Premium",
-            "TAGLINE": "表达您对 Filo 的支持",
-            "PER_MONTH": "每月 · 不包括增值税",
-            "PER_YEAR": "每年 · 不包括增值税",
-            "PRICE_PER_MONTH": "每月 {{price}}",
-            "PRICE_AT_CHECKOUT": "价格在结账时显示"
-        },
-        "PERKS": {
-            "REPORTS_AND_LOGS": "报告和日志",
-            "WELCOMES_AND_FAREWELLS": "欢迎和告别",
-            "WELCOMES_AND_COUNTER": "欢迎、告别和会员计数器",
-            "EVERYTHING_BEFORE": "上一计划的全部内容",
-            "ROLE": "我们服务器中的象征性角色",
-            "NICKNAME": "我们服务器中的自定义昵称",
-            "EMOJIS": "在我们的服务器中使用外部表情符号",
-            "MORE": "更多福利，敬请期待™"
-        },
-        "COMPARE": {
-            "TITLE": "计划对比",
-            "DESCRIPTION": "各计划包含的内容，一目了然",
-            "SWIPE": "左右滑动表格，查看两个计划",
-            "FEATURES": "功能",
-            "PRICE": "价格"
-        },
-        "FAQ": {
-            "TITLE": "关于订阅计划的问题",
-            "DESCRIPTION": "销售条款的要点，省去密密麻麻的小字",
-            "QUESTIONS": {
-                "FREE": {
-                    "QUESTION": "Filo 是免费的吗？",
-                    "ANSWER": "是的。Filo 是免费使用的，但我们也提供高级订阅计划，可以解锁更多功能。"
-                },
-                "CANCEL": {
-                    "QUESTION": "我可以随时取消吗？",
-                    "ANSWER": "可以。您可以随时取消订阅，在订阅期结束前仍可继续使用服务。"
-                },
-                "RENEWAL": {
-                    "QUESTION": "订阅会自动续订吗？",
-                    "ANSWER": "会。订阅会自动续订，续订期限与原订阅期限相同，除非您在订阅期结束前取消。"
-                },
-                "REFUND": {
-                    "QUESTION": "我可以申请退款吗？",
-                    "ANSWER": "订阅费可在购买之日起 5 天内退款。退款并无保证，是否退款由 Filo 自行决定。"
-                }
-            },
-            "TERMS_NOTE": "所有捐款均受<strong><a href=\"/terms-of-sales\">销售条款</a></strong>约束。"
-        },
-        "CLOSING": {
-            "TITLE": "还有疑问？",
-            "DESCRIPTION": "给我们写信，或者来我们的 Discord 服务器逛逛，我们会帮您选择"
-        }
+    "MEMBER_COUNTER": {
+      "DESCRIPTION": "显示实时会员人数，以庆祝里程碑并监控社区进展情况",
+      "TITLE": "会员计数器"
     },
-    "CALCULATOR": {
-        "TITLE": "Filo's 权力计算机",
-        "VIEW_CASES": "查看案例",
-        "EDIT_CASES": "编辑案例",
-        "MANAGE_CASES": "管理案例",
-        "ADMINISTRATOR": "管理人员",
-        "BAN_MEMBERS": "屏蔽成员",
-        "TEMPBAN_MEMBERS": "暂时性屏蔽成员",
-        "SOFTBAN_MEMBERS": "软禁成员",
-        "UNBAN_MEMBERS": "解禁成员",
-        "KICK_MEMBERS": "踢成员",
-        "MUTE_MEMBERS": "静音成员",
-        "TEMPMUTE_MEMBERS": "暂时性静音成员",
-        "UNMUTE_MEMBERS": "取消静音成员",
-        "WARN_MEMBERS": "警告成员",
-        "UNWARN_MEMBERS": "取消警告成员",
-        "PURGE_WARNS": "清除警告",
-        "ADD_ROLES": "添加角色",
-        "REMOVE_ROLES": "去掉角色",
-        "PURGE_MESSAGES": "清除信息",
-        "MANAGE_NICKNAMES": "管理名字",
-        "MANAGE_CHANNELS": "管理频道",
-        "PIN_MESSAGES": "标注信息",
-        "UNPIN_MESSAGES": "取消标注信息",
-        "VIEW_HISTORY": "查看历史",
-        "EVADE_SANCTIONS": "逃避制裁",
-        "REPORT_MEMBERS": "报告成员",
-        "REPORT_MESSAGES": "报告信息",
-        "BYPASS_REPORTS_COOLDOWN": "绕过报告冷却时间",
-        "APPROVE_REPORTS": "批准报告",
-        "DENY_REPORTS": "拒绝报告",
-        "MANAGE_REPORTS": "管理报告",
-        "TIMEOUT_MEMBERS": "超时成员",
-        "UNTIMEOUT_MEMBERS": "超时成员"
+    "ANTI_MASS_MENTIONS": {
+      "TITLE": "反大众提及",
+      "DESCRIPTION": "保护您的社区免受过度提及和干扰。享受无垃圾邮件和专注的社区环境"
     },
-    "THANKS": {
-        "TITLE": "欢迎来到 Filo's 社区！",
-        "SUBTITLE": "我们非常感谢您相信 Filo.",
-        "DISCORD_REDIRECT_INFO": "您将被重定向到我们的 Discord 服务器。",
-        "DESCRIPTION": "我们很高兴您将 Filo 加入您的社区。准备体验 Filo 的力量"
+    "TITLE": "特点",
+    "TITLE_ALTERNATIVE": "最佳功能",
+    "DESCRIPTION_ALTERNATIVE": "利用 Filo 探索高效社区管理的最佳功能",
+    "MULTI_LANGUAGE": {
+      "TITLE": "多种语言",
+      "DESCRIPTION": "体验将不同文化和语言的社区汇聚在一起的美妙。这不仅是我们的特色，也是我们的使命！"
     },
-    "FOOTER": {
-        "HELPFUL_LINKS": "有用链接",
-        "IMPORTANT_LINKS": "重要链接",
-        "ABOUT_FILO": "关于 Filo",
-        "ABOUT_FILO_DESCRIPTION": "Filo 是一款功能强大的多用途 Discord 机器人，自 2019 年以来一直为 Discord 公会提供服务。拥有多种管理和管理模块，让您的工作更轻松",
-        "COPYRIGHT": "Filobot © {{year}}。保留所有权利",
-        "FILO": "Filo"
+    "WELCOMES": {
+      "TITLE": "欢迎",
+      "DESCRIPTION": "在社区营造欢迎氛围。问候新成员，展现社区个性，让每个人都有宾至如归的感觉"
     },
-    "PREFERENCES": {
-        "TITLE": "偏好设置",
-        "ANIMATIONS": "动画",
-        "ANIMATIONS_HINT": "网站的动态和特效"
+    "WELCOMES_ROLE": {
+      "TITLE": "欢迎角色",
+      "DESCRIPTION": "自动为新成员分配角色，确保他们在社区中立即有宾至如归的感觉"
     },
-    "GENERAL": {
-        "BLOG": "博客",
-        "DISCORD_SERVER": "Discord服务器",
-        "DONATE": "捐款",
-        "FEATURES": "标题",
-        "HOME": "主页",
-        "INVITE": "邀请",
-        "MORE_INFO": "更多信息",
-        "PRIVACY_POLICY": "隐私政策",
-        "STATUS": "状态",
-        "TERMS": "条款",
-        "TERMS_AND_CONDITIONS": "条款和条约",
-        "VOTE": "投票",
-        "WIKI": "维基"
+    "FAREWELLS": {
+      "TITLE": "告别",
+      "DESCRIPTION": "为即将离开的成员营造一个亲切的离别氛围。向离开社区的成员道别，让社区精神永存"
+    }
+  },
+  "STATISTICS": {
+    "TITLE": "统计资料",
+    "SERVERS": "服务器",
+    "USERS": "用户"
+  },
+  "DONATE": {
+    "TITLE": "捐款给Filo",
+    "SUBTITLE": "用捐款帮助 Filo 继续在成长!",
+    "WARNING": "所有捐款受条款及细则约束.",
+    "PER_MONTH": "每月",
+    "VAT_NOT_INCLUDED": "不包括增值税",
+    "SUBSCRIBE": "订阅",
+    "ROLE_REWARD": "服务器上的象征的角色",
+    "FILO_SUPPORT": "表示你给 Filo 支持",
+    "SOON_MORE": "以后更多",
+    "PREVIOUS_PLAN_REWARD": "所有跟之前的计划",
+    "NICKNAME_REWARD": "我们服务器上可定制名称",
+    "EMOJIS_REWARD": "使用外部表情符号在我们的服务器里"
+  },
+  "REVIEW": {
+    "TITLE": "给我们留言",
+    "SUBTITLE": "展示你多喜欢 Filo 的服务!",
+    "DESCRIPTION": "分享您对 Filo 的看法和体验"
+  },
+  "VOTE": {
+    "TITLE": "投 Filo 一票",
+    "SUBTITLE": "给 Filo 每天获得大量奖励!",
+    "DESCRIPTION": "为 Filo 投票，帮助我们成长和进步"
+  },
+  "FRIENDLY_WEBSITES": {
+    "TITLE": "我们推荐的友好网站",
+    "SUBTITLE": "Filo 的有好网页帮助 Filo 继续在成长!",
+    "DESCRIPTION": "浏览我们认为友好和有价值的网站列表"
+  },
+  "READY": {
+    "TITLE": "准备好释放社区的全部潜能了吗？",
+    "SUBTITLE": "现在就使用 Filo 来增强体验并使您的服务器专业化！",
+    "INVITE": "开始吧",
+    "GETTING_STARTED": "入门",
+    "DESCRIPTION": "立即邀请 Filo，利用强大的管理和社区增强功能提升您的 Discord 体验"
+  },
+  "PLANS": {
+    "TITLE": "订阅计划",
+    "DESCRIPTION": "Filo 可免费使用。高级订阅可以解锁更多功能，还能帮助我们让 Filo 持续在线。",
+    "BILLING_PERIOD": "计费周期",
+    "MONTHLY": "按月",
+    "YEARLY": "按年",
+    "MOST_POPULAR": "最受欢迎",
+    "SUBSCRIBE": "订阅",
+    "FREE": {
+      "NAME": "Filo",
+      "TAGLINE": "管理社区所需的一切",
+      "PRICE_NOTE": "免费"
     },
-    "PAGE_TITLES": {
-        "A_DISCORD_BOT": "Discord 机器人",
-        "CALCULATOR": "计算器",
-        "STATISTICS": "统计",
-        "THANKS": "谢谢",
-        "LINK_SHORTENER": "链接缩短器"
+    "PREMIUM": {
+      "NAME": "Filo Premium",
+      "TAGLINE": "表达您对 Filo 的支持",
+      "PER_MONTH": "每月 · 不包括增值税",
+      "PER_YEAR": "每年 · 不包括增值税",
+      "PRICE_PER_MONTH": "每月 {{price}}",
+      "PRICE_AT_CHECKOUT": "价格在结账时显示"
     },
-    "LINK_SHORTENER": {
-        "TITLE": "重定向",
-        "SUBTITLE": "几秒钟后，您将被重定向到原始链接",
-        "DESCRIPTION": "我们正在为你们准备星星，指引你们走向最终的方向！"
+    "PERKS": {
+      "REPORTS_AND_LOGS": "报告和日志",
+      "WELCOMES_AND_FAREWELLS": "欢迎和告别",
+      "WELCOMES_AND_COUNTER": "欢迎、告别和会员计数器",
+      "EVERYTHING_BEFORE": "上一计划的全部内容",
+      "ROLE": "我们服务器中的象征性角色",
+      "NICKNAME": "我们服务器中的自定义昵称",
+      "EMOJIS": "在我们的服务器中使用外部表情符号",
+      "MORE": "更多福利，敬请期待™"
     },
-    "PRIVACY_POLICY": {
-        "EFFECTIVE": "有效",
-        "DETAILED_INFORMATION_ON_THE_PROCESSING_OF_PERSONAL_DATA": {
-            "ADVERTISING": {
-                "GOOGLE_ADSENSE": {
-                    "SECOND_PARAGRAPH": "用户可点击以下链接决定禁用所有双击 Cookie： <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>.",
-                    "TITLE": "Google AdSense (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google AdSense Google Inc. (Google Inc.该服务使用 \"Doubleclick \"Cookies，用于跟踪 Filo 的使用情况以及用户在广告、产品和服务方面的行为。"
-                },
-                "GOOGLE_AD_MANAGER": {
-                    "TITLE": "Google Ad Manager (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Ad Manager (Google Ad Manager) Google Inc. (Google Inc.为避免被各种广告网络跟踪，用户可以使用 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">您的在线选择</a></strong>.要了解谷歌对数据的使用，请查阅谷歌的合作伙伴政策。",
-                    "SECOND_PARAGRAPH": "本服务使用 \"DoubleClick \"Cookies，用于跟踪 Filo 的使用情况以及用户在广告、产品和服务方面的行为。",
-                    "THITD_PARAGRAPH": "用户可通过点击以下链接决定禁用所有 DoubleClick Cookies： <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
-                },
-                "TITLE": "广告",
-                "FIRST_PARAGRAPH": "此类服务允许将用户数据用于在 Filo 上以横幅和其他广告形式显示的广告传播目的，可能基于用户的兴趣。",
-                "SECOND_PARAGRAPH": "这并不意味着所有个人数据都用于此目的。使用信息和条件如下。",
-                "THIRD_PARAGRAPH": "以下列出的一些服务可能会使用 Cookies 来识别用户，或者使用行为重定向技术，即显示根据用户兴趣和行为定制的广告，包括在 Filo 以外检测到的广告。更多信息，请查阅相关服务的隐私政策。",
-                "FOURTH_PARAGRAPH": "除以下任何服务提供的退出服务外，用户还可通过访问 \"网络广告倡议 \"退出页面，退出第三方服务对 cookie 的使用。 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">网络广告倡议退出页面</a></strong>.",
-                "GOOGLE_ADS_CONVERSION_TRACKING": {
-                    "TITLE": "Google Ad Manager conversion tracking (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Ad Manager conversion trackingGoogle Inc.提供的一项分析服务，它将谷歌广告网络的数据与在 Filo 上执行的操作联系起来。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
-                }
-            },
-            "TITLE": "关于个人数据处理的详细信息",
-            "FIRST_PARAGRAPH": "收集个人数据的目的如下，并使用以下服务：",
-            "ANALYTICS": {
-                "TITLE": "分析",
-                "FIRST_PARAGRAPH": "本节所包含的服务使所有者能够监控和分析网络流量，并可用于跟踪用户行为。",
-                "GOOGLE_ANALYTICS": {
-                    "TITLE": "Google Analytics (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Analytics Google Inc. (\"谷歌\") 提供的一项网络分析服务。谷歌利用收集到的数据跟踪和检查 Filo 的使用情况，编写活动报告，并与谷歌其他服务共享。",
-                    "SECOND_PARAGRAPH": "谷歌可能会使用收集到的数据对其广告网络的广告进行情景化和个性化处理。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
-                }
-            },
-            "CHAT_SUPPORT": {
-                "TITLE": "聊天支持",
-                "FIRST_PARAGRAPH": "此类服务允许用户直接在 Filo 网页上与第三方即时聊天平台互动，以便联系 Filo 支持服务或与 Filo 支持服务取得联系。",
-                "CHATWOOT": {
-                    "TITLE": "Chatwoot (Chatwoot Inc.)",
-                    "FIRST_PARAGRAPH": "Chatwoot 是由 Chatwoot Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>Cookies；使用服务时交流的数据；使用数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                }
-            },
-            "DISPLAYING_CONTENT_FROM_EXTERNAL_PLATFORMS": {
-                "TITLE": "显示来自外部平台的内容",
-                "FIRST_PARAGRAPH": "此类服务允许您直接从 Filo 页面查看外部平台上托管的内容，并与之互动。",
-                "SECOND_PARAGRAPH": "即使用户不使用该服务，此类服务仍可能收集安装该服务的网页的流量数据。",
-                "STATUSPAGE": {
-                    "TITLE": "Statuspage widget (Atlassian Pty Ltd)",
-                    "FIRST_PARAGRAPH": "Statuspage widget 是 Atlassian Pty Ltd 提供的一项内容可视化服务，Filo 可将此类内容纳入其页面。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：跟踪和使用数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                }
-            },
-            "HOSTING_AND_BACKEND_INFRASTRUCTURE": {
-                "TITLE": "托管和后台基础设施",
-                "FIRST_PARAGRAPH": "此类服务的目的是托管数据和文件，使 Filo 能够运行和分发，并为运行 Filo 的特定功能或部分提供现成的基础设施。其中一些服务通过分布在各地的服务器运行，因此很难确定个人数据的实际存储位置。",
-                "GALAXYGATE": {
-                    "TITLE": "GalaxyGate (GalaxyGate LLC)",
-                    "FIRST_PARAGRAPH": "GalaxyGate 是 GalaxyGate LLC 提供的托管和后台服务。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：服务隐私政策中规定的各类数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                },
-                "GOOGLE_CLOUD_PLATFORM": {
-                    "TITLE": "Google Cloud Platform (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Cloud PlatformGoogle Inc. (Google Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：服务隐私政策中规定的各类数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                },
-                "ORACLE_CLOUD": {
-                    "TITLE": "Oracle Cloud (Oracle Corporation)",
-                    "FIRST_PARAGRAPH": "Oracle Cloud 是 Oracle Corporation提供的托管和后台服务。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：服务隐私政策中规定的各类数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                }
-            },
-            "INFRASTRUCTURE_MONITORING": {
-                "TITLE": "基础设施监测",
-                "FIRST_PARAGRAPH": "这种服务使 Filo 能够监控其组件的使用和行为，从而改进其性能、运行、维护和故障排除。",
-                "SECOND_PARAGRAPH": "处理哪些个人数据取决于这些服务的特点和实施方式，其功能是过滤 Filo 的活动。",
-                "SENTRY": {
-                    "TITLE": "Sentry (Functional Software Inc.)",
-                    "FIRST_PARAGRAPH": "Sentry 是由 Functional Software Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：跟踪和使用数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                }
-            },
-            "INTERACTION_WITH_EXTERNAL_SOCIAL_NETWORKS_AND_PLATFORMS": {
-                "TITLE": "与外部社交网络和平台互动",
-                "FIRST_PARAGRAPH": "此类服务允许直接从 Filo 网页与社交网络或其他外部平台进行互动。",
-                "SECOND_PARAGRAPH": "通过 Filo 获得的互动和信息始终受用户对每个社交网络的隐私设置的限制。",
-                "THIRD_PARAGRAPH": "即使用户不使用该服务，此类服务仍可能收集安装该服务的网页的流量数据。",
-                "FOURTH_PARAGRAPH": "建议退出相关服务，以确保在 Filo 上处理的数据不会被连接回用户的个人资料。",
-                "DISCORD_WIDGET": {
-                    "TITLE": "Discord 按钮和社交小部件 (Discord Inc.)",
-                    "FIRST_PARAGRAPH": "Discord 按钮和社交部件是 Discord 公司提供的允许与 Discord 社交网络互动的服务。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                }
-            },
-            "REMARKETING_AND_BEHAVIORAL_TARGETING": {
-                "GOOGLE_ADS_REMARKETING": {
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
-                    "TITLE": "Google Ads Remarketing (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Ads Remarketing 是由Google Inc. (Google Inc.",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
-                },
-                "TITLE": "再营销和行为定位",
-                "FIRST_PARAGRAPH": "此类服务允许 Filo 及其合作伙伴根据用户过去对 Filo 的使用情况提供信息、优化和广告服务。",
-                "SECOND_PARAGRAPH": "这项活动是通过跟踪使用数据和使用 Cookies 来进行的，这些信息会被传输给管理再营销和行为定位活动的合作伙伴。",
-                "THIRD_PARAGRAPH": "除以下任何服务提供的退出服务外，用户还可通过访问 \"网络广告倡议 \"退出页面，退出第三方服务对 cookie 的使用。 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">网络广告倡议退出页面</a></strong>.",
-                "GOOGLE_ANALYTICS_REMARKETING": {
-                    "TITLE": "Google Analytics Remarketing (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Analytics Remarketing 是 Google 公司提供的再营销和行为定位服务，它将 Google Analytics 及其 Cookies 执行的跟踪活动与 Google Ads 广告网络和 Doubleclick Cookies 连接起来。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
-                }
-            },
-            "REGISTRATION_AND_AUTHENTICATION": {
-                "TITLE": "注册和认证",
-                "FIRST_PARAGRAPH": "通过注册或认证，用户允许 Filo 识别其身份并为其提供专用服务。",
-                "SECOND_PARAGRAPH": "根据下文所述，第三方可能提供注册和认证服务。在这种情况下，Filo 可以访问这些第三方服务机构存储的某些数据，用于注册或身份验证。",
-                "DISCORD_AUTH": {
-                    "TITLE": "Discord 身份验证 (Discord Inc.)",
-                    "FIST_PARAGRAPH": "Discord 身份验证是 Discord Inc. 提供的注册和身份验证服务，与 Discord 网络连接。",
-                    "FIRST_PARAGRAPH": "Discord 身份验证是 Discord Inc. 提供的注册和身份验证服务，与 Discord 网络连接。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：服务隐私政策中规定的各类数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                }
-            },
-            "SPAM_PROTECTION": {
-                "TITLE": "垃圾邮件保护",
-                "FIRST_PARAGRAPH": "此类服务分析 Filo 的流量，其中可能包含用户的个人数据，目的是过滤被识别为垃圾邮件的部分流量、信息和内容。",
-                "TURNSTILE": {
-                    "TITLE": "Turnstile (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Turnstile 是由 Cloudflare Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookie 和服务隐私政策中规定的各类数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                }
-            },
-            "TAG_MANAGEMENT": {
-                "TITLE": "标签管理",
-                "FIRST_PARAGRAPH": "此类服务可帮助所有者集中管理 Filo 上所需的标签或脚本。",
-                "SECOND_PARAGRAPH": "这导致用户的数据在这些服务中流动，并可能导致这些数据被保留。",
-                "GOOGLE_TAG_MANAGER": {
-                    "TITLE": "Google Tag Manager (Google LLC)",
-                    "FIRST_PARAGRAPH": "Google Tag Manager 是 Google LLC 提供的标签管理服务。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
-                }
-            },
-            "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
-                "TITLE": "流量优化和分配",
-                "FIRST_PARAGRAPH": "这种服务使 Filo 能够利用分布在不同国家的服务器分发内容，并优化其性能。",
-                "SECOND_PARAGRAPH": "处理哪些个人数据取决于这些服务的特点和实施方式。其功能是过滤 Filo 与用户浏览器之间的通信。",
-                "THIRD_PARAGRAPH": "考虑到该系统的广泛传播，很难确定可能包含用户个人信息的内容被传输到哪些地方。",
-                "CLOUDFLARE": {
-                    "TITLE": "Cloudflare (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Cloudflare 是 Cloudflare 公司提供的流量优化和分发服务。",
-                    "SECOND_PARAGRAPH": "Cloudflare 的集成方式意味着它可以过滤通过 Filo 的所有流量，即 Filo 和用户浏览器之间的通信，同时还可以收集 Filo 的分析数据。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookie 和服务隐私政策中规定的各类数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                }
-            }
-        },
-        "TITLE": "隐私政策",
-        "DESCRIPTION": "我们非常重视您的隐私。我们的隐私政策页面概述了在您与 Filo 互动时，我们如何收集、使用和保护您的数据",
-        "LAST_UPDATED": "最后更新",
-        "DATE": "{{month}}/{{day}}/{{year}}",
-        "BEFORE": {
-            "FIRST_PARAGRAPH": "Filobot<em> (以下简称 \"Filo\") </em>收集用户的一些个人数据。",
-            "SECOND_PARAGRAPH": "有关数据保护的通信电子邮件： <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>"
-        },
-        "TYPES_OF_DATA_COLLECTED": {
-            "TITLE": "收集的数据类型",
-            "FIRST_PARAGRAPH": "Filo 自行或通过第三方收集的个人数据类型包括跟踪器、使用数据、用户名、服务器。",
-            "SECOND_PARAGRAPH": "关于所收集的各类个人数据的完整细节，将在本隐私政策的专门章节中提供，或通过数据收集前显示的特定说明文本提供。",
-            "THIRD_PARAGRAPH": "个人数据可由用户自由提供，或在使用 Filo 时自动收集的使用数据。",
-            "FOURTH_PARAGRAPH": "除非另有规定，否则 Filo 要求提供的所有数据都是强制性的，不提供这些数据可能导致 Filo 无法提供服务。如果 Filo 明确指出某些数据不是强制性的，用户可以不提供这些数据，而不会对服务的可用性或功能造成影响。",
-            "FIFTH_PARAGRAPH": "如果用户不确定哪些个人数据是必须提供的，欢迎联系所有者。<br>Filo 或 Filo 使用的第三方服务的所有者使用 Cookies 或其他跟踪工具的目的是提供用户所需的服务，此外还有本文件和 Cookies 政策中所述的任何其他目的。 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies 政策</a></strong>.",
-            "SIXTH_PARAGRAPH": "用户对通过 Filo 获取、公布或共享的任何第三方个人数据负责。"
-        },
-        "MODE_AND_PLACE_OF_PROCESSING_THE_DATA": {
-            "TITLE": "处理数据的方式和地点",
-            "METHODS_OF_PROCESSING": {
-                "TITLE": "加工方法",
-                "FIRST_PARAGRAPH": "所有者采取适当的安全措施，防止未经授权访问、披露、修改或未经授权销毁数据。",
-                "SECOND_PARAGRAPH": "数据处理使用计算机和/或信息技术工具，严格按照与所述目的相关的组织程序和模式进行。除网站所有者外，在某些情况下，必要时，网站所有者指定的某些类型的负责人 (行政、销售、市场、法律、系统管理) 或外部机构 (如第三方技术服务提供商、邮件承运商、托管服务提供商、IT 公司、通信机构) 也可作为数据处理者访问这些数据。可随时向所有者索取这些机构的最新名单。"
-            },
-            "LEGAL_BASIS_OF_PROCESSING": {
-                "TITLE": "处理的法律依据",
-                "FIRST_PARAGRAPH": "如果出现以下情况之一，所有者可处理与用户有关的个人数据：",
-                "LIST": {
-                    "FIRST_ELEMENT": {
-                        "FIRST_PARAGRAPH": "当用户同意用于一个或多个特定目的时。通知：根据各种不同的法律，持有人可能被授权处理个人资料，直到用户反对为止 (\"不参与选择\") ，而无需征得同意或任何其他法律依据。但是，如果个人数据的处理受欧洲个人数据保护法规的约束，则不适用此规定。"
-                    },
-                    "SECOND_ELEMENT": {
-                        "FIRST_PARAGRAPH": "为履行与用户之间的合同和/或任何其他合同前义务而必须获取数据时。"
-                    },
-                    "THIRD_ELEMENT": {
-                        "FIRST_PARAGRAPH": "为履行用户必须履行的法律义务而必须进行的处理。"
-                    },
-                    "FOURTH_ELEMENT": {
-                        "FIRST_PARAGRAPH": "与出于公共利益或行使赋予持有人的官方权力而执行的任务有关的处理。"
-                    },
-                    "FIFTH_ELEMENT": {
-                        "FIRST_PARAGRAPH": "出于所有者或第三方追求合法利益的目的，有必要进行处理时。"
-                    }
-                },
-                "SECOND_PARAGRAPH": "在任何情况下，所有者都可以为您提供适用于处理的具体法律依据，特别是，如果获取个人数据是合同或法定要求，或者是正式签订合同的必要要求，则更应如此。"
-            },
-            "PLACE": {
-                "TITLE": "地点",
-                "FIRST_PARAGRAPH": "数据在所有者的运营办公室和参与处理的各方所在的任何其他地方进行处理。如需了解更多信息，请联系所有者。"
-            },
-            "RETENTION_TIME": {
-                "TITLE": "保留时间",
-                "FIRST_PARAGRAPH": "数据的保存期限为提供用户所要求的服务或本文件所述目的所必需的时间，用户可以随时要求所有者暂停或删除数据。"
-            }
-        },
-        "THE_USE_OF_THE_COLLECTED_DATA": {
-            "TITLE": "所收集数据的使用",
-            "FIRST_PARAGRAPH": "收集有关用户的数据是为了让所有者提供服务，以及用于以下目的：分析、托管和后台基础设施、注册和认证、广告、显示来自外部平台的内容、基础设施监控、与外部社交网络和平台的互动、再营销和行为定位、垃圾邮件保护、标签管理以及流量优化和分配。",
-            "SECOND_PARAGRAPH": "本文件的具体章节概述了用于各种目的的个人数据。"
-        },
-        "ADDITIONAL_INFORMATION_ABOUT_DATA_COLLECTION_AND_PROCESSING": {
-            "TITLE": "有关数据收集和处理的其他信息",
-            "LEGAL_ACTION": {
-                "TITLE": "法律行动",
-                "FIRST_PARAGRAPH": "用户的个人资料可能会被业主用于法律目的，用于法庭或因不当使用 Filo 或相关服务而可能引起的法律诉讼阶段。",
-                "SECOND_PARAGRAPH": "用户声明知悉，在公共当局的要求下，业主可能会被要求披露个人资料。"
-            },
-            "ADDITIONAL_INFORMATION_ABOUT_USER_PERSONAL_DATA": {
-                "TITLE": "有关用户个人数据的其他信息",
-                "FIRST_PARAGRAPH": "除本隐私政策中包含的信息外，Filo 还可应要求向用户提供有关特定服务或个人数据收集和处理的其他背景信息。"
-            },
-            "SYSTEM_LOGS_AND_MAINTENANCE": {
-                "TITLE": "系统日志和维护",
-                "FIRST_PARAGRAPH": "出于操作和维护目的，Filo 和任何第三方服务可能会收集记录与 Filo 互动的文件 (系统日志) ，并为此使用其他个人数据 (如 IP 地址) 。"
-            },
-            "INFORMATION_NOT_CONTAINED_IN_THIS_POLICY": {
-                "TITLE": "本政策未包含的信息",
-                "FIRST_PARAGRAPH": "有关收集或处理个人数据的详细信息，可随时向所有者索取。请参阅本文件开头的联系信息。"
-            },
-            "HOW_DO_NOT_TRACK_REQUESTS_ARE_HANDLED": {
-                "TITLE": "如何处理 \"请勿追踪 \"请求",
-                "FIRST_PARAGRAPH": "Filo 不支持 \"请勿追踪 \"请求。要确定 Filo 使用的任何第三方服务是否支持 \"请勿追踪 \"请求，请阅读其隐私政策。"
-            },
-            "CHANGES_TO_THIS_PRIVACY_POLICY": {
-                "TITLE": "本隐私政策的变更",
-                "FIRST_PARAGRAPH": "网站所有者保留随时修改本隐私政策的权利，可在本页面及可能在 Filo 网站内向用户发出通知，和/或在技术和法律可行的情况下，通过网站所有者掌握的任何联系方式向用户发出通知。强烈建议经常查看本页面，并参考底部列出的最后修改日期。",
-                "SECOND_PARAGRAPH": "如果变更影响到在用户同意的基础上进行的处理活动，所有者应在必要时征得用户新的同意。"
-            }
-        },
-        "DEFINITIONS_AND_LEGAL_REFERENCES": {
-            "DATA_PROCESSOR": {
-                "TITLE": "数据处理员 (或数据监督员)",
-                "FIRST_PARAGRAPH": "如本隐私政策所述，代表控制者处理个人数据的自然人或法人、公共机关、机构或其他团体。"
-            },
-            "SERVICE": {
-                "TITLE": "服务",
-                "FIRST_PARAGRAPH": "Filo 提供的服务，如相关条款 (如有) 和本网站/应用程序所述。"
-            },
-            "EUROPEAN_UNION": {
-                "TITLE": "欧洲联盟",
-                "FIRST_PARAGRAPH": "除非另有说明，本文件中提及的欧洲联盟包括欧洲联盟和欧洲经济区的所有现有成员国。"
-            },
-            "TITLE": "定义和法律参考资料",
-            "PERSONAL_DATA": {
-                "TITLE": "个人资料 (或数据)",
-                "FIRST_PARAGRAPH": "任何直接、间接或与其他信息 (包括个人身份号码) 相关联，可识别或辨认自然人身份的信息。"
-            },
-            "USAGE_DATA": {
-                "TITLE": "使用数据",
-                "FIRST_PARAGRAPH": "通过 Filo (或 Filo 使用的第三方服务) 自动收集的信息，其中可能包括：使用 Filo 的用户所使用的计算机的 IP 地址或域名、URI 地址 (统一资源标识符) 、请求时间、向服务器提交请求所使用的方法、收到的响应文件的大小、表示服务器答复状态的数字代码 (成功结果、错误等) 、用户使用的浏览器和操作系统的功能、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 。) 、来源国、用户使用的浏览器和操作系统的功能、每次访问的各种时间细节 (例如每次访问的各种时间细节 (如在应用程序内每个页面上花费的时间) 、在应用程序内的路径细节 (特别是访问页面的顺序) ，以及有关设备操作系统和/或用户 IT 环境的其他参数。"
-            },
-            "USER": {
-                "TITLE": "用户",
-                "FIRST_PARAGRAPH": "使用 Filo 的个人，除非另有说明，与资料当事人一致。"
-            },
-            "DATA_SUBJECT": {
-                "TITLE": "数据主体",
-                "FIRST_PARAGRAPH": "个人数据所涉及的自然人。"
-            },
-            "DATA_CONTROLLER": {
-                "TITLE": "数据控制者 (或所有者)",
-                "FIRST_PARAGRAPH": "单独或与他人共同决定处理个人数据的目的和方式，包括有关 Filo 运行和使用的安全措施的自然人或法人、公共当局、机构或其他团体。除非另有规定，数据控制者为 Filo 的所有者。"
-            },
-            "FILO": {
-                "TITLE": "菲洛 (或本应用程序)",
-                "FIRST_PARAGRAPH": "收集和处理用户个人数据的方式。"
-            },
-            "COOKIES": {
-                "TITLE": "曲奇",
-                "FIRST_PARAGRAPH": "存储在用户设备中的小数据集。"
-            },
-            "LEGAL_INFORMATION": {
-                "TITLE": "法律信息",
-                "FIRST_PARAGRAPH": "本隐私声明是根据多项法律规定编写的，其中包括《一般数据保护条例》 (EU 2016/679) 第 13/14 条。条例》 (欧盟) 2016/679 (《通用数据保护条例》) 第 13/14 条。",
-                "SECOND_PARAGRAPH": "本隐私政策仅适用于 Filo (如本文件中未另作说明) 。"
-            }
-        },
-        "INFORMATION_ON_OPTING_OUT_OF_INTEREST_BASED_ADVERTISING": {
-            "TITLE": "关于退出基于兴趣的广告的信息",
-            "FIRST_PARAGRAPH": "除了本文件中列出的任何服务所提供的退出功能外，用户还可在《Cookie 政策》的专门章节中了解更多有关如何退出基于兴趣的广告的一般信息。 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies 政策</a></strong>."
-        },
-        "COOKIES_POLICY": {
-            "TITLE": "Cookies 政策",
-            "FIRST_PARAGRAPH": "Filo 使用 Cookie。要了解更多信息和详细的 Cookie 通知，用户可查阅 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies 政策</a></strong>."
-        },
-        "FURTHER_INFORMATION_FOR_USERS_IN_THE_EU": {
-            "TITLE": "欧盟用户须知",
-            "FIRST_PARAGRAPH": "根据《一般数据保护条例》 (\"GDPR\") ，本节适用于欧盟的所有用户，对于这些用户，本节取代隐私政策中包含的任何其他可能存在分歧或冲突的信息。有关所处理数据的类别、处理目的、个人数据接收者的类别 (如有) 以及有关个人数据的更多信息，请参阅标题为 \"个人数据处理的详细信息 \"的部分。 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">关于个人数据处理的详细信息</a></strong>章节中。"
-        },
-        "LEGAL_BASIS_FOR_PROCESSING": {
-            "FURTHER_INFORMATION_ABOUT_RETENTION_TIME": {
-                "FOURTH_PARAGRAPH": "一旦保存期限到期，个人数据将被删除。因此，访问权、删除权、更正权和数据可携性权在保存期满后将无法行使。",
-                "TITLE": "有关保留时间的更多信息",
-                "FIRST_PARAGRAPH": "个人数据的处理和保存期限应符合收集目的的要求。",
-                "SECOND_PARAGRAPH": "因此：",
-                "LIST": {
-                    "FIRST_ELEMENT": "为履行业主与用户之间的合同而收集的个人数据应保留至合同完全履行为止。",
-                    "SECOND_ELEMENT": "为实现所有者的合法权益而收集的个人数据，应在需要时予以保留。用户可在本文件的相关章节中找到有关所有者追求的合法利益的具体信息，或联系所有者。"
-                },
-                "THIRD_PARAGRAPH": "只要用户同意进行个人数据处理，只要同意未被撤回，所有者可被允许将个人数据保留更长时间。此外，为履行法律义务或根据当局的命令，所有者可能有义务将个人数据保留更长时间。"
-            },
-            "THE_RIGHTS_OF_USERS_BASED_ON_THE_GENERAL_DATA_PROTECTION_REGULATION": {
-                "TITLE": "基于《一般数据保护条例》 (GDPR) 的用户权利",
-                "FIRST_PARAGRAPH": "用户可以对其由所有者处理的数据行使某些权利。",
-                "SECOND_PARAGRAPH": "用户尤其有权采取以下行动：",
-                "LIST": {
-                    "FIRST_ELEMENT": "随时撤销同意。如果用户之前同意处理其个人数据，则有权撤销同意。",
-                    "SECOND_ELEMENT": "反对处理其数据。如果数据处理的法律依据不是用户同意，用户有权反对对其数据的处理。",
-                    "THIRD_ELEMENT": "访问其数据。用户有权了解所有者是否正在处理数据，获得有关处理的某些方面的披露，以及获得正在处理的数据的副本。",
-                    "FOURTH_ELEMENT": "核实和要求更正。用户有权核实其数据的准确性，并要求更新或更正。",
-                    "FIFTH_ELEMENT": "限制对其数据的处理。用户有权限制对其数据的处理。在这种情况下，所有者将不会出于存储以外的任何目的处理其数据。",
-                    "SIXTH_ELEMENT": "删除或以其他方式移除其个人数据。用户有权要求所有者删除其数据。",
-                    "SEVENTH_ELEMENT": "接收其数据并将其传输给另一控制者。用户有权以结构化、通用和机器可读的格式接收其数据，并在技术可行的情况下，不受任何阻碍地将其数据传输给另一控制者。",
-                    "EIGHTH_ELEMENT": "提出申诉。用户有权向主管数据保护的机构提出申诉。"
-                },
-                "THIRD_PARAGRAPH": "用户还有权了解向国外传输数据的法律依据，包括向任何受国际公法管辖或由两个或两个以上国家成立的国际组织 (如联合国) 传输数据的法律依据，以及所有者为保护其数据而采取的安全措施。"
-            },
-            "TITLE": "处理的法律依据",
-            "FIRST_PARAGRAPH": "如果出现以下情况之一，所有者可处理与用户有关的个人数据：",
-            "LIST": {
-                "FIRST_ELEMENT": "用户同意用于一个或多个特定目的。",
-                "SECOND_ELEMENT": "为履行与用户的协议和/或任何合同前义务，必须提供数据。",
-                "THIRD_ELEMENT": "为履行业主承担的法律义务而必须进行的处理。",
-                "FOURTH_ELEMENT": "处理与出于公共利益或行使赋予所有者的官方权力而执行的任务有关。",
-                "FIFTH_ELEMENT": "为维护所有者或第三方的合法权益而必须进行的处理。"
-            },
-            "SECOND_PARAGRAPH": "在任何情况下，所有者都会乐意帮助澄清适用于处理的具体法律依据，特别是提供个人数据是否是法定要求或合同要求，或者是签订合同的必要要求。",
-            "DETAILS_ABOUT_THE_RIGHT_TO_OBJECT_TO_PROCESSING": {
-                "TITLE": "反对处理的权利详情",
-                "FIRST_PARAGRAPH": "如果处理个人数据是为了公共利益、行使赋予所有者的官方权力或为了所有者追求的合法利益，用户可以提供与其特定情况有关的理由来证明反对的正当性，从而反对此类处理。",
-                "SECOND_PARAGRAPH": "但是，用户必须知道，如果他们的个人数据被用于直接营销目的，他们可以随时反对这种处理，而无需提供任何正当理由。要了解所有者是否出于直接营销目的处理个人数据，用户可参阅本文件的相关章节。"
-            },
-            "HOW_TO_EXERCISE_THESE_RIGHTS": {
-                "TITLE": "如何行使这些权利",
-                "FIRST_PARAGRAPH": "如需行使用户权利，可通过本文件中提供的联系方式向业主提出申请。这些请求可免费行使，业主将在一个月内尽早处理。"
-            }
-        }
-    },
-    "TITLE": {
-        "CONTACT": "联系方式",
-        "DISCORD_SERVER": "Discord 服务器",
-        "THANKS": "谢谢",
-        "ERROR": "错误",
-        "TERMS_OF_SERVICE": "服务条款",
-        "PRIVACY_POLICY": "隐私政策",
-        "COOKIES_POLICY": "Cookies 政策",
-        "TERMS_OF_SALES": "销售条款",
-        "HOME": "首页",
-        "INVITE": "邀请",
-        "GENERIC": "{{title}} | Filo - Discord 机器人",
-        "GENERIC_ALT": "Filo - Discord 机器人",
-        "SERVICE_STATUS": "服务状况",
-        "VOTE": "投票",
-        "BLOG": "博客",
-        "DOCUMENTATION": "文件",
-        "DOCS": "文档",
-        "LINK_SHORTENER": "链接缩短器",
-        "FEATURES": "特点",
-        "APPEAL": "上诉",
-        "CONGESTED_QUEUE": "拥挤的队列",
-        "DONATE": "捐赠",
-        "SYNC_ACCOUNT": "同步账户",
-        "GITHUB": "GitHub",
-        "TRANSLATE": "翻译",
-        "TWITTER": "推特",
-        "TWITCH": "Twitch",
-        "YOUTUBE": "YouTube",
-        "CONTACT_US": "联系我们",
-        "REVIEW": "评论",
-        "APP_DIRECTORY": "应用程序目录",
-        "PLANS": "订阅计划",
-        "ABOUT": "关于我们",
-        "BRAND": "品牌",
-        "SUPPORT": "支持"
+    "COMPARE": {
+      "TITLE": "计划对比",
+      "DESCRIPTION": "各计划包含的内容，一目了然",
+      "SWIPE": "左右滑动表格，查看两个计划",
+      "FEATURES": "功能",
+      "PRICE": "价格"
     },
     "FAQ": {
-        "TITLE": "常见问题",
-        "DESCRIPTION": "浏览我们的常见问题部分，快速了解有关 Filo、Discord 机器人功能等常见问题的解决方案",
-        "QUESTIONS": {
-            "FIRST": {
-                "QUESTION": "Filo 是什么？它能为我的 Discord 社区做些什么？",
-                "ANSWER": "Filo 是一款功能强大的多用途 Discord 机器人，旨在简化社区管理和行政工作"
-            },
-            "SECOND": {
-                "QUESTION": "如何邀请 Filo 加入我的 Discord 社区？",
-                "ANSWER": "邀请 Filo 非常简单！只需点击导航栏中的 \"邀请 \"链接，然后按步骤操作即可。您可以自定义设置，以满足您社区的需求"
-            },
-            "THIRD": {
-                "QUESTION": "如何获得 Filo 支持或报告问题？",
-                "ANSWER": "我们随时为您提供帮助！如果您有任何问题、疑虑或需要帮助，可以加入我们的支持服务器或通过提供的渠道联系我们的团队。我们致力于确保用户获得流畅的体验"
-            },
-            "FOURTH": {
-                "QUESTION": "Filo 是否为非英语社区提供多语种支持？",
-                "ANSWER": "是的，Filo 提供多语种支持，使其适用于各种语言社区。您可以将 Filo 配置为使用您偏好的语言 (必须可用) ，以获得更具包容性的体验"
-            },
-            "FIFTH": {
-                "QUESTION": "我能否自定义 Filo 的审核设置，以满足我的社区的特定需求？",
-                "ANSWER": "当然可以！Filo 允许您自定义审核设置，以符合您社区的规则和要求。您可以对过滤器和设置进行微调，以维持一个安全、温馨的环境"
-            },
-            "SIXTH": {
-                "QUESTION": "Filo 在社区管理方面有哪些主要功能？",
-                "ANSWER": "Filo 提供多种功能，包括自动审核、多语言支持、会员计数、反垃圾邮件措施等。这些功能增强了社区的功能性和安全性"
-            },
-            "SEVENTH": {
-                "QUESTION": "Filo 如何帮助我维护社区的安全和舒适环境？",
-                "ANSWER": "Filo 的功能包括打击垃圾邮件、防止外部链接和管理社区安全的工具，确保为您的社区提供积极、安全的 Discord 体验"
-            },
-            "EIGHTH": {
-                "QUESTION": "我能否将 Filo 的功能无缝集成到现有的社区设置中，还是说这是一个复杂的过程？",
-                "ANSWER": "Filo 设计为用户友好型，易于集成到您的社区中。设置过程简单直观"
-            }
+      "TITLE": "关于订阅计划的问题",
+      "DESCRIPTION": "销售条款的要点，省去密密麻麻的小字",
+      "QUESTIONS": {
+        "FREE": {
+          "QUESTION": "Filo 是免费的吗？",
+          "ANSWER": "是的。Filo 是免费使用的，但我们也提供高级订阅计划，可以解锁更多功能。"
+        },
+        "CANCEL": {
+          "QUESTION": "我可以随时取消吗？",
+          "ANSWER": "可以。您可以随时取消订阅，在订阅期结束前仍可继续使用服务。"
+        },
+        "RENEWAL": {
+          "QUESTION": "订阅会自动续订吗？",
+          "ANSWER": "会。订阅会自动续订，续订期限与原订阅期限相同，除非您在订阅期结束前取消。"
+        },
+        "REFUND": {
+          "QUESTION": "我可以申请退款吗？",
+          "ANSWER": "订阅费可在购买之日起 5 天内退款。退款并无保证，是否退款由 Filo 自行决定。"
         }
+      },
+      "TERMS_NOTE": "所有捐款均受<strong><a href=\"/terms-of-sales\">销售条款</a></strong>约束。"
     },
-    "ERROR": {
-        "TITLE": "错误",
-        "200": {
-            "DESCRIPTION": "好的"
+    "CLOSING": {
+      "TITLE": "还有疑问？",
+      "DESCRIPTION": "给我们写信，或者来我们的 Discord 服务器逛逛，我们会帮您选择"
+    }
+  },
+  "CALCULATOR": {
+    "TITLE": "Filo's 权力计算机",
+    "VIEW_CASES": "查看案例",
+    "EDIT_CASES": "编辑案例",
+    "MANAGE_CASES": "管理案例",
+    "ADMINISTRATOR": "管理人员",
+    "BAN_MEMBERS": "屏蔽成员",
+    "TEMPBAN_MEMBERS": "暂时性屏蔽成员",
+    "SOFTBAN_MEMBERS": "软禁成员",
+    "UNBAN_MEMBERS": "解禁成员",
+    "KICK_MEMBERS": "踢成员",
+    "MUTE_MEMBERS": "静音成员",
+    "TEMPMUTE_MEMBERS": "暂时性静音成员",
+    "UNMUTE_MEMBERS": "取消静音成员",
+    "WARN_MEMBERS": "警告成员",
+    "UNWARN_MEMBERS": "取消警告成员",
+    "PURGE_WARNS": "清除警告",
+    "ADD_ROLES": "添加角色",
+    "REMOVE_ROLES": "去掉角色",
+    "PURGE_MESSAGES": "清除信息",
+    "MANAGE_NICKNAMES": "管理名字",
+    "MANAGE_CHANNELS": "管理频道",
+    "PIN_MESSAGES": "标注信息",
+    "UNPIN_MESSAGES": "取消标注信息",
+    "VIEW_HISTORY": "查看历史",
+    "EVADE_SANCTIONS": "逃避制裁",
+    "REPORT_MEMBERS": "报告成员",
+    "REPORT_MESSAGES": "报告信息",
+    "BYPASS_REPORTS_COOLDOWN": "绕过报告冷却时间",
+    "APPROVE_REPORTS": "批准报告",
+    "DENY_REPORTS": "拒绝报告",
+    "MANAGE_REPORTS": "管理报告",
+    "TIMEOUT_MEMBERS": "超时成员",
+    "UNTIMEOUT_MEMBERS": "超时成员"
+  },
+  "THANKS": {
+    "TITLE": "欢迎来到 Filo's 社区！",
+    "SUBTITLE": "我们非常感谢您相信 Filo.",
+    "DISCORD_REDIRECT_INFO": "您将被重定向到我们的 Discord 服务器。",
+    "DESCRIPTION": "我们很高兴您将 Filo 加入您的社区。准备体验 Filo 的力量"
+  },
+  "FOOTER": {
+    "HELPFUL_LINKS": "有用链接",
+    "IMPORTANT_LINKS": "重要链接",
+    "ABOUT_FILO": "关于 Filo",
+    "ABOUT_FILO_DESCRIPTION": "Filo 是一款功能强大的多用途 Discord 机器人，自 2019 年以来一直为 Discord 公会提供服务。拥有多种管理和管理模块，让您的工作更轻松",
+    "COPYRIGHT": "Filobot © {{year}}。保留所有权利",
+    "FILO": "Filo"
+  },
+  "PREFERENCES": {
+    "TITLE": "偏好设置",
+    "ANIMATIONS": "动画",
+    "ANIMATIONS_HINT": "网站的动态和特效"
+  },
+  "GENERAL": {
+    "BLOG": "博客",
+    "DISCORD_SERVER": "Discord服务器",
+    "DONATE": "捐款",
+    "FEATURES": "标题",
+    "HOME": "主页",
+    "INVITE": "邀请",
+    "MORE_INFO": "更多信息",
+    "PRIVACY_POLICY": "隐私政策",
+    "STATUS": "状态",
+    "TERMS": "条款",
+    "TERMS_AND_CONDITIONS": "条款和条约",
+    "VOTE": "投票",
+    "WIKI": "维基"
+  },
+  "PAGE_TITLES": {
+    "A_DISCORD_BOT": "Discord 机器人",
+    "CALCULATOR": "计算器",
+    "STATISTICS": "统计",
+    "THANKS": "谢谢",
+    "LINK_SHORTENER": "链接缩短器"
+  },
+  "LINK_SHORTENER": {
+    "TITLE": "重定向",
+    "SUBTITLE": "几秒钟后，您将被重定向到原始链接",
+    "DESCRIPTION": "我们正在为你们准备星星，指引你们走向最终的方向！"
+  },
+  "PRIVACY_POLICY": {
+    "EFFECTIVE": "有效",
+    "DETAILED_INFORMATION_ON_THE_PROCESSING_OF_PERSONAL_DATA": {
+      "ADVERTISING": {
+        "GOOGLE_ADSENSE": {
+          "SECOND_PARAGRAPH": "用户可点击以下链接决定禁用所有双击 Cookie： <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>.",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>.",
+          "TITLE": "Google AdSense (Google Inc.)",
+          "FIRST_PARAGRAPH": "Google AdSense Google Inc. (Google Inc.该服务使用 \"Doubleclick \"Cookies，用于跟踪 Filo 的使用情况以及用户在广告、产品和服务方面的行为。"
         },
-        "400": {
-            "DESCRIPTION": "糟糕的请求"
+        "GOOGLE_AD_MANAGER": {
+          "TITLE": "Google Ad Manager (Google Inc.)",
+          "FIRST_PARAGRAPH": "Google Ad Manager (Google Ad Manager) Google Inc. (Google Inc.为避免被各种广告网络跟踪，用户可以使用 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">您的在线选择</a></strong>.要了解谷歌对数据的使用，请查阅谷歌的合作伙伴政策。",
+          "SECOND_PARAGRAPH": "本服务使用 \"DoubleClick \"Cookies，用于跟踪 Filo 的使用情况以及用户在广告、产品和服务方面的行为。",
+          "THITD_PARAGRAPH": "用户可通过点击以下链接决定禁用所有 DoubleClick Cookies： <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>.",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
         },
-        "401": {
-            "DESCRIPTION": "未经授权"
-        },
-        "402": {
-            "DESCRIPTION": "需要付款"
-        },
-        "403": {
-            "DESCRIPTION": "禁止"
-        },
-        "404": {
-            "DESCRIPTION": "未找到"
-        },
-        "405": {
-            "DESCRIPTION": "不允许的方法"
-        },
-        "406": {
-            "DESCRIPTION": "不可接受"
-        },
-        "407": {
-            "DESCRIPTION": "需要代理验证"
-        },
-        "408": {
-            "DESCRIPTION": "请求超时"
-        },
-        "409": {
-            "DESCRIPTION": "冲突"
-        },
-        "410": {
-            "DESCRIPTION": "走了"
-        },
-        "411": {
-            "DESCRIPTION": "所需长度"
-        },
-        "412": {
-            "DESCRIPTION": "先决条件失败"
-        },
-        "413": {
-            "DESCRIPTION": "有效载荷过大"
-        },
-        "414": {
-            "DESCRIPTION": "请求的 URI 太长"
-        },
-        "415": {
-            "DESCRIPTION": "不支持的介质类型"
-        },
-        "416": {
-            "DESCRIPTION": "要求的范围无法满足"
-        },
-        "417": {
-            "DESCRIPTION": "期望落空"
-        },
-        "418": {
-            "DESCRIPTION": "我是茶壶"
-        },
-        "420": {
-            "DESCRIPTION": "不支持的浏览器"
-        },
-        "421": {
-            "DESCRIPTION": "错误的请求"
-        },
-        "422": {
-            "DESCRIPTION": "无法处理的实体"
-        },
-        "423": {
-            "DESCRIPTION": "锁定"
-        },
-        "424": {
-            "DESCRIPTION": "失败的依赖关系"
-        },
-        "425": {
-            "DESCRIPTION": "为时过早"
-        },
-        "426": {
-            "DESCRIPTION": "需要升级"
-        },
-        "428": {
-            "DESCRIPTION": "所需前提条件"
-        },
-        "429": {
-            "DESCRIPTION": "请求太多"
-        },
-        "431": {
-            "DESCRIPTION": "请求标题字段过大"
-        },
-        "444": {
-            "DESCRIPTION": "连接关闭无响应"
-        },
-        "451": {
-            "DESCRIPTION": "因法律原因无法提供"
-        },
-        "500": {
-            "DESCRIPTION": "内部服务器错误"
-        },
-        "501": {
-            "DESCRIPTION": "未实施"
-        },
-        "502": {
-            "DESCRIPTION": "坏网关"
-        },
-        "503": {
-            "DESCRIPTION": "服务不可用"
-        },
-        "504": {
-            "DESCRIPTION": "网关超时"
-        },
-        "505": {
-            "DESCRIPTION": "不支持 HTTP 版本"
-        },
-        "506": {
-            "DESCRIPTION": "变体也可谈判"
-        },
-        "507": {
-            "DESCRIPTION": "存储空间不足"
-        },
-        "508": {
-            "DESCRIPTION": "检测到回路"
-        },
-        "510": {
-            "DESCRIPTION": "未扩展"
-        },
-        "511": {
-            "DESCRIPTION": "需要网络验证"
-        },
-        "599": {
-            "DESCRIPTION": "网络连接超时错误"
+        "TITLE": "广告",
+        "FIRST_PARAGRAPH": "此类服务允许将用户数据用于在 Filo 上以横幅和其他广告形式显示的广告传播目的，可能基于用户的兴趣。",
+        "SECOND_PARAGRAPH": "这并不意味着所有个人数据都用于此目的。使用信息和条件如下。",
+        "THIRD_PARAGRAPH": "以下列出的一些服务可能会使用 Cookies 来识别用户，或者使用行为重定向技术，即显示根据用户兴趣和行为定制的广告，包括在 Filo 以外检测到的广告。更多信息，请查阅相关服务的隐私政策。",
+        "FOURTH_PARAGRAPH": "除以下任何服务提供的退出服务外，用户还可通过访问 \"网络广告倡议 \"退出页面，退出第三方服务对 cookie 的使用。 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">网络广告倡议退出页面</a></strong>.",
+        "GOOGLE_ADS_CONVERSION_TRACKING": {
+          "TITLE": "Google Ad Manager conversion tracking (Google Inc.)",
+          "FIRST_PARAGRAPH": "Google Ad Manager conversion trackingGoogle Inc.提供的一项分析服务，它将谷歌广告网络的数据与在 Filo 上执行的操作联系起来。",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
         }
+      },
+      "TITLE": "关于个人数据处理的详细信息",
+      "FIRST_PARAGRAPH": "收集个人数据的目的如下，并使用以下服务：",
+      "ANALYTICS": {
+        "TITLE": "分析",
+        "FIRST_PARAGRAPH": "本节所包含的服务使所有者能够监控和分析网络流量，并可用于跟踪用户行为。",
+        "GOOGLE_ANALYTICS": {
+          "TITLE": "Google Analytics (Google Inc.)",
+          "FIRST_PARAGRAPH": "Google Analytics Google Inc. (\"谷歌\") 提供的一项网络分析服务。谷歌利用收集到的数据跟踪和检查 Filo 的使用情况，编写活动报告，并与谷歌其他服务共享。",
+          "SECOND_PARAGRAPH": "谷歌可能会使用收集到的数据对其广告网络的广告进行情景化和个性化处理。",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
+        }
+      },
+      "CHAT_SUPPORT": {
+        "TITLE": "聊天支持",
+        "FIRST_PARAGRAPH": "此类服务允许用户直接在 Filo 网页上与第三方即时聊天平台互动，以便联系 Filo 支持服务或与 Filo 支持服务取得联系。",
+        "CHATWOOT": {
+          "TITLE": "Chatwoot (Chatwoot Inc.)",
+          "FIRST_PARAGRAPH": "Chatwoot 是由 Chatwoot Inc.",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>Cookies；使用服务时交流的数据；使用数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
+        }
+      },
+      "DISPLAYING_CONTENT_FROM_EXTERNAL_PLATFORMS": {
+        "TITLE": "显示来自外部平台的内容",
+        "FIRST_PARAGRAPH": "此类服务允许您直接从 Filo 页面查看外部平台上托管的内容，并与之互动。",
+        "SECOND_PARAGRAPH": "即使用户不使用该服务，此类服务仍可能收集安装该服务的网页的流量数据。",
+        "STATUSPAGE": {
+          "TITLE": "Statuspage widget (Atlassian Pty Ltd)",
+          "FIRST_PARAGRAPH": "Statuspage widget 是 Atlassian Pty Ltd 提供的一项内容可视化服务，Filo 可将此类内容纳入其页面。",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：跟踪和使用数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
+        }
+      },
+      "HOSTING_AND_BACKEND_INFRASTRUCTURE": {
+        "TITLE": "托管和后台基础设施",
+        "FIRST_PARAGRAPH": "此类服务的目的是托管数据和文件，使 Filo 能够运行和分发，并为运行 Filo 的特定功能或部分提供现成的基础设施。其中一些服务通过分布在各地的服务器运行，因此很难确定个人数据的实际存储位置。",
+        "GALAXYGATE": {
+          "TITLE": "GalaxyGate (GalaxyGate LLC)",
+          "FIRST_PARAGRAPH": "GalaxyGate 是 GalaxyGate LLC 提供的托管和后台服务。",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：服务隐私政策中规定的各类数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
+        },
+        "GOOGLE_CLOUD_PLATFORM": {
+          "TITLE": "Google Cloud Platform (Google Inc.)",
+          "FIRST_PARAGRAPH": "Google Cloud PlatformGoogle Inc. (Google Inc.",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：服务隐私政策中规定的各类数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
+        },
+        "ORACLE_CLOUD": {
+          "TITLE": "Oracle Cloud (Oracle Corporation)",
+          "FIRST_PARAGRAPH": "Oracle Cloud 是 Oracle Corporation提供的托管和后台服务。",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：服务隐私政策中规定的各类数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
+        }
+      },
+      "INFRASTRUCTURE_MONITORING": {
+        "TITLE": "基础设施监测",
+        "FIRST_PARAGRAPH": "这种服务使 Filo 能够监控其组件的使用和行为，从而改进其性能、运行、维护和故障排除。",
+        "SECOND_PARAGRAPH": "处理哪些个人数据取决于这些服务的特点和实施方式，其功能是过滤 Filo 的活动。",
+        "SENTRY": {
+          "TITLE": "Sentry (Functional Software Inc.)",
+          "FIRST_PARAGRAPH": "Sentry 是由 Functional Software Inc.",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：跟踪和使用数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
+        }
+      },
+      "INTERACTION_WITH_EXTERNAL_SOCIAL_NETWORKS_AND_PLATFORMS": {
+        "TITLE": "与外部社交网络和平台互动",
+        "FIRST_PARAGRAPH": "此类服务允许直接从 Filo 网页与社交网络或其他外部平台进行互动。",
+        "SECOND_PARAGRAPH": "通过 Filo 获得的互动和信息始终受用户对每个社交网络的隐私设置的限制。",
+        "THIRD_PARAGRAPH": "即使用户不使用该服务，此类服务仍可能收集安装该服务的网页的流量数据。",
+        "FOURTH_PARAGRAPH": "建议退出相关服务，以确保在 Filo 上处理的数据不会被连接回用户的个人资料。",
+        "DISCORD_WIDGET": {
+          "TITLE": "Discord 按钮和社交小部件 (Discord Inc.)",
+          "FIRST_PARAGRAPH": "Discord 按钮和社交部件是 Discord 公司提供的允许与 Discord 社交网络互动的服务。",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
+        }
+      },
+      "REMARKETING_AND_BEHAVIORAL_TARGETING": {
+        "GOOGLE_ADS_REMARKETING": {
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
+          "TITLE": "Google Ads Remarketing (Google Inc.)",
+          "FIRST_PARAGRAPH": "Google Ads Remarketing 是由Google Inc. (Google Inc.",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
+        },
+        "TITLE": "再营销和行为定位",
+        "FIRST_PARAGRAPH": "此类服务允许 Filo 及其合作伙伴根据用户过去对 Filo 的使用情况提供信息、优化和广告服务。",
+        "SECOND_PARAGRAPH": "这项活动是通过跟踪使用数据和使用 Cookies 来进行的，这些信息会被传输给管理再营销和行为定位活动的合作伙伴。",
+        "THIRD_PARAGRAPH": "除以下任何服务提供的退出服务外，用户还可通过访问 \"网络广告倡议 \"退出页面，退出第三方服务对 cookie 的使用。 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">网络广告倡议退出页面</a></strong>.",
+        "GOOGLE_ANALYTICS_REMARKETING": {
+          "TITLE": "Google Analytics Remarketing (Google Inc.)",
+          "FIRST_PARAGRAPH": "Google Analytics Remarketing 是 Google 公司提供的再营销和行为定位服务，它将 Google Analytics 及其 Cookies 执行的跟踪活动与 Google Ads 广告网络和 Doubleclick Cookies 连接起来。",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
+        }
+      },
+      "REGISTRATION_AND_AUTHENTICATION": {
+        "TITLE": "注册和认证",
+        "FIRST_PARAGRAPH": "通过注册或认证，用户允许 Filo 识别其身份并为其提供专用服务。",
+        "SECOND_PARAGRAPH": "根据下文所述，第三方可能提供注册和认证服务。在这种情况下，Filo 可以访问这些第三方服务机构存储的某些数据，用于注册或身份验证。",
+        "DISCORD_AUTH": {
+          "TITLE": "Discord 身份验证 (Discord Inc.)",
+          "FIST_PARAGRAPH": "Discord 身份验证是 Discord Inc. 提供的注册和身份验证服务，与 Discord 网络连接。",
+          "FIRST_PARAGRAPH": "Discord 身份验证是 Discord Inc. 提供的注册和身份验证服务，与 Discord 网络连接。",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：服务隐私政策中规定的各类数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
+        }
+      },
+      "SPAM_PROTECTION": {
+        "TITLE": "垃圾邮件保护",
+        "FIRST_PARAGRAPH": "此类服务分析 Filo 的流量，其中可能包含用户的个人数据，目的是过滤被识别为垃圾邮件的部分流量、信息和内容。",
+        "TURNSTILE": {
+          "TITLE": "Turnstile (Cloudflare Inc.)",
+          "FIRST_PARAGRAPH": "Turnstile 是由 Cloudflare Inc.",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookie 和服务隐私政策中规定的各类数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
+        }
+      },
+      "TAG_MANAGEMENT": {
+        "TITLE": "标签管理",
+        "FIRST_PARAGRAPH": "此类服务可帮助所有者集中管理 Filo 上所需的标签或脚本。",
+        "SECOND_PARAGRAPH": "这导致用户的数据在这些服务中流动，并可能导致这些数据被保留。",
+        "GOOGLE_TAG_MANAGER": {
+          "TITLE": "Google Tag Manager (Google LLC)",
+          "FIRST_PARAGRAPH": "Google Tag Manager 是 Google LLC 提供的标签管理服务。",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies 和使用数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
+        }
+      },
+      "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
+        "TITLE": "流量优化和分配",
+        "FIRST_PARAGRAPH": "这种服务使 Filo 能够利用分布在不同国家的服务器分发内容，并优化其性能。",
+        "SECOND_PARAGRAPH": "处理哪些个人数据取决于这些服务的特点和实施方式。其功能是过滤 Filo 与用户浏览器之间的通信。",
+        "THIRD_PARAGRAPH": "考虑到该系统的广泛传播，很难确定可能包含用户个人信息的内容被传输到哪些地方。",
+        "CLOUDFLARE": {
+          "TITLE": "Cloudflare (Cloudflare Inc.)",
+          "FIRST_PARAGRAPH": "Cloudflare 是 Cloudflare 公司提供的流量优化和分发服务。",
+          "SECOND_PARAGRAPH": "Cloudflare 的集成方式意味着它可以过滤通过 Filo 的所有流量，即 Filo 和用户浏览器之间的通信，同时还可以收集 Filo 的分析数据。",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookie 和服务隐私政策中规定的各类数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
+        }
+      }
     },
-    "REVIEWS": {
-        "TITLE": "用户心声",
-        "DESCRIPTION": "了解我们满意用户的经验。阅读他们的评论和推荐，了解 Filo 如何改变了全球的 Discord 社区",
-        "READ_MORE": "阅读全文",
-        "CLOSE": "关闭评论"
+    "TITLE": "隐私政策",
+    "DESCRIPTION": "我们非常重视您的隐私。我们的隐私政策页面概述了在您与 Filo 互动时，我们如何收集、使用和保护您的数据",
+    "LAST_UPDATED": "最后更新",
+    "DATE": "{{month}}/{{day}}/{{year}}",
+    "BEFORE": {
+      "FIRST_PARAGRAPH": "Filobot<em> (以下简称 \"Filo\") </em>收集用户的一些个人数据。",
+      "SECOND_PARAGRAPH": "有关数据保护的通信电子邮件： <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>"
+    },
+    "TYPES_OF_DATA_COLLECTED": {
+      "TITLE": "收集的数据类型",
+      "FIRST_PARAGRAPH": "Filo 自行或通过第三方收集的个人数据类型包括跟踪器、使用数据、用户名、服务器。",
+      "SECOND_PARAGRAPH": "关于所收集的各类个人数据的完整细节，将在本隐私政策的专门章节中提供，或通过数据收集前显示的特定说明文本提供。",
+      "THIRD_PARAGRAPH": "个人数据可由用户自由提供，或在使用 Filo 时自动收集的使用数据。",
+      "FOURTH_PARAGRAPH": "除非另有规定，否则 Filo 要求提供的所有数据都是强制性的，不提供这些数据可能导致 Filo 无法提供服务。如果 Filo 明确指出某些数据不是强制性的，用户可以不提供这些数据，而不会对服务的可用性或功能造成影响。",
+      "FIFTH_PARAGRAPH": "如果用户不确定哪些个人数据是必须提供的，欢迎联系所有者。<br>Filo 或 Filo 使用的第三方服务的所有者使用 Cookies 或其他跟踪工具的目的是提供用户所需的服务，此外还有本文件和 Cookies 政策中所述的任何其他目的。 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies 政策</a></strong>.",
+      "SIXTH_PARAGRAPH": "用户对通过 Filo 获取、公布或共享的任何第三方个人数据负责。"
+    },
+    "MODE_AND_PLACE_OF_PROCESSING_THE_DATA": {
+      "TITLE": "处理数据的方式和地点",
+      "METHODS_OF_PROCESSING": {
+        "TITLE": "加工方法",
+        "FIRST_PARAGRAPH": "所有者采取适当的安全措施，防止未经授权访问、披露、修改或未经授权销毁数据。",
+        "SECOND_PARAGRAPH": "数据处理使用计算机和/或信息技术工具，严格按照与所述目的相关的组织程序和模式进行。除网站所有者外，在某些情况下，必要时，网站所有者指定的某些类型的负责人 (行政、销售、市场、法律、系统管理) 或外部机构 (如第三方技术服务提供商、邮件承运商、托管服务提供商、IT 公司、通信机构) 也可作为数据处理者访问这些数据。可随时向所有者索取这些机构的最新名单。"
+      },
+      "LEGAL_BASIS_OF_PROCESSING": {
+        "TITLE": "处理的法律依据",
+        "FIRST_PARAGRAPH": "如果出现以下情况之一，所有者可处理与用户有关的个人数据：",
+        "LIST": {
+          "FIRST_ELEMENT": {
+            "FIRST_PARAGRAPH": "当用户同意用于一个或多个特定目的时。通知：根据各种不同的法律，持有人可能被授权处理个人资料，直到用户反对为止 (\"不参与选择\") ，而无需征得同意或任何其他法律依据。但是，如果个人数据的处理受欧洲个人数据保护法规的约束，则不适用此规定。"
+          },
+          "SECOND_ELEMENT": {
+            "FIRST_PARAGRAPH": "为履行与用户之间的合同和/或任何其他合同前义务而必须获取数据时。"
+          },
+          "THIRD_ELEMENT": {
+            "FIRST_PARAGRAPH": "为履行用户必须履行的法律义务而必须进行的处理。"
+          },
+          "FOURTH_ELEMENT": {
+            "FIRST_PARAGRAPH": "与出于公共利益或行使赋予持有人的官方权力而执行的任务有关的处理。"
+          },
+          "FIFTH_ELEMENT": {
+            "FIRST_PARAGRAPH": "出于所有者或第三方追求合法利益的目的，有必要进行处理时。"
+          }
+        },
+        "SECOND_PARAGRAPH": "在任何情况下，所有者都可以为您提供适用于处理的具体法律依据，特别是，如果获取个人数据是合同或法定要求，或者是正式签订合同的必要要求，则更应如此。"
+      },
+      "PLACE": {
+        "TITLE": "地点",
+        "FIRST_PARAGRAPH": "数据在所有者的运营办公室和参与处理的各方所在的任何其他地方进行处理。如需了解更多信息，请联系所有者。"
+      },
+      "RETENTION_TIME": {
+        "TITLE": "保留时间",
+        "FIRST_PARAGRAPH": "数据的保存期限为提供用户所要求的服务或本文件所述目的所必需的时间，用户可以随时要求所有者暂停或删除数据。"
+      }
+    },
+    "THE_USE_OF_THE_COLLECTED_DATA": {
+      "TITLE": "所收集数据的使用",
+      "FIRST_PARAGRAPH": "收集有关用户的数据是为了让所有者提供服务，以及用于以下目的：分析、托管和后台基础设施、注册和认证、广告、显示来自外部平台的内容、基础设施监控、与外部社交网络和平台的互动、再营销和行为定位、垃圾邮件保护、标签管理以及流量优化和分配。",
+      "SECOND_PARAGRAPH": "本文件的具体章节概述了用于各种目的的个人数据。"
+    },
+    "ADDITIONAL_INFORMATION_ABOUT_DATA_COLLECTION_AND_PROCESSING": {
+      "TITLE": "有关数据收集和处理的其他信息",
+      "LEGAL_ACTION": {
+        "TITLE": "法律行动",
+        "FIRST_PARAGRAPH": "用户的个人资料可能会被业主用于法律目的，用于法庭或因不当使用 Filo 或相关服务而可能引起的法律诉讼阶段。",
+        "SECOND_PARAGRAPH": "用户声明知悉，在公共当局的要求下，业主可能会被要求披露个人资料。"
+      },
+      "ADDITIONAL_INFORMATION_ABOUT_USER_PERSONAL_DATA": {
+        "TITLE": "有关用户个人数据的其他信息",
+        "FIRST_PARAGRAPH": "除本隐私政策中包含的信息外，Filo 还可应要求向用户提供有关特定服务或个人数据收集和处理的其他背景信息。"
+      },
+      "SYSTEM_LOGS_AND_MAINTENANCE": {
+        "TITLE": "系统日志和维护",
+        "FIRST_PARAGRAPH": "出于操作和维护目的，Filo 和任何第三方服务可能会收集记录与 Filo 互动的文件 (系统日志) ，并为此使用其他个人数据 (如 IP 地址) 。"
+      },
+      "INFORMATION_NOT_CONTAINED_IN_THIS_POLICY": {
+        "TITLE": "本政策未包含的信息",
+        "FIRST_PARAGRAPH": "有关收集或处理个人数据的详细信息，可随时向所有者索取。请参阅本文件开头的联系信息。"
+      },
+      "HOW_DO_NOT_TRACK_REQUESTS_ARE_HANDLED": {
+        "TITLE": "如何处理 \"请勿追踪 \"请求",
+        "FIRST_PARAGRAPH": "Filo 不支持 \"请勿追踪 \"请求。要确定 Filo 使用的任何第三方服务是否支持 \"请勿追踪 \"请求，请阅读其隐私政策。"
+      },
+      "CHANGES_TO_THIS_PRIVACY_POLICY": {
+        "TITLE": "本隐私政策的变更",
+        "FIRST_PARAGRAPH": "网站所有者保留随时修改本隐私政策的权利，可在本页面及可能在 Filo 网站内向用户发出通知，和/或在技术和法律可行的情况下，通过网站所有者掌握的任何联系方式向用户发出通知。强烈建议经常查看本页面，并参考底部列出的最后修改日期。",
+        "SECOND_PARAGRAPH": "如果变更影响到在用户同意的基础上进行的处理活动，所有者应在必要时征得用户新的同意。"
+      }
+    },
+    "DEFINITIONS_AND_LEGAL_REFERENCES": {
+      "DATA_PROCESSOR": {
+        "TITLE": "数据处理员 (或数据监督员)",
+        "FIRST_PARAGRAPH": "如本隐私政策所述，代表控制者处理个人数据的自然人或法人、公共机关、机构或其他团体。"
+      },
+      "SERVICE": {
+        "TITLE": "服务",
+        "FIRST_PARAGRAPH": "Filo 提供的服务，如相关条款 (如有) 和本网站/应用程序所述。"
+      },
+      "EUROPEAN_UNION": {
+        "TITLE": "欧洲联盟",
+        "FIRST_PARAGRAPH": "除非另有说明，本文件中提及的欧洲联盟包括欧洲联盟和欧洲经济区的所有现有成员国。"
+      },
+      "TITLE": "定义和法律参考资料",
+      "PERSONAL_DATA": {
+        "TITLE": "个人资料 (或数据)",
+        "FIRST_PARAGRAPH": "任何直接、间接或与其他信息 (包括个人身份号码) 相关联，可识别或辨认自然人身份的信息。"
+      },
+      "USAGE_DATA": {
+        "TITLE": "使用数据",
+        "FIRST_PARAGRAPH": "通过 Filo (或 Filo 使用的第三方服务) 自动收集的信息，其中可能包括：使用 Filo 的用户所使用的计算机的 IP 地址或域名、URI 地址 (统一资源标识符) 、请求时间、向服务器提交请求所使用的方法、收到的响应文件的大小、表示服务器答复状态的数字代码 (成功结果、错误等) 、用户使用的浏览器和操作系统的功能、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 。) 、来源国、用户使用的浏览器和操作系统的功能、每次访问的各种时间细节 (例如每次访问的各种时间细节 (如在应用程序内每个页面上花费的时间) 、在应用程序内的路径细节 (特别是访问页面的顺序) ，以及有关设备操作系统和/或用户 IT 环境的其他参数。"
+      },
+      "USER": {
+        "TITLE": "用户",
+        "FIRST_PARAGRAPH": "使用 Filo 的个人，除非另有说明，与资料当事人一致。"
+      },
+      "DATA_SUBJECT": {
+        "TITLE": "数据主体",
+        "FIRST_PARAGRAPH": "个人数据所涉及的自然人。"
+      },
+      "DATA_CONTROLLER": {
+        "TITLE": "数据控制者 (或所有者)",
+        "FIRST_PARAGRAPH": "单独或与他人共同决定处理个人数据的目的和方式，包括有关 Filo 运行和使用的安全措施的自然人或法人、公共当局、机构或其他团体。除非另有规定，数据控制者为 Filo 的所有者。"
+      },
+      "FILO": {
+        "TITLE": "菲洛 (或本应用程序)",
+        "FIRST_PARAGRAPH": "收集和处理用户个人数据的方式。"
+      },
+      "COOKIES": {
+        "TITLE": "曲奇",
+        "FIRST_PARAGRAPH": "存储在用户设备中的小数据集。"
+      },
+      "LEGAL_INFORMATION": {
+        "TITLE": "法律信息",
+        "FIRST_PARAGRAPH": "本隐私声明是根据多项法律规定编写的，其中包括《一般数据保护条例》 (EU 2016/679) 第 13/14 条。条例》 (欧盟) 2016/679 (《通用数据保护条例》) 第 13/14 条。",
+        "SECOND_PARAGRAPH": "本隐私政策仅适用于 Filo (如本文件中未另作说明) 。"
+      }
+    },
+    "INFORMATION_ON_OPTING_OUT_OF_INTEREST_BASED_ADVERTISING": {
+      "TITLE": "关于退出基于兴趣的广告的信息",
+      "FIRST_PARAGRAPH": "除了本文件中列出的任何服务所提供的退出功能外，用户还可在《Cookie 政策》的专门章节中了解更多有关如何退出基于兴趣的广告的一般信息。 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies 政策</a></strong>."
     },
     "COOKIES_POLICY": {
-        "ANALYTICS": {
-            "GOOGLE_ANALYTICS": {
-                "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies；使用数据。",
-                "TITLE": "Google Analytics (Google Inc.)",
-                "FIRST_PARAGRAPH": "Google Analytics Google Inc. (以下简称 \"谷歌\") 提供的一项网络分析服务。谷歌利用所收集的数据跟踪和检查本网站的使用情况，编写活动报告，并与谷歌的其他服务共享。",
-                "SECOND_PARAGRAPH": "谷歌可能会使用收集到的数据对其广告网络的广告进行情景化和个性化处理。",
-                "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
-            },
-            "TITLE": "分析",
-            "FIRST_PARAGRAPH": "本节所包含的服务使所有者能够监控和分析网络流量，并可用于跟踪用户行为。"
+      "TITLE": "Cookies 政策",
+      "FIRST_PARAGRAPH": "Filo 使用 Cookie。要了解更多信息和详细的 Cookie 通知，用户可查阅 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies 政策</a></strong>."
+    },
+    "FURTHER_INFORMATION_FOR_USERS_IN_THE_EU": {
+      "TITLE": "欧盟用户须知",
+      "FIRST_PARAGRAPH": "根据《一般数据保护条例》 (\"GDPR\") ，本节适用于欧盟的所有用户，对于这些用户，本节取代隐私政策中包含的任何其他可能存在分歧或冲突的信息。有关所处理数据的类别、处理目的、个人数据接收者的类别 (如有) 以及有关个人数据的更多信息，请参阅标题为 \"个人数据处理的详细信息 \"的部分。 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">关于个人数据处理的详细信息</a></strong>章节中。"
+    },
+    "LEGAL_BASIS_FOR_PROCESSING": {
+      "FURTHER_INFORMATION_ABOUT_RETENTION_TIME": {
+        "FOURTH_PARAGRAPH": "一旦保存期限到期，个人数据将被删除。因此，访问权、删除权、更正权和数据可携性权在保存期满后将无法行使。",
+        "TITLE": "有关保留时间的更多信息",
+        "FIRST_PARAGRAPH": "个人数据的处理和保存期限应符合收集目的的要求。",
+        "SECOND_PARAGRAPH": "因此：",
+        "LIST": {
+          "FIRST_ELEMENT": "为履行业主与用户之间的合同而收集的个人数据应保留至合同完全履行为止。",
+          "SECOND_ELEMENT": "为实现所有者的合法权益而收集的个人数据，应在需要时予以保留。用户可在本文件的相关章节中找到有关所有者追求的合法利益的具体信息，或联系所有者。"
         },
-        "ACTIVITIES_STRICTLY_NECESSARY": {
-            "TITLE": "运营本网站和提供服务所必需的活动",
-            "FIRST_PARAGRAPH": "本网站使用所谓的 \"技术性 \"Cookies 和其他类似的跟踪器，以开展运营或提供服务所严格必需的活动。"
+        "THIRD_PARAGRAPH": "只要用户同意进行个人数据处理，只要同意未被撤回，所有者可被允许将个人数据保留更长时间。此外，为履行法律义务或根据当局的命令，所有者可能有义务将个人数据保留更长时间。"
+      },
+      "THE_RIGHTS_OF_USERS_BASED_ON_THE_GENERAL_DATA_PROTECTION_REGULATION": {
+        "TITLE": "基于《一般数据保护条例》 (GDPR) 的用户权利",
+        "FIRST_PARAGRAPH": "用户可以对其由所有者处理的数据行使某些权利。",
+        "SECOND_PARAGRAPH": "用户尤其有权采取以下行动：",
+        "LIST": {
+          "FIRST_ELEMENT": "随时撤销同意。如果用户之前同意处理其个人数据，则有权撤销同意。",
+          "SECOND_ELEMENT": "反对处理其数据。如果数据处理的法律依据不是用户同意，用户有权反对对其数据的处理。",
+          "THIRD_ELEMENT": "访问其数据。用户有权了解所有者是否正在处理数据，获得有关处理的某些方面的披露，以及获得正在处理的数据的副本。",
+          "FOURTH_ELEMENT": "核实和要求更正。用户有权核实其数据的准确性，并要求更新或更正。",
+          "FIFTH_ELEMENT": "限制对其数据的处理。用户有权限制对其数据的处理。在这种情况下，所有者将不会出于存储以外的任何目的处理其数据。",
+          "SIXTH_ELEMENT": "删除或以其他方式移除其个人数据。用户有权要求所有者删除其数据。",
+          "SEVENTH_ELEMENT": "接收其数据并将其传输给另一控制者。用户有权以结构化、通用和机器可读的格式接收其数据，并在技术可行的情况下，不受任何阻碍地将其数据传输给另一控制者。",
+          "EIGHTH_ELEMENT": "提出申诉。用户有权向主管数据保护的机构提出申诉。"
         },
-        "OTHER_ACTIVITIES_INVOLVING_THE_USE_OF_TRACKERS": {
-            "TITLE": "涉及使用追踪器的其他活动",
-            "FIRST_PARAGRAPH": "本网站使用跟踪器提高偏好管理选项的质量，并实现与外部网络和平台的互动，从而提供个性化的用户体验。",
-            "MEASUREMENT": {
-                "TITLE": "测量",
-                "FIRST_PARAGRAPH": "本网站使用跟踪器测量流量和分析用户行为，目的是改进服务。"
-            }
-        },
-        "TITLE": "Cookies 政策",
-        "DESCRIPTION": "本页向您介绍我们从网站用户处收集、使用和披露个人信息的相关政策。",
-        "EFFECTIVE": "有效",
-        "LAST_UPDATED": "最后更新",
-        "DATE": "{{month}}/{{day}}/{{year}}",
-        "BEFORE": {
-            "FIRST_PARAGRAPH": "本文件向用户介绍有助于本网站实现下述目的的技术。这些技术允许所有者在用户与本网站互动时访问和存储信息 (例如使用 Cookie) 或使用用户设备上的资源 (例如运行脚本) 。",
-            "SECOND_PARAGRAPH": "为简单起见，本文件将所有此类技术定义为 \"跟踪器\"--除非有理由加以区分。",
-            "THIRD_PARAGRAPH": "例如，虽然 Cookies 既可用于网页浏览器，也可用于移动浏览器，但在移动应用程序中谈论 Cookies 是不准确的，因为它们是基于浏览器的跟踪器。因此，在本文档中，Cookies 一词仅用于特定的跟踪器类型。",
-            "FOURTH_PARAGRAPH": "使用跟踪器的某些目的可能还需要用户的同意。用户一旦同意，可根据本文件中的说明随时自由撤回。",
-            "FIFTH_PARAGRAPH": "本网站仅使用由第三方提供服务的跟踪器 (所谓 \"第三方 \"跟踪器) 。除非本文件另有规定，第三方供应商可访问其跟踪器。",
-            "SIXTH_PARAGRAPH": "第三方 Cookie 和其他类似跟踪器的有效期和失效期可能会有所不同，具体取决于相关提供商设定的有效期。",
-            "SEVENTH_PARAGRAPH": "除下文各类说明中的具体内容外，用户还可在相关第三方提供商的链接隐私政策中或通过联系所有者，找到更准确和更新的有关使用寿命规范的信息以及任何其他相关信息 (如是否存在其他跟踪器) 。"
-        },
-        "SEVENTH_PARAGRAPH": "除下文各类说明中的具体内容外，用户还可在相关第三方提供商的链接隐私政策中或通过联系所有者，找到更准确和更新的有关使用寿命规范的信息以及任何其他相关信息 (如是否存在其他跟踪器) 。",
-        "THIRD_PARTY_TRACKER": {
-            "TITLE": "第三方跟踪器",
-            "FIRST_PARAGRAPH": "本网站使用由所有者直接管理的跟踪器 (即所谓的 \"第一方 \"跟踪器) 和支持第三方提供的服务的跟踪器 (即所谓的 \"第三方 \"跟踪器) 。除非本文件另有规定，第三方供应商可访问其跟踪器。",
-            "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
-                "TITLE": "流量优化和分配",
-                "FIRST_PARAGRAPH": "此类服务允许本网站使用位于不同国家的服务器分发内容，并优化其性能。",
-                "SECOND_PARAGRAPH": "处理哪些个人数据取决于这些服务的特点和实施方式。其功能是过滤本网站与用户浏览器之间的通信。",
-                "THIRD_PARAGRAPH": "考虑到该系统的广泛传播，很难确定可能包含用户个人信息的内容被传输到了何处。",
-                "CLOUDFLARE": {
-                    "TITLE": "Cloudflare (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Cloudflare 是 Cloudflare Inc.<br>提供的流量优化和分发服务。Cloudflare 的集成方式意味着它可以过滤通过本网站的所有流量，即本网站与用户浏览器之间的通信，同时还可以收集来自本网站的分析数据。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies；服务隐私政策中规定的各类数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                }
-            },
-            "CHAT_SUPPORT": {
-                "TITLE": "聊天支持",
-                "FIRST_PARAGRAPH": "此类服务允许用户直接从本网站页面与第三方即时聊天平台进行互动，以便与本网站支持服务联系或被本网站支持服务联系。",
-                "CHATWOOT": {
-                    "TITLE": "Chatwoot (Chatwoot Inc.)",
-                    "FIRST_PARAGRAPH": "Chatwoot 是由 Chatwoot Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>Cookies；使用服务时交流的数据；使用数据。",
-                    "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
-                }
-            }
-        },
-        "HOW_TO_MANAGE_PREFENCES_AND_PROVIDE_OR_WITHDRAW_CONSENT": {
-            "TITLE": "如何管理偏好以及提供或撤销同意",
-            "FIRST_PARAGRAPH": "有多种方法可以管理 Tracker 的相关偏好，并在相关情况下提供和撤销同意：",
-            "SECOND_PARAGRAPH": "用户可以直接在自己的设备设置中管理与跟踪器相关的偏好设置，例如，阻止跟踪器的使用或存储。",
-            "THIRD_PARAGRAPH": "此外，如果跟踪器的使用是基于用户的同意，用户可以通过在 cookie 通知中设置自己的偏好，或者通过相关的同意-偏好隐私小部件 (如果有) 更新自己的偏好，来提供或撤销这种同意。",
-            "FOURTH_PARAGRAPH": "也可以通过相关浏览器或设备功能删除以前存储的跟踪器，包括用于记住用户最初同意偏好的跟踪器。",
-            "FIFTH_PARAGRAPH": "可通过删除浏览历史记录清除浏览器本地内存中的其他跟踪器。",
-            "SIXTH_PARAGRAPH": "对于任何第三方跟踪器，用户可通过相关退出链接 (如有提供) 、使用第三方隐私政策中指明的方式或联系第三方来管理自己的偏好。",
-            "LOCATING_TRACKER_SETTINGS": {
-                "TITLE": "定位跟踪器设置",
-                "FIRST_PARAGRAPH": "例如，用户可以在以下地址找到有关如何在最常用的浏览器中管理 Cookies 的信息：",
-                "SECOND_PARAGRAPH": "用户还可以通过相关设备设置，如移动设备的设备广告设置或一般跟踪设置 (用户可以打开设备设置并查找相关设置) 选择退出，从而管理移动应用程序中使用的某些类别的跟踪器。"
-            },
-            "CONSEQUENCES_OF_DENYING_THE_USE_OF_TRACKERS": {
-                "TITLE": "拒绝使用追踪器的后果",
-                "FIRST_PARAGRAPH": "用户可自由决定是否允许使用跟踪器。但请注意，跟踪器有助于本网站为用户提供更好的体验和先进的功能 (与本文件所述目的一致) 。因此，如果用户选择阻止使用跟踪器，则所有者可能无法提供相关功能。"
-            }
-        },
-        "OWNER_AND_DATA_CONTROLLER": {
-            "TITLE": "所有者和数据控制者",
-            "FIRST_PARAGRAPH": "有关数据保护的通信电子邮件： <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>",
-            "SECOND_PARAGRAPH": "由于所有者无法完全控制通过本网站使用第三方跟踪器的情况，任何对第三方跟踪器的具体提及均应视为指示性的。为获得完整信息，请用户查阅本文件所列第三方服务的隐私政策。",
-            "THIRD_PARAGRAPH": "鉴于跟踪技术的客观复杂性，如果用户希望获得有关本网站使用此类技术的更多信息，请与所有者联系。"
-        },
-        "DEFINITIONS_AND_LEGAL_REFERENCES": {
-            "TITLE": "定义和法律参考资料",
-            "PERSONAL_DATA": {
-                "TITLE": "个人资料 (或数据)",
-                "FIRST_PARAGRAPH": "任何直接、间接或与其他信息 (包括个人身份号码) 相关联，可识别或辨认自然人身份的信息。"
-            },
-            "USAGE_DATA": {
-                "TITLE": "使用数据",
-                "FIRST_PARAGRAPH": "通过本网站 (或本网站使用的第三方服务) 自动收集的信息，其中可能包括：使用本网站的用户所使用的计算机的 IP 地址或域名、URI 地址 (统一资源标识符) 、请求时间、向服务器提交请求所使用的方法、收到的响应文件的大小、表示服务器答复状态的数字代码 (成功结果、错误等) 、来源国、用户所使用的浏览器和操作系统的功能、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 。) 、来源国、用户使用的浏览器和操作系统的功能、每次访问的各种时间细节 (例如每次访问的各种时间细节 (如在应用程序内每个页面上花费的时间) 、在应用程序内的路径细节 (特别是访问页面的顺序) ，以及有关设备操作系统和/或用户 IT 环境的其他参数。"
-            },
-            "TRACKER": {
-                "FIRST_PARAGRAPH": "跟踪器是指任何能够跟踪用户的技术，如 Cookie、唯一标识符、网络信标、嵌入式脚本、电子标签和指纹识别，例如通过访问或存储用户设备上的信息。",
-                "TITLE": "跟踪器"
-            },
-            "LEGAL_INFORMATION": {
-                "TITLE": "法律信息",
-                "FIRST_PARAGRAPH": "如果本文件未另作说明，本 Cookie 政策仅适用于本网站。"
-            },
-            "USER": {
-                "TITLE": "用户",
-                "FIRST_PARAGRAPH": "除非另有说明，使用本网站的个人与数据当事人一致。"
-            },
-            "DATA_SUBJECT": {
-                "TITLE": "数据主体",
-                "FIRST_PARAGRAPH": "个人数据所涉及的自然人。"
-            },
-            "DATA_PROCESSOR": {
-                "TITLE": "数据处理员 (或数据监督员)",
-                "FIRST_PARAGRAPH": "如本 Cookie 政策所述，代表控制者处理个人数据的自然人或法人、公共机关、机构或其他团体。"
-            },
-            "DATA_CONTROLLER": {
-                "TITLE": "数据控制者 (或所有者)",
-                "FIRST_PARAGRAPH": "单独或与他人共同决定处理个人数据的目的和方式，包括与本网站的运行和使用有关的安全措施的自然人或法人、公共当局、机构或其他团体。除非另有说明，数据控制者为本网站的所有者。"
-            },
-            "THIS_WEBSITE": {
-                "TITLE": "本网站 (或本应用程序)",
-                "FIRST_PARAGRAPH": "收集和处理用户个人数据的方式。"
-            },
-            "SERVICE": {
-                "TITLE": "服务",
-                "FIRST_PARAGRAPH": "本网站提供的服务，如相关条款 (如有) 和本网站/应用程序所述。"
-            },
-            "EUROPEAN_UNION": {
-                "TITLE": "欧洲联盟",
-                "FIRST_PARAGRAPH": "除非另有说明，本文件中提及的欧洲联盟包括欧洲联盟和欧洲经济区的所有现有成员国。"
-            },
-            "COOKIES": {
-                "TITLE": "曲奇",
-                "FIRST_PARAGRAPH": "Cookie 是由存储在用户浏览器中的小数据集组成的跟踪器。"
-            }
+        "THIRD_PARAGRAPH": "用户还有权了解向国外传输数据的法律依据，包括向任何受国际公法管辖或由两个或两个以上国家成立的国际组织 (如联合国) 传输数据的法律依据，以及所有者为保护其数据而采取的安全措施。"
+      },
+      "TITLE": "处理的法律依据",
+      "FIRST_PARAGRAPH": "如果出现以下情况之一，所有者可处理与用户有关的个人数据：",
+      "LIST": {
+        "FIRST_ELEMENT": "用户同意用于一个或多个特定目的。",
+        "SECOND_ELEMENT": "为履行与用户的协议和/或任何合同前义务，必须提供数据。",
+        "THIRD_ELEMENT": "为履行业主承担的法律义务而必须进行的处理。",
+        "FOURTH_ELEMENT": "处理与出于公共利益或行使赋予所有者的官方权力而执行的任务有关。",
+        "FIFTH_ELEMENT": "为维护所有者或第三方的合法权益而必须进行的处理。"
+      },
+      "SECOND_PARAGRAPH": "在任何情况下，所有者都会乐意帮助澄清适用于处理的具体法律依据，特别是提供个人数据是否是法定要求或合同要求，或者是签订合同的必要要求。",
+      "DETAILS_ABOUT_THE_RIGHT_TO_OBJECT_TO_PROCESSING": {
+        "TITLE": "反对处理的权利详情",
+        "FIRST_PARAGRAPH": "如果处理个人数据是为了公共利益、行使赋予所有者的官方权力或为了所有者追求的合法利益，用户可以提供与其特定情况有关的理由来证明反对的正当性，从而反对此类处理。",
+        "SECOND_PARAGRAPH": "但是，用户必须知道，如果他们的个人数据被用于直接营销目的，他们可以随时反对这种处理，而无需提供任何正当理由。要了解所有者是否出于直接营销目的处理个人数据，用户可参阅本文件的相关章节。"
+      },
+      "HOW_TO_EXERCISE_THESE_RIGHTS": {
+        "TITLE": "如何行使这些权利",
+        "FIRST_PARAGRAPH": "如需行使用户权利，可通过本文件中提供的联系方式向业主提出申请。这些请求可免费行使，业主将在一个月内尽早处理。"
+      }
+    }
+  },
+  "TITLE": {
+    "CONTACT": "联系方式",
+    "DISCORD_SERVER": "Discord 服务器",
+    "THANKS": "谢谢",
+    "ERROR": "错误",
+    "TERMS_OF_SERVICE": "服务条款",
+    "PRIVACY_POLICY": "隐私政策",
+    "COOKIES_POLICY": "Cookies 政策",
+    "TERMS_OF_SALES": "销售条款",
+    "HOME": "首页",
+    "INVITE": "邀请",
+    "GENERIC": "{{title}} | Filo - Discord 机器人",
+    "GENERIC_ALT": "Filo - Discord 机器人",
+    "SERVICE_STATUS": "服务状况",
+    "VOTE": "投票",
+    "BLOG": "博客",
+    "DOCUMENTATION": "文件",
+    "DOCS": "文档",
+    "LINK_SHORTENER": "链接缩短器",
+    "FEATURES": "特点",
+    "APPEAL": "上诉",
+    "CONGESTED_QUEUE": "拥挤的队列",
+    "DONATE": "捐赠",
+    "SYNC_ACCOUNT": "同步账户",
+    "GITHUB": "GitHub",
+    "TRANSLATE": "翻译",
+    "TWITTER": "推特",
+    "TWITCH": "Twitch",
+    "YOUTUBE": "YouTube",
+    "CONTACT_US": "联系我们",
+    "REVIEW": "评论",
+    "APP_DIRECTORY": "应用程序目录",
+    "PLANS": "订阅计划",
+    "ABOUT": "关于我们",
+    "BRAND": "品牌",
+    "SUPPORT": "支持"
+  },
+  "FAQ": {
+    "TITLE": "常见问题",
+    "DESCRIPTION": "浏览我们的常见问题部分，快速了解有关 Filo、Discord 机器人功能等常见问题的解决方案",
+    "QUESTIONS": {
+      "FIRST": {
+        "QUESTION": "Filo 是什么？它能为我的 Discord 社区做些什么？",
+        "ANSWER": "Filo 是一款功能强大的多用途 Discord 机器人，旨在简化社区管理和行政工作"
+      },
+      "SECOND": {
+        "QUESTION": "如何邀请 Filo 加入我的 Discord 社区？",
+        "ANSWER": "邀请 Filo 非常简单！只需点击导航栏中的 \"邀请 \"链接，然后按步骤操作即可。您可以自定义设置，以满足您社区的需求"
+      },
+      "THIRD": {
+        "QUESTION": "如何获得 Filo 支持或报告问题？",
+        "ANSWER": "我们随时为您提供帮助！如果您有任何问题、疑虑或需要帮助，可以加入我们的支持服务器或通过提供的渠道联系我们的团队。我们致力于确保用户获得流畅的体验"
+      },
+      "FOURTH": {
+        "QUESTION": "Filo 是否为非英语社区提供多语种支持？",
+        "ANSWER": "是的，Filo 提供多语种支持，使其适用于各种语言社区。您可以将 Filo 配置为使用您偏好的语言 (必须可用) ，以获得更具包容性的体验"
+      },
+      "FIFTH": {
+        "QUESTION": "我能否自定义 Filo 的审核设置，以满足我的社区的特定需求？",
+        "ANSWER": "当然可以！Filo 允许您自定义审核设置，以符合您社区的规则和要求。您可以对过滤器和设置进行微调，以维持一个安全、温馨的环境"
+      },
+      "SIXTH": {
+        "QUESTION": "Filo 在社区管理方面有哪些主要功能？",
+        "ANSWER": "Filo 提供多种功能，包括自动审核、多语言支持、会员计数、反垃圾邮件措施等。这些功能增强了社区的功能性和安全性"
+      },
+      "SEVENTH": {
+        "QUESTION": "Filo 如何帮助我维护社区的安全和舒适环境？",
+        "ANSWER": "Filo 的功能包括打击垃圾邮件、防止外部链接和管理社区安全的工具，确保为您的社区提供积极、安全的 Discord 体验"
+      },
+      "EIGHTH": {
+        "QUESTION": "我能否将 Filo 的功能无缝集成到现有的社区设置中，还是说这是一个复杂的过程？",
+        "ANSWER": "Filo 设计为用户友好型，易于集成到您的社区中。设置过程简单直观"
+      }
+    }
+  },
+  "ERROR": {
+    "TITLE": "错误",
+    "200": {
+      "DESCRIPTION": "好的"
+    },
+    "400": {
+      "DESCRIPTION": "糟糕的请求"
+    },
+    "401": {
+      "DESCRIPTION": "未经授权"
+    },
+    "402": {
+      "DESCRIPTION": "需要付款"
+    },
+    "403": {
+      "DESCRIPTION": "禁止"
+    },
+    "404": {
+      "DESCRIPTION": "未找到"
+    },
+    "405": {
+      "DESCRIPTION": "不允许的方法"
+    },
+    "406": {
+      "DESCRIPTION": "不可接受"
+    },
+    "407": {
+      "DESCRIPTION": "需要代理验证"
+    },
+    "408": {
+      "DESCRIPTION": "请求超时"
+    },
+    "409": {
+      "DESCRIPTION": "冲突"
+    },
+    "410": {
+      "DESCRIPTION": "走了"
+    },
+    "411": {
+      "DESCRIPTION": "所需长度"
+    },
+    "412": {
+      "DESCRIPTION": "先决条件失败"
+    },
+    "413": {
+      "DESCRIPTION": "有效载荷过大"
+    },
+    "414": {
+      "DESCRIPTION": "请求的 URI 太长"
+    },
+    "415": {
+      "DESCRIPTION": "不支持的介质类型"
+    },
+    "416": {
+      "DESCRIPTION": "要求的范围无法满足"
+    },
+    "417": {
+      "DESCRIPTION": "期望落空"
+    },
+    "418": {
+      "DESCRIPTION": "我是茶壶"
+    },
+    "420": {
+      "DESCRIPTION": "不支持的浏览器"
+    },
+    "421": {
+      "DESCRIPTION": "错误的请求"
+    },
+    "422": {
+      "DESCRIPTION": "无法处理的实体"
+    },
+    "423": {
+      "DESCRIPTION": "锁定"
+    },
+    "424": {
+      "DESCRIPTION": "失败的依赖关系"
+    },
+    "425": {
+      "DESCRIPTION": "为时过早"
+    },
+    "426": {
+      "DESCRIPTION": "需要升级"
+    },
+    "428": {
+      "DESCRIPTION": "所需前提条件"
+    },
+    "429": {
+      "DESCRIPTION": "请求太多"
+    },
+    "431": {
+      "DESCRIPTION": "请求标题字段过大"
+    },
+    "444": {
+      "DESCRIPTION": "连接关闭无响应"
+    },
+    "451": {
+      "DESCRIPTION": "因法律原因无法提供"
+    },
+    "500": {
+      "DESCRIPTION": "内部服务器错误"
+    },
+    "501": {
+      "DESCRIPTION": "未实施"
+    },
+    "502": {
+      "DESCRIPTION": "坏网关"
+    },
+    "503": {
+      "DESCRIPTION": "服务不可用"
+    },
+    "504": {
+      "DESCRIPTION": "网关超时"
+    },
+    "505": {
+      "DESCRIPTION": "不支持 HTTP 版本"
+    },
+    "506": {
+      "DESCRIPTION": "变体也可谈判"
+    },
+    "507": {
+      "DESCRIPTION": "存储空间不足"
+    },
+    "508": {
+      "DESCRIPTION": "检测到回路"
+    },
+    "510": {
+      "DESCRIPTION": "未扩展"
+    },
+    "511": {
+      "DESCRIPTION": "需要网络验证"
+    },
+    "599": {
+      "DESCRIPTION": "网络连接超时错误"
+    }
+  },
+  "REVIEWS": {
+    "TITLE": "用户心声",
+    "DESCRIPTION": "了解我们满意用户的经验。阅读他们的评论和推荐，了解 Filo 如何改变了全球的 Discord 社区",
+    "READ_MORE": "阅读全文",
+    "CLOSE": "关闭评论"
+  },
+  "COOKIES_POLICY": {
+    "ANALYTICS": {
+      "GOOGLE_ANALYTICS": {
+        "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies；使用数据。",
+        "TITLE": "Google Analytics (Google Inc.)",
+        "FIRST_PARAGRAPH": "Google Analytics Google Inc. (以下简称 \"谷歌\") 提供的一项网络分析服务。谷歌利用所收集的数据跟踪和检查本网站的使用情况，编写活动报告，并与谷歌的其他服务共享。",
+        "SECOND_PARAGRAPH": "谷歌可能会使用收集到的数据对其广告网络的广告进行情景化和个性化处理。",
+        "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>- <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">选择退出</a></strong>."
+      },
+      "TITLE": "分析",
+      "FIRST_PARAGRAPH": "本节所包含的服务使所有者能够监控和分析网络流量，并可用于跟踪用户行为。"
+    },
+    "ACTIVITIES_STRICTLY_NECESSARY": {
+      "TITLE": "运营本网站和提供服务所必需的活动",
+      "FIRST_PARAGRAPH": "本网站使用所谓的 \"技术性 \"Cookies 和其他类似的跟踪器，以开展运营或提供服务所严格必需的活动。"
+    },
+    "OTHER_ACTIVITIES_INVOLVING_THE_USE_OF_TRACKERS": {
+      "TITLE": "涉及使用追踪器的其他活动",
+      "FIRST_PARAGRAPH": "本网站使用跟踪器提高偏好管理选项的质量，并实现与外部网络和平台的互动，从而提供个性化的用户体验。",
+      "MEASUREMENT": {
+        "TITLE": "测量",
+        "FIRST_PARAGRAPH": "本网站使用跟踪器测量流量和分析用户行为，目的是改进服务。"
+      }
+    },
+    "TITLE": "Cookies 政策",
+    "DESCRIPTION": "本页向您介绍我们从网站用户处收集、使用和披露个人信息的相关政策。",
+    "EFFECTIVE": "有效",
+    "LAST_UPDATED": "最后更新",
+    "DATE": "{{month}}/{{day}}/{{year}}",
+    "BEFORE": {
+      "FIRST_PARAGRAPH": "本文件向用户介绍有助于本网站实现下述目的的技术。这些技术允许所有者在用户与本网站互动时访问和存储信息 (例如使用 Cookie) 或使用用户设备上的资源 (例如运行脚本) 。",
+      "SECOND_PARAGRAPH": "为简单起见，本文件将所有此类技术定义为 \"跟踪器\"--除非有理由加以区分。",
+      "THIRD_PARAGRAPH": "例如，虽然 Cookies 既可用于网页浏览器，也可用于移动浏览器，但在移动应用程序中谈论 Cookies 是不准确的，因为它们是基于浏览器的跟踪器。因此，在本文档中，Cookies 一词仅用于特定的跟踪器类型。",
+      "FOURTH_PARAGRAPH": "使用跟踪器的某些目的可能还需要用户的同意。用户一旦同意，可根据本文件中的说明随时自由撤回。",
+      "FIFTH_PARAGRAPH": "本网站仅使用由第三方提供服务的跟踪器 (所谓 \"第三方 \"跟踪器) 。除非本文件另有规定，第三方供应商可访问其跟踪器。",
+      "SIXTH_PARAGRAPH": "第三方 Cookie 和其他类似跟踪器的有效期和失效期可能会有所不同，具体取决于相关提供商设定的有效期。",
+      "SEVENTH_PARAGRAPH": "除下文各类说明中的具体内容外，用户还可在相关第三方提供商的链接隐私政策中或通过联系所有者，找到更准确和更新的有关使用寿命规范的信息以及任何其他相关信息 (如是否存在其他跟踪器) 。"
+    },
+    "SEVENTH_PARAGRAPH": "除下文各类说明中的具体内容外，用户还可在相关第三方提供商的链接隐私政策中或通过联系所有者，找到更准确和更新的有关使用寿命规范的信息以及任何其他相关信息 (如是否存在其他跟踪器) 。",
+    "THIRD_PARTY_TRACKER": {
+      "TITLE": "第三方跟踪器",
+      "FIRST_PARAGRAPH": "本网站使用由所有者直接管理的跟踪器 (即所谓的 \"第一方 \"跟踪器) 和支持第三方提供的服务的跟踪器 (即所谓的 \"第三方 \"跟踪器) 。除非本文件另有规定，第三方供应商可访问其跟踪器。",
+      "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
+        "TITLE": "流量优化和分配",
+        "FIRST_PARAGRAPH": "此类服务允许本网站使用位于不同国家的服务器分发内容，并优化其性能。",
+        "SECOND_PARAGRAPH": "处理哪些个人数据取决于这些服务的特点和实施方式。其功能是过滤本网站与用户浏览器之间的通信。",
+        "THIRD_PARAGRAPH": "考虑到该系统的广泛传播，很难确定可能包含用户个人信息的内容被传输到了何处。",
+        "CLOUDFLARE": {
+          "TITLE": "Cloudflare (Cloudflare Inc.)",
+          "FIRST_PARAGRAPH": "Cloudflare 是 Cloudflare Inc.<br>提供的流量优化和分发服务。Cloudflare 的集成方式意味着它可以过滤通过本网站的所有流量，即本网站与用户浏览器之间的通信，同时还可以收集来自本网站的分析数据。",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>：Cookies；服务隐私政策中规定的各类数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
         }
-    },
-    "TERMS_OF_SERVICE": {
-        "INTRODUCTION": {
-            "LIST": {
-                "FIRST_ELEMENT": "年满 13 周岁。",
-                "SECOND_ELEMENT": "如果您已达到或超过您所在司法管辖区的法定年龄，则表明您已阅读、理解并接受本条款的约束。",
-                "THIRD_ELEMENT": "如果您的年龄在 13 岁至您所在司法管辖区的成年年龄之间，则您的法定监护人已审查并同意这些条款。"
-            },
-            "FIRST_PARAGRAPH": "本服务条款 (以下简称 \"条款\") 是 Filobot (以下简称 \"我们\") 与您 (以下简称 \"您\"、\"您的\"、\"用户 \"或 \"最终用户\") 之间的法律协议。使用 Filo (\"机器人\") 或与 Filo (\"机器人\") 或网站 (位于 <strong>{{url}}</strong>(网站\") 或其任何别名，统称为 \"服务\"，即表示您同意：",
-            "TITLE": "导言",
-            "SECOND_PARAGRAPH": "我们保留随时自行修改或修订本条款的权利，您同意接受此类修改或修订的约束。任何此类变更或修改将立即生效，您继续使用本服务即表示您接受并同意此类变更或修改。如果您反对任何变更或修改，您唯一的办法是停止使用 \"服务\"。",
-            "THIRD_PARAGRAPH": "我们与各种平台 (\"平台\") 整合，为您提供服务。这两个平台都不支持 Filo，Filo 也不支持这些平台。Discord 与 Filo 没有关联。"
-        },
-        "EXPERIMENTAL_FEATURES": {
-            "TITLE": "试验性功能或测试版服务",
-            "SECOND_PARAGRAPH": "我们也可随时终止、暂停或修改任何测试版功能，而无需事先通知您。我们也可能决定不普遍提供测试版功能。我们可随时自行决定从服务中添加或删除测试版功能。如果您决定使用任何测试版功能，您将自行承担风险。",
-            "FIRST_PARAGRAPH": "我们可能会向您提供被视为试验性或测试版状态的功能或服务 (\"测试版功能\") 。测试版功能的安全性、隐私性、可访问性、可用性和可靠性标准可能有所降低或不同，并且可能无法正确运行或无法以一般可用功能或服务的方式运行。我们包含测试版功能不应被解释为我们或任何第三方对这些功能的认可、保证、担保或推荐。所有测试版功能均 \"按原样 \"提供，风险自担，您同意我们对您使用或访问任何测试版功能不承担任何责任。"
-        },
-        "TITLE": "服务条款",
-        "DESCRIPTION": "本条款适用于您访问和使用 Filo 及其服务，以及上载、下载或出现在服务中的任何信息、文本、图形或其他材料 (统称为 \"内容\") 。您访问和使用服务的条件是您接受并遵守这些条款。访问或使用服务即表示您同意接受本条款的约束。",
-        "EFFECTIVE": "有效",
-        "LAST_UPDATED": "最后更新",
-        "DATE": "{{month}}/{{day}}/{{year}}",
-        "RIGHTS_TO_USE_THE_SERVICE": {
-            "TITLE": "使用服务的权利",
-            "FIRST_PARAGRAPH": "我们授予您有限的、非排他性的和不可撤销的使用本服务的权利。在以下情况下，我们可以撤销您对本服务的访问权：",
-            "LIST": {
-                "FIRST_ELEMENT": "您未满 13 岁。",
-                "SECOND_ELEMENT": "您从事非法、欺诈或对个人或实体有害的活动。",
-                "THIRD_ELEMENT": "诽谤、中伤、嘲弄、骚扰、威胁、恐吓或滥用个人或实体的权利。",
-                "FOURTH_ELEMENT": "您侵犯了 Filo 的知识产权或与 Filo 相关的服务；您的 Discord 社区中存在侵犯 Filo 知识产权或与 Filo 相关的服务的主题。我们不授予使用 Filo 资源的权利。但有例外。",
-                "FIFTH_ELEMENT": "您参与 (故意) 干扰 Filo 公司员工的工作；您使用服务干扰 Filo 公司员工的工作；您使用社交网络干扰 Filo 公司员工的工作。",
-                "SIXTH_ELEMENT": "您开发并分发受版权保护的材料。",
-                "SEVENTH_ELEMENT": "您利用、争辩、宣布重大服务错误；您没有将重大错误通知 Filo 的员工 (并采取上述行动) ；您拒绝向 Filo 的员工提供发现的重大错误的详细信息。",
-                "EIGHTH_ELEMENT": "您参与了有偿 (或无偿) 助推活动；您拥有开展助推活动的社区。",
-                "NINTH_ELEMENT": "损害服务的安全性、完整性和功能性。",
-                "TENTH_ELEMENT": "不当使用服务，向外部服务 (或您自己) 发送广告。",
-                "ELEVENTH_ELEMENT": "您试图逃避暂停；您在被暂停后仍使用服务。",
-                "TWELFTH_ELEMENT": "您以错误和故意的方式使用 Filo 员工提供的支持方法。"
-            },
-            "SECOND_PARAGRAPH": "我们保留在通知或不通知的情况下暂时或永久修改或暂停服务 (或其任何部分) 的权利。我们保留在不通知的情况下，以任何理由拒绝使用服务的权利，包括但不限于可能违反条件的情况。如果您违反了这些条件，我们保留就违反行为发出警告或立即暂停您通过 Discord 提供的服务创建的账户的权利。您同意我们没有义务在暂停您的帐户之前通知您，但您可以这样做。"
-        },
-        "TERMS_OF_SALES": {
-            "TITLE": "虚拟货币、虚拟商品和销售条款",
-            "FIRST_PARAGRAPH": "本服务免费使用，但我们可能会提供收费的附加服务。请阅读 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">销售条款</a></strong>在向 Filo 购买虚拟货币或虚拟物品 (定义见下文) 之前，请仔细阅读销售条款。"
-        },
-        "THIRD_PARTY_SERVICES": {
-            "TITLE": "第三方服务",
-            "FIRST_PARAGRAPH": "我们使用第三方服务来帮助我们提供服务，但这种使用并不表示我们认可它们，也不表示我们对它们的行为负责或承担责任。此外，本服务可能会链接到第三方网站，以方便向您提供服务。如果使用这些链接，您将离开 \"服务\"。我们不对这些第三方网站或赞助这些第三方网站的组织或其产品或服务负责，也不为其背书，无论我们是否与这些第三方网站有关联。您同意，对于因您在第三方网站上或通过第三方网站进行任何此类交易或因 \"服务 \"上出现任何第三方广告而导致的任何损失或损害，我们不承担任何责任。"
-        },
-        "DISCLAIMER_OF_WARRANTY": {
-            "TITLE": "免责声明",
-            "FIRST_PARAGRAPH": "服务和服务材料 \"按原样 \"和 \"按可用性 \"提供，不作任何明示或暗示的保证，包括但不限于暗示的保证、适合性和适用性。不侵权。使用本服务的风险由您自行承担。此外，尽管我们努力提供良好的用户体验，但我们不能也不代表或保证本服务始终安全无误，或本服务始终运行无延迟、中断或缺陷。上述免责声明在适用法律允许的范围内适用。",
-            "SECOND_PARAGRAPH": "我们不对服务中断负责。"
-        },
-        "FEEDBACKS": {
-            "TITLE": "反馈意见",
-            "FIRST_PARAGRAPH": "我们感谢您的反馈、意见和建议 (以下简称 \"反馈\") 。如果您决定向我们发送 \"反馈意见\"，则您声明并保证：",
-            "LIST": {
-                "FIRST_ELEMENT": "您有权分享反馈信息。",
-                "SECOND_ELEMENT": "反馈信息不侵犯任何第三方的知识产权。",
-                "THIRD_ELEMENT": "反馈信息不包含任何第三方的机密或专有信息。",
-                "FOURTH_ELEMENT": "您的意见不会被用于宣传或推广产品或服务，也不会被用于任何其他商业目的。",
-                "FIFTH_ELEMENT": "我们没有义务审查、考虑或执行您的反馈意见，但我们可以出于任何目的使用您的反馈意见，而无需向您支付报酬。"
-            },
-            "SECOND_PARAGRAPH": "我们保留删除任何我们认为不适当或具有攻击性的反馈的权利。对于您选择作为反馈信息的一部分与我们分享的信息，或您因分享此类反馈信息而可能遭受的任何损失或损害，我们概不负责。"
-        },
-        "CONFIDENTIAL_INFORMATION": {
-            "TITLE": "机密信息",
-            "FIRST_PARAGRAPH": "您同意，未经我们事先书面同意，您不会披露 Filo 的机密信息。\"机密信息 \"包括但不限于以下内容：",
-            "LIST": {
-                "FIRST_ELEMENT": "与本服务有关的任何软件、技术、编程、规格、材料、指南和文件。",
-                "SECOND_ELEMENT": "有关服务性能的统计数据。",
-                "THIRD_ELEMENT": "服务中是否存在测试版功能及其相关信息。",
-                "FOURTH_ELEMENT": "Filo 提供的标明保密或在通常情况下被视为保密的任何其他信息。"
-            },
-            "SECOND_PARAGRAPH": "保密信息不包括您在使用本服务之前已经知道的信息、非因您的过错而公开的信息、您独立开发的信息或第三方合法提供给您的信息。尽管有上述规定，您可以准确披露 Filo 因您使用本服务而支付的总金额。"
-        },
-        "COPYRIGHT": {
-            "TITLE": "版权",
-            "FIRST_PARAGRAPH": "我们通常接受从我们的服务中删除内容的请求，发送电子邮件至 <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>.我们不允许使用、分发、销售、出版我们服务中的任何内容。但也有例外。我们希望您不要使用我们的内容来补充、创建或分发您的内容。我们保留所有知识产权。"
-        },
-        "PRIVACY_POLICY": {
-            "TITLE": "隐私政策",
-            "FIRST_PARAGRAPH": "请参阅我们的 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>了解我们如何收集、使用和披露用户信息。"
-        },
-        "LIMITATION_OF_LIABILITY": {
-            "TITLE": "责任限制",
-            "FIRST_PARAGRAPH": "您明确承认，我们不对用户内容 (包括但不限于其内容) 以及任何第三方的诽谤性、攻击性或非法行为负责，上述损害或损害的风险完全由您承担。"
-        },
-        "INDEMNIFICATION": {
-            "TITLE": "赔偿",
-            "FIRST_PARAGRAPH": "您同意为 Filobot 及其子公司、代理商、许可人、经理和其他关联公司，以及他们的员工、承包商、代理商、管理人员和董事辩护，使其免受因以下原因引起的任何及所有索赔、损害、义务、损失、责任、成本或债务以及费用 (包括但不限于律师费) 的损害：",
-            "LIST": {
-                "FIRST_ELEMENT": "您对服务的使用和访问，包括您传输或接收的任何数据或内容。",
-                "SECOND_ELEMENT": "违反本协议的任何条款，包括但不限于违反上述任何声明和保证。",
-                "THIRD_ELEMENT": "您对任何第三方权利的侵犯，包括但不限于任何隐私权或知识产权。",
-                "FOURTH_ELEMENT": "您违反任何适用法律、法规或规章的行为。",
-                "FIFTH_ELEMENT": "因您的任何用户内容或通过您的账户提交的任何内容而导致的任何索赔或损害。"
-            },
-            "SECOND_PARAGRAPH": "本辩护和赔偿义务在本协议和您使用服务后继续有效。"
-        },
-        "TERMINATION": {
-            "TITLE": "终止",
-            "FIRST_PARAGRAPH": "我们可能随时终止或暂停您使用本服务，包括在您实际或涉嫌未经授权使用本服务或不遵守本条款的情况下。如果您或 Filobot 终止您使用本服务，我们可能会删除与您使用本服务有关的任何内容或其他材料，且我们不会因此对您或任何第三方承担任何责任。"
-        },
-        "CONTACT": {
-            "TITLE": "联系方式",
-            "FIRST_PARAGRAPH": "如果您对这些条款有任何疑问，请通过以下方式联系我们 <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>."
+      },
+      "CHAT_SUPPORT": {
+        "TITLE": "聊天支持",
+        "FIRST_PARAGRAPH": "此类服务允许用户直接从本网站页面与第三方即时聊天平台进行互动，以便与本网站支持服务联系或被本网站支持服务联系。",
+        "CHATWOOT": {
+          "TITLE": "Chatwoot (Chatwoot Inc.)",
+          "FIRST_PARAGRAPH": "Chatwoot 是由 Chatwoot Inc.",
+          "PERSONAL_DATA_COLLECTED": "<strong>收集的个人数据</strong>Cookies；使用服务时交流的数据；使用数据。",
+          "PLACE_OF_PROCESSING": "<strong>加工地点</strong>：美国美国 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>."
         }
+      }
     },
-    "META": {
-        "DEFAULT": {
-            "DESCRIPTION": "以多种语言提供强大、无缝的管理工具，提升您的 Discord 社区。",
-            "ABSTRACT": "使用多功能、多语言的管理解决方案，增强您的 Discord 社区的能力。",
-            "KEYWORDS": "filo 机器人, discord, discord 机器人, discord 机器人, moderation 机器人, 多语言机器人, 动画机器人, discord 最佳节制机器人, 用于节制的最佳 discord 机器人, 功能强大的 discord 机器人"
-        },
-        "FEATURES": {
-            "DESCRIPTION": "探索 Filo 丰富的 Discord 机器人功能 - 从增强的管理到社区参与工具，充分释放您的社区管理潜能。",
-            "ABSTRACT": "探索 Filo 提供的全方位功能，让您能够提升 Discord 社区的管理、主持和社区参与度。",
-            "KEYWORDS": "迪斯科机器人、社区管理、管理工具、社区参与、多语言支持、反垃圾邮件、成员计数、欢迎词、安全措施、自定义选项"
-        },
-        "COOKIES_POLICY": {
-            "DESCRIPTION": "了解我们如何通过透明的 cookie 政策优先保护您的隐私、管理数据跟踪并提供个性化在线体验选项。",
-            "ABSTRACT": "了解我们如何利用 cookie、尊重用户偏好并优先保护数据，以获得量身定制的在线体验。",
-            "KEYWORDS": "cookie、数据跟踪、隐私设置、cookie 政策、用户偏好、网站分析、同意管理、在线体验、数据保护、cookie 使用"
-        },
-        "TERMS_OF_SERVICE": {
-            "DESCRIPTION": "了解可接受的使用政策、社区管理规则和合规要求，以确保尊重和安全的 Discord 体验。",
-            "ABSTRACT": "探索可接受使用、社区管理规则和合规要求的细节，以营造和谐安全的网络环境。",
-            "KEYWORDS": "服务条款、用户协议、Discord 机器人使用、社区指南、行为准则、可接受使用、法律条款、协议条款、社区管理规则、合规要求"
-        },
-        "PRIVACY_POLICY": {
-            "DESCRIPTION": "了解我们对透明度、同意管理和严格措施的承诺，以确保您的信息安全符合数据保护标准。",
-            "ABSTRACT": "了解我们在透明度、同意管理和严格安全措施方面的做法，所有这些都符合数据保护标准，以确保您的在线隐私。",
-            "KEYWORDS": "隐私政策、数据保护、用户信息、信息安全、同意管理、个人数据、透明度、在线隐私、数据处理、合规措施"
-        },
-        "TERMS_OF_SALES": {
-            "DESCRIPTION": "了解我们的计费和退款政策、许可协议和续订条款，以便就您的订阅做出明智的决定。",
-            "ABSTRACT": "深入了解计费、退款政策、许可协议和续订条款，使您能够就订阅做出明智决策。",
-            "KEYWORDS": "销售条款、定价详情、支付政策、订阅计划、账单信息、退款政策、许可协议、高级功能、续订条款、交易条款"
-        },
-        "SERVICE_STATUS": {
-            "DESCRIPTION": "随时了解 Filo 的服务状态、维护计划和更新，确保无缝、不间断的 Discord 体验。",
-            "ABSTRACT": "随时了解 Filo 的服务状态、维护计划和更新，以确保流畅、不间断的 Discord 体验。",
-            "KEYWORDS": "服务状态、维护计划、服务更新、迪斯科机器人状态、迪斯科机器人维护、迪斯科机器人更新、服务中断、迪斯科服务状态"
-        },
-        "BLOG": {
-            "DESCRIPTION": "通过 Filo 的博客了解最新消息、功能发布和社区亮点。",
-            "ABSTRACT": "通过 Filo 的博客了解最新消息、功能发布和社区亮点，这里是您了解 Discord 一切的最终来源。",
-            "KEYWORDS": "迪斯科新闻、功能发布、社区亮点、迪斯科机器人更新、博客文章、迪斯科社区、迪斯科机器人功能、迪斯科机器人新闻、迪斯科机器人社区"
-        },
-        "PLANS": {
-            "DESCRIPTION": "Filo 可免费使用。对比免费计划与 Filo Premium，看看订阅能为您的 Discord 社区带来什么。",
-            "ABSTRACT": "对比 Filo 的免费计划与高级订阅，选出适合您 Discord 社区的那一个。",
-            "KEYWORDS": "filo 订阅计划, filo premium, discord 机器人价格, 免费 discord 机器人, 高级 discord 机器人, 管理机器人订阅, filo 订阅"
-        },
-        "ABOUT": {
-            "DESCRIPTION": "认识一下 Filo：这款多用途 Discord 机器人自 2019 年以来一直为 Discord 社区提供服务，拥有丰富的管理和审核模块。",
-            "ABSTRACT": "了解 Filo 是什么、它服务着多少社区和用户，以及如何联系它背后的团队。",
-            "KEYWORDS": "关于 filo, filo 机器人, filo 团队, 始于 2019 年的 discord 机器人, 多用途 discord 机器人, 管理机器人, discord 社区, filo 统计数据"
-        },
-        "AUTO_MODERATION": {
-            "DESCRIPTION": "借助 Filo 的自动调节功能，为您的 Discord 社区自动维护安全与秩序：选择符合您规则的过滤器，营造温馨的环境。",
-            "ABSTRACT": "了解 Filo 的自动调节如何自动执行您的社区准则，以及哪些功能可与之配合使用。",
-            "KEYWORDS": "filo 自动调节, discord 自动审核, discord automod 机器人, 审核过滤器, discord 防刷屏, discord 社区安全, discord 管理机器人"
-        },
-        "BRAND": {
-            "DESCRIPTION": "Filo 的品牌资源：标志、图形标、色彩和字体，以及相应的使用指南。",
-            "ABSTRACT": "获取 Filo 的标志、图形标、品牌色和字体，并了解如何正确使用它们。",
-            "KEYWORDS": "filo 品牌, filo logo, filo 图标, 品牌规范, 品牌色, filo 字体, 品牌资源, discord 机器人品牌"
-        },
-        "CONTACT": {
-            "DESCRIPTION": "对 Filo 有疑问、想法或提议？欢迎写信给我们的团队，或者来我们的 Discord 服务器逛逛，很快就能得到答复。",
-            "ABSTRACT": "联系 Filo 团队：给我们留言，或加入我们的 Discord 服务器，让您的社区快速获得帮助。",
-            "KEYWORDS": "联系 filo, filo 支持, filo 机器人帮助, discord 机器人支持, filo discord 服务器, filo 邮箱, 管理机器人联系方式"
-        },
-        "ANTI_SPAM": {
-            "DESCRIPTION": "当有人反复发送同一条消息，或连续发送大量消息时，Filo 会及时发现，并在频道被刷屏之前加以阻止。",
-            "ABSTRACT": "防止垃圾邮件干扰社区活动。享受更干净、更愉快的社区体验。",
-            "KEYWORDS": "filo 反垃圾消息, discord 防刷屏, 防刷屏机器人, 阻止 discord 刷屏, 重复消息, discord 管理机器人"
-        },
-        "ANTI_INVITES": {
-            "DESCRIPTION": "Filo 会找出成员所发内容中其他服务器的邀请并将其移除，这样就没有人能利用您的社区为自己打广告。",
-            "ABSTRACT": "保护您的社区免受不必要的邀请。通过防止未经授权的邀请共享，让您的社区保持专注和安全。",
-            "KEYWORDS": "filo 反邀请, discord 反邀请, 屏蔽 discord 邀请, 反广告机器人, 邀请过滤, discord 管理机器人"
-        },
-        "ANTI_BAD_WORDS": {
-            "DESCRIPTION": "Filo 会将每条消息与您的词语列表进行比对，发现匹配时就采取行动，无需有人逐条阅读，也能让对话保持尊重。",
-            "ABSTRACT": "在您的社区中保持干净整洁、尊重他人的环境。自动过滤和屏蔽不恰当的语言，营造友好安全的环境。",
-            "KEYWORDS": "filo 反坏话, discord 敏感词过滤, 脏话过滤机器人, 屏蔽 discord 词语, 屏蔽词, discord 管理机器人"
-        },
-        "ANTI_EXTERNAL_LINKS": {
-            "DESCRIPTION": "除了您允许的链接之外，Filo 会移除指向其他网站的链接。成员可以把别人带到哪里，由您决定。",
-            "ABSTRACT": "确保您的社区安全，避免不必要的外部链接。维护安全、专注的社区环境。",
-            "KEYWORDS": "filo 反外部链接, 屏蔽 discord 链接, discord 链接过滤, 反链接机器人, 允许的链接, discord 管理机器人"
-        },
-        "ANTI_SCAM_LINKS": {
-            "DESCRIPTION": "Filo 会将每条消息中的链接与已知诈骗网站列表进行比对，在有人上当之前移除危险链接。",
-            "ABSTRACT": "保护您的社区免受潜在诈骗和欺诈链接的侵害。确保您的社区安全可靠。",
-            "KEYWORDS": "filo 反诈骗链接, discord 诈骗链接, 反钓鱼机器人, 阻止 discord 诈骗, 虚假 nitro 链接, discord 安全机器人"
-        },
-        "ANTI_MASS_MENTIONS": {
-            "DESCRIPTION": "Filo 会统计一条消息中提及的成员数量，过多时就采取行动，这样就没有人能一次打扰半个服务器。",
-            "ABSTRACT": "保护您的社区免受过度提及和干扰。享受无垃圾邮件和专注的社区环境。",
-            "KEYWORDS": "filo 反大量提及, discord 大量提及, 提及刷屏, 限制 discord 提及, 反 ping 机器人, discord 管理机器人"
-        },
-        "ANTI_REPEATED_TEXT": {
-            "DESCRIPTION": "Filo 能识别那些只为占地方而反复重复相同词语的消息，并将其从对话中移除。",
-            "ABSTRACT": "告别重复单调的信息。确保您的社区有更多吸引人和令人愉快的对话。",
-            "KEYWORDS": "filo 反重复文本, discord 重复文本, 复制粘贴过滤, 文本刷屏, discord 文本过滤, discord 管理机器人"
-        },
-        "ANTI_EVASION": {
-            "DESCRIPTION": "有些成员会在被禁言期间离开服务器，再若无其事地回来。Filo 会发现他们离开并将其封禁。",
-            "ABSTRACT": "领先破坏性用户一步。加强社区防御，防止违反规则者绕过审核措施。",
-            "KEYWORDS": "filo 反规避, 规避 discord 禁言, 规避封禁, 退出服务器逃避禁言, discord 处罚, discord 管理机器人"
-        },
-        "WELCOMES": {
-            "DESCRIPTION": "当有人加入时，Filo 会在您选择的频道中，用您写的消息向其问好。",
-            "ABSTRACT": "在社区营造欢迎氛围。问候新成员，展现社区个性，让每个人都有宾至如归的感觉。",
-            "KEYWORDS": "filo 欢迎, discord 欢迎机器人, discord 欢迎消息, 问候新成员, 自定义欢迎消息, discord 社区机器人"
-        },
-        "WELCOMES_ROLE": {
-            "DESCRIPTION": "新成员一加入，Filo 就会为其分配一个身份组，无需等待任何人就能看到自己的频道。",
-            "ABSTRACT": "自动为新成员分配角色，确保他们在社区中立即有宾至如归的感觉。",
-            "KEYWORDS": "filo 欢迎身份组, discord 自动身份组, 自动身份组机器人, 新成员身份组, 加入时分配身份组, discord 社区机器人"
-        },
-        "FAREWELLS": {
-            "DESCRIPTION": "当有人离开时，Filo 会在您选择的频道中道别，让社区知道，没有人会悄无声息地离开。",
-            "ABSTRACT": "为即将离开的成员营造一个亲切的离别氛围。向离开社区的成员道别，让社区精神永存。",
-            "KEYWORDS": "filo 告别, discord 告别机器人, discord 离开消息, 告别消息, 自定义告别消息, discord 社区机器人"
-        },
-        "MEMBER_COUNTER": {
-            "DESCRIPTION": "Filo 会把成员数写进一个所有人都能看到的语音频道的名称里，并随着人员进出而更新。",
-            "ABSTRACT": "显示实时会员人数，以庆祝里程碑并监控社区进展情况。",
-            "KEYWORDS": "filo 成员计数器, discord 成员数, 成员计数机器人, 成员数频道, 服务器统计, discord 社区机器人"
-        },
-        "LOGGING": {
-            "DESCRIPTION": "Filo 会把您服务器上发生的事记录在私密频道中，让您的团队知道什么时候发生了什么变化。",
-            "ABSTRACT": "跟踪社区活动。记录重要事件和行动，保持透明度和问责制。",
-            "KEYWORDS": "filo 记录, discord 日志机器人, discord 审核日志, 已删除消息记录, 服务器日志, discord 管理机器人"
-        },
-        "REPORTS": {
-            "DESCRIPTION": "成员可以直接从 Discord 的菜单中举报消息或其他成员，举报会送达一个私密频道，由您的团队审核。",
-            "ABSTRACT": "允许用户报告不当行为，提高社区的安全性和透明度。",
-            "KEYWORDS": "filo 举报, discord 举报机器人, 在 discord 举报成员, 举报消息, 管理团队, discord 管理机器人"
-        },
-        "MULTI_LANGUAGE": {
-            "DESCRIPTION": "选择您服务器的语言，Filo 会在其撰写的所有内容中使用该语言：回复、处罚、记录和举报。",
-            "ABSTRACT": "体验将不同文化和语言的社区汇聚在一起的美妙。这不仅是我们的特色，也是我们的使命！",
-            "KEYWORDS": "filo 语言, 多语言 discord 机器人, 西班牙语 discord 机器人, 越南语 discord 机器人, 中文 discord 机器人, 翻译 discord 机器人"
-        }
+    "HOW_TO_MANAGE_PREFENCES_AND_PROVIDE_OR_WITHDRAW_CONSENT": {
+      "TITLE": "如何管理偏好以及提供或撤销同意",
+      "FIRST_PARAGRAPH": "有多种方法可以管理 Tracker 的相关偏好，并在相关情况下提供和撤销同意：",
+      "SECOND_PARAGRAPH": "用户可以直接在自己的设备设置中管理与跟踪器相关的偏好设置，例如，阻止跟踪器的使用或存储。",
+      "THIRD_PARAGRAPH": "此外，如果跟踪器的使用是基于用户的同意，用户可以通过在 cookie 通知中设置自己的偏好，或者通过相关的同意-偏好隐私小部件 (如果有) 更新自己的偏好，来提供或撤销这种同意。",
+      "FOURTH_PARAGRAPH": "也可以通过相关浏览器或设备功能删除以前存储的跟踪器，包括用于记住用户最初同意偏好的跟踪器。",
+      "FIFTH_PARAGRAPH": "可通过删除浏览历史记录清除浏览器本地内存中的其他跟踪器。",
+      "SIXTH_PARAGRAPH": "对于任何第三方跟踪器，用户可通过相关退出链接 (如有提供) 、使用第三方隐私政策中指明的方式或联系第三方来管理自己的偏好。",
+      "LOCATING_TRACKER_SETTINGS": {
+        "TITLE": "定位跟踪器设置",
+        "FIRST_PARAGRAPH": "例如，用户可以在以下地址找到有关如何在最常用的浏览器中管理 Cookies 的信息：",
+        "SECOND_PARAGRAPH": "用户还可以通过相关设备设置，如移动设备的设备广告设置或一般跟踪设置 (用户可以打开设备设置并查找相关设置) 选择退出，从而管理移动应用程序中使用的某些类别的跟踪器。"
+      },
+      "CONSEQUENCES_OF_DENYING_THE_USE_OF_TRACKERS": {
+        "TITLE": "拒绝使用追踪器的后果",
+        "FIRST_PARAGRAPH": "用户可自由决定是否允许使用跟踪器。但请注意，跟踪器有助于本网站为用户提供更好的体验和先进的功能 (与本文件所述目的一致) 。因此，如果用户选择阻止使用跟踪器，则所有者可能无法提供相关功能。"
+      }
     },
-    "BUTTON_LABELS": {
-        "FEATURES": "特点",
-        "INVITE": "邀请",
-        "VIEW_MORE": "查看更多",
-        "GETTING_STARTED": "开始",
-        "DOCUMENTATION": "文件",
-        "DISCORD_SERVER": "Discord 服务器",
-        "GO_HOME": "回家",
-        "CONTINUE": "继续"
+    "OWNER_AND_DATA_CONTROLLER": {
+      "TITLE": "所有者和数据控制者",
+      "FIRST_PARAGRAPH": "有关数据保护的通信电子邮件： <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>",
+      "SECOND_PARAGRAPH": "由于所有者无法完全控制通过本网站使用第三方跟踪器的情况，任何对第三方跟踪器的具体提及均应视为指示性的。为获得完整信息，请用户查阅本文件所列第三方服务的隐私政策。",
+      "THIRD_PARAGRAPH": "鉴于跟踪技术的客观复杂性，如果用户希望获得有关本网站使用此类技术的更多信息，请与所有者联系。"
     },
-    "A11Y": {
-        "SKIP_TO_CONTENT": "跳至主要内容",
-        "LANGUAGE": "语言",
-        "MENU": "菜单",
-        "CLOSE_MENU": "关闭菜单",
-        "MAIN_NAVIGATION": "主要",
-        "HOME_LOGO": "Filo.gg，首页",
-        "LOADING": "加载中",
-        "SKIP_LOADING": "跳过加载动画",
-        "INCLUDED": "包含",
-        "NOT_INCLUDED": "不包含",
-        "PREVIOUS": "上一个",
-        "NEXT": "下一个",
-        "PREVIOUS_REVIEW": "上一条评论",
-        "NEXT_REVIEW": "下一条评论",
-        "IMAGES": {
-            "FILO_CLOUD": "在云朵里微笑的 Filo",
-            "FILO_HEART": "抱着爱心的 Filo",
-            "PLAY_CLOUD": "带有播放图标的云朵",
-            "LANDSCAPE": "有树木和湖泊的山",
-            "WIDGET": "{{name}} 小组件"
-        }
+    "DEFINITIONS_AND_LEGAL_REFERENCES": {
+      "TITLE": "定义和法律参考资料",
+      "PERSONAL_DATA": {
+        "TITLE": "个人资料 (或数据)",
+        "FIRST_PARAGRAPH": "任何直接、间接或与其他信息 (包括个人身份号码) 相关联，可识别或辨认自然人身份的信息。"
+      },
+      "USAGE_DATA": {
+        "TITLE": "使用数据",
+        "FIRST_PARAGRAPH": "通过本网站 (或本网站使用的第三方服务) 自动收集的信息，其中可能包括：使用本网站的用户所使用的计算机的 IP 地址或域名、URI 地址 (统一资源标识符) 、请求时间、向服务器提交请求所使用的方法、收到的响应文件的大小、表示服务器答复状态的数字代码 (成功结果、错误等) 、来源国、用户所使用的浏览器和操作系统的功能、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 、每次访问的各种时间细节 (例如，用户使用的浏览器和操作系统的功能) 。) 、来源国、用户使用的浏览器和操作系统的功能、每次访问的各种时间细节 (例如每次访问的各种时间细节 (如在应用程序内每个页面上花费的时间) 、在应用程序内的路径细节 (特别是访问页面的顺序) ，以及有关设备操作系统和/或用户 IT 环境的其他参数。"
+      },
+      "TRACKER": {
+        "FIRST_PARAGRAPH": "跟踪器是指任何能够跟踪用户的技术，如 Cookie、唯一标识符、网络信标、嵌入式脚本、电子标签和指纹识别，例如通过访问或存储用户设备上的信息。",
+        "TITLE": "跟踪器"
+      },
+      "LEGAL_INFORMATION": {
+        "TITLE": "法律信息",
+        "FIRST_PARAGRAPH": "如果本文件未另作说明，本 Cookie 政策仅适用于本网站。"
+      },
+      "USER": {
+        "TITLE": "用户",
+        "FIRST_PARAGRAPH": "除非另有说明，使用本网站的个人与数据当事人一致。"
+      },
+      "DATA_SUBJECT": {
+        "TITLE": "数据主体",
+        "FIRST_PARAGRAPH": "个人数据所涉及的自然人。"
+      },
+      "DATA_PROCESSOR": {
+        "TITLE": "数据处理员 (或数据监督员)",
+        "FIRST_PARAGRAPH": "如本 Cookie 政策所述，代表控制者处理个人数据的自然人或法人、公共机关、机构或其他团体。"
+      },
+      "DATA_CONTROLLER": {
+        "TITLE": "数据控制者 (或所有者)",
+        "FIRST_PARAGRAPH": "单独或与他人共同决定处理个人数据的目的和方式，包括与本网站的运行和使用有关的安全措施的自然人或法人、公共当局、机构或其他团体。除非另有说明，数据控制者为本网站的所有者。"
+      },
+      "THIS_WEBSITE": {
+        "TITLE": "本网站 (或本应用程序)",
+        "FIRST_PARAGRAPH": "收集和处理用户个人数据的方式。"
+      },
+      "SERVICE": {
+        "TITLE": "服务",
+        "FIRST_PARAGRAPH": "本网站提供的服务，如相关条款 (如有) 和本网站/应用程序所述。"
+      },
+      "EUROPEAN_UNION": {
+        "TITLE": "欧洲联盟",
+        "FIRST_PARAGRAPH": "除非另有说明，本文件中提及的欧洲联盟包括欧洲联盟和欧洲经济区的所有现有成员国。"
+      },
+      "COOKIES": {
+        "TITLE": "曲奇",
+        "FIRST_PARAGRAPH": "Cookie 是由存储在用户浏览器中的小数据集组成的跟踪器。"
+      }
+    }
+  },
+  "TERMS_OF_SERVICE": {
+    "INTRODUCTION": {
+      "LIST": {
+        "FIRST_ELEMENT": "年满 13 周岁。",
+        "SECOND_ELEMENT": "如果您已达到或超过您所在司法管辖区的法定年龄，则表明您已阅读、理解并接受本条款的约束。",
+        "THIRD_ELEMENT": "如果您的年龄在 13 岁至您所在司法管辖区的成年年龄之间，则您的法定监护人已审查并同意这些条款。"
+      },
+      "FIRST_PARAGRAPH": "本服务条款 (以下简称 \"条款\") 是 Filobot (以下简称 \"我们\") 与您 (以下简称 \"您\"、\"您的\"、\"用户 \"或 \"最终用户\") 之间的法律协议。使用 Filo (\"机器人\") 或与 Filo (\"机器人\") 或网站 (位于 <strong>{{url}}</strong>(网站\") 或其任何别名，统称为 \"服务\"，即表示您同意：",
+      "TITLE": "导言",
+      "SECOND_PARAGRAPH": "我们保留随时自行修改或修订本条款的权利，您同意接受此类修改或修订的约束。任何此类变更或修改将立即生效，您继续使用本服务即表示您接受并同意此类变更或修改。如果您反对任何变更或修改，您唯一的办法是停止使用 \"服务\"。",
+      "THIRD_PARAGRAPH": "我们与各种平台 (\"平台\") 整合，为您提供服务。这两个平台都不支持 Filo，Filo 也不支持这些平台。Discord 与 Filo 没有关联。"
     },
-    "TOPBAR": {
-        "DISCORD_ONLINE": "Discord 在线",
-        "HELP": {
-            "MESSAGE": "使用 Filo 时需要帮助吗？我们随时为您服务！",
-            "ACTION": "联系我们"
-        }
+    "EXPERIMENTAL_FEATURES": {
+      "TITLE": "试验性功能或测试版服务",
+      "SECOND_PARAGRAPH": "我们也可随时终止、暂停或修改任何测试版功能，而无需事先通知您。我们也可能决定不普遍提供测试版功能。我们可随时自行决定从服务中添加或删除测试版功能。如果您决定使用任何测试版功能，您将自行承担风险。",
+      "FIRST_PARAGRAPH": "我们可能会向您提供被视为试验性或测试版状态的功能或服务 (\"测试版功能\") 。测试版功能的安全性、隐私性、可访问性、可用性和可靠性标准可能有所降低或不同，并且可能无法正确运行或无法以一般可用功能或服务的方式运行。我们包含测试版功能不应被解释为我们或任何第三方对这些功能的认可、保证、担保或推荐。所有测试版功能均 \"按原样 \"提供，风险自担，您同意我们对您使用或访问任何测试版功能不承担任何责任。"
     },
-    "HERO": {
-        "TITLE": "提升您的 Discord 社区",
-        "DESCRIPTION": "解锁功能强大、无缝衔接的审核工具，提供多种语言版本，并包含多种命令和用途"
-    },
-    "FEATURED_COMMUNITIES": {
-        "TITLE": "特色社区",
-        "DESCRIPTION": "从我们的选择中得到启发：信任 Filo 并与 Filo 合作的特色社区"
+    "TITLE": "服务条款",
+    "DESCRIPTION": "本条款适用于您访问和使用 Filo 及其服务，以及上载、下载或出现在服务中的任何信息、文本、图形或其他材料 (统称为 \"内容\") 。您访问和使用服务的条件是您接受并遵守这些条款。访问或使用服务即表示您同意接受本条款的约束。",
+    "EFFECTIVE": "有效",
+    "LAST_UPDATED": "最后更新",
+    "DATE": "{{month}}/{{day}}/{{year}}",
+    "RIGHTS_TO_USE_THE_SERVICE": {
+      "TITLE": "使用服务的权利",
+      "FIRST_PARAGRAPH": "我们授予您有限的、非排他性的和不可撤销的使用本服务的权利。在以下情况下，我们可以撤销您对本服务的访问权：",
+      "LIST": {
+        "FIRST_ELEMENT": "您未满 13 岁。",
+        "SECOND_ELEMENT": "您从事非法、欺诈或对个人或实体有害的活动。",
+        "THIRD_ELEMENT": "诽谤、中伤、嘲弄、骚扰、威胁、恐吓或滥用个人或实体的权利。",
+        "FOURTH_ELEMENT": "您侵犯了 Filo 的知识产权或与 Filo 相关的服务；您的 Discord 社区中存在侵犯 Filo 知识产权或与 Filo 相关的服务的主题。我们不授予使用 Filo 资源的权利。但有例外。",
+        "FIFTH_ELEMENT": "您参与 (故意) 干扰 Filo 公司员工的工作；您使用服务干扰 Filo 公司员工的工作；您使用社交网络干扰 Filo 公司员工的工作。",
+        "SIXTH_ELEMENT": "您开发并分发受版权保护的材料。",
+        "SEVENTH_ELEMENT": "您利用、争辩、宣布重大服务错误；您没有将重大错误通知 Filo 的员工 (并采取上述行动) ；您拒绝向 Filo 的员工提供发现的重大错误的详细信息。",
+        "EIGHTH_ELEMENT": "您参与了有偿 (或无偿) 助推活动；您拥有开展助推活动的社区。",
+        "NINTH_ELEMENT": "损害服务的安全性、完整性和功能性。",
+        "TENTH_ELEMENT": "不当使用服务，向外部服务 (或您自己) 发送广告。",
+        "ELEVENTH_ELEMENT": "您试图逃避暂停；您在被暂停后仍使用服务。",
+        "TWELFTH_ELEMENT": "您以错误和故意的方式使用 Filo 员工提供的支持方法。"
+      },
+      "SECOND_PARAGRAPH": "我们保留在通知或不通知的情况下暂时或永久修改或暂停服务 (或其任何部分) 的权利。我们保留在不通知的情况下，以任何理由拒绝使用服务的权利，包括但不限于可能违反条件的情况。如果您违反了这些条件，我们保留就违反行为发出警告或立即暂停您通过 Discord 提供的服务创建的账户的权利。您同意我们没有义务在暂停您的帐户之前通知您，但您可以这样做。"
     },
     "TERMS_OF_SALES": {
-        "PRODUCT_DESCRIPTIONS": {
-            "SECOND_PARAGRAPH": "Filo 可自行决定更改产品说明，恕不另行通知。",
-            "TITLE": "产品说明",
-            "FIRST_PARAGRAPH": "Filo 力求尽可能准确。但是，Filo 不保证产品描述或任何 Filo 服务的其他内容准确、完整、可靠、最新或无误。如果 Filo 提供的产品与描述不符，您唯一的补救措施是取消订阅。",
-            "THIRD_PARAGRAPH": "Filo 保留随时修改、暂停或中止销售任何产品的权利，无论通知与否。",
-            "FOURTH_PARAGRAPH": "Filo 不因任何产品的修改、价格变动、暂停或停止销售而对您或任何第三方承担任何责任。"
-        },
-        "TITLE": "销售条款",
-        "DESCRIPTION": "我们的承诺是确保您与 Filo 合作的整个过程清晰、公平。",
-        "EFFECTIVE": "有效",
-        "LAST_UPDATED": "最后更新",
-        "DATE": "{{month}}/{{day}}/{{year}}",
-        "INTRODUCTION": {
-            "TITLE": "导言",
-            "FIRST_PARAGRAPH": "本销售条款 (以下简称 \"条款\") 适用于您访问和使用 Filo，包括在 Filo 上或通过 Filo 提供的任何内容、功能和服务 (以下简称 \"服务\") 。",
-            "SECOND_PARAGRAPH": "请记住，Filo 是免费使用的，但我们也提供高级订阅计划，可以解锁更多功能。使用 Filo 即表示您接受并同意遵守这些条款和我们的 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>的约束和遵守。"
-        },
-        "PAID_PRODUCTS": {
-            "TITLE": "付费产品",
-            "FIRST_PARAGRAPH": "作为服务的一部分，Filo 上提供的部分产品以付费为基础。",
-            "SECOND_PARAGRAPH": "购买订阅服务即表示您同意按月或按年向 Filo 支付该服务的订阅费用。付款将在您注册订阅当日以预付费方式收取，并将涵盖所示包月或包年服务的使用。订购费可以退款，有关退款的更多信息，请参阅《退款政策》。 <strong><a href=\"{{url}}\">退款政策</a></strong>部分。",
-            "THIRD_PARAGRAPH": "除非您在适用的订阅期结束前通知 Filo 取消订阅，否则您的订阅将自动续订，您授权我们使用我们为您记录的任何信用卡或其他支付机制收取当时适用的年度或月度订阅费用 (以及任何税费) 。您可以随时取消订阅，在订阅期结束时，您仍可继续使用服务。"
-        },
-        "PURCHASE_OF_PRODUCTS": {
-            "TITLE": "购买产品",
-            "FIRST_PARAGRAPH": "购买产品即表示您同意向 Filo 支付指定的一次性和/或月度或年度订阅费用 (其他通信中可能包含额外的支付条款) 。订阅费用将在您注册升级当日以预付方式收取，并将涵盖所示包月或包年服务的使用。付款可退款，有关退款的更多信息请参阅 <strong><a href=\"{{url}}\">退款政策</a></strong>部分。"
-        },
-        "PURCHASE_PROCESS": {
-            "TITLE": "购买流程",
-            "FIRST_PARAGRAPH": "购买流程如下：",
-            "LIST": {
-                "FIRST_ELEMENT": "用户选择要购买的产品。",
-                "SECOND_ELEMENT": "用户将被重定向到付款页面。",
-                "THIRD_ELEMENT": "用户完成付款流程。",
-                "FOURTH_ELEMENT": "用户收到产品。"
-            }
-        },
-        "ORDER_SUBMISSION": {
-            "TITLE": "提交订单",
-            "FIRST_PARAGRAPH": "当您完成购买流程时，即表示您向 Filo 提出购买产品的要约。当 Filo 向您发出通知，确认您的订单已被接受，产品已交付时，您的要约即被接受，Filo 与您之间的合同即告成立。",
-            "SECOND_PARAGRAPH": "Filo 有权随时以任何理由拒绝您的任何购买提议。"
-        },
-        "PRICES": {
-            "TITLE": "价格",
-            "FIRST_PARAGRAPH": "用户有责任支付与购买产品相关的所有费用和适用税款。包括但不限于：",
-            "LIST": {
-                "FIRST_ELEMENT": "增值税 (VAT) 。",
-                "SECOND_ELEMENT": "送货费。",
-                "THIRD_ELEMENT": "海关费用。",
-                "FOURTH_ELEMENT": "进口费用。",
-                "FIFTH_ELEMENT": "其他税费。"
-            }
-        },
-        "PAYMENT_METHODS": {
-            "TITLE": "付款方式",
-            "FIRST_PARAGRAPH": "Filo 接受以下付款方式：",
-            "LIST": {
-                "FIRST_ELEMENT": "信用卡。",
-                "SECOND_ELEMENT": "借记卡。",
-                "THIRD_ELEMENT": "贝宝。",
-                "FOURTH_ELEMENT": "其他付款方式。"
-            },
-            "SECOND_PARAGRAPH": "您可使用的付款方式可能会根据您所在国家或地区的不同而有所变化。",
-            "THIRD_PARAGRAPH": "提交订单即表示您声明并保证您有权使用指定的付款方式，并授权我们或我们的第三方付款处理商将您的订单 (包括税费、送货费、关税、进口费和其他适用费用) 计入该付款方式。如果付款方式无法验证、无效或不可接受，您的订单可能会被暂停或取消。",
-            "FOURTH_PARAGRAPH": "您必须解决我们遇到的任何问题，我们才能继续处理您的订单。",
-            "FIFTH_PARAGRAPH": "所有付款均由第三方支付处理商处理。提交订单即表示您同意接受第三方支付处理商的服务条款和隐私政策的约束。"
-        },
-        "RETENTION_OF_PRODUCT_OWNERSHIP": {
-            "TITLE": "保留产品所有权",
-            "FIRST_PARAGRAPH": "从 Filo 购买的产品在交付给用户之前归 Filo 所有。",
-            "SECOND_PARAGRAPH": "一旦产品交付给用户，用户就成为产品的所有者。"
-        },
-        "RETENTION_OF_USAGE_RIGHTS": {
-            "TITLE": "保留使用权",
-            "FIRST_PARAGRAPH": "在所有者收到全部货款之前，用户无权使用所购买的产品。"
-        },
-        "DELIVERY": {
-            "TITLE": "送货",
-            "DELIVERY_OF_DIGITAL_PRODUCTS": {
-                "TITLE": "数字产品的交付",
-                "FIRST_PARAGRAPH": "除非另有说明，所有产品均以数字形式交付。数字产品将发送到与您的服务帐户相关联的电子邮件地址。",
-                "SECOND_PARAGRAPH": "数码产品的交付取决于产品的供应情况。Filo 保留随时更改任何产品供应情况的权利，恕不另行通知。"
-            },
-            "PERFORMED_SERVICES": {
-                "TITLE": "提供的服务",
-                "FIRST_PARAGRAPH": "除非另有规定，所有服务均为远程服务。服务在用户和 Filo 商定的时间和日期执行。"
-            }
-        },
-        "CONTRACT_DURATION": {
-            "TITLE": "合同期限",
-            "SUBSCRIPTIONS": {
-                "TITLE": "订阅",
-                "FIRST_PARAGRAPH": "订购在购买时注明的期限内有效。有关订阅类型和终止的详细信息如下。"
-            },
-            "ONE_TIME_PURCHASES": {
-                "TITLE": "一次性购买",
-                "FIRST_PARAGRAPH": "一次性购买在购买时注明的期限内有效。有关订购类型和终止的详细信息如下。"
-            },
-            "AUTOMATIC_RENEWAL": {
-                "TITLE": "自动续订",
-                "FIRST_PARAGRAPH": "订阅会自动续订，续订期限与原订阅期限相同。除非 Filo 在订阅期结束前至少 30 天通知您，否则续订费率将与前一期费率相同。续订费率将自动从您在 Filo 登记的付款方式中扣除。"
-            },
-            "TERMINATION": {
-                "TITLE": "终止",
-                "FIRST_PARAGRAPH": "您可以随时终止订阅，在订阅期结束后仍可继续使用服务。"
-            }
-        },
-        "REFUND_POLICY": {
-            "TITLE": "退款政策",
-            "FIRST_PARAGRAPH": "订阅费可在购买之日起 5 天内退款。请记住，退款不保证，由 Filo 自行决定。",
-            "SECOND_PARAGRAPH": "如果我们发现退款申请具有欺诈性或用户滥用退款政策，Filo 有权拒绝退款申请。",
-            "THIRD_PARAGRAPH": "退款是一次性优惠。如果您申请订阅退款，您将无法再次申请同一订阅的退款。"
-        }
+      "TITLE": "虚拟货币、虚拟商品和销售条款",
+      "FIRST_PARAGRAPH": "本服务免费使用，但我们可能会提供收费的附加服务。请阅读 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">销售条款</a></strong>在向 Filo 购买虚拟货币或虚拟物品 (定义见下文) 之前，请仔细阅读销售条款。"
     },
-    "ABOUT": {
-        "DESCRIPTION": "自 {{year}} 年以来一直为 Discord 社区提供服务",
-        "MODULES": "可定制、多语言、报告、日志、欢迎和告别、会员计数器、反邀请、自动调节和反规避。",
-        "FIGURES": {
-            "TITLE": "用数字看 Filo",
-            "SINCE": "始于"
-        },
-        "TEAM": {
-            "TITLE": "团队",
-            "DESCRIPTION": "Filo 背后的人",
-            "OTHERS": "团队其他成员",
-            "VIEW_PROFILE": "查看资料",
-            "SINCE": "{{year}} 年加入团队",
-            "ROLES": {
-                "PENDING": "[职位]"
-            },
-            "BIOS": {
-                "PENDING": "[简短介绍：是谁、在 Filo 做什么、喜欢什么。]"
-            }
-        },
-        "CLOSING": {
-            "TITLE": "想了解更多？",
-            "DESCRIPTION": "给我们写信吧：我们很乐意和使用 Filo 的社区聊聊"
-        }
+    "THIRD_PARTY_SERVICES": {
+      "TITLE": "第三方服务",
+      "FIRST_PARAGRAPH": "我们使用第三方服务来帮助我们提供服务，但这种使用并不表示我们认可它们，也不表示我们对它们的行为负责或承担责任。此外，本服务可能会链接到第三方网站，以方便向您提供服务。如果使用这些链接，您将离开 \"服务\"。我们不对这些第三方网站或赞助这些第三方网站的组织或其产品或服务负责，也不为其背书，无论我们是否与这些第三方网站有关联。您同意，对于因您在第三方网站上或通过第三方网站进行任何此类交易或因 \"服务 \"上出现任何第三方广告而导致的任何损失或损害，我们不承担任何责任。"
     },
-    "FEATURE_DETAIL": {
-        "BREADCRUMB": "面包屑",
-        "HOW_IT_WORKS": "如何运作",
-        "PLAY_VIDEO": "播放视频",
-        "MORE_FEATURES": "更多功能",
-        "RELATED": {
-            "TITLE": "相关防护",
-            "LABEL": "相关功能",
-            "DESCRIPTION": "与此功能一起保护您社区的其他 Filo 功能",
-            "COMMUNITY_TITLE": "搭配使用效果更佳",
-            "COMMUNITY_DESCRIPTION": "帮助您运营社区的其他 Filo 功能"
-        },
-        "GALLERY": {
-            "TITLE": "来看看实际效果",
-            "DESCRIPTION": "设置界面和 Filo 实际运行时的截图"
-        },
-        "AUTO_MODERATION": {
-            "HOW_IT_WORKS": "Filo 允许您自定义审核设置，以符合您社区的规则和要求。您可以对过滤器和设置进行微调，以维持一个安全、温馨的环境。",
-            "RELATED_DESCRIPTION": "与自动审核配合使用的其他 Filo 功能",
-            "STEPS": {
-                "INVITE": "<strong>邀请 Filo</strong> 加入您的社区，然后按步骤操作。",
-                "FILTERS": "<strong>选择过滤器</strong>，让它们贴合您的规则。",
-                "SETTINGS": "<strong>调整设置</strong>，随时跟上社区的变化。"
-            }
-        },
-        "SCENE": {
-            "LABEL": "此功能在 Discord 上的示例",
-            "EXAMPLE": "示例",
-            "DELETED": "消息已被 Filo 删除",
-            "APPROVE": "批准",
-            "DENY": "拒绝",
-            "IGNORE": "忽略",
-            "CASE_ID": "案例 ID",
-            "REASON": "原因",
-            "EVENT": "触发的事件",
-            "AUTHOR": "作者",
-            "CHANNEL": "频道",
-            "MESSAGE": "消息",
-            "MEMBER": "成员",
-            "STATUS": "状态",
-            "SANCTIONS": {
-                "WARN": "<strong>kai</strong> 已在服务器中被警告。",
-                "MUTE": "<strong>kai</strong> 已在服务器中被禁言。",
-                "BAN": "<strong>kai</strong> 已被服务器临时封禁。"
-            },
-            "KAI_LEFT": "<strong>kai</strong> 离开了服务器",
-            "LEO_LEFT": "<strong>leo</strong> 离开了服务器",
-            "NOA_JOINED": "<strong>noa</strong> 加入了服务器",
-            "CHANNELS": {
-                "GENERAL": "综合",
-                "WELCOME": "欢迎",
-                "LOGS": "日志",
-                "EVENTS": "活动",
-                "LOUNGE": "休息室"
-            }
-        },
-        "OPTIONS": {
-            "TITLE": "按您的社区进行调整",
-            "DESCRIPTION": "一切都可以在 Discord 中用命令修改",
-            "DEFAULT": "默认",
-            "EXCEPTIONS": {
-                "TITLE": "排除的频道和身份组",
-                "DESCRIPTION": "最多可选择 <strong>100 个频道</strong>和 <strong>100 个身份组</strong>不受此过滤器检查。"
-            }
-        },
-        "ACTIONS": {
-            "TITLE": "Filo 会做什么",
-            "DESCRIPTION": "选择如何处理违反规则的人",
-            "CHOICES": {
-                "DELETE": "删除消息",
-                "WARN": "警告",
-                "DELETE_WARN": "删除并警告",
-                "KICK": "踢出",
-                "MUTE": "禁言",
-                "TEMPMUTE": "限时禁言",
-                "SOFTBAN": "软封禁",
-                "TEMPBAN": "限时封禁",
-                "BAN": "封禁"
-            }
-        },
-        "QUESTIONS": {
-            "EXEMPT": {
-                "QUESTION": "对管理员也有效吗？",
-                "ANSWER": "不会。Filo 会排除服务器所有者、拥有“管理员”或“管理服务器”权限的成员、身份组与 Filo 同级或更高的成员，以及任何由您授予 Filo 免受处罚权限的人"
-            },
-            "EDITED": {
-                "QUESTION": "如果有人事后编辑消息怎么办？",
-                "ANSWER": "Filo 会再次检查。编辑过的消息与新消息经过同样的过滤器"
-            },
-            "PERMISSIONS": {
-                "QUESTION": "Filo 需要哪些权限？",
-                "ANSWER": "查看频道、发送消息、嵌入链接和管理消息。如果您选择踢出、禁言或封禁，Filo 还需要相应的权限"
-            },
-            "WARNINGS": {
-                "QUESTION": "警告有什么用？",
-                "ANSWER": "警告会累积。使用“自动调节”后，当成员达到您设定的警告次数时，Filo 会给予更重的处罚"
-            }
-        },
-        "ANTI_SPAM": {
-            "HOW_IT_WORKS": "当有人反复发送同一条消息，或连续发送大量消息时，Filo 会及时发现，并在频道被刷屏之前加以阻止。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-spam enable</code> <strong>启用</strong>",
-                "LIMIT": "用 <code>/anti-spam duplicates</code> <strong>设置</strong>相同消息的<strong>上限</strong>",
-                "ACTION": "用 <code>/anti-spam action</code> <strong>选择 Filo 的处理方式</strong>"
-            },
-            "OPTIONS": {
-                "LIMIT": {
-                    "TITLE": "相同的消息",
-                    "DESCRIPTION": "Filo 会在 5 秒内出现<strong>第四条相同消息</strong>时采取行动。您可以设置 2 到 60 之间的任意数字。"
-                },
-                "FLOOD": {
-                    "TITLE": "连续的消息",
-                    "DESCRIPTION": "即使每条内容都不同，5 秒内出现<strong>五条消息</strong>时也会采取行动。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "今晚有人一起玩游戏吗？",
-                "BEFORE": "我的个人资料里有免费礼物！！<br>我的个人资料里有免费礼物！！<br>我的个人资料里有免费礼物！！",
-                "LAST": "我的个人资料里有免费礼物！！",
-                "REASON": "您发送的消息与之前的消息非常相似。"
-            }
-        },
-        "ANTI_INVITES": {
-            "HOW_IT_WORKS": "Filo 会找出成员所发内容中其他服务器的邀请并将其移除，这样就没有人能利用您的社区为自己打广告。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-invites enable</code> <strong>启用</strong>",
-                "ACTION": "用 <code>/anti-invites action</code> <strong>选择 Filo 的处理方式</strong>",
-                "ALLOW": "用 <code>/anti-invites guild</code> <strong>允许友好服务器</strong>"
-            },
-            "OPTIONS": {
-                "SERVERS": {
-                    "TITLE": "允许的服务器",
-                    "DESCRIPTION": "最多可添加 <strong>100 个服务器</strong>，它们的邀请可以分享。您自己服务器的邀请始终允许。"
-                },
-                "OFFICIAL": {
-                    "TITLE": "官方服务器",
-                    "DESCRIPTION": "<strong>默认</strong>允许 Discord 官方服务器和 Filo 服务器的邀请。您可以更改。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "你们看到新活动了吗？",
-                "INVITE": "来我的服务器吧，这里更好玩！ <a>discord.gg/example</a>",
-                "REASON": "您发送的消息包含一个服务器邀请。"
-            },
-            "QUESTIONS": {
-                "LINKS": {
-                    "QUESTION": "它能识别哪些邀请？",
-                    "ANSWER": "以 discord.gg、discord.com/invite 和 discordapp.com/invite 开头的邀请"
-                }
-            }
-        },
-        "ANTI_BAD_WORDS": {
-            "HOW_IT_WORKS": "Filo 会将每条消息与您的词语列表进行比对，发现匹配时就采取行动，无需有人逐条阅读，也能让对话保持尊重。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-bad-words enable</code> <strong>启用</strong>",
-                "WORDS": "用 <code>/anti-bad-words word</code> <strong>添加您的词语</strong>",
-                "ACTION": "用 <code>/anti-bad-words action</code> <strong>选择 Filo 的处理方式</strong>"
-            },
-            "OPTIONS": {
-                "WORDS": {
-                    "TITLE": "您自己的列表",
-                    "DESCRIPTION": "自带一份<strong>英文词语</strong>列表供您起步。您可以随意添加或移除，最多 100 个。"
-                },
-                "AGGRESSIVE": {
-                    "TITLE": "强力过滤器",
-                    "DESCRIPTION": "能找出<strong>藏在其他词语中</strong>的词语。它能拦截更多内容，但也更容易误判。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "我觉得对面那队打得更好",
-                "INSULT": "闭嘴，你这个******",
-                "REASON": "您发送的消息包含不当词语。"
-            },
-            "QUESTIONS": {
-                "LANGUAGES": {
-                    "QUESTION": "支持其他语言吗？",
-                    "ANSWER": "支持。自带的列表是英文的，但您可以添加任何语言的词语"
-                }
-            }
-        },
-        "ANTI_EXTERNAL_LINKS": {
-            "HOW_IT_WORKS": "除了您允许的链接之外，Filo 会移除指向其他网站的链接。成员可以把别人带到哪里，由您决定。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-external-links enable</code> <strong>启用</strong>",
-                "ALLOW": "用 <code>/anti-external-links link</code> <strong>允许您信任的网站</strong>",
-                "ACTION": "用 <code>/anti-external-links action</code> <strong>选择 Filo 的处理方式</strong>"
-            },
-            "OPTIONS": {
-                "LINKS": {
-                    "TITLE": "允许的链接",
-                    "DESCRIPTION": "最多 <strong>100 个链接</strong>。您可以允许整个网站、网站的一部分或单个页面。"
-                },
-                "OFFICIAL": {
-                    "TITLE": "Discord 和 Filo 的链接",
-                    "DESCRIPTION": "<strong>默认</strong>允许。您可以更改。"
-                }
-            },
-            "SCENE": {
-                "LINK": "便宜账号在这里： <a>https://shop.example</a>",
-                "REASON": "您发送的消息包含一个链接。",
-                "ALLOWED": "我是在 <a>https://docs.filo.gg</a> 找到的"
-            },
-            "QUESTIONS": {
-                "SCAM": {
-                    "QUESTION": "它与“反诈骗链接”有什么区别？",
-                    "ANSWER": "此功能会移除所有您未允许的链接。“反诈骗链接”只移除已知的诈骗链接，其余的都会放行"
-                }
-            }
-        },
-        "ANTI_SCAM_LINKS": {
-            "HOW_IT_WORKS": "Filo 会将每条消息中的链接与已知诈骗网站列表进行比对，在有人上当之前移除危险链接。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-scam-links enable</code> <strong>启用</strong>",
-                "ACTION": "用 <code>/anti-scam-links action</code> <strong>选择 Filo 的处理方式</strong>",
-                "AGGRESSIVE": "<strong>想要更多保护？</strong>启用 <code>/anti-scam-links aggressive-filter</code>"
-            },
-            "OPTIONS": {
-                "LIST": {
-                    "TITLE": "始终保持最新",
-                    "DESCRIPTION": "诈骗网站列表<strong>每小时</strong>更新一次，无需您自己维护。"
-                },
-                "AGGRESSIVE": {
-                    "TITLE": "强力过滤器",
-                    "DESCRIPTION": "还会移除<strong>模仿知名名称</strong>的网址，也更容易误判。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "有人试过新的更新吗？",
-                "LINK": "人人都有免费 Nitro！ <a>https://free-gift.example</a>",
-                "REASON": "您发送的消息包含一个诈骗链接。"
-            }
-        },
-        "ANTI_MASS_MENTIONS": {
-            "HOW_IT_WORKS": "Filo 会统计一条消息中提及的成员数量，过多时就采取行动，这样就没有人能一次打扰半个服务器。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-mass-mentions enable</code> <strong>启用</strong>",
-                "LIMIT": "用 <code>/anti-mass-mentions threshold</code> <strong>设置上限</strong>",
-                "ACTION": "用 <code>/anti-mass-mentions action</code> <strong>选择 Filo 的处理方式</strong>"
-            },
-            "OPTIONS": {
-                "LIMIT": {
-                    "TITLE": "每条消息的提及数",
-                    "DESCRIPTION": "一次最多可提及 <strong>3 名成员</strong>。您可以设置 2 到 60 之间的任意数字。"
-                },
-                "COUNT": {
-                    "TITLE": "哪些不计入",
-                    "DESCRIPTION": "提及<strong>自己、机器人或 Filo</strong> 不计入上限。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "<mark>@noa</mark> 你来吗？",
-                "MENTIONS": "<mark>@luna</mark> <mark>@noa</mark> <mark>@leo</mark> <mark>@mia</mark> 快看这个！！",
-                "REASON": "您发送的消息包含过多提及。"
-            }
-        },
-        "ANTI_REPEATED_TEXT": {
-            "HOW_IT_WORKS": "Filo 能识别那些只为占地方而反复重复相同词语的消息，并将其从对话中移除。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-repeated-text enable</code> <strong>启用</strong>",
-                "ACTION": "用 <code>/anti-repeated-text action</code> <strong>选择 Filo 的处理方式</strong>",
-                "ALLOW": "用 <code>/anti-repeated-text channel</code> <strong>排除</strong>玩笑<strong>频道</strong>"
-            },
-            "OPTIONS": {
-                "LENGTH": {
-                    "TITLE": "仅检查长消息",
-                    "DESCRIPTION": "检查<strong>超过 7 个词</strong>且几乎全部重复的消息。“哈哈哈”永远不会有问题。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "哈哈哈，太棒了",
-                "REPEATED": "你好 你好 你好 你好 你好 你好 你好 你好 你好 你好",
-                "REASON": "您发送的消息包含重复文本。"
-            },
-            "QUESTIONS": {
-                "SPAM": {
-                    "QUESTION": "它与“反垃圾邮件”有什么区别？",
-                    "ANSWER": "“反重复文本”检查单条消息的内容，“反垃圾邮件”检查连续的多条消息"
-                }
-            }
-        },
-        "ANTI_EVASION": {
-            "HOW_IT_WORKS": "有些成员会在被禁言期间离开服务器，再若无其事地回来。Filo 会发现他们离开并将其封禁。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-evasion enable</code> <strong>启用</strong>",
-                "ACTION": "用 <code>/anti-evasion action</code> <strong>选择封禁方式</strong>：限时或永久",
-                "REST": "<strong>就这么简单。</strong>每当被禁言的成员离开时，剩下的都交给 Filo"
-            },
-            "OPTIONS": {
-                "LENGTH": {
-                    "TITLE": "封禁时长",
-                    "DESCRIPTION": "默认为 <strong>24 小时</strong>。您可以选择其他时长或设为永久。"
-                },
-                "RECORD": {
-                    "TITLE": "一切都有记录",
-                    "DESCRIPTION": "与 Filo 的其他处罚一样，封禁也有<strong>自己的案例</strong>和原因。"
-                }
-            },
-            "SCENE": {
-                "REASON": "该用户为了规避生效中的处罚而离开了服务器。"
-            },
-            "QUESTIONS": {
-                "WHO": {
-                    "QUESTION": "会封禁所有离开的人吗？",
-                    "ANSWER": "不会，只封禁离开时正被 Filo 禁言的成员。其他人可以自由离开和返回"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些权限？",
-                    "ANSWER": "封禁成员"
-                }
-            },
-            "ACTIONS": {
-                "TITLE": "Filo 会做什么",
-                "DESCRIPTION": "选择如何处理在禁言期间离开的人",
-                "CHOICES": {
-                    "TEMPBAN": "限时封禁",
-                    "BAN": "永久封禁"
-                }
-            }
-        },
-        "WELCOMES": {
-            "HOW_IT_WORKS": "当有人加入时，Filo 会在您选择的频道中，用您写的消息向其问好。",
-            "STEPS": {
-                "ENABLE": "用 <code>/welcomes enable module:Welcome message</code> <strong>启用</strong>",
-                "CHANNEL": "用 <code>/welcomes channel</code> <strong>选择频道</strong>",
-                "MESSAGE": "用 <code>/welcomes message</code> <strong>撰写您的消息</strong>"
-            },
-            "OPTIONS": {
-                "MESSAGE": {
-                    "TITLE": "属于您自己的消息",
-                    "DESCRIPTION": "超过 <strong>40 个变量</strong>会自动填充，例如 <code>&#123;&#123;user.tag&#125;&#125;</code> 或 <code>&#123;&#123;server.members&#125;&#125;</code>。"
-                },
-                "TYPE": {
-                    "TITLE": "普通或带边框",
-                    "DESCRIPTION": "可以作为普通消息发送，也可以作为<strong>嵌入消息</strong>以您选择的颜色发送。"
-                }
-            },
-            "SCENE": {
-                "MESSAGE": "欢迎 <mark>@noa</mark> 来到 <strong>Stargazers</strong> 服务器！ 😉<br>有了你，我们现在共有 <strong>1,284</strong> 名成员！ 🎉",
-                "REPLY": "嗨，noa！很高兴你来了 👋"
-            },
-            "QUESTIONS": {
-                "DEFAULT": {
-                    "QUESTION": "我必须自己写消息吗？",
-                    "ANSWER": "不必。Filo 自带一条英文消息，您可以随时更改"
-                },
-                "ROLE": {
-                    "QUESTION": "它还能分配身份组吗？",
-                    "ANSWER": "可以。使用“欢迎角色”，Filo 会为每个加入的人分配一个身份组"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些权限？",
-                    "ANSWER": "在您选择的频道中需要查看频道和发送消息权限；如果是嵌入消息，还需要嵌入链接权限"
-                }
-            }
-        },
-        "WELCOMES_ROLE": {
-            "HOW_IT_WORKS": "新成员一加入，Filo 就会为其分配一个身份组，无需等待任何人就能看到自己的频道。",
-            "STEPS": {
-                "ENABLE": "用 <code>/welcomes enable module:Welcome role</code> <strong>启用</strong>",
-                "ROLE": "用 <code>/welcomes role</code> <strong>选择身份组</strong>",
-                "ORDER": "在服务器设置中<strong>将 Filo 的身份组置于其上</strong>"
-            },
-            "OPTIONS": {
-                "ROLE": {
-                    "TITLE": "您想要的身份组",
-                    "DESCRIPTION": "任何<strong>低于 Filo</strong> 的身份组都可以，@everyone 和由其他应用管理的除外。"
-                },
-                "TOGETHER": {
-                    "TITLE": "有没有消息都行",
-                    "DESCRIPTION": "身份组和欢迎消息<strong>分别</strong>启用。可以只用其中一个，也可以两个都用。"
-                }
-            },
-            "SCENE": {
-                "ROLE": "探索者"
-            },
-            "QUESTIONS": {
-                "FAILS": {
-                    "QUESTION": "为什么 Filo 没有分配身份组？",
-                    "ANSWER": "请检查 Filo 是否拥有“管理身份组”权限，以及它的身份组是否高于您要分配的身份组"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些权限？",
-                    "ANSWER": "管理身份组"
-                }
-            }
-        },
-        "FAREWELLS": {
-            "HOW_IT_WORKS": "当有人离开时，Filo 会在您选择的频道中道别，让社区知道，没有人会悄无声息地离开。",
-            "STEPS": {
-                "ENABLE": "用 <code>/farewells enable</code> <strong>启用</strong>",
-                "CHANNEL": "用 <code>/farewells channel</code> <strong>选择频道</strong>",
-                "MESSAGE": "用 <code>/farewells message</code> <strong>撰写您的消息</strong>"
-            },
-            "OPTIONS": {
-                "MESSAGE": {
-                    "TITLE": "属于您自己的消息",
-                    "DESCRIPTION": "超过 <strong>40 个变量</strong>会自动填充，例如 <code>&#123;&#123;user.tag&#125;&#125;</code> 或 <code>&#123;&#123;server.members&#125;&#125;</code>。"
-                },
-                "TYPE": {
-                    "TITLE": "普通或带边框",
-                    "DESCRIPTION": "可以作为普通消息发送，也可以作为<strong>嵌入消息</strong>以您选择的颜色发送。"
-                }
-            },
-            "SCENE": {
-                "MESSAGE": "再见，<strong>leo</strong>！ 😧<br>我们期待你重返 <strong>Stargazers</strong>。 👋",
-                "REPLY": "我们会想你的，leo！"
-            },
-            "QUESTIONS": {
-                "DEFAULT": {
-                    "QUESTION": "我必须自己写消息吗？",
-                    "ANSWER": "不必。Filo 自带一条英文消息，您可以随时更改"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些权限？",
-                    "ANSWER": "在您选择的频道中需要查看频道和发送消息权限；如果是嵌入消息，还需要嵌入链接权限"
-                }
-            }
-        },
-        "MEMBER_COUNTER": {
-            "HOW_IT_WORKS": "Filo 会把成员数写进一个所有人都能看到的语音频道的名称里，并随着人员进出而更新。",
-            "STEPS": {
-                "ENABLE": "用 <code>/member-counter enable</code> <strong>启用</strong>",
-                "CHANNEL": "用 <code>/member-counter channel</code> <strong>选择语音频道</strong>",
-                "NAME": "用 <code>/member-counter name</code> <strong>更改文本</strong>"
-            },
-            "OPTIONS": {
-                "NAME": {
-                    "TITLE": "您想要的文本",
-                    "DESCRIPTION": "最多 <strong>100 个字符</strong>。在要显示数字的位置写上 <code>&#123;&#123;members&#125;&#125;</code>。"
-                },
-                "NICKNAME": {
-                    "TITLE": "也可以放在 Filo 的昵称里",
-                    "DESCRIPTION": "计数器可以显示在 <strong>Filo 的昵称</strong>中，使用自己的文本，最多 32 个字符。"
-                }
-            },
-            "SCENE": {
-                "COUNTER": "👥 成员：1,284"
-            },
-            "QUESTIONS": {
-                "DELAY": {
-                    "QUESTION": "为什么数字没有立即变化？",
-                    "ANSWER": "Filo 最快每 15 分钟更新一次"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些权限？",
-                    "ANSWER": "查看频道、连接和管理频道；如果使用昵称，还需要更改昵称"
-                }
-            }
-        },
-        "LOGGING": {
-            "HOW_IT_WORKS": "Filo 会把您服务器上发生的事记录在私密频道中，让您的团队知道什么时候发生了什么变化。",
-            "STEPS": {
-                "ENABLE": "用 <code>/logging enable</code> <strong>启用</strong>",
-                "EVENTS": "用 <code>/logging events</code> <strong>选择记录内容</strong>",
-                "CHANNEL": "用 <code>/logging channel</code> <strong>选择记录位置</strong>"
-            },
-            "OPTIONS": {
-                "EVENTS": {
-                    "TITLE": "25 种事件",
-                    "DESCRIPTION": "从编辑消息到新建身份组，<strong>只启用您需要的</strong>。"
-                },
-                "CHANNELS": {
-                    "TITLE": "各归其位",
-                    "DESCRIPTION": "可以把所有内容发送到一个频道，也可以<strong>让每种事件都有自己的频道</strong>。"
-                }
-            },
-            "SCENE": {
-                "MESSAGE_LOG": "消息记录",
-                "DELETED": "已删除的消息。",
-                "TEXT": "忘了我刚才说的吧",
-                "MEMBER_LOG": "成员记录",
-                "JOINED": "加入的成员。"
-            },
-            "QUESTIONS": {
-                "PRIVATE": {
-                    "QUESTION": "谁能看到记录？",
-                    "ANSWER": "能看到该频道的人。我们建议使用只有您的团队才能打开的频道"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些权限？",
-                    "ANSWER": "管理 Webhooks，因为 Filo 就是通过它在频道中写入内容的"
-                }
-            },
-            "KINDS": {
-                "TITLE": "可以记录什么",
-                "DESCRIPTION": "以下任何一项的变化",
-                "CHOICES": {
-                    "MESSAGES": "消息",
-                    "MEMBERS": "成员",
-                    "CHANNELS": "频道",
-                    "ROLES": "身份组",
-                    "SANCTIONS": "处罚",
-                    "BANS": "封禁",
-                    "INVITES": "邀请",
-                    "THREADS": "子区",
-                    "STAGES": "讲堂"
-                }
-            }
-        },
-        "REPORTS": {
-            "HOW_IT_WORKS": "成员可以直接从 Discord 的菜单中举报消息或其他成员，举报会送达一个私密频道，由您的团队审核。",
-            "STEPS": {
-                "ENABLE": "用 <code>/setup</code> <strong>打开设置</strong>，然后进入 Community modules → Reports",
-                "CHANNEL": "<strong>选择</strong>接收举报的<strong>频道</strong>",
-                "REVIEW": "用按钮<strong>逐一审核</strong>：批准、拒绝或忽略"
-            },
-            "OPTIONS": {
-                "SEPARATE": {
-                    "TITLE": "消息和成员",
-                    "DESCRIPTION": "每种举报都有<strong>自己的设置</strong>和自己的频道。"
-                },
-                "NOTIFY": {
-                    "TITLE": "通知您的团队",
-                    "DESCRIPTION": "收到举报时，最多可提及 <strong>5 个身份组</strong>。"
-                },
-                "DETAIL": {
-                    "TITLE": "更优质的举报",
-                    "DESCRIPTION": "设置原因需要多长，并<strong>要求</strong>用链接<strong>提供证据</strong>。"
-                }
-            },
-            "SCENE": {
-                "INSULT": "这里没人欢迎你，走开",
-                "REPLY": "回复",
-                "CHANNEL": "举报，您团队的私密频道",
-                "TITLE": "举报记录",
-                "PENDING": "待处理。",
-                "REASON": "一直在辱骂 noa。"
-            },
-            "QUESTIONS": {
-                "ABUSE": {
-                    "QUESTION": "如果有人提交过多举报怎么办？",
-                    "ANSWER": "每次举报之间需要等待一分钟，而且“忽略”按钮会给该成员分配您所选的身份组，使其无法再举报"
-                },
-                "ANSWER": {
-                    "QUESTION": "成员会知道处理结果吗？",
-                    "ANSWER": "如果您愿意，在您批准或拒绝举报时，Filo 会给该成员发送私信"
-                }
-            }
-        },
-        "MULTI_LANGUAGE": {
-            "HOW_IT_WORKS": "选择您服务器的语言，Filo 会在其撰写的所有内容中使用该语言：回复、处罚、记录和举报。",
-            "STEPS": {
-                "ENABLE": "用 <code>/setup</code> <strong>打开设置</strong>",
-                "MENU": "<strong>进入</strong> Community modules → Language",
-                "CHOOSE": "<strong>选择语言</strong>，Filo 就会开始使用"
-            },
-            "OPTIONS": {
-                "SERVER": {
-                    "TITLE": "整个服务器统一一种语言",
-                    "DESCRIPTION": "所有人看到的 Filo 都使用<strong>同一种语言</strong>，包括您的记录和举报。"
-                },
-                "BACK": {
-                    "TITLE": "随时更改",
-                    "DESCRIPTION": "您可以随时切换回默认语言<strong>英语</strong>。"
-                }
-            },
-            "QUESTIONS": {
-                "MISSING": {
-                    "QUESTION": "如果没有我的语言，或翻译不完整怎么办？",
-                    "ANSWER": "您可以在 filo.gg/translate 帮助翻译 Filo"
-                },
-                "OWN": {
-                    "QUESTION": "会改变我写的消息吗？",
-                    "ANSWER": "不会。您的欢迎和告别消息会保持原样"
-                }
-            },
-            "LANGUAGES": {
-                "TITLE": "可用语言",
-                "DESCRIPTION": "Filo 在 Discord 上会说这些语言"
-            }
-        }
+    "DISCLAIMER_OF_WARRANTY": {
+      "TITLE": "免责声明",
+      "FIRST_PARAGRAPH": "服务和服务材料 \"按原样 \"和 \"按可用性 \"提供，不作任何明示或暗示的保证，包括但不限于暗示的保证、适合性和适用性。不侵权。使用本服务的风险由您自行承担。此外，尽管我们努力提供良好的用户体验，但我们不能也不代表或保证本服务始终安全无误，或本服务始终运行无延迟、中断或缺陷。上述免责声明在适用法律允许的范围内适用。",
+      "SECOND_PARAGRAPH": "我们不对服务中断负责。"
     },
-    "BRAND": {
-        "TITLE": "品牌",
-        "DESCRIPTION": "介绍 Filo 所需的一切：标志、图形标、色彩和字体，拿来即用。",
-        "DOWNLOAD_KIT": "下载素材包",
-        "DOWNLOAD_LOGO": "下载标志",
-        "ANIMATION": "Filo 图形标自行绘制的动画",
-        "VARIANTS": {
-            "SKY_ON_DARK": "深色底浅蓝色",
-            "WHITE_ON_SKY": "浅蓝底白色",
-            "DARK_ON_WHITE": "白底深蓝色",
-            "BLACK_ON_WHITE": "白底黑色",
-            "WHITE_ON_BLACK": "黑底白色"
-        },
-        "LOGO": {
-            "TITLE": "我们的标志",
-            "DESCRIPTION": "品牌的主要版本。只要空间足够，就请使用它",
-            "ALT": "Filo 标志",
-            "DOWNLOAD": "下载 PNG 格式的标志（{{variant}}）"
-        },
-        "MARK": {
-            "TITLE": "我们的图形标",
-            "DESCRIPTION": "精简版本，适用于头像、应用图标和较小的空间",
-            "ALT": "Filo 图形标",
-            "DOWNLOAD": "下载 PNG 格式的图形标（{{variant}}）"
-        },
-        "SPACING": {
-            "TITLE": "安全空间",
-            "DESCRIPTION": "请始终让品牌标识周围的标示区域保持留空。任何文字、图片或边框都不应进入该区域",
-            "LOGO_ALT": "Filo 标志及其安全空间",
-            "MARK_ALT": "Filo 图形标及其安全空间",
-            "MEASURE": "<strong>x</strong> = {{measure}}"
-        },
-        "COLORS": {
-            "TITLE": "色彩",
-            "DESCRIPTION": "点击颜色即可复制色值",
-            "DESCRIPTION_STATIC": "品牌色彩及其色值",
-            "COPIED": "{{name}} {{hex}} 已复制",
-            "COPY_FAILED": "无法复制{{name}}。其色值为 {{hex}}",
-            "NAMES": {
-                "LIGHT_BLUE": "浅蓝色",
-                "DARK_BLUE": "深蓝色",
-                "WHITE": "白色",
-                "BLACK": "黑色"
-            },
-            "COPY": "复制 HEX 色值"
-        },
-        "TYPOGRAPHY": {
-            "TITLE": "字体",
-            "DESCRIPTION": "两款字体：一款个性鲜明，用于标题；另一款亲切易读，用于正文",
-            "HEADINGS": {
-                "LABEL": "标题",
-                "WEIGHTS": "字重 900、800 和 700"
-            },
-            "TEXT": {
-                "LABEL": "正文",
-                "WEIGHTS": "字重 400 和 700"
-            }
-        },
-        "MISUSE": {
-            "TITLE": "应避免的用法",
-            "DESCRIPTION": "这样 Filo 的形象才能始终如一",
-            "DISTORT": "请勿变形",
-            "ROTATE": "请勿旋转",
-            "RECOLOR": "请勿更改颜色",
-            "LOW_CONTRAST": "请勿在低对比度下使用"
-        }
+    "FEEDBACKS": {
+      "TITLE": "反馈意见",
+      "FIRST_PARAGRAPH": "我们感谢您的反馈、意见和建议 (以下简称 \"反馈\") 。如果您决定向我们发送 \"反馈意见\"，则您声明并保证：",
+      "LIST": {
+        "FIRST_ELEMENT": "您有权分享反馈信息。",
+        "SECOND_ELEMENT": "反馈信息不侵犯任何第三方的知识产权。",
+        "THIRD_ELEMENT": "反馈信息不包含任何第三方的机密或专有信息。",
+        "FOURTH_ELEMENT": "您的意见不会被用于宣传或推广产品或服务，也不会被用于任何其他商业目的。",
+        "FIFTH_ELEMENT": "我们没有义务审查、考虑或执行您的反馈意见，但我们可以出于任何目的使用您的反馈意见，而无需向您支付报酬。"
+      },
+      "SECOND_PARAGRAPH": "我们保留删除任何我们认为不适当或具有攻击性的反馈的权利。对于您选择作为反馈信息的一部分与我们分享的信息，或您因分享此类反馈信息而可能遭受的任何损失或损害，我们概不负责。"
+    },
+    "CONFIDENTIAL_INFORMATION": {
+      "TITLE": "机密信息",
+      "FIRST_PARAGRAPH": "您同意，未经我们事先书面同意，您不会披露 Filo 的机密信息。\"机密信息 \"包括但不限于以下内容：",
+      "LIST": {
+        "FIRST_ELEMENT": "与本服务有关的任何软件、技术、编程、规格、材料、指南和文件。",
+        "SECOND_ELEMENT": "有关服务性能的统计数据。",
+        "THIRD_ELEMENT": "服务中是否存在测试版功能及其相关信息。",
+        "FOURTH_ELEMENT": "Filo 提供的标明保密或在通常情况下被视为保密的任何其他信息。"
+      },
+      "SECOND_PARAGRAPH": "保密信息不包括您在使用本服务之前已经知道的信息、非因您的过错而公开的信息、您独立开发的信息或第三方合法提供给您的信息。尽管有上述规定，您可以准确披露 Filo 因您使用本服务而支付的总金额。"
+    },
+    "COPYRIGHT": {
+      "TITLE": "版权",
+      "FIRST_PARAGRAPH": "我们通常接受从我们的服务中删除内容的请求，发送电子邮件至 <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>.我们不允许使用、分发、销售、出版我们服务中的任何内容。但也有例外。我们希望您不要使用我们的内容来补充、创建或分发您的内容。我们保留所有知识产权。"
+    },
+    "PRIVACY_POLICY": {
+      "TITLE": "隐私政策",
+      "FIRST_PARAGRAPH": "请参阅我们的 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>了解我们如何收集、使用和披露用户信息。"
+    },
+    "LIMITATION_OF_LIABILITY": {
+      "TITLE": "责任限制",
+      "FIRST_PARAGRAPH": "您明确承认，我们不对用户内容 (包括但不限于其内容) 以及任何第三方的诽谤性、攻击性或非法行为负责，上述损害或损害的风险完全由您承担。"
+    },
+    "INDEMNIFICATION": {
+      "TITLE": "赔偿",
+      "FIRST_PARAGRAPH": "您同意为 Filobot 及其子公司、代理商、许可人、经理和其他关联公司，以及他们的员工、承包商、代理商、管理人员和董事辩护，使其免受因以下原因引起的任何及所有索赔、损害、义务、损失、责任、成本或债务以及费用 (包括但不限于律师费) 的损害：",
+      "LIST": {
+        "FIRST_ELEMENT": "您对服务的使用和访问，包括您传输或接收的任何数据或内容。",
+        "SECOND_ELEMENT": "违反本协议的任何条款，包括但不限于违反上述任何声明和保证。",
+        "THIRD_ELEMENT": "您对任何第三方权利的侵犯，包括但不限于任何隐私权或知识产权。",
+        "FOURTH_ELEMENT": "您违反任何适用法律、法规或规章的行为。",
+        "FIFTH_ELEMENT": "因您的任何用户内容或通过您的账户提交的任何内容而导致的任何索赔或损害。"
+      },
+      "SECOND_PARAGRAPH": "本辩护和赔偿义务在本协议和您使用服务后继续有效。"
+    },
+    "TERMINATION": {
+      "TITLE": "终止",
+      "FIRST_PARAGRAPH": "我们可能随时终止或暂停您使用本服务，包括在您实际或涉嫌未经授权使用本服务或不遵守本条款的情况下。如果您或 Filobot 终止您使用本服务，我们可能会删除与您使用本服务有关的任何内容或其他材料，且我们不会因此对您或任何第三方承担任何责任。"
     },
     "CONTACT": {
-        "TITLE": "联系方式",
-        "DESCRIPTION": "有疑问、想法或提议？给我们写信吧，我们都会认真阅读。",
-        "ASIDE": {
-            "TITLE": "聊一聊？",
-            "DESCRIPTION": "想快速得到答复，最好的办法是来我们的 Discord 服务器逛逛。",
-            "STATUS": "查看服务状态"
-        },
-        "FORM": {
-            "LABEL": "联系表单",
-            "REQUIRED_NOTE": "必填项",
-            "STEPS": {
-                "YOU": "您的信息",
-                "MESSAGE": "您的留言"
-            },
-            "NAME": {
-                "LABEL": "名字",
-                "PLACEHOLDER": "我们该怎么称呼您",
-                "ERROR": "请输入您的名字。"
-            },
-            "DISCORD": {
-                "LABEL": "Discord 用户名",
-                "PLACEHOLDER": "zhang_san"
-            },
-            "EMAIL": {
-                "LABEL": "邮箱地址",
-                "PLACEHOLDER": "zhangsan@example.com",
-                "ERROR": "请输入有效的邮箱地址，例如 zhangsan@example.com。",
-                "HINT": "我们会回复到这个邮箱。"
-            },
-            "SUBJECT": {
-                "LABEL": "主题",
-                "PLACEHOLDER": "您想聊些什么",
-                "ERROR": "请告诉我们您想聊些什么。"
-            },
-            "MESSAGE": {
-                "LABEL": "留言",
-                "PLACEHOLDER": "慢慢写，不着急",
-                "ERROR": "请填写您的留言。"
-            },
-            "CONSENT": {
-                "LABEL": "我已阅读并同意<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>",
-                "ERROR": "请先勾选此项，才能发送。"
-            },
-            "TERMS": {
-                "LABEL": "我已阅读并同意<strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">服务条款</a></strong>",
-                "ERROR": "请先勾选此项，才能发送。"
-            },
-            "CHALLENGE": {
-                "ERROR": "请先通过验证，才能发送。",
-                "BROKEN": "验证未能加载。请检查您的浏览器是否拦截了 Cloudflare。"
-            },
-            "NEXT": "下一步",
-            "BACK": "返回",
-            "SEND": "发送",
-            "INVALID": "未发送：请检查标出的字段。",
-            "SEND_FAILED": "您的留言没能发送出去。您填写的内容还在：请重试，或者到我们的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 服务器</a>联系我们。",
-            "MAIL_FAILED": "我们无法打开您的邮件应用。您填写的内容还在：请写信至 <a href=\"mailto:{{email}}\">{{email}}</a>，或者来我们的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 服务器</a>找我们。"
-        },
-        "SENDING": "正在发送您的留言…",
-        "SENT": {
-            "TITLE": "留言已发送！",
-            "DESCRIPTION": "感谢您的来信。我们已收到您的留言。",
-            "AGAIN": "再发一条留言"
-        },
-        "MAIL": {
-            "TITLE": "已打开您的邮件应用",
-            "DESCRIPTION": "您的留言已在那里准备就绪，随时可以发出。本页面尚未发送任何内容：请在邮件应用中点击“发送”来完成。",
-            "NOTHING": "什么都没打开？请写信至 <a href=\"mailto:{{email}}\">{{email}}</a>，或者来我们的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 服务器</a>找我们。",
-            "BACK": "返回表单"
-        },
-        "HELP": {
-            "TITLE": "说不定问题已有答案",
-            "DESCRIPTION": "写信之前，不妨先看看文档和常见问题",
-            "FAQ": "常见问题"
-        }
-    },
-    "CONSENT": {
-        "BANNER": {
-            "LABEL": "Cookie 提示",
-            "TITLE": "Cookie",
-            "DESCRIPTION": "我们使用本网站必需的 Cookie；如果您同意，还会使用其他 Cookie 来提供服务状态通知和分析。"
-        },
-        "ACCEPT_ALL": "接受",
-        "REJECT_ALL": "拒绝",
-        "CUSTOMIZE": "自定义",
-        "PREFERENCES": {
-            "TITLE": "Cookie 偏好设置",
-            "DESCRIPTION": "请选择 Filo 可以在此设备上使用的内容。您可以随时通过角落里的 Cookie 按钮更改选择。",
-            "ALWAYS_ACTIVE": "始终启用",
-            "SERVICES": "使用方：{{services}}",
-            "SAVE": "保存我的选择",
-            "CLOSE": "关闭 Cookie 偏好设置",
-            "SAVED": "您的 Cookie 偏好设置已保存。"
-        },
-        "CATEGORIES": {
-            "NECESSARY": {
-                "NAME": "必要",
-                "DESCRIPTION": "保持网站正常运行并受到保护，并记住您的语言、Cookie 选择以及是否暂停了动画。无法关闭。"
-            },
-            "STATUS": {
-                "NAME": "服务状态通知",
-                "DESCRIPTION": "当 Filo 出现故障或计划维护时显示通知。"
-            },
-            "ANALYTICS": {
-                "NAME": "分析",
-                "DESCRIPTION": "统计访问量和网站的使用情况，以便我们改进网站。"
-            }
-        }
+      "TITLE": "联系方式",
+      "FIRST_PARAGRAPH": "如果您对这些条款有任何疑问，请通过以下方式联系我们 <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>."
     }
+  },
+  "META": {
+    "DEFAULT": {
+      "DESCRIPTION": "以多种语言提供强大、无缝的管理工具，提升您的 Discord 社区。",
+      "ABSTRACT": "使用多功能、多语言的管理解决方案，增强您的 Discord 社区的能力。",
+      "KEYWORDS": "filo 机器人, discord, discord 机器人, discord 机器人, moderation 机器人, 多语言机器人, 动画机器人, discord 最佳节制机器人, 用于节制的最佳 discord 机器人, 功能强大的 discord 机器人"
+    },
+    "FEATURES": {
+      "DESCRIPTION": "探索 Filo 丰富的 Discord 机器人功能 - 从增强的管理到社区参与工具，充分释放您的社区管理潜能。",
+      "ABSTRACT": "探索 Filo 提供的全方位功能，让您能够提升 Discord 社区的管理、主持和社区参与度。",
+      "KEYWORDS": "迪斯科机器人、社区管理、管理工具、社区参与、多语言支持、反垃圾邮件、成员计数、欢迎词、安全措施、自定义选项"
+    },
+    "COOKIES_POLICY": {
+      "DESCRIPTION": "了解我们如何通过透明的 cookie 政策优先保护您的隐私、管理数据跟踪并提供个性化在线体验选项。",
+      "ABSTRACT": "了解我们如何利用 cookie、尊重用户偏好并优先保护数据，以获得量身定制的在线体验。",
+      "KEYWORDS": "cookie、数据跟踪、隐私设置、cookie 政策、用户偏好、网站分析、同意管理、在线体验、数据保护、cookie 使用"
+    },
+    "TERMS_OF_SERVICE": {
+      "DESCRIPTION": "了解可接受的使用政策、社区管理规则和合规要求，以确保尊重和安全的 Discord 体验。",
+      "ABSTRACT": "探索可接受使用、社区管理规则和合规要求的细节，以营造和谐安全的网络环境。",
+      "KEYWORDS": "服务条款、用户协议、Discord 机器人使用、社区指南、行为准则、可接受使用、法律条款、协议条款、社区管理规则、合规要求"
+    },
+    "PRIVACY_POLICY": {
+      "DESCRIPTION": "了解我们对透明度、同意管理和严格措施的承诺，以确保您的信息安全符合数据保护标准。",
+      "ABSTRACT": "了解我们在透明度、同意管理和严格安全措施方面的做法，所有这些都符合数据保护标准，以确保您的在线隐私。",
+      "KEYWORDS": "隐私政策、数据保护、用户信息、信息安全、同意管理、个人数据、透明度、在线隐私、数据处理、合规措施"
+    },
+    "TERMS_OF_SALES": {
+      "DESCRIPTION": "了解我们的计费和退款政策、许可协议和续订条款，以便就您的订阅做出明智的决定。",
+      "ABSTRACT": "深入了解计费、退款政策、许可协议和续订条款，使您能够就订阅做出明智决策。",
+      "KEYWORDS": "销售条款、定价详情、支付政策、订阅计划、账单信息、退款政策、许可协议、高级功能、续订条款、交易条款"
+    },
+    "SERVICE_STATUS": {
+      "DESCRIPTION": "随时了解 Filo 的服务状态、维护计划和更新，确保无缝、不间断的 Discord 体验。",
+      "ABSTRACT": "随时了解 Filo 的服务状态、维护计划和更新，以确保流畅、不间断的 Discord 体验。",
+      "KEYWORDS": "服务状态、维护计划、服务更新、迪斯科机器人状态、迪斯科机器人维护、迪斯科机器人更新、服务中断、迪斯科服务状态"
+    },
+    "BLOG": {
+      "DESCRIPTION": "通过 Filo 的博客了解最新消息、功能发布和社区亮点。",
+      "ABSTRACT": "通过 Filo 的博客了解最新消息、功能发布和社区亮点，这里是您了解 Discord 一切的最终来源。",
+      "KEYWORDS": "迪斯科新闻、功能发布、社区亮点、迪斯科机器人更新、博客文章、迪斯科社区、迪斯科机器人功能、迪斯科机器人新闻、迪斯科机器人社区"
+    },
+    "PLANS": {
+      "DESCRIPTION": "Filo 可免费使用。对比免费计划与 Filo Premium，看看订阅能为您的 Discord 社区带来什么。",
+      "ABSTRACT": "对比 Filo 的免费计划与高级订阅，选出适合您 Discord 社区的那一个。",
+      "KEYWORDS": "filo 订阅计划, filo premium, discord 机器人价格, 免费 discord 机器人, 高级 discord 机器人, 管理机器人订阅, filo 订阅"
+    },
+    "ABOUT": {
+      "DESCRIPTION": "认识一下 Filo：这款多用途 Discord 机器人自 2019 年以来一直为 Discord 社区提供服务，拥有丰富的管理和审核模块。",
+      "ABSTRACT": "了解 Filo 是什么、它服务着多少社区和用户，以及如何联系它背后的团队。",
+      "KEYWORDS": "关于 filo, filo 机器人, filo 团队, 始于 2019 年的 discord 机器人, 多用途 discord 机器人, 管理机器人, discord 社区, filo 统计数据"
+    },
+    "AUTO_MODERATION": {
+      "DESCRIPTION": "借助 Filo 的自动调节功能，为您的 Discord 社区自动维护安全与秩序：选择符合您规则的过滤器，营造温馨的环境。",
+      "ABSTRACT": "了解 Filo 的自动调节如何自动执行您的社区准则，以及哪些功能可与之配合使用。",
+      "KEYWORDS": "filo 自动调节, discord 自动审核, discord automod 机器人, 审核过滤器, discord 防刷屏, discord 社区安全, discord 管理机器人"
+    },
+    "BRAND": {
+      "DESCRIPTION": "Filo 的品牌资源：标志、图形标、色彩和字体，以及相应的使用指南。",
+      "ABSTRACT": "获取 Filo 的标志、图形标、品牌色和字体，并了解如何正确使用它们。",
+      "KEYWORDS": "filo 品牌, filo logo, filo 图标, 品牌规范, 品牌色, filo 字体, 品牌资源, discord 机器人品牌"
+    },
+    "CONTACT": {
+      "DESCRIPTION": "对 Filo 有疑问、想法或提议？欢迎写信给我们的团队，或者来我们的 Discord 服务器逛逛，很快就能得到答复。",
+      "ABSTRACT": "联系 Filo 团队：给我们留言，或加入我们的 Discord 服务器，让您的社区快速获得帮助。",
+      "KEYWORDS": "联系 filo, filo 支持, filo 机器人帮助, discord 机器人支持, filo discord 服务器, filo 邮箱, 管理机器人联系方式"
+    },
+    "ANTI_SPAM": {
+      "DESCRIPTION": "当有人反复发送同一条消息，或连续发送大量消息时，Filo 会及时发现，并在频道被刷屏之前加以阻止。",
+      "ABSTRACT": "防止垃圾邮件干扰社区活动。享受更干净、更愉快的社区体验。",
+      "KEYWORDS": "filo 反垃圾消息, discord 防刷屏, 防刷屏机器人, 阻止 discord 刷屏, 重复消息, discord 管理机器人"
+    },
+    "ANTI_INVITES": {
+      "DESCRIPTION": "Filo 会找出成员所发内容中其他服务器的邀请并将其移除，这样就没有人能利用您的社区为自己打广告。",
+      "ABSTRACT": "保护您的社区免受不必要的邀请。通过防止未经授权的邀请共享，让您的社区保持专注和安全。",
+      "KEYWORDS": "filo 反邀请, discord 反邀请, 屏蔽 discord 邀请, 反广告机器人, 邀请过滤, discord 管理机器人"
+    },
+    "ANTI_BAD_WORDS": {
+      "DESCRIPTION": "Filo 会将每条消息与您的词语列表进行比对，发现匹配时就采取行动，无需有人逐条阅读，也能让对话保持尊重。",
+      "ABSTRACT": "在您的社区中保持干净整洁、尊重他人的环境。自动过滤和屏蔽不恰当的语言，营造友好安全的环境。",
+      "KEYWORDS": "filo 反坏话, discord 敏感词过滤, 脏话过滤机器人, 屏蔽 discord 词语, 屏蔽词, discord 管理机器人"
+    },
+    "ANTI_EXTERNAL_LINKS": {
+      "DESCRIPTION": "除了您允许的链接之外，Filo 会移除指向其他网站的链接。成员可以把别人带到哪里，由您决定。",
+      "ABSTRACT": "确保您的社区安全，避免不必要的外部链接。维护安全、专注的社区环境。",
+      "KEYWORDS": "filo 反外部链接, 屏蔽 discord 链接, discord 链接过滤, 反链接机器人, 允许的链接, discord 管理机器人"
+    },
+    "ANTI_SCAM_LINKS": {
+      "DESCRIPTION": "Filo 会将每条消息中的链接与已知诈骗网站列表进行比对，在有人上当之前移除危险链接。",
+      "ABSTRACT": "保护您的社区免受潜在诈骗和欺诈链接的侵害。确保您的社区安全可靠。",
+      "KEYWORDS": "filo 反诈骗链接, discord 诈骗链接, 反钓鱼机器人, 阻止 discord 诈骗, 虚假 nitro 链接, discord 安全机器人"
+    },
+    "ANTI_MASS_MENTIONS": {
+      "DESCRIPTION": "Filo 会统计一条消息中提及的成员数量，过多时就采取行动，这样就没有人能一次打扰半个服务器。",
+      "ABSTRACT": "保护您的社区免受过度提及和干扰。享受无垃圾邮件和专注的社区环境。",
+      "KEYWORDS": "filo 反大量提及, discord 大量提及, 提及刷屏, 限制 discord 提及, 反 ping 机器人, discord 管理机器人"
+    },
+    "ANTI_REPEATED_TEXT": {
+      "DESCRIPTION": "Filo 能识别那些只为占地方而反复重复相同词语的消息，并将其从对话中移除。",
+      "ABSTRACT": "告别重复单调的信息。确保您的社区有更多吸引人和令人愉快的对话。",
+      "KEYWORDS": "filo 反重复文本, discord 重复文本, 复制粘贴过滤, 文本刷屏, discord 文本过滤, discord 管理机器人"
+    },
+    "ANTI_EVASION": {
+      "DESCRIPTION": "有些成员会在被禁言期间离开服务器，再若无其事地回来。Filo 会发现他们离开并将其封禁。",
+      "ABSTRACT": "领先破坏性用户一步。加强社区防御，防止违反规则者绕过审核措施。",
+      "KEYWORDS": "filo 反规避, 规避 discord 禁言, 规避封禁, 退出服务器逃避禁言, discord 处罚, discord 管理机器人"
+    },
+    "WELCOMES": {
+      "DESCRIPTION": "当有人加入时，Filo 会在您选择的频道中，用您写的消息向其问好。",
+      "ABSTRACT": "在社区营造欢迎氛围。问候新成员，展现社区个性，让每个人都有宾至如归的感觉。",
+      "KEYWORDS": "filo 欢迎, discord 欢迎机器人, discord 欢迎消息, 问候新成员, 自定义欢迎消息, discord 社区机器人"
+    },
+    "WELCOMES_ROLE": {
+      "DESCRIPTION": "新成员一加入，Filo 就会为其分配一个身份组，无需等待任何人就能看到自己的频道。",
+      "ABSTRACT": "自动为新成员分配角色，确保他们在社区中立即有宾至如归的感觉。",
+      "KEYWORDS": "filo 欢迎身份组, discord 自动身份组, 自动身份组机器人, 新成员身份组, 加入时分配身份组, discord 社区机器人"
+    },
+    "FAREWELLS": {
+      "DESCRIPTION": "当有人离开时，Filo 会在您选择的频道中道别，让社区知道，没有人会悄无声息地离开。",
+      "ABSTRACT": "为即将离开的成员营造一个亲切的离别氛围。向离开社区的成员道别，让社区精神永存。",
+      "KEYWORDS": "filo 告别, discord 告别机器人, discord 离开消息, 告别消息, 自定义告别消息, discord 社区机器人"
+    },
+    "MEMBER_COUNTER": {
+      "DESCRIPTION": "Filo 会把成员数写进一个所有人都能看到的语音频道的名称里，并随着人员进出而更新。",
+      "ABSTRACT": "显示实时会员人数，以庆祝里程碑并监控社区进展情况。",
+      "KEYWORDS": "filo 成员计数器, discord 成员数, 成员计数机器人, 成员数频道, 服务器统计, discord 社区机器人"
+    },
+    "LOGGING": {
+      "DESCRIPTION": "Filo 会把您服务器上发生的事记录在私密频道中，让您的团队知道什么时候发生了什么变化。",
+      "ABSTRACT": "跟踪社区活动。记录重要事件和行动，保持透明度和问责制。",
+      "KEYWORDS": "filo 记录, discord 日志机器人, discord 审核日志, 已删除消息记录, 服务器日志, discord 管理机器人"
+    },
+    "REPORTS": {
+      "DESCRIPTION": "成员可以直接从 Discord 的菜单中举报消息或其他成员，举报会送达一个私密频道，由您的团队审核。",
+      "ABSTRACT": "允许用户报告不当行为，提高社区的安全性和透明度。",
+      "KEYWORDS": "filo 举报, discord 举报机器人, 在 discord 举报成员, 举报消息, 管理团队, discord 管理机器人"
+    },
+    "MULTI_LANGUAGE": {
+      "DESCRIPTION": "选择您服务器的语言，Filo 会在其撰写的所有内容中使用该语言：回复、处罚、记录和举报。",
+      "ABSTRACT": "体验将不同文化和语言的社区汇聚在一起的美妙。这不仅是我们的特色，也是我们的使命！",
+      "KEYWORDS": "filo 语言, 多语言 discord 机器人, 西班牙语 discord 机器人, 越南语 discord 机器人, 中文 discord 机器人, 翻译 discord 机器人"
+    }
+  },
+  "BUTTON_LABELS": {
+    "FEATURES": "特点",
+    "INVITE": "邀请",
+    "VIEW_MORE": "查看更多",
+    "GETTING_STARTED": "开始",
+    "DOCUMENTATION": "文件",
+    "DISCORD_SERVER": "Discord 服务器",
+    "GO_HOME": "回家",
+    "CONTINUE": "继续"
+  },
+  "A11Y": {
+    "SKIP_TO_CONTENT": "跳至主要内容",
+    "LANGUAGE": "语言",
+    "MENU": "菜单",
+    "CLOSE_MENU": "关闭菜单",
+    "MAIN_NAVIGATION": "主要",
+    "HOME_LOGO": "Filo.gg，首页",
+    "LOADING": "加载中",
+    "SKIP_LOADING": "跳过加载动画",
+    "INCLUDED": "包含",
+    "NOT_INCLUDED": "不包含",
+    "PREVIOUS": "上一个",
+    "NEXT": "下一个",
+    "PREVIOUS_REVIEW": "上一条评论",
+    "NEXT_REVIEW": "下一条评论",
+    "IMAGES": {
+      "FILO_CLOUD": "在云朵里微笑的 Filo",
+      "FILO_HEART": "抱着爱心的 Filo",
+      "PLAY_CLOUD": "带有播放图标的云朵",
+      "LANDSCAPE": "有树木和湖泊的山",
+      "WIDGET": "{{name}} 小组件"
+    }
+  },
+  "TOPBAR": {
+    "DISCORD_ONLINE": "Discord 在线",
+    "HELP": {
+      "MESSAGE": "使用 Filo 时需要帮助吗？我们随时为您服务！",
+      "ACTION": "联系我们"
+    }
+  },
+  "HERO": {
+    "TITLE": "提升您的 Discord 社区",
+    "DESCRIPTION": "解锁功能强大、无缝衔接的审核工具，提供多种语言版本，并包含多种命令和用途"
+  },
+  "FEATURED_COMMUNITIES": {
+    "TITLE": "特色社区",
+    "DESCRIPTION": "从我们的选择中得到启发：信任 Filo 并与 Filo 合作的特色社区"
+  },
+  "TERMS_OF_SALES": {
+    "PRODUCT_DESCRIPTIONS": {
+      "SECOND_PARAGRAPH": "Filo 可自行决定更改产品说明，恕不另行通知。",
+      "TITLE": "产品说明",
+      "FIRST_PARAGRAPH": "Filo 力求尽可能准确。但是，Filo 不保证产品描述或任何 Filo 服务的其他内容准确、完整、可靠、最新或无误。如果 Filo 提供的产品与描述不符，您唯一的补救措施是取消订阅。",
+      "THIRD_PARAGRAPH": "Filo 保留随时修改、暂停或中止销售任何产品的权利，无论通知与否。",
+      "FOURTH_PARAGRAPH": "Filo 不因任何产品的修改、价格变动、暂停或停止销售而对您或任何第三方承担任何责任。"
+    },
+    "TITLE": "销售条款",
+    "DESCRIPTION": "我们的承诺是确保您与 Filo 合作的整个过程清晰、公平。",
+    "EFFECTIVE": "有效",
+    "LAST_UPDATED": "最后更新",
+    "DATE": "{{month}}/{{day}}/{{year}}",
+    "INTRODUCTION": {
+      "TITLE": "导言",
+      "FIRST_PARAGRAPH": "本销售条款 (以下简称 \"条款\") 适用于您访问和使用 Filo，包括在 Filo 上或通过 Filo 提供的任何内容、功能和服务 (以下简称 \"服务\") 。",
+      "SECOND_PARAGRAPH": "请记住，Filo 是免费使用的，但我们也提供高级订阅计划，可以解锁更多功能。使用 Filo 即表示您接受并同意遵守这些条款和我们的 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>的约束和遵守。"
+    },
+    "PAID_PRODUCTS": {
+      "TITLE": "付费产品",
+      "FIRST_PARAGRAPH": "作为服务的一部分，Filo 上提供的部分产品以付费为基础。",
+      "SECOND_PARAGRAPH": "购买订阅服务即表示您同意按月或按年向 Filo 支付该服务的订阅费用。付款将在您注册订阅当日以预付费方式收取，并将涵盖所示包月或包年服务的使用。订购费可以退款，有关退款的更多信息，请参阅《退款政策》。 <strong><a href=\"{{url}}\">退款政策</a></strong>部分。",
+      "THIRD_PARAGRAPH": "除非您在适用的订阅期结束前通知 Filo 取消订阅，否则您的订阅将自动续订，您授权我们使用我们为您记录的任何信用卡或其他支付机制收取当时适用的年度或月度订阅费用 (以及任何税费) 。您可以随时取消订阅，在订阅期结束时，您仍可继续使用服务。"
+    },
+    "PURCHASE_OF_PRODUCTS": {
+      "TITLE": "购买产品",
+      "FIRST_PARAGRAPH": "购买产品即表示您同意向 Filo 支付指定的一次性和/或月度或年度订阅费用 (其他通信中可能包含额外的支付条款) 。订阅费用将在您注册升级当日以预付方式收取，并将涵盖所示包月或包年服务的使用。付款可退款，有关退款的更多信息请参阅 <strong><a href=\"{{url}}\">退款政策</a></strong>部分。"
+    },
+    "PURCHASE_PROCESS": {
+      "TITLE": "购买流程",
+      "FIRST_PARAGRAPH": "购买流程如下：",
+      "LIST": {
+        "FIRST_ELEMENT": "用户选择要购买的产品。",
+        "SECOND_ELEMENT": "用户将被重定向到付款页面。",
+        "THIRD_ELEMENT": "用户完成付款流程。",
+        "FOURTH_ELEMENT": "用户收到产品。"
+      }
+    },
+    "ORDER_SUBMISSION": {
+      "TITLE": "提交订单",
+      "FIRST_PARAGRAPH": "当您完成购买流程时，即表示您向 Filo 提出购买产品的要约。当 Filo 向您发出通知，确认您的订单已被接受，产品已交付时，您的要约即被接受，Filo 与您之间的合同即告成立。",
+      "SECOND_PARAGRAPH": "Filo 有权随时以任何理由拒绝您的任何购买提议。"
+    },
+    "PRICES": {
+      "TITLE": "价格",
+      "FIRST_PARAGRAPH": "用户有责任支付与购买产品相关的所有费用和适用税款。包括但不限于：",
+      "LIST": {
+        "FIRST_ELEMENT": "增值税 (VAT) 。",
+        "SECOND_ELEMENT": "送货费。",
+        "THIRD_ELEMENT": "海关费用。",
+        "FOURTH_ELEMENT": "进口费用。",
+        "FIFTH_ELEMENT": "其他税费。"
+      }
+    },
+    "PAYMENT_METHODS": {
+      "TITLE": "付款方式",
+      "FIRST_PARAGRAPH": "Filo 接受以下付款方式：",
+      "LIST": {
+        "FIRST_ELEMENT": "信用卡。",
+        "SECOND_ELEMENT": "借记卡。",
+        "THIRD_ELEMENT": "贝宝。",
+        "FOURTH_ELEMENT": "其他付款方式。"
+      },
+      "SECOND_PARAGRAPH": "您可使用的付款方式可能会根据您所在国家或地区的不同而有所变化。",
+      "THIRD_PARAGRAPH": "提交订单即表示您声明并保证您有权使用指定的付款方式，并授权我们或我们的第三方付款处理商将您的订单 (包括税费、送货费、关税、进口费和其他适用费用) 计入该付款方式。如果付款方式无法验证、无效或不可接受，您的订单可能会被暂停或取消。",
+      "FOURTH_PARAGRAPH": "您必须解决我们遇到的任何问题，我们才能继续处理您的订单。",
+      "FIFTH_PARAGRAPH": "所有付款均由第三方支付处理商处理。提交订单即表示您同意接受第三方支付处理商的服务条款和隐私政策的约束。"
+    },
+    "RETENTION_OF_PRODUCT_OWNERSHIP": {
+      "TITLE": "保留产品所有权",
+      "FIRST_PARAGRAPH": "从 Filo 购买的产品在交付给用户之前归 Filo 所有。",
+      "SECOND_PARAGRAPH": "一旦产品交付给用户，用户就成为产品的所有者。"
+    },
+    "RETENTION_OF_USAGE_RIGHTS": {
+      "TITLE": "保留使用权",
+      "FIRST_PARAGRAPH": "在所有者收到全部货款之前，用户无权使用所购买的产品。"
+    },
+    "DELIVERY": {
+      "TITLE": "送货",
+      "DELIVERY_OF_DIGITAL_PRODUCTS": {
+        "TITLE": "数字产品的交付",
+        "FIRST_PARAGRAPH": "除非另有说明，所有产品均以数字形式交付。数字产品将发送到与您的服务帐户相关联的电子邮件地址。",
+        "SECOND_PARAGRAPH": "数码产品的交付取决于产品的供应情况。Filo 保留随时更改任何产品供应情况的权利，恕不另行通知。"
+      },
+      "PERFORMED_SERVICES": {
+        "TITLE": "提供的服务",
+        "FIRST_PARAGRAPH": "除非另有规定，所有服务均为远程服务。服务在用户和 Filo 商定的时间和日期执行。"
+      }
+    },
+    "CONTRACT_DURATION": {
+      "TITLE": "合同期限",
+      "SUBSCRIPTIONS": {
+        "TITLE": "订阅",
+        "FIRST_PARAGRAPH": "订购在购买时注明的期限内有效。有关订阅类型和终止的详细信息如下。"
+      },
+      "ONE_TIME_PURCHASES": {
+        "TITLE": "一次性购买",
+        "FIRST_PARAGRAPH": "一次性购买在购买时注明的期限内有效。有关订购类型和终止的详细信息如下。"
+      },
+      "AUTOMATIC_RENEWAL": {
+        "TITLE": "自动续订",
+        "FIRST_PARAGRAPH": "订阅会自动续订，续订期限与原订阅期限相同。除非 Filo 在订阅期结束前至少 30 天通知您，否则续订费率将与前一期费率相同。续订费率将自动从您在 Filo 登记的付款方式中扣除。"
+      },
+      "TERMINATION": {
+        "TITLE": "终止",
+        "FIRST_PARAGRAPH": "您可以随时终止订阅，在订阅期结束后仍可继续使用服务。"
+      }
+    },
+    "REFUND_POLICY": {
+      "TITLE": "退款政策",
+      "FIRST_PARAGRAPH": "订阅费可在购买之日起 5 天内退款。请记住，退款不保证，由 Filo 自行决定。",
+      "SECOND_PARAGRAPH": "如果我们发现退款申请具有欺诈性或用户滥用退款政策，Filo 有权拒绝退款申请。",
+      "THIRD_PARAGRAPH": "退款是一次性优惠。如果您申请订阅退款，您将无法再次申请同一订阅的退款。"
+    }
+  },
+  "ABOUT": {
+    "DESCRIPTION": "自 {{year}} 年以来一直为 Discord 社区提供服务",
+    "MODULES": "可定制、多语言、报告、日志、欢迎和告别、会员计数器、反邀请、自动调节和反规避。",
+    "FIGURES": {
+      "TITLE": "用数字看 Filo",
+      "SINCE": "始于"
+    },
+    "TEAM": {
+      "TITLE": "团队",
+      "DESCRIPTION": "Filo 背后的人",
+      "OTHERS": "团队其他成员",
+      "VIEW_PROFILE": "查看资料",
+      "SINCE": "{{year}} 年加入团队",
+      "ROLES": {
+        "PENDING": "[职位]"
+      },
+      "BIOS": {
+        "PENDING": "[简短介绍：是谁、在 Filo 做什么、喜欢什么。]"
+      }
+    },
+    "CLOSING": {
+      "TITLE": "想了解更多？",
+      "DESCRIPTION": "给我们写信吧：我们很乐意和使用 Filo 的社区聊聊"
+    }
+  },
+  "FEATURE_DETAIL": {
+    "BREADCRUMB": "面包屑",
+    "HOW_IT_WORKS": "如何运作",
+    "PLAY_VIDEO": "播放视频",
+    "MORE_FEATURES": "更多功能",
+    "RELATED": {
+      "TITLE": "相关防护",
+      "LABEL": "相关功能",
+      "DESCRIPTION": "与此功能一起保护您社区的其他 Filo 功能",
+      "COMMUNITY_TITLE": "搭配使用效果更佳",
+      "COMMUNITY_DESCRIPTION": "帮助您运营社区的其他 Filo 功能"
+    },
+    "GALLERY": {
+      "TITLE": "来看看实际效果",
+      "DESCRIPTION": "设置界面和 Filo 实际运行时的截图"
+    },
+    "AUTO_MODERATION": {
+      "HOW_IT_WORKS": "Filo 允许您自定义审核设置，以符合您社区的规则和要求。您可以对过滤器和设置进行微调，以维持一个安全、温馨的环境。",
+      "RELATED_DESCRIPTION": "与自动审核配合使用的其他 Filo 功能",
+      "STEPS": {
+        "INVITE": "<strong>邀请 Filo</strong> 加入您的社区，然后按步骤操作。",
+        "FILTERS": "<strong>选择过滤器</strong>，让它们贴合您的规则。",
+        "SETTINGS": "<strong>调整设置</strong>，随时跟上社区的变化。"
+      }
+    },
+    "SCENE": {
+      "LABEL": "此功能在 Discord 上的示例",
+      "EXAMPLE": "示例",
+      "DELETED": "消息已被 Filo 删除",
+      "APPROVE": "批准",
+      "DENY": "拒绝",
+      "IGNORE": "忽略",
+      "CASE_ID": "案例 ID",
+      "REASON": "原因",
+      "EVENT": "触发的事件",
+      "AUTHOR": "作者",
+      "CHANNEL": "频道",
+      "MESSAGE": "消息",
+      "MEMBER": "成员",
+      "STATUS": "状态",
+      "SANCTIONS": {
+        "WARN": "<strong>kai</strong> 已在服务器中被警告。",
+        "MUTE": "<strong>kai</strong> 已在服务器中被禁言。",
+        "BAN": "<strong>kai</strong> 已被服务器临时封禁。"
+      },
+      "KAI_LEFT": "<strong>kai</strong> 离开了服务器",
+      "LEO_LEFT": "<strong>leo</strong> 离开了服务器",
+      "NOA_JOINED": "<strong>noa</strong> 加入了服务器",
+      "CHANNELS": {
+        "GENERAL": "综合",
+        "WELCOME": "欢迎",
+        "LOGS": "日志",
+        "EVENTS": "活动",
+        "LOUNGE": "休息室"
+      }
+    },
+    "OPTIONS": {
+      "TITLE": "按您的社区进行调整",
+      "DESCRIPTION": "一切都可以在 Discord 中用命令修改",
+      "DEFAULT": "默认",
+      "EXCEPTIONS": {
+        "TITLE": "排除的频道和身份组",
+        "DESCRIPTION": "最多可选择 <strong>100 个频道</strong>和 <strong>100 个身份组</strong>不受此过滤器检查。"
+      }
+    },
+    "ACTIONS": {
+      "TITLE": "Filo 会做什么",
+      "DESCRIPTION": "选择如何处理违反规则的人",
+      "CHOICES": {
+        "DELETE": "删除消息",
+        "WARN": "警告",
+        "DELETE_WARN": "删除并警告",
+        "KICK": "踢出",
+        "MUTE": "禁言",
+        "TEMPMUTE": "限时禁言",
+        "SOFTBAN": "软封禁",
+        "TEMPBAN": "限时封禁",
+        "BAN": "封禁"
+      }
+    },
+    "QUESTIONS": {
+      "EXEMPT": {
+        "QUESTION": "对管理员也有效吗？",
+        "ANSWER": "不会。Filo 会排除服务器所有者、拥有“管理员”或“管理服务器”权限的成员、身份组与 Filo 同级或更高的成员，以及任何由您授予 Filo 免受处罚权限的人"
+      },
+      "EDITED": {
+        "QUESTION": "如果有人事后编辑消息怎么办？",
+        "ANSWER": "Filo 会再次检查。编辑过的消息与新消息经过同样的过滤器"
+      },
+      "PERMISSIONS": {
+        "QUESTION": "Filo 需要哪些权限？",
+        "ANSWER": "查看频道、发送消息、嵌入链接和管理消息。如果您选择踢出、禁言或封禁，Filo 还需要相应的权限"
+      },
+      "WARNINGS": {
+        "QUESTION": "警告有什么用？",
+        "ANSWER": "警告会累积。使用“自动调节”后，当成员达到您设定的警告次数时，Filo 会给予更重的处罚"
+      }
+    },
+    "ANTI_SPAM": {
+      "HOW_IT_WORKS": "当有人反复发送同一条消息，或连续发送大量消息时，Filo 会及时发现，并在频道被刷屏之前加以阻止。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-spam enable</code> <strong>启用</strong>",
+        "LIMIT": "用 <code>/anti-spam duplicates</code> <strong>设置</strong>相同消息的<strong>上限</strong>",
+        "ACTION": "用 <code>/anti-spam action</code> <strong>选择 Filo 的处理方式</strong>"
+      },
+      "OPTIONS": {
+        "LIMIT": {
+          "TITLE": "相同的消息",
+          "DESCRIPTION": "Filo 会在 5 秒内出现<strong>第四条相同消息</strong>时采取行动。您可以设置 2 到 60 之间的任意数字。"
+        },
+        "FLOOD": {
+          "TITLE": "连续的消息",
+          "DESCRIPTION": "即使每条内容都不同，5 秒内出现<strong>五条消息</strong>时也会采取行动。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "今晚有人一起玩游戏吗？",
+        "BEFORE": "我的个人资料里有免费礼物！！<br>我的个人资料里有免费礼物！！<br>我的个人资料里有免费礼物！！",
+        "LAST": "我的个人资料里有免费礼物！！",
+        "REASON": "您发送的消息与之前的消息非常相似。"
+      }
+    },
+    "ANTI_INVITES": {
+      "HOW_IT_WORKS": "Filo 会找出成员所发内容中其他服务器的邀请并将其移除，这样就没有人能利用您的社区为自己打广告。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-invites enable</code> <strong>启用</strong>",
+        "ACTION": "用 <code>/anti-invites action</code> <strong>选择 Filo 的处理方式</strong>",
+        "ALLOW": "用 <code>/anti-invites guild</code> <strong>允许友好服务器</strong>"
+      },
+      "OPTIONS": {
+        "SERVERS": {
+          "TITLE": "允许的服务器",
+          "DESCRIPTION": "最多可添加 <strong>100 个服务器</strong>，它们的邀请可以分享。您自己服务器的邀请始终允许。"
+        },
+        "OFFICIAL": {
+          "TITLE": "官方服务器",
+          "DESCRIPTION": "<strong>默认</strong>允许 Discord 官方服务器和 Filo 服务器的邀请。您可以更改。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "你们看到新活动了吗？",
+        "INVITE": "来我的服务器吧，这里更好玩！ <a>discord.gg/example</a>",
+        "REASON": "您发送的消息包含一个服务器邀请。"
+      },
+      "QUESTIONS": {
+        "LINKS": {
+          "QUESTION": "它能识别哪些邀请？",
+          "ANSWER": "以 discord.gg、discord.com/invite 和 discordapp.com/invite 开头的邀请"
+        }
+      }
+    },
+    "ANTI_BAD_WORDS": {
+      "HOW_IT_WORKS": "Filo 会将每条消息与您的词语列表进行比对，发现匹配时就采取行动，无需有人逐条阅读，也能让对话保持尊重。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-bad-words enable</code> <strong>启用</strong>",
+        "WORDS": "用 <code>/anti-bad-words word</code> <strong>添加您的词语</strong>",
+        "ACTION": "用 <code>/anti-bad-words action</code> <strong>选择 Filo 的处理方式</strong>"
+      },
+      "OPTIONS": {
+        "WORDS": {
+          "TITLE": "您自己的列表",
+          "DESCRIPTION": "自带一份<strong>英文词语</strong>列表供您起步。您可以随意添加或移除，最多 100 个。"
+        },
+        "AGGRESSIVE": {
+          "TITLE": "强力过滤器",
+          "DESCRIPTION": "能找出<strong>藏在其他词语中</strong>的词语。它能拦截更多内容，但也更容易误判。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "我觉得对面那队打得更好",
+        "INSULT": "闭嘴，你这个******",
+        "REASON": "您发送的消息包含不当词语。"
+      },
+      "QUESTIONS": {
+        "LANGUAGES": {
+          "QUESTION": "支持其他语言吗？",
+          "ANSWER": "支持。自带的列表是英文的，但您可以添加任何语言的词语"
+        }
+      }
+    },
+    "ANTI_EXTERNAL_LINKS": {
+      "HOW_IT_WORKS": "除了您允许的链接之外，Filo 会移除指向其他网站的链接。成员可以把别人带到哪里，由您决定。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-external-links enable</code> <strong>启用</strong>",
+        "ALLOW": "用 <code>/anti-external-links link</code> <strong>允许您信任的网站</strong>",
+        "ACTION": "用 <code>/anti-external-links action</code> <strong>选择 Filo 的处理方式</strong>"
+      },
+      "OPTIONS": {
+        "LINKS": {
+          "TITLE": "允许的链接",
+          "DESCRIPTION": "最多 <strong>100 个链接</strong>。您可以允许整个网站、网站的一部分或单个页面。"
+        },
+        "OFFICIAL": {
+          "TITLE": "Discord 和 Filo 的链接",
+          "DESCRIPTION": "<strong>默认</strong>允许。您可以更改。"
+        }
+      },
+      "SCENE": {
+        "LINK": "便宜账号在这里： <a>https://shop.example</a>",
+        "REASON": "您发送的消息包含一个链接。",
+        "ALLOWED": "我是在 <a>https://docs.filo.gg</a> 找到的"
+      },
+      "QUESTIONS": {
+        "SCAM": {
+          "QUESTION": "它与“反诈骗链接”有什么区别？",
+          "ANSWER": "此功能会移除所有您未允许的链接。“反诈骗链接”只移除已知的诈骗链接，其余的都会放行"
+        }
+      }
+    },
+    "ANTI_SCAM_LINKS": {
+      "HOW_IT_WORKS": "Filo 会将每条消息中的链接与已知诈骗网站列表进行比对，在有人上当之前移除危险链接。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-scam-links enable</code> <strong>启用</strong>",
+        "ACTION": "用 <code>/anti-scam-links action</code> <strong>选择 Filo 的处理方式</strong>",
+        "AGGRESSIVE": "<strong>想要更多保护？</strong>启用 <code>/anti-scam-links aggressive-filter</code>"
+      },
+      "OPTIONS": {
+        "LIST": {
+          "TITLE": "始终保持最新",
+          "DESCRIPTION": "诈骗网站列表<strong>每小时</strong>更新一次，无需您自己维护。"
+        },
+        "AGGRESSIVE": {
+          "TITLE": "强力过滤器",
+          "DESCRIPTION": "还会移除<strong>模仿知名名称</strong>的网址，也更容易误判。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "有人试过新的更新吗？",
+        "LINK": "人人都有免费 Nitro！ <a>https://free-gift.example</a>",
+        "REASON": "您发送的消息包含一个诈骗链接。"
+      }
+    },
+    "ANTI_MASS_MENTIONS": {
+      "HOW_IT_WORKS": "Filo 会统计一条消息中提及的成员数量，过多时就采取行动，这样就没有人能一次打扰半个服务器。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-mass-mentions enable</code> <strong>启用</strong>",
+        "LIMIT": "用 <code>/anti-mass-mentions threshold</code> <strong>设置上限</strong>",
+        "ACTION": "用 <code>/anti-mass-mentions action</code> <strong>选择 Filo 的处理方式</strong>"
+      },
+      "OPTIONS": {
+        "LIMIT": {
+          "TITLE": "每条消息的提及数",
+          "DESCRIPTION": "一次最多可提及 <strong>3 名成员</strong>。您可以设置 2 到 60 之间的任意数字。"
+        },
+        "COUNT": {
+          "TITLE": "哪些不计入",
+          "DESCRIPTION": "提及<strong>自己、机器人或 Filo</strong> 不计入上限。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "<mark>@noa</mark> 你来吗？",
+        "MENTIONS": "<mark>@luna</mark> <mark>@noa</mark> <mark>@leo</mark> <mark>@mia</mark> 快看这个！！",
+        "REASON": "您发送的消息包含过多提及。"
+      }
+    },
+    "ANTI_REPEATED_TEXT": {
+      "HOW_IT_WORKS": "Filo 能识别那些只为占地方而反复重复相同词语的消息，并将其从对话中移除。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-repeated-text enable</code> <strong>启用</strong>",
+        "ACTION": "用 <code>/anti-repeated-text action</code> <strong>选择 Filo 的处理方式</strong>",
+        "ALLOW": "用 <code>/anti-repeated-text channel</code> <strong>排除</strong>玩笑<strong>频道</strong>"
+      },
+      "OPTIONS": {
+        "LENGTH": {
+          "TITLE": "仅检查长消息",
+          "DESCRIPTION": "检查<strong>超过 7 个词</strong>且几乎全部重复的消息。“哈哈哈”永远不会有问题。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "哈哈哈，太棒了",
+        "REPEATED": "你好 你好 你好 你好 你好 你好 你好 你好 你好 你好",
+        "REASON": "您发送的消息包含重复文本。"
+      },
+      "QUESTIONS": {
+        "SPAM": {
+          "QUESTION": "它与“反垃圾邮件”有什么区别？",
+          "ANSWER": "“反重复文本”检查单条消息的内容，“反垃圾邮件”检查连续的多条消息"
+        }
+      }
+    },
+    "ANTI_EVASION": {
+      "HOW_IT_WORKS": "有些成员会在被禁言期间离开服务器，再若无其事地回来。Filo 会发现他们离开并将其封禁。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-evasion enable</code> <strong>启用</strong>",
+        "ACTION": "用 <code>/anti-evasion action</code> <strong>选择封禁方式</strong>：限时或永久",
+        "REST": "<strong>就这么简单。</strong>每当被禁言的成员离开时，剩下的都交给 Filo"
+      },
+      "OPTIONS": {
+        "LENGTH": {
+          "TITLE": "封禁时长",
+          "DESCRIPTION": "默认为 <strong>24 小时</strong>。您可以选择其他时长或设为永久。"
+        },
+        "RECORD": {
+          "TITLE": "一切都有记录",
+          "DESCRIPTION": "与 Filo 的其他处罚一样，封禁也有<strong>自己的案例</strong>和原因。"
+        }
+      },
+      "SCENE": {
+        "REASON": "该用户为了规避生效中的处罚而离开了服务器。"
+      },
+      "QUESTIONS": {
+        "WHO": {
+          "QUESTION": "会封禁所有离开的人吗？",
+          "ANSWER": "不会，只封禁离开时正被 Filo 禁言的成员。其他人可以自由离开和返回"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些权限？",
+          "ANSWER": "封禁成员"
+        }
+      },
+      "ACTIONS": {
+        "TITLE": "Filo 会做什么",
+        "DESCRIPTION": "选择如何处理在禁言期间离开的人",
+        "CHOICES": {
+          "TEMPBAN": "限时封禁",
+          "BAN": "永久封禁"
+        }
+      }
+    },
+    "WELCOMES": {
+      "HOW_IT_WORKS": "当有人加入时，Filo 会在您选择的频道中，用您写的消息向其问好。",
+      "STEPS": {
+        "ENABLE": "用 <code>/welcomes enable module:Welcome message</code> <strong>启用</strong>",
+        "CHANNEL": "用 <code>/welcomes channel</code> <strong>选择频道</strong>",
+        "MESSAGE": "用 <code>/welcomes message</code> <strong>撰写您的消息</strong>"
+      },
+      "OPTIONS": {
+        "MESSAGE": {
+          "TITLE": "属于您自己的消息",
+          "DESCRIPTION": "超过 <strong>40 个变量</strong>会自动填充，例如 <code>&#123;&#123;user.tag&#125;&#125;</code> 或 <code>&#123;&#123;server.members&#125;&#125;</code>。"
+        },
+        "TYPE": {
+          "TITLE": "普通或带边框",
+          "DESCRIPTION": "可以作为普通消息发送，也可以作为<strong>嵌入消息</strong>以您选择的颜色发送。"
+        }
+      },
+      "SCENE": {
+        "MESSAGE": "欢迎 <mark>@noa</mark> 来到 <strong>Stargazers</strong> 服务器！ 😉<br>有了你，我们现在共有 <strong>1,284</strong> 名成员！ 🎉",
+        "REPLY": "嗨，noa！很高兴你来了 👋"
+      },
+      "QUESTIONS": {
+        "DEFAULT": {
+          "QUESTION": "我必须自己写消息吗？",
+          "ANSWER": "不必。Filo 自带一条英文消息，您可以随时更改"
+        },
+        "ROLE": {
+          "QUESTION": "它还能分配身份组吗？",
+          "ANSWER": "可以。使用“欢迎角色”，Filo 会为每个加入的人分配一个身份组"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些权限？",
+          "ANSWER": "在您选择的频道中需要查看频道和发送消息权限；如果是嵌入消息，还需要嵌入链接权限"
+        }
+      }
+    },
+    "WELCOMES_ROLE": {
+      "HOW_IT_WORKS": "新成员一加入，Filo 就会为其分配一个身份组，无需等待任何人就能看到自己的频道。",
+      "STEPS": {
+        "ENABLE": "用 <code>/welcomes enable module:Welcome role</code> <strong>启用</strong>",
+        "ROLE": "用 <code>/welcomes role</code> <strong>选择身份组</strong>",
+        "ORDER": "在服务器设置中<strong>将 Filo 的身份组置于其上</strong>"
+      },
+      "OPTIONS": {
+        "ROLE": {
+          "TITLE": "您想要的身份组",
+          "DESCRIPTION": "任何<strong>低于 Filo</strong> 的身份组都可以，@everyone 和由其他应用管理的除外。"
+        },
+        "TOGETHER": {
+          "TITLE": "有没有消息都行",
+          "DESCRIPTION": "身份组和欢迎消息<strong>分别</strong>启用。可以只用其中一个，也可以两个都用。"
+        }
+      },
+      "SCENE": {
+        "ROLE": "探索者"
+      },
+      "QUESTIONS": {
+        "FAILS": {
+          "QUESTION": "为什么 Filo 没有分配身份组？",
+          "ANSWER": "请检查 Filo 是否拥有“管理身份组”权限，以及它的身份组是否高于您要分配的身份组"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些权限？",
+          "ANSWER": "管理身份组"
+        }
+      }
+    },
+    "FAREWELLS": {
+      "HOW_IT_WORKS": "当有人离开时，Filo 会在您选择的频道中道别，让社区知道，没有人会悄无声息地离开。",
+      "STEPS": {
+        "ENABLE": "用 <code>/farewells enable</code> <strong>启用</strong>",
+        "CHANNEL": "用 <code>/farewells channel</code> <strong>选择频道</strong>",
+        "MESSAGE": "用 <code>/farewells message</code> <strong>撰写您的消息</strong>"
+      },
+      "OPTIONS": {
+        "MESSAGE": {
+          "TITLE": "属于您自己的消息",
+          "DESCRIPTION": "超过 <strong>40 个变量</strong>会自动填充，例如 <code>&#123;&#123;user.tag&#125;&#125;</code> 或 <code>&#123;&#123;server.members&#125;&#125;</code>。"
+        },
+        "TYPE": {
+          "TITLE": "普通或带边框",
+          "DESCRIPTION": "可以作为普通消息发送，也可以作为<strong>嵌入消息</strong>以您选择的颜色发送。"
+        }
+      },
+      "SCENE": {
+        "MESSAGE": "再见，<strong>leo</strong>！ 😧<br>我们期待你重返 <strong>Stargazers</strong>。 👋",
+        "REPLY": "我们会想你的，leo！"
+      },
+      "QUESTIONS": {
+        "DEFAULT": {
+          "QUESTION": "我必须自己写消息吗？",
+          "ANSWER": "不必。Filo 自带一条英文消息，您可以随时更改"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些权限？",
+          "ANSWER": "在您选择的频道中需要查看频道和发送消息权限；如果是嵌入消息，还需要嵌入链接权限"
+        }
+      }
+    },
+    "MEMBER_COUNTER": {
+      "HOW_IT_WORKS": "Filo 会把成员数写进一个所有人都能看到的语音频道的名称里，并随着人员进出而更新。",
+      "STEPS": {
+        "ENABLE": "用 <code>/member-counter enable</code> <strong>启用</strong>",
+        "CHANNEL": "用 <code>/member-counter channel</code> <strong>选择语音频道</strong>",
+        "NAME": "用 <code>/member-counter name</code> <strong>更改文本</strong>"
+      },
+      "OPTIONS": {
+        "NAME": {
+          "TITLE": "您想要的文本",
+          "DESCRIPTION": "最多 <strong>100 个字符</strong>。在要显示数字的位置写上 <code>&#123;&#123;members&#125;&#125;</code>。"
+        },
+        "NICKNAME": {
+          "TITLE": "也可以放在 Filo 的昵称里",
+          "DESCRIPTION": "计数器可以显示在 <strong>Filo 的昵称</strong>中，使用自己的文本，最多 32 个字符。"
+        }
+      },
+      "SCENE": {
+        "COUNTER": "👥 成员：1,284"
+      },
+      "QUESTIONS": {
+        "DELAY": {
+          "QUESTION": "为什么数字没有立即变化？",
+          "ANSWER": "Filo 最快每 15 分钟更新一次"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些权限？",
+          "ANSWER": "查看频道、连接和管理频道；如果使用昵称，还需要更改昵称"
+        }
+      }
+    },
+    "LOGGING": {
+      "HOW_IT_WORKS": "Filo 会把您服务器上发生的事记录在私密频道中，让您的团队知道什么时候发生了什么变化。",
+      "STEPS": {
+        "ENABLE": "用 <code>/logging enable</code> <strong>启用</strong>",
+        "EVENTS": "用 <code>/logging events</code> <strong>选择记录内容</strong>",
+        "CHANNEL": "用 <code>/logging channel</code> <strong>选择记录位置</strong>"
+      },
+      "OPTIONS": {
+        "EVENTS": {
+          "TITLE": "25 种事件",
+          "DESCRIPTION": "从编辑消息到新建身份组，<strong>只启用您需要的</strong>。"
+        },
+        "CHANNELS": {
+          "TITLE": "各归其位",
+          "DESCRIPTION": "可以把所有内容发送到一个频道，也可以<strong>让每种事件都有自己的频道</strong>。"
+        }
+      },
+      "SCENE": {
+        "MESSAGE_LOG": "消息记录",
+        "DELETED": "已删除的消息。",
+        "TEXT": "忘了我刚才说的吧",
+        "MEMBER_LOG": "成员记录",
+        "JOINED": "加入的成员。"
+      },
+      "QUESTIONS": {
+        "PRIVATE": {
+          "QUESTION": "谁能看到记录？",
+          "ANSWER": "能看到该频道的人。我们建议使用只有您的团队才能打开的频道"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些权限？",
+          "ANSWER": "管理 Webhooks，因为 Filo 就是通过它在频道中写入内容的"
+        }
+      },
+      "KINDS": {
+        "TITLE": "可以记录什么",
+        "DESCRIPTION": "以下任何一项的变化",
+        "CHOICES": {
+          "MESSAGES": "消息",
+          "MEMBERS": "成员",
+          "CHANNELS": "频道",
+          "ROLES": "身份组",
+          "SANCTIONS": "处罚",
+          "BANS": "封禁",
+          "INVITES": "邀请",
+          "THREADS": "子区",
+          "STAGES": "讲堂"
+        }
+      }
+    },
+    "REPORTS": {
+      "HOW_IT_WORKS": "成员可以直接从 Discord 的菜单中举报消息或其他成员，举报会送达一个私密频道，由您的团队审核。",
+      "STEPS": {
+        "ENABLE": "用 <code>/setup</code> <strong>打开设置</strong>，然后进入 Community modules → Reports",
+        "CHANNEL": "<strong>选择</strong>接收举报的<strong>频道</strong>",
+        "REVIEW": "用按钮<strong>逐一审核</strong>：批准、拒绝或忽略"
+      },
+      "OPTIONS": {
+        "SEPARATE": {
+          "TITLE": "消息和成员",
+          "DESCRIPTION": "每种举报都有<strong>自己的设置</strong>和自己的频道。"
+        },
+        "NOTIFY": {
+          "TITLE": "通知您的团队",
+          "DESCRIPTION": "收到举报时，最多可提及 <strong>5 个身份组</strong>。"
+        },
+        "DETAIL": {
+          "TITLE": "更优质的举报",
+          "DESCRIPTION": "设置原因需要多长，并<strong>要求</strong>用链接<strong>提供证据</strong>。"
+        }
+      },
+      "SCENE": {
+        "INSULT": "这里没人欢迎你，走开",
+        "REPLY": "回复",
+        "CHANNEL": "举报，您团队的私密频道",
+        "TITLE": "举报记录",
+        "PENDING": "待处理。",
+        "REASON": "一直在辱骂 noa。"
+      },
+      "QUESTIONS": {
+        "ABUSE": {
+          "QUESTION": "如果有人提交过多举报怎么办？",
+          "ANSWER": "每次举报之间需要等待一分钟，而且“忽略”按钮会给该成员分配您所选的身份组，使其无法再举报"
+        },
+        "ANSWER": {
+          "QUESTION": "成员会知道处理结果吗？",
+          "ANSWER": "如果您愿意，在您批准或拒绝举报时，Filo 会给该成员发送私信"
+        }
+      }
+    },
+    "MULTI_LANGUAGE": {
+      "HOW_IT_WORKS": "选择您服务器的语言，Filo 会在其撰写的所有内容中使用该语言：回复、处罚、记录和举报。",
+      "STEPS": {
+        "ENABLE": "用 <code>/setup</code> <strong>打开设置</strong>",
+        "MENU": "<strong>进入</strong> Community modules → Language",
+        "CHOOSE": "<strong>选择语言</strong>，Filo 就会开始使用"
+      },
+      "OPTIONS": {
+        "SERVER": {
+          "TITLE": "整个服务器统一一种语言",
+          "DESCRIPTION": "所有人看到的 Filo 都使用<strong>同一种语言</strong>，包括您的记录和举报。"
+        },
+        "BACK": {
+          "TITLE": "随时更改",
+          "DESCRIPTION": "您可以随时切换回默认语言<strong>英语</strong>。"
+        }
+      },
+      "QUESTIONS": {
+        "MISSING": {
+          "QUESTION": "如果没有我的语言，或翻译不完整怎么办？",
+          "ANSWER": "您可以在 filo.gg/translate 帮助翻译 Filo"
+        },
+        "OWN": {
+          "QUESTION": "会改变我写的消息吗？",
+          "ANSWER": "不会。您的欢迎和告别消息会保持原样"
+        }
+      },
+      "LANGUAGES": {
+        "TITLE": "可用语言",
+        "DESCRIPTION": "Filo 在 Discord 上会说这些语言"
+      }
+    }
+  },
+  "BRAND": {
+    "TITLE": "品牌",
+    "DESCRIPTION": "介绍 Filo 所需的一切：标志、图形标、色彩和字体，拿来即用。",
+    "DOWNLOAD_KIT": "下载素材包",
+    "DOWNLOAD_LOGO": "下载标志",
+    "ANIMATION": "Filo 图形标自行绘制的动画",
+    "VARIANTS": {
+      "SKY_ON_DARK": "深色底浅蓝色",
+      "WHITE_ON_SKY": "浅蓝底白色",
+      "DARK_ON_WHITE": "白底深蓝色",
+      "BLACK_ON_WHITE": "白底黑色",
+      "WHITE_ON_BLACK": "黑底白色"
+    },
+    "LOGO": {
+      "TITLE": "我们的标志",
+      "DESCRIPTION": "品牌的主要版本。只要空间足够，就请使用它",
+      "ALT": "Filo 标志",
+      "DOWNLOAD": "下载 PNG 格式的标志（{{variant}}）"
+    },
+    "MARK": {
+      "TITLE": "我们的图形标",
+      "DESCRIPTION": "精简版本，适用于头像、应用图标和较小的空间",
+      "ALT": "Filo 图形标",
+      "DOWNLOAD": "下载 PNG 格式的图形标（{{variant}}）"
+    },
+    "SPACING": {
+      "TITLE": "安全空间",
+      "DESCRIPTION": "请始终让品牌标识周围的标示区域保持留空。任何文字、图片或边框都不应进入该区域",
+      "LOGO_ALT": "Filo 标志及其安全空间",
+      "MARK_ALT": "Filo 图形标及其安全空间",
+      "MEASURE": "<strong>x</strong> = {{measure}}"
+    },
+    "COLORS": {
+      "TITLE": "色彩",
+      "DESCRIPTION": "点击颜色即可复制色值",
+      "DESCRIPTION_STATIC": "品牌色彩及其色值",
+      "COPIED": "{{name}} {{hex}} 已复制",
+      "COPY_FAILED": "无法复制{{name}}。其色值为 {{hex}}",
+      "NAMES": {
+        "LIGHT_BLUE": "浅蓝色",
+        "DARK_BLUE": "深蓝色",
+        "WHITE": "白色",
+        "BLACK": "黑色"
+      },
+      "COPY": "复制 HEX 色值"
+    },
+    "TYPOGRAPHY": {
+      "TITLE": "字体",
+      "DESCRIPTION": "两款字体：一款个性鲜明，用于标题；另一款亲切易读，用于正文",
+      "HEADINGS": {
+        "LABEL": "标题",
+        "WEIGHTS": "字重 900、800 和 700"
+      },
+      "TEXT": {
+        "LABEL": "正文",
+        "WEIGHTS": "字重 400 和 700"
+      }
+    },
+    "MISUSE": {
+      "TITLE": "应避免的用法",
+      "DESCRIPTION": "这样 Filo 的形象才能始终如一",
+      "DISTORT": "请勿变形",
+      "ROTATE": "请勿旋转",
+      "RECOLOR": "请勿更改颜色",
+      "LOW_CONTRAST": "请勿在低对比度下使用"
+    }
+  },
+  "CONTACT": {
+    "TITLE": "联系方式",
+    "DESCRIPTION": "有疑问、想法或提议？给我们写信吧，我们都会认真阅读。",
+    "ASIDE": {
+      "TITLE": "聊一聊？",
+      "DESCRIPTION": "想快速得到答复，最好的办法是来我们的 Discord 服务器逛逛。",
+      "STATUS": "查看服务状态"
+    },
+    "FORM": {
+      "LABEL": "联系表单",
+      "REQUIRED_NOTE": "必填项",
+      "STEPS": {
+        "YOU": "您的信息",
+        "MESSAGE": "您的留言"
+      },
+      "NAME": {
+        "LABEL": "名字",
+        "PLACEHOLDER": "我们该怎么称呼您",
+        "ERROR": "请输入您的名字。"
+      },
+      "DISCORD": {
+        "LABEL": "Discord 用户名",
+        "PLACEHOLDER": "zhang_san"
+      },
+      "EMAIL": {
+        "LABEL": "邮箱地址",
+        "PLACEHOLDER": "zhangsan@example.com",
+        "ERROR": "请输入有效的邮箱地址，例如 zhangsan@example.com。",
+        "HINT": "我们会回复到这个邮箱。"
+      },
+      "SUBJECT": {
+        "LABEL": "主题",
+        "PLACEHOLDER": "您想聊些什么",
+        "ERROR": "请告诉我们您想聊些什么。"
+      },
+      "MESSAGE": {
+        "LABEL": "留言",
+        "PLACEHOLDER": "慢慢写，不着急",
+        "ERROR": "请填写您的留言。"
+      },
+      "CONSENT": {
+        "LABEL": "我已阅读并同意<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">隐私政策</a></strong>",
+        "ERROR": "请先勾选此项，才能发送。"
+      },
+      "TERMS": {
+        "LABEL": "我已阅读并同意<strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">服务条款</a></strong>",
+        "ERROR": "请先勾选此项，才能发送。"
+      },
+      "CHALLENGE": {
+        "ERROR": "请先通过验证，才能发送。",
+        "BROKEN": "验证未能加载。请检查您的浏览器是否拦截了 Cloudflare。"
+      },
+      "NEXT": "下一步",
+      "BACK": "返回",
+      "SEND": "发送",
+      "INVALID": "未发送：请检查标出的字段。",
+      "SEND_FAILED": "您的留言没能发送出去。您填写的内容还在：请重试，或者到我们的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 服务器</a>联系我们。",
+      "MAIL_FAILED": "我们无法打开您的邮件应用。您填写的内容还在：请写信至 <a href=\"mailto:{{email}}\">{{email}}</a>，或者来我们的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 服务器</a>找我们。"
+    },
+    "SENDING": "正在发送您的留言…",
+    "SENT": {
+      "TITLE": "留言已发送！",
+      "DESCRIPTION": "感谢您的来信。我们已收到您的留言。",
+      "AGAIN": "再发一条留言"
+    },
+    "MAIL": {
+      "TITLE": "已打开您的邮件应用",
+      "DESCRIPTION": "您的留言已在那里准备就绪，随时可以发出。本页面尚未发送任何内容：请在邮件应用中点击“发送”来完成。",
+      "NOTHING": "什么都没打开？请写信至 <a href=\"mailto:{{email}}\">{{email}}</a>，或者来我们的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 服务器</a>找我们。",
+      "BACK": "返回表单"
+    },
+    "HELP": {
+      "TITLE": "说不定问题已有答案",
+      "DESCRIPTION": "写信之前，不妨先看看文档和常见问题",
+      "FAQ": "常见问题"
+    }
+  },
+  "CONSENT": {
+    "BANNER": {
+      "LABEL": "Cookie 提示",
+      "TITLE": "Cookie",
+      "DESCRIPTION": "我们使用本网站必需的 Cookie；如果您同意，还会使用其他 Cookie 来提供服务状态通知和分析。"
+    },
+    "ACCEPT_ALL": "接受",
+    "REJECT_ALL": "拒绝",
+    "CUSTOMIZE": "自定义",
+    "PREFERENCES": {
+      "TITLE": "Cookie 偏好设置",
+      "DESCRIPTION": "请选择 Filo 可以在此设备上使用的内容。您可以随时通过角落里的 Cookie 按钮更改选择。",
+      "ALWAYS_ACTIVE": "始终启用",
+      "SERVICES": "使用方：{{services}}",
+      "SAVE": "保存我的选择",
+      "CLOSE": "关闭 Cookie 偏好设置",
+      "SAVED": "您的 Cookie 偏好设置已保存。"
+    },
+    "CATEGORIES": {
+      "NECESSARY": {
+        "NAME": "必要",
+        "DESCRIPTION": "保持网站正常运行并受到保护，并记住您的语言、Cookie 选择以及是否暂停了动画。无法关闭。"
+      },
+      "STATUS": {
+        "NAME": "服务状态通知",
+        "DESCRIPTION": "当 Filo 出现故障或计划维护时显示通知。"
+      },
+      "ANALYTICS": {
+        "NAME": "分析",
+        "DESCRIPTION": "统计访问量和网站的使用情况，以便我们改进网站。"
+      }
+    }
+  }
 }
