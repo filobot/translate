@@ -347,8 +347,7 @@
         "PLANS": "プラン",
         "ABOUT": "私たちについて",
         "BRAND": "ブランド",
-        "SUPPORT": "サポート",
-        "AUTO_MODERATION": "オートモデレーション"
+        "SUPPORT": "サポート"
     },
     "BUTTON_LABELS": {
         "DISCORD_SERVER": "Discord サーバー",
@@ -362,8 +361,6 @@
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "本文へスキップ",
-        "PAUSE_ANIMATIONS": "アニメーションを一時停止",
-        "RESUME_ANIMATIONS": "アニメーションを再開",
         "LANGUAGE": "言語",
         "MENU": "メニュー",
         "CLOSE_MENU": "メニューを閉じる",
@@ -1363,7 +1360,6 @@
                 "YOU": "お客様情報",
                 "MESSAGE": "メッセージ"
             },
-            "OPTIONAL": "（任意）",
             "NAME": {
                 "LABEL": "お名前",
                 "PLACEHOLDER": "何とお呼びすればよいですか",

@@ -314,348 +314,348 @@
     },
     "COOKIES_POLICY": {
         "HOW_TO_MANAGE_PREFENCES_AND_PROVIDE_OR_WITHDRAW_CONSENT": {
-            "FOURTH_PARAGRAPH": "It is also possible, via relevant browser or device features, to delete previously stored Trackers, including those used to remember the User's initial consent preferences.",
-            "FIFTH_PARAGRAPH": "Other Trackers in the browser's local memory may be cleared by deleting the browsing history.",
+            "FOURTH_PARAGRAPH": "Il est également possible, au moyen des fonctionnalités correspondantes du navigateur ou de l'appareil, de supprimer les Traceurs précédemment stockés, y compris ceux utilisés pour mémoriser les préférences de consentement initiales de l'Utilisateur.",
+            "FIFTH_PARAGRAPH": "D'autres Traceurs présents dans la mémoire locale du navigateur peuvent être effacés en supprimant l'historique de navigation.",
             "LOCATING_TRACKER_SETTINGS": {
-                "TITLE": "Locating Tracker Settings",
-                "FIRST_PARAGRAPH": "Users can, for example, find information about how to manage Cookies in the most commonly used browsers at the following addresses:",
-                "SECOND_PARAGRAPH": "Users may also manage certain categories of Trackers used on mobile apps by opting out through relevant device settings such as the device advertising settings for mobile devices, or tracking settings in general (Users may open the device settings and look for the relevant setting)."
+                "TITLE": "Localiser les Paramètres des Traceurs",
+                "FIRST_PARAGRAPH": "Les Utilisateurs peuvent, par exemple, trouver des informations sur la manière de gérer les Cookies dans les navigateurs les plus couramment utilisés aux adresses suivantes :",
+                "SECOND_PARAGRAPH": "Les Utilisateurs peuvent également gérer certaines catégories de Traceurs utilisés sur les applications mobiles en les refusant au moyen des paramètres correspondants de l'appareil, tels que les paramètres publicitaires de l'appareil pour les appareils mobiles, ou les paramètres de suivi en général (les Utilisateurs peuvent ouvrir les paramètres de l'appareil et rechercher le paramètre correspondant)."
             },
-            "TITLE": "How to manage preferences and provide or withdraw consent",
-            "FIRST_PARAGRAPH": "There are various ways to manage Tracker related preferences and to provide and withdraw consent, where relevant:",
-            "SECOND_PARAGRAPH": "Users can manage preferences related to Trackers from directly within their own device settings, for example, by preventing the use or storage of Trackers.",
-            "THIRD_PARAGRAPH": "Additionally, whenever the use of Trackers is based on consent, Users can provide or withdraw such consent by setting their preferences within the cookie notice or by updating such preferences accordingly via the relevant consent-preferences privacy widget, if available.",
-            "SIXTH_PARAGRAPH": "With regard to any third-party Trackers, Users can manage their preferences via the related opt-out link (where provided), by using the means indicated in the third party's privacy policy, or by contacting the third party.",
+            "TITLE": "Comment gérer les préférences et donner ou retirer son consentement",
+            "FIRST_PARAGRAPH": "Il existe différentes façons de gérer les préférences relatives aux Traceurs et de donner et retirer son consentement, le cas échéant :",
+            "SECOND_PARAGRAPH": "Les Utilisateurs peuvent gérer les préférences relatives aux Traceurs directement depuis les paramètres de leur propre appareil, par exemple en empêchant l'utilisation ou le stockage de Traceurs.",
+            "THIRD_PARAGRAPH": "En outre, chaque fois que l'utilisation de Traceurs est fondée sur le consentement, les Utilisateurs peuvent donner ou retirer ce consentement en définissant leurs préférences dans l'avis sur les cookies ou en mettant à jour ces préférences en conséquence au moyen du widget de confidentialité correspondant relatif aux préférences de consentement, s'il est disponible.",
+            "SIXTH_PARAGRAPH": "En ce qui concerne les Traceurs tiers, les Utilisateurs peuvent gérer leurs préférences au moyen du lien de refus correspondant (lorsqu'il est fourni), en utilisant les moyens indiqués dans la politique de confidentialité du tiers ou en contactant le tiers.",
             "CONSEQUENCES_OF_DENYING_THE_USE_OF_TRACKERS": {
-                "TITLE": "Consequences of denying the use of Trackers",
-                "FIRST_PARAGRAPH": "Users are free to decide whether or not to allow the use of Trackers. However, please note that Trackers help this Website to provide a better experience and advanced functionalities to Users (in line with the purposes outlined in this document). Therefore, if the User chooses to block the use of Trackers, the Owner may be unable to provide related features."
+                "TITLE": "Conséquences du refus de l'utilisation des Traceurs",
+                "FIRST_PARAGRAPH": "Les Utilisateurs sont libres de décider d'autoriser ou non l'utilisation de Traceurs. Toutefois, veuillez noter que les Traceurs aident ce Site Web à offrir une meilleure expérience et des fonctionnalités avancées aux Utilisateurs (conformément aux finalités décrites dans ce document). Par conséquent, si l'Utilisateur choisit de bloquer l'utilisation de Traceurs, le Propriétaire peut ne pas être en mesure de fournir les fonctionnalités associées."
             }
         },
         "DEFINITIONS_AND_LEGAL_REFERENCES": {
             "USER": {
-                "TITLE": "User",
-                "FIRST_PARAGRAPH": "The individual using this Website who, unless otherwise specified, coincides with the Data Subject."
+                "TITLE": "Utilisateur",
+                "FIRST_PARAGRAPH": "La personne utilisant ce Site Web qui, sauf indication contraire, coïncide avec la Personne Concernée."
             },
             "DATA_SUBJECT": {
-                "TITLE": "Data Subject",
-                "FIRST_PARAGRAPH": "The natural person to whom the Personal Data refers."
+                "TITLE": "Personne Concernée",
+                "FIRST_PARAGRAPH": "La personne physique à laquelle se rapportent les Données Personnelles."
             },
             "DATA_PROCESSOR": {
-                "TITLE": "Data Processor (or Data Supervisor)",
-                "FIRST_PARAGRAPH": "The natural or legal person, public authority, agency or other body which processes Personal Data on behalf of the Controller, as described in this cookies policy."
+                "TITLE": "Sous-traitant (ou Superviseur des Données)",
+                "FIRST_PARAGRAPH": "La personne physique ou morale, l'autorité publique, le service ou un autre organisme qui traite des Données Personnelles pour le compte du Responsable du Traitement, comme décrit dans cette politique des cookies."
             },
             "DATA_CONTROLLER": {
-                "TITLE": "Data Controller (or Owner)",
-                "FIRST_PARAGRAPH": "The natural or legal person, public authority, agency or other body which, alone or jointly with others, determines the purposes and means of the processing of Personal Data, including the security measures concerning the operation and use of this Website. The Data Controller, unless otherwise specified, is the Owner of this Website."
+                "TITLE": "Responsable du Traitement (ou Propriétaire)",
+                "FIRST_PARAGRAPH": "La personne physique ou morale, l'autorité publique, le service ou un autre organisme qui, seul ou conjointement avec d'autres, détermine les finalités et les moyens du traitement des Données Personnelles, y compris les mesures de sécurité concernant le fonctionnement et l'utilisation de ce Site Web. Le Responsable du Traitement, sauf indication contraire, est le Propriétaire de ce Site Web."
             },
             "THIS_WEBSITE": {
-                "TITLE": "This Website (or this Application)",
-                "FIRST_PARAGRAPH": "The means by which the Personal Data of the User is collected and processed."
+                "TITLE": "Ce Site Web (ou cette Application)",
+                "FIRST_PARAGRAPH": "Le moyen par lequel les Données Personnelles de l'Utilisateur sont collectées et traitées."
             },
             "SERVICE": {
                 "TITLE": "Service",
-                "FIRST_PARAGRAPH": "The service provided by this Website as described in the relative terms (if available) and on this site/application."
+                "FIRST_PARAGRAPH": "Le service fourni par ce Site Web tel que décrit dans les conditions correspondantes (si elles sont disponibles) et sur ce site/cette application."
             },
             "EUROPEAN_UNION": {
-                "FIRST_PARAGRAPH": "Unless otherwise specified, all references made within this document to the European Union include all current member states to the European Union and the European Economic Area.",
-                "TITLE": "European Union (or EU)"
+                "FIRST_PARAGRAPH": "Sauf indication contraire, toutes les références faites dans ce document à l'Union européenne incluent tous les États membres actuels de l'Union européenne et de l'Espace économique européen.",
+                "TITLE": "Union européenne (ou UE)"
             },
             "COOKIES": {
-                "FIRST_PARAGRAPH": "Cookies are Trackers consisting of small sets of data stored in the User's browser.",
+                "FIRST_PARAGRAPH": "Les Cookies sont des Traceurs constitués de petits ensembles de données stockés dans le navigateur de l'Utilisateur.",
                 "TITLE": "Cookies"
             },
-            "TITLE": "Definitions and legal references",
+            "TITLE": "Définitions et références juridiques",
             "PERSONAL_DATA": {
-                "TITLE": "Personal Data (or Data)",
-                "FIRST_PARAGRAPH": "Any information that directly, indirectly, or in connection with other information — including a personal identification number — allows for the identification or identifiability of a natural person."
+                "TITLE": "Données Personnelles (ou Données)",
+                "FIRST_PARAGRAPH": "Toute information qui, directement, indirectement ou en relation avec d'autres informations — y compris un numéro d'identification personnel —, permet d'identifier une personne physique ou de la rendre identifiable."
             },
             "USAGE_DATA": {
-                "TITLE": "Usage Data",
-                "FIRST_PARAGRAPH": "Information collected automatically through this Website (or third-party services employed in this Website), which can include: the IP addresses or domain names of the computers utilized by the Users who use this Website, the URI addresses (Uniform Resource Identifier), the time of the request, the method utilized to submit the request to the server, the size of the file received in response, the numerical code indicating the status of the server's answer (successful outcome, error, etc.), the country of origin, the features of the browser and the operating system utilized by the User, the various time details per visit (e.g., the time spent on each page within the Application) and the details about the path followed within the Application with special reference to the sequence of pages visited, and other parameters about the device operating system and/or the User's IT environment."
+                "TITLE": "Données d'Utilisation",
+                "FIRST_PARAGRAPH": "Informations collectées automatiquement par l'intermédiaire de ce Site Web (ou de services tiers employés dans ce Site Web), qui peuvent inclure : les adresses IP ou les noms de domaine des ordinateurs utilisés par les Utilisateurs qui utilisent ce Site Web, les adresses URI (Uniform Resource Identifier), l'heure de la requête, la méthode utilisée pour soumettre la requête au serveur, la taille du fichier reçu en réponse, le code numérique indiquant l'état de la réponse du serveur (résultat positif, erreur, etc.), le pays d'origine, les caractéristiques du navigateur et du système d'exploitation utilisés par l'Utilisateur, les différents détails temporels par visite (par exemple, le temps passé sur chaque page dans l'Application) et les détails relatifs au parcours suivi dans l'Application, en particulier la séquence des pages visitées, ainsi que d'autres paramètres relatifs au système d'exploitation de l'appareil et/ou à l'environnement informatique de l'Utilisateur."
             },
             "TRACKER": {
-                "TITLE": "Tracker",
-                "FIRST_PARAGRAPH": "Tracker indicates any technology - e.g Cookies, unique identifiers, web beacons, embedded scripts, e-tags and fingerprinting - that enables the tracking of Users, for example by accessing or storing information on the User's device."
+                "TITLE": "Traceur",
+                "FIRST_PARAGRAPH": "Le terme Traceur désigne toute technologie - par exemple les Cookies, les identifiants uniques, les balises Web, les scripts intégrés, les e-tags et la prise d'empreinte numérique - qui permet le suivi des Utilisateurs, par exemple en accédant à des informations sur l'appareil de l'Utilisateur ou en y stockant des informations."
             },
             "LEGAL_INFORMATION": {
-                "TITLE": "Legal information",
-                "FIRST_PARAGRAPH": "This cookies policy relates solely to this Website, if not stated otherwise within this document."
+                "TITLE": "Informations juridiques",
+                "FIRST_PARAGRAPH": "Cette politique des cookies concerne uniquement ce Site Web, sauf indication contraire dans ce document."
             }
         },
-        "TITLE": "Cookies Policy",
-        "DESCRIPTION": "This page informs you of our policies regarding the collection, use and disclosure of Personal Information we receive from users of the Website.",
-        "EFFECTIVE": "Effective",
-        "LAST_UPDATED": "Last Updated",
-        "DATE": "{{month}}/{{day}}/{{year}}",
+        "TITLE": "Politique des Cookies",
+        "DESCRIPTION": "Cette page vous informe de nos politiques concernant la collecte, l'utilisation et la divulgation des Informations Personnelles que nous recevons des utilisateurs du Site Web.",
+        "EFFECTIVE": "Entrée en vigueur",
+        "LAST_UPDATED": "Dernière mise à jour",
+        "DATE": "{{day}}/{{month}}/{{year}}",
         "BEFORE": {
-            "FIRST_PARAGRAPH": "This document informs Users about the technologies that help this Website to achieve the purposes described below. Such technologies allow the Owner to access and store information (for example by using a Cookie) or use resources (for example by running a script) on a User's device as they interact with this Website.",
-            "SECOND_PARAGRAPH": "For simplicity, all such technologies are defined as \"Trackers\" within this document – unless there is a reason to differentiate.",
-            "THIRD_PARAGRAPH": "For example, while Cookies can be used on both web and mobile browsers, it would be inaccurate to talk about Cookies in the context of mobile apps as they are a browser-based Tracker. For this reason, within this document, the term Cookies is only used where it is specifically meant to indicate that particular type of Tracker.",
-            "FOURTH_PARAGRAPH": "Some of the purposes for which Trackers are used may also require the User's consent. Whenever consent is given, it can be freely withdrawn at any time following the instructions provided in this document.",
-            "FIFTH_PARAGRAPH": "This Website only uses Trackers that enable services provided by a third-party (so-called \"third-party\" Trackers). Unless otherwise specified within this document, third-party providers may access their Trackers.",
-            "SIXTH_PARAGRAPH": "The validity and expiration periods of third-party Cookies and other similar Trackers may vary depending on the lifetime set by the relevant provider.",
-            "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner."
+            "FIRST_PARAGRAPH": "Ce document informe les Utilisateurs sur les technologies qui aident ce Site Web à atteindre les finalités décrites ci-dessous. Ces technologies permettent au Propriétaire d'accéder à des informations et d'en stocker (par exemple au moyen d'un Cookie) ou d'utiliser des ressources (par exemple en exécutant un script) sur l'appareil d'un Utilisateur lorsque celui-ci interagit avec ce Site Web.",
+            "SECOND_PARAGRAPH": "Par souci de simplicité, toutes ces technologies sont définies comme des « Traceurs » dans ce document – sauf s'il y a une raison de les différencier.",
+            "THIRD_PARAGRAPH": "Par exemple, bien que les Cookies puissent être utilisés sur les navigateurs Web comme sur les navigateurs mobiles, il serait inexact de parler de Cookies dans le contexte des applications mobiles, car il s'agit d'un Traceur basé sur le navigateur. Pour cette raison, dans ce document, le terme Cookies n'est utilisé que lorsqu'il vise spécifiquement à désigner ce type particulier de Traceur.",
+            "FOURTH_PARAGRAPH": "Certaines des finalités pour lesquelles les Traceurs sont utilisés peuvent également nécessiter le consentement de l'Utilisateur. Chaque fois que le consentement est donné, il peut être librement retiré à tout moment en suivant les instructions fournies dans ce document.",
+            "FIFTH_PARAGRAPH": "Ce Site Web utilise uniquement des Traceurs qui rendent possibles des services fournis par un tiers (dits Traceurs « tiers »). Sauf indication contraire dans ce document, les prestataires tiers peuvent accéder à leurs Traceurs.",
+            "SIXTH_PARAGRAPH": "Les périodes de validité et d'expiration des Cookies tiers et autres Traceurs similaires peuvent varier en fonction de la durée de vie définie par le prestataire concerné.",
+            "SEVENTH_PARAGRAPH": "En plus de ce qui est indiqué dans les descriptions de chacune des catégories ci-dessous, les Utilisateurs peuvent trouver des informations plus précises et actualisées concernant la durée de vie, ainsi que toute autre information pertinente — telle que la présence d'autres Traceurs —, dans les politiques de confidentialité des prestataires tiers respectifs, accessibles par les liens fournis, ou en contactant le Propriétaire."
         },
-        "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner.",
+        "SEVENTH_PARAGRAPH": "En plus de ce qui est indiqué dans les descriptions de chacune des catégories ci-dessous, les Utilisateurs peuvent trouver des informations plus précises et actualisées concernant la durée de vie, ainsi que toute autre information pertinente — telle que la présence d'autres Traceurs —, dans les politiques de confidentialité des prestataires tiers respectifs, accessibles par les liens fournis, ou en contactant le Propriétaire.",
         "ACTIVITIES_STRICTLY_NECESSARY": {
-            "TITLE": "Activities strictly necessary for the operation of this Website and delivery of the Service",
-            "FIRST_PARAGRAPH": "This Website uses so-called \"technical\" Cookies and other similar Trackers to carry out activities that are strictly necessary for the operation or delivery of the Service."
+            "TITLE": "Activités strictement nécessaires au fonctionnement de ce Site Web et à la fourniture du Service",
+            "FIRST_PARAGRAPH": "Ce Site Web utilise des Cookies dits « techniques » et d'autres Traceurs similaires pour mener des activités strictement nécessaires au fonctionnement ou à la fourniture du Service."
         },
         "THIRD_PARTY_TRACKER": {
-            "TITLE": "Third-party Tracker",
-            "FIRST_PARAGRAPH": "This Website uses Trackers managed directly by the Owner (so-called \"first-party\" Trackers) and Trackers that enable services provided by a third-party (so-called \"third-party\" Trackers). Unless otherwise specified within this document, third-party providers may access their Trackers.",
+            "TITLE": "Traceur tiers",
+            "FIRST_PARAGRAPH": "Ce Site Web utilise des Traceurs gérés directement par le Propriétaire (dits Traceurs « internes ») et des Traceurs qui rendent possibles des services fournis par un tiers (dits Traceurs « tiers »). Sauf indication contraire dans ce document, les prestataires tiers peuvent accéder à leurs Traceurs.",
             "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
-                "TITLE": "Traffic optimization and distribution",
-                "FIRST_PARAGRAPH": "This type of service allows this Website to distribute their content using servers located across different countries and to optimize their performance.",
-                "SECOND_PARAGRAPH": "Which Personal Data are processed depends on the characteristics and the way these services are implemented. Their function is to filter communications between this Website and the User's browser.",
-                "THIRD_PARAGRAPH": "Considering the widespread distribution of this system, it is difficult to determine the locations to which the contents that may contain Personal Information of the User are transferred.",
+                "TITLE": "Optimisation et distribution du trafic",
+                "FIRST_PARAGRAPH": "Ce type de service permet à ce Site Web de distribuer son contenu à l'aide de serveurs situés dans différents pays et d'optimiser ses performances.",
+                "SECOND_PARAGRAPH": "Les Données Personnelles traitées dépendent des caractéristiques de ces services et de la manière dont ils sont mis en œuvre. Leur fonction est de filtrer les communications entre ce Site Web et le navigateur de l'Utilisateur.",
+                "THIRD_PARAGRAPH": "Compte tenu de la large distribution de ce système, il est difficile de déterminer les lieux vers lesquels sont transférés les contenus susceptibles de contenir des Informations Personnelles de l'Utilisateur.",
                 "CLOUDFLARE": {
                     "TITLE": "Cloudflare (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Cloudflare is a traffic optimization and distribution service provided by Cloudflare Inc.<br>The way Cloudflare is integrated means that it filters all the traffic through this Website, i.e., communication between this Website and the User's browser, while also allowing analytical data from this Website to be collected.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies; various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Cloudflare est un service d'optimisation et de distribution du trafic fourni par Cloudflare Inc.<br>La manière dont Cloudflare est intégré implique qu'il filtre tout le trafic passant par ce Site Web, c'est-à-dire la communication entre ce Site Web et le navigateur de l'Utilisateur, tout en permettant également la collecte de données analytiques provenant de ce Site Web.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies ; divers types de Données, comme indiqué dans la politique de confidentialité du service.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 }
             },
             "CHAT_SUPPORT": {
-                "TITLE": "Chat support",
-                "FIRST_PARAGRAPH": "This type of service allows Users to interact with third-party live chat platforms directly from the pages of this Website, for contacting and being contacted by this Website support service.",
+                "TITLE": "Assistance par chat",
+                "FIRST_PARAGRAPH": "Ce type de service permet aux Utilisateurs d'interagir, directement depuis les pages de ce Site Web, avec des plateformes tierces de chat en direct, afin de contacter le service d'assistance de ce Site Web et d'être contactés par celui-ci.",
                 "CHATWOOT": {
                     "TITLE": "Chatwoot (Chatwoot Inc.)",
-                    "FIRST_PARAGRAPH": "Chatwoot is a chat support service provided by Chatwoot Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies; Data communicated while using the service; Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Chatwoot est un service d'assistance par chat fourni par Chatwoot Inc.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies ; Données communiquées lors de l'utilisation du service ; Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 }
             }
         },
         "OTHER_ACTIVITIES_INVOLVING_THE_USE_OF_TRACKERS": {
-            "TITLE": "Other activities involving the use of Trackers",
-            "FIRST_PARAGRAPH": "This Website uses Trackers to provide a personalized user experience by improving the quality of preference management options, and by enabling interaction with external networks and platforms.",
+            "TITLE": "Autres activités impliquant l'utilisation de Traceurs",
+            "FIRST_PARAGRAPH": "Ce Site Web utilise des Traceurs pour offrir une expérience utilisateur personnalisée en améliorant la qualité des options de gestion des préférences et en permettant l'interaction avec des réseaux et des plateformes externes.",
             "MEASUREMENT": {
-                "TITLE": "Measurement",
-                "FIRST_PARAGRAPH": "This Website uses Trackers to measure traffic and analyze User behavior with the goal of improving the Service."
+                "TITLE": "Mesure",
+                "FIRST_PARAGRAPH": "Ce Site Web utilise des Traceurs pour mesurer le trafic et analyser le comportement des Utilisateurs dans le but d'améliorer le Service."
             }
         },
         "ANALYTICS": {
-            "TITLE": "Analytics",
-            "FIRST_PARAGRAPH": "The services contained in this section enable the Owner to monitor and analyze web traffic and can be used to keep track of User behavior.",
+            "TITLE": "Mesure d'audience",
+            "FIRST_PARAGRAPH": "Les services contenus dans cette section permettent au Propriétaire de surveiller et d'analyser le trafic Web et peuvent être utilisés pour suivre le comportement des Utilisateurs.",
             "GOOGLE_ANALYTICS": {
                 "TITLE": "Google Analytics (Google Inc.)",
                 "FIRST_PARAGRAPH": "Google Analytics est un service d'analyse du Web fourni par Google Inc. (\"Google\"). Google utilise les données collectées pour suivre et examiner l'utilisation de ce site Web, pour préparer des rapports sur ses activités et les partager avec d'autres services Google.",
                 "SECOND_PARAGRAPH": "Google peut utiliser les données collectées pour contextualiser et personnaliser les annonces de son propre réseau publicitaire.",
-                "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies; Usage Data.",
-                "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies ; Données d'Utilisation.",
+                "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Refuser</a></strong>."
             }
         },
         "OWNER_AND_DATA_CONTROLLER": {
-            "TITLE": "Owner and Data Controller",
-            "FIRST_PARAGRAPH": "Email for communications regarding Data Protection: <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>",
-            "SECOND_PARAGRAPH": "Since the use of third-party Trackers through this Website cannot be fully controlled by the Owner, any specific references to third-party Trackers are to be considered indicative. In order to obtain complete information, Users are kindly requested to consult the privacy policies of the respective third-party services listed in this document.",
-            "THIRD_PARAGRAPH": "Given the objective complexity surrounding tracking technologies, Users are encouraged to contact the Owner should they wish to receive any further information on the use of such technologies by this Website."
+            "TITLE": "Propriétaire et Responsable du Traitement",
+            "FIRST_PARAGRAPH": "E-mail pour les communications concernant la protection des données : <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>",
+            "SECOND_PARAGRAPH": "L'utilisation de Traceurs tiers par l'intermédiaire de ce Site Web ne pouvant être entièrement contrôlée par le Propriétaire, toute référence spécifique à des Traceurs tiers doit être considérée comme indicative. Afin d'obtenir des informations complètes, les Utilisateurs sont priés de bien vouloir consulter les politiques de confidentialité des services tiers respectifs énumérés dans ce document.",
+            "THIRD_PARAGRAPH": "Compte tenu de la complexité objective entourant les technologies de suivi, les Utilisateurs sont encouragés à contacter le Propriétaire s'ils souhaitent recevoir des informations supplémentaires sur l'utilisation de ces technologies par ce Site Web."
         }
     },
     "TERMS_OF_SERVICE": {
-        "EFFECTIVE": "Effective",
+        "EFFECTIVE": "Entrée en vigueur",
         "FEEDBACKS": {
-            "TITLE": "Feedbacks",
-            "FIRST_PARAGRAPH": "We appreciate your feedback, ideas, suggestions (\"Feedback\"). If you decide to send us Feedback, you declare and guarantee that:",
+            "TITLE": "Commentaires",
+            "FIRST_PARAGRAPH": "Nous apprécions vos commentaires, idées et suggestions (« Commentaires »). Si vous décidez de nous envoyer des Commentaires, vous déclarez et garantissez que :",
             "LIST": {
-                "FIRST_ELEMENT": "You have the right to share the Feedback.",
-                "SECOND_ELEMENT": "The Feedback don't infringe the intellectual property rights of any third party.",
-                "THIRD_ELEMENT": "The Feedback don't contain confidential or proprietary information of any third party.",
-                "FOURTH_ELEMENT": "Your views won't be used for the purpose of advertising or promoting a product or service, or for any other commercial purpose.",
-                "FIFTH_ELEMENT": "We aren't obligated to review, consider, or implement your Feedback, but we may use your Feedback for any purpose without compensation to you."
+                "FIRST_ELEMENT": "Vous avez le droit de partager les Commentaires.",
+                "SECOND_ELEMENT": "Les Commentaires ne portent pas atteinte aux droits de propriété intellectuelle d'un tiers.",
+                "THIRD_ELEMENT": "Les Commentaires ne contiennent pas d'informations confidentielles ou exclusives appartenant à un tiers.",
+                "FOURTH_ELEMENT": "Vos opinions ne seront pas utilisées à des fins de publicité ou de promotion d'un produit ou d'un service, ni à aucune autre fin commerciale.",
+                "FIFTH_ELEMENT": "Nous ne sommes pas tenus d'examiner, de prendre en considération ou de mettre en œuvre vos Commentaires, mais nous pouvons utiliser vos Commentaires à toute fin sans compensation pour vous."
             },
-            "SECOND_PARAGRAPH": "We reserve the right to remove any Feedback that we consider to be inappropriate or offensive. We aren't responsible for the information you choose to share with us as part of your Feedback or for any loss or damage you may suffer as a result of sharing such Feedback."
+            "SECOND_PARAGRAPH": "Nous nous réservons le droit de supprimer tout Commentaire que nous considérons comme inapproprié ou offensant. Nous ne sommes pas responsables des informations que vous choisissez de partager avec nous dans le cadre de vos Commentaires, ni de toute perte ou de tout dommage que vous pourriez subir du fait du partage de ces Commentaires."
         },
         "CONFIDENTIAL_INFORMATION": {
             "LIST": {
-                "FIRST_ELEMENT": "Any software, technology, programming, specifications, materials, guidelines and documentation relating to the Service.",
-                "SECOND_ELEMENT": "Statistics relating to the performance of the Service.",
-                "THIRD_ELEMENT": "The existence of, and information about, beta features in a Service.",
-                "FOURTH_ELEMENT": "Any other information made available by Filo that is marked confidential or would normally be considered confidential under the circumstances in which it is presented."
+                "FIRST_ELEMENT": "Tout logiciel, toute technologie, toute programmation, toute spécification, tout élément, toute directive et toute documentation relatifs au Service.",
+                "SECOND_ELEMENT": "Les statistiques relatives aux performances du Service.",
+                "THIRD_ELEMENT": "L'existence de fonctionnalités bêta dans un Service et les informations les concernant.",
+                "FOURTH_ELEMENT": "Toute autre information mise à disposition par Filo qui est marquée comme confidentielle ou qui serait normalement considérée comme confidentielle dans les circonstances dans lesquelles elle est présentée."
             },
-            "SECOND_PARAGRAPH": "Confidential information doesn't include information that you already knew prior to your use of the Service, that becomes public through no fault of yours, that was independently developed by you, or that was lawfully given to you by a third party. Notwithstanding the foregoing, you may accurately disclose the amount of Filo's gross payments resulting from your use of the Service.",
-            "TITLE": "Confidential Information",
-            "FIRST_PARAGRAPH": "You agree that you won't disclose Filo's confidential information without our prior written consent. \"Confidential information\" includes, but isn't limited to, the following:"
+            "SECOND_PARAGRAPH": "Les informations confidentielles ne comprennent pas les informations que vous connaissiez déjà avant votre utilisation du Service, qui deviennent publiques sans faute de votre part, qui ont été développées de manière indépendante par vous ou qui vous ont été licitement communiquées par un tiers. Nonobstant ce qui précède, vous pouvez divulguer avec exactitude le montant des paiements bruts de Filo résultant de votre utilisation du Service.",
+            "TITLE": "Informations Confidentielles",
+            "FIRST_PARAGRAPH": "Vous acceptez de ne pas divulguer les informations confidentielles de Filo sans notre consentement écrit préalable. Les « informations confidentielles » comprennent, mais sans s'y limiter, les éléments suivants :"
         },
         "COPYRIGHT": {
-            "TITLE": "Copyright",
-            "FIRST_PARAGRAPH": "We generally accept requests to remove content from our service by sending an email to <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>. The use, distribution, sale, publication of any content of our service isn't allowed. There are exceptions. We appreciate that you don't use our content to supplement, create or distribute yours. All intellectual property rights are reserved."
+            "TITLE": "Droit d'auteur",
+            "FIRST_PARAGRAPH": "Nous acceptons généralement les demandes de retrait de contenu de notre service envoyées par e-mail à <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>. L'utilisation, la distribution, la vente ou la publication de tout contenu de notre service n'est pas autorisée. Il existe des exceptions. Nous apprécions que vous n'utilisiez pas notre contenu pour compléter, créer ou distribuer le vôtre. Tous les droits de propriété intellectuelle sont réservés."
         },
         "PRIVACY_POLICY": {
-            "TITLE": "Privacy Policy",
-            "FIRST_PARAGRAPH": "Please refer to our <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> for information on how we collect, use and disclose information from our users."
+            "TITLE": "Politique de Confidentialité",
+            "FIRST_PARAGRAPH": "Veuillez vous référer à notre <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong> pour obtenir des informations sur la manière dont nous collectons, utilisons et divulguons les informations de nos utilisateurs."
         },
         "EXPERIMENTAL_FEATURES": {
-            "TITLE": "Experimental Features or Beta Services",
-            "SECOND_PARAGRAPH": "We may also terminate, suspend, or modify any Beta Features at any time without prior notice to you. We may also decide not to make a Beta Feature generally available. We may add or remove Beta Features from the Service at any time in our sole discretion. If you decide to use any Beta Features, you do so at your sole risk.",
-            "FIRST_PARAGRAPH": "We may offer you access to features or services that are considered experimental or in a beta state (\"Beta Features\"). Beta Features may have reduced or different security, privacy, accessibility, availability and reliability standards, and may not operate correctly or in the way that a generally available feature or service would operate. Our inclusion of Beta Features shouldn't be construed as an endorsement, guarantee, warranty, or recommendation of them by us or any third party. All Beta Features are provided \"as is\" and at your own risk, and you agree that we have no liability arising from your use of or access to any Beta Features."
+            "TITLE": "Fonctionnalités Expérimentales ou Services Bêta",
+            "SECOND_PARAGRAPH": "Nous pouvons également mettre fin à toute Fonctionnalité Bêta, la suspendre ou la modifier à tout moment et sans préavis. Nous pouvons également décider de ne pas rendre une Fonctionnalité Bêta disponible pour tous. Nous pouvons ajouter des Fonctionnalités Bêta au Service ou en retirer à tout moment, à notre seule discrétion. Si vous décidez d'utiliser des Fonctionnalités Bêta, vous le faites à vos seuls risques.",
+            "FIRST_PARAGRAPH": "Nous pouvons vous proposer un accès à des fonctionnalités ou à des services considérés comme expérimentaux ou en version bêta (« Fonctionnalités Bêta »). Les Fonctionnalités Bêta peuvent présenter des normes réduites ou différentes en matière de sécurité, de confidentialité, d'accessibilité, de disponibilité et de fiabilité, et peuvent ne pas fonctionner correctement ou de la manière dont fonctionnerait une fonctionnalité ou un service disponible pour tous. Le fait que nous incluions des Fonctionnalités Bêta ne devrait pas être interprété comme une approbation, une assurance, une garantie ou une recommandation de celles-ci de notre part ou de la part d'un tiers. Toutes les Fonctionnalités Bêta sont fournies « en l'état » et à vos propres risques, et vous acceptez que nous n'ayons aucune responsabilité découlant de votre utilisation de toute Fonctionnalité Bêta ou de votre accès à celle-ci."
         },
-        "TITLE": "Terms of Service",
-        "DESCRIPTION": "These Terms govern your access to and use of Filo and the services, and any information, text, graphics, or other materials uploaded, downloaded or appearing on the services (collectively referred to as \"Content\"). Your access to and use of the services are conditioned on your acceptance of and compliance with these Terms. By accessing or using the services you agree to be bound by these Terms.",
-        "LAST_UPDATED": "Last Updated",
-        "DATE": "{{month}}/{{day}}/{{year}}",
+        "TITLE": "Conditions d'Utilisation",
+        "DESCRIPTION": "Ces Conditions régissent votre accès à Filo et aux services et votre utilisation de ceux-ci, ainsi que toute information, tout texte, tout graphique ou tout autre élément téléversé, téléchargé ou apparaissant sur les services (collectivement dénommés « Contenu »). Votre accès aux services et votre utilisation de ceux-ci sont subordonnés à votre acceptation et à votre respect de ces Conditions. En accédant aux services ou en les utilisant, vous acceptez d'être lié par ces Conditions.",
+        "LAST_UPDATED": "Dernière mise à jour",
+        "DATE": "{{day}}/{{month}}/{{year}}",
         "INTRODUCTION": {
             "TITLE": "Introduction",
-            "FIRST_PARAGRAPH": "These Terms of Service (\"Terms\"), are a legal agreement between Filobot (\"Us\", \"We\" or \"Our\") and you (\"You\", \"Your\", the \"User\", or the \"End User\"). By using or interacting with Filo (the \"Bot\") or the website located at <strong>{{url}}</strong> (the \"Site\") or any of its aliases, which are collectively referred to as the \"Service\", you agree:",
+            "FIRST_PARAGRAPH": "Ces Conditions d'Utilisation (« Conditions ») constituent un contrat juridique entre Filobot (« Nous », « Notre » ou « Nos ») et vous (« Vous », « Votre », l'« Utilisateur » ou l'« Utilisateur Final »). En utilisant Filo (le « Bot ») ou le site Web situé à l'adresse <strong>{{url}}</strong> (le « Site ») ou l'un de ses alias, collectivement dénommés le « Service », ou en interagissant avec eux, vous convenez :",
             "LIST": {
-                "FIRST_ELEMENT": "That you are 13 years of age or older.",
-                "SECOND_ELEMENT": "If you are the age of majority in your jurisdiction or over, that you have read, understood, and accept to be bound by the Terms.",
-                "THIRD_ELEMENT": "If you are between 13 and the age of majority in your jurisdiction, that your legal guardian has reviewed and agrees to these Terms."
+                "FIRST_ELEMENT": "Que vous avez 13 ans ou plus.",
+                "SECOND_ELEMENT": "Si vous avez atteint ou dépassé l'âge de la majorité dans votre juridiction, que vous avez lu et compris les Conditions et que vous acceptez d'être lié par celles-ci.",
+                "THIRD_ELEMENT": "Si vous avez entre 13 ans et l'âge de la majorité dans votre juridiction, que votre représentant légal a examiné ces Conditions et les accepte."
             },
-            "SECOND_PARAGRAPH": "We reserve the right, at our sole discretion, to modify or revise these Terms at any time, and you agree to be bound by such modifications or revisions. Any such change or modification will be effective immediately, and your continued use of the Service will constite your acceptance of, and agreement to, such changes or modifications. If you object to any change or modification, your sole recourse shall be to cease using the Service.",
-            "THIRD_PARAGRAPH": "We integrate with various platforms (\"platforms\") to provide you with our services. Neither platform endorses Filo, nor does Filo endorse these platforms. Discord isn't affiliated with Filo."
+            "SECOND_PARAGRAPH": "Nous nous réservons le droit, à notre seule discrétion, de modifier ou de réviser ces Conditions à tout moment, et vous acceptez d'être lié par ces modifications ou révisions. Tout changement ou toute modification de ce type prendra effet immédiatement, et votre utilisation continue du Service constituera votre acceptation de ces changements ou modifications et votre accord à leur égard. Si vous vous opposez à un changement ou à une modification, votre seul recours sera de cesser d'utiliser le Service.",
+            "THIRD_PARAGRAPH": "Nous nous intégrons à diverses plateformes (« plateformes ») pour vous fournir nos services. Aucune plateforme n'approuve Filo, et Filo n'approuve pas non plus ces plateformes. Discord n'est pas affilié à Filo."
         },
         "RIGHTS_TO_USE_THE_SERVICE": {
-            "TITLE": "Rights to use the Service",
-            "FIRST_PARAGRAPH": "We grant limited, non-exclusive and irrevocable right to use the Service. We can revoke your access to this service if:",
+            "TITLE": "Droits d'utilisation du Service",
+            "FIRST_PARAGRAPH": "Nous accordons un droit limité, non exclusif et irrévocable d'utiliser le Service. Nous pouvons révoquer votre accès à ce service si :",
             "LIST": {
-                "FIRST_ELEMENT": "You are under 13 years old.",
-                "SECOND_ELEMENT": "You engage in illegal, fraudulent, or otherwise harmful activities to a person or entity.",
-                "THIRD_ELEMENT": "You defame, slander, mock, harass, threaten, intimidate, or abuse the rights of a person or entity.",
-                "FOURTH_ELEMENT": "You infringe Filo's intellectual property or services related to Filo; you have a Discord community in which there are subjects that violate Filo's intellectual property or services related to Filo. We don't grant the right to use Filo's resources. There are exceptions.",
-                "FIFTH_ELEMENT": "You participate in the (intentional) interruption of the work of the Filo's staff; you use the Service to interrupt the work of Filo's staff; you use social networks to interrupt the work of Filo's staff.",
-                "SIXTH_ELEMENT": "You develop and distribute copyrighted material.",
-                "SEVENTH_ELEMENT": "You exploit, argue, announce a critical service error; you don't inform Filo's staff of a critical error (and perform the actions mentioned above); you refuse to give Filo's staff details about the critical error found.",
-                "EIGHTH_ELEMENT": "You participate in paid (or unpaid) boost activities; you own a community on which boost activities are performed.",
-                "NINTH_ELEMENT": "You compromise the security, integrity, functionality of the Service.",
-                "TENTH_ELEMENT": "You make inappropriate use of the Service, sent advertising to an external service (or yourself).",
-                "ELEVENTH_ELEMENT": "You try to evade a suspension; you use the Service despite being suspended.",
-                "TWELFTH_ELEMENT": "You use the support methods offered by Filo's staff in an erroneous and intentional manner."
+                "FIRST_ELEMENT": "Vous avez moins de 13 ans.",
+                "SECOND_ELEMENT": "Vous vous livrez à des activités illégales, frauduleuses ou autrement préjudiciables à une personne ou à une entité.",
+                "THIRD_ELEMENT": "Vous diffamez, calomniez, raillez, harcelez, menacez ou intimidez une personne ou une entité, ou portez atteinte à ses droits.",
+                "FOURTH_ELEMENT": "Vous portez atteinte à la propriété intellectuelle de Filo ou aux services liés à Filo ; vous avez une communauté Discord dans laquelle se trouvent des sujets qui portent atteinte à la propriété intellectuelle de Filo ou aux services liés à Filo. Nous n'accordons pas le droit d'utiliser les ressources de Filo. Il existe des exceptions.",
+                "FIFTH_ELEMENT": "Vous participez à l'interruption (intentionnelle) du travail du personnel de Filo ; vous utilisez le Service pour interrompre le travail du personnel de Filo ; vous utilisez les réseaux sociaux pour interrompre le travail du personnel de Filo.",
+                "SIXTH_ELEMENT": "Vous développez et distribuez des éléments protégés par le droit d'auteur.",
+                "SEVENTH_ELEMENT": "Vous exploitez une erreur critique du service, en débattez ou l'annoncez ; vous n'informez pas le personnel de Filo d'une erreur critique (et effectuez les actions mentionnées ci-dessus) ; vous refusez de donner au personnel de Filo des détails sur l'erreur critique constatée.",
+                "EIGHTH_ELEMENT": "Vous participez à des activités de boost rémunérées (ou non rémunérées) ; vous êtes propriétaire d'une communauté dans laquelle des activités de boost sont réalisées.",
+                "NINTH_ELEMENT": "Vous compromettez la sécurité, l'intégrité ou la fonctionnalité du Service.",
+                "TENTH_ELEMENT": "Vous faites un usage inapproprié du Service ou envoyez de la publicité à un service externe (ou à vous-même).",
+                "ELEVENTH_ELEMENT": "Vous tentez de contourner une suspension ; vous utilisez le Service malgré votre suspension.",
+                "TWELFTH_ELEMENT": "Vous utilisez de manière erronée et intentionnelle les méthodes d'assistance proposées par le personnel de Filo."
             },
-            "SECOND_PARAGRAPH": "We reserve the right to modify or suspend, temporarily or permanently, the Service (or any part thereof) with or without notice. We reserve the right to reject the use of the services without notification for any reason, including, but not limited to, a possible violation of the conditions. If you violate these conditions, we reserve the right to issue a warning regarding the violation or immediately suspend your account that you have created through the Service offered by Discord. You agree that we have no obligation to inform you before suspending your account(s), but that you may do so."
+            "SECOND_PARAGRAPH": "Nous nous réservons le droit de modifier ou de suspendre, temporairement ou définitivement, le Service (ou toute partie de celui-ci), avec ou sans préavis. Nous nous réservons le droit de refuser l'utilisation des services sans notification pour quelque raison que ce soit, y compris, mais sans s'y limiter, une éventuelle violation des conditions. Si vous violez ces conditions, nous nous réservons le droit d'émettre un avertissement concernant la violation ou de suspendre immédiatement le compte que vous avez créé par l'intermédiaire du Service proposé par Discord. Vous acceptez que nous n'ayons aucune obligation de vous informer avant de suspendre votre ou vos comptes, mais que vous puissiez le faire."
         },
         "TERMS_OF_SALES": {
-            "TITLE": "Virtual currencies, virtual goods, and Terms of Sales",
-            "FIRST_PARAGRAPH": "The Service is free to use, but we may offer additional services for a fee. Please read the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Terms of Sales</a></strong> carefully before purchasing Virtual Currency or Virtual Goods (as defined below) from Filo."
+            "TITLE": "Monnaies virtuelles, biens virtuels et Conditions de Vente",
+            "FIRST_PARAGRAPH": "L'utilisation du Service est gratuite, mais nous pouvons proposer des services supplémentaires payants. Veuillez lire attentivement les <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Conditions de Vente</a></strong> avant d'acheter de la Monnaie Virtuelle ou des Biens Virtuels (tels que définis ci-dessous) auprès de Filo."
         },
         "THIRD_PARTY_SERVICES": {
-            "TITLE": "Third-party Services",
-            "FIRST_PARAGRAPH": "We use third-party services to help us provide the Service, but such use doesn't indicate that we endorse them or are responsible or liable for their actions. In addition, the Service may link to third-party websites to facilitate its provision of services to you. If you use these links, you will leave the Service. We aren't responsible for nor do we endorse these third-party websites or the organizations sponsoring such third-party websites or their products or services, whether or not we are affiliated with such third-party websites. You agree that we aren't responsible or liable for any loss or damage of any sort incurred as a result of any such dealings you may have on or through a third-party website or as a result of the presence of any third-party advertising on the Service."
+            "TITLE": "Services tiers",
+            "FIRST_PARAGRAPH": "Nous utilisons des services tiers pour nous aider à fournir le Service, mais cette utilisation n'indique pas que nous les approuvons ni que nous sommes responsables de leurs actions ou que celles-ci engagent notre responsabilité. En outre, le Service peut contenir des liens vers des sites Web tiers afin de faciliter la fourniture de ses services à votre égard. Si vous utilisez ces liens, vous quitterez le Service. Nous ne sommes pas responsables de ces sites Web tiers, des organisations qui parrainent ces sites Web tiers, ni de leurs produits ou services, et nous ne les approuvons pas non plus, que nous soyons ou non affiliés à ces sites Web tiers. Vous acceptez que nous ne soyons responsables d'aucune perte ni d'aucun dommage, de quelque nature que ce soit, résultant des relations que vous pourriez avoir sur un site Web tiers ou par son intermédiaire, ou résultant de la présence de toute publicité de tiers sur le Service, et que notre responsabilité ne soit pas engagée à ce titre."
         },
         "DISCLAIMER_OF_WARRANTY": {
-            "TITLE": "Disclaimer of Warranty",
-            "FIRST_PARAGRAPH": "The services and the materials of the Service are provided \"as is\" and \"as available\", without any warranties of any kind, either express or implied, including, but not limited, implied warranties, suitable and suitable for any kind. No infringement. Use of the Service is at your sole risk. Further, even though we try to provide a good user experience, we can't and don't represent or guarantee that the Service will always be safe and error-free or that the Service will always operate with no delays, interruptions or defects. The foregoing disclaimers will apply to the extent permitted by applicable law.",
-            "SECOND_PARAGRAPH": "We aren't responsible for outages of the Service."
+            "TITLE": "Exclusion de Garantie",
+            "FIRST_PARAGRAPH": "Les services et les éléments du Service sont fournis « en l'état » et « selon disponibilité », sans garantie d'aucune sorte, expresse ou implicite, y compris, mais sans s'y limiter, les garanties implicites, d'adéquation et d'adéquation de toute sorte. Absence de contrefaçon. L'utilisation du Service se fait à vos seuls risques. En outre, même si nous essayons d'offrir une bonne expérience utilisateur, nous ne pouvons pas déclarer ni garantir, et nous ne déclarons ni ne garantissons, que le Service sera toujours sûr et exempt d'erreurs ou que le Service fonctionnera toujours sans retards, interruptions ou défauts. Les exclusions qui précèdent s'appliqueront dans la mesure permise par la loi applicable.",
+            "SECOND_PARAGRAPH": "Nous ne sommes pas responsables des pannes du Service."
         },
         "LIMITATION_OF_LIABILITY": {
-            "TITLE": "Limitation of Liability",
-            "FIRST_PARAGRAPH": "You expressly acknowledge that we won't be responsible for user content, including without limitation its content, as well as for defamatory, offensive or illegal conduct of any third party and that the risk of damage or prejudice of the foregoing rests entirely with you."
+            "TITLE": "Limitation de Responsabilité",
+            "FIRST_PARAGRAPH": "Vous reconnaissez expressément que nous ne serons pas responsables du contenu des utilisateurs, y compris, sans s'y limiter, de son contenu, ni du comportement diffamatoire, offensant ou illégal de tout tiers, et que le risque de dommage ou de préjudice découlant de ce qui précède repose entièrement sur vous."
         },
         "INDEMNIFICATION": {
-            "TITLE": "Indemnification",
-            "FIRST_PARAGRAPH": "You agree to defend, indemnify and hold harmless Filobot and its subsidiaries, agents, licensors, managers, and other affiliated companies, and their employees, contractors, agents, officers and directors, from and against any and all claims, damages, obligations, losses, liabilities, costs or debt, and expenses (including but not limited to attorney's fees) arising from:",
+            "TITLE": "Indemnisation",
+            "FIRST_PARAGRAPH": "Vous acceptez de défendre, d'indemniser et de dégager de toute responsabilité Filobot et ses filiales, agents, concédants de licence, gestionnaires et autres sociétés affiliées, ainsi que leurs employés, prestataires, agents, dirigeants et administrateurs, à l'égard de l'ensemble des réclamations, dommages, obligations, pertes, responsabilités, coûts ou dettes, et dépenses (y compris, mais sans s'y limiter, les honoraires d'avocat) découlant de :",
             "LIST": {
-                "FIRST_ELEMENT": "Your use of and access to the Service, including any data or content transmitted or received by you.",
-                "SECOND_ELEMENT": "Your violation of any term of this Agreement, including without limitation your breach of any of the representations and warranties above.",
-                "THIRD_ELEMENT": "Your violation of any third-party right, including without limitation any right of privacy or intellectual property rights.",
-                "FOURTH_ELEMENT": "Your violation of any applicable law, rule or regulation.",
-                "FIFTH_ELEMENT": "Any claim or damages that arise as a result of any of your user content or any that is submitted via your account."
+                "FIRST_ELEMENT": "Votre utilisation du Service et votre accès à celui-ci, y compris toute donnée ou tout contenu transmis ou reçu par vous.",
+                "SECOND_ELEMENT": "Votre violation de toute clause de ce Contrat, y compris, sans s'y limiter, votre manquement à l'une des déclarations et garanties ci-dessus.",
+                "THIRD_ELEMENT": "Votre violation de tout droit d'un tiers, y compris, sans s'y limiter, tout droit à la vie privée ou tout droit de propriété intellectuelle.",
+                "FOURTH_ELEMENT": "Votre violation de toute loi, règle ou réglementation applicable.",
+                "FIFTH_ELEMENT": "Toute réclamation ou tout dommage résultant de l'un de vos contenus d'utilisateur ou de tout contenu soumis par l'intermédiaire de votre compte."
             },
-            "SECOND_PARAGRAPH": "This defense and indemnification obligation will survive this Agreement and your use of the Service."
+            "SECOND_PARAGRAPH": "Cette obligation de défense et d'indemnisation survivra à ce Contrat et à votre utilisation du Service."
         },
         "TERMINATION": {
-            "TITLE": "Termination",
-            "FIRST_PARAGRAPH": "We may terminate or suspend your access to the Service at any time, including in the event of your actual or suspected unauthorized use of the Service or non-compliance with these Terms. If you or Filobot terminate your use of the Service, we may delete any content or other materials relating to your use of the Service and we will have no liability to you or any third party for doing so."
+            "TITLE": "Résiliation",
+            "FIRST_PARAGRAPH": "Nous pouvons résilier ou suspendre votre accès au Service à tout moment, y compris en cas d'utilisation non autorisée, avérée ou soupçonnée, du Service de votre part ou de non-respect de ces Conditions. Si vous ou Filobot mettez fin à votre utilisation du Service, nous pouvons supprimer tout contenu ou tout autre élément lié à votre utilisation du Service et nous n'aurons aucune responsabilité envers vous ou envers un tiers pour l'avoir fait."
         },
         "CONTACT": {
             "TITLE": "Contact",
-            "FIRST_PARAGRAPH": "If you have any questions about these Terms, please contact us at <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>."
+            "FIRST_PARAGRAPH": "Si vous avez des questions concernant ces Conditions, veuillez nous contacter à l'adresse <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>."
         }
     },
     "TERMS_OF_SALES": {
-        "LAST_UPDATED": "Last Updated",
-        "DATE": "{{month}}/{{day}}/{{year}}",
+        "LAST_UPDATED": "Dernière mise à jour",
+        "DATE": "{{day}}/{{month}}/{{year}}",
         "INTRODUCTION": {
             "TITLE": "Introduction",
-            "FIRST_PARAGRAPH": "These Terms of Sales (\"Terms\") govern your access to and use of Filo, including any content, functionality, and services offered on or through Filo (the \"Services\").",
-            "SECOND_PARAGRAPH": "Remember that Filo is free to use, but we also offer a premium subscription plan that unlocks additional features. By using Filo, you accept and agree to be bound and abide by these Terms and our <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>, incorporated herein by reference."
+            "FIRST_PARAGRAPH": "Ces Conditions de Vente (« Conditions ») régissent votre accès à Filo et votre utilisation de Filo, y compris tout contenu, toute fonctionnalité et tout service proposés sur Filo ou par son intermédiaire (les « Services »).",
+            "SECOND_PARAGRAPH": "N'oubliez pas que Filo est gratuit, mais que nous proposons également un plan d'abonnement premium qui débloque des fonctionnalités supplémentaires. En utilisant Filo, vous acceptez ces Conditions et notre <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>, incorporée aux présentes par référence, et vous acceptez d'être lié par celles-ci et de les respecter."
         },
         "PAID_PRODUCTS": {
-            "TITLE": "Paid Products",
-            "FIRST_PARAGRAPH": "Some of the Products provided on Filo, as part of the Service, are provided on the basis of payment.",
-            "SECOND_PARAGRAPH": "By purchasing a subscription, you agree to pay Filo the monthly or annual subscription fees indicated for that service. Payments will be charged on a pre-pay basis on the day you sign up for a subscription and will cover the use of that service for a monthly or annual subscription period as indicated. Subscription fees can be refunded, more information about refunds can be found in the <strong><a href=\"{{url}}\">Refund Policy</a></strong> section.",
-            "THIRD_PARAGRAPH": "Unless you notify Filo before the end of the applicable subscription period that you want to cancel a subscription, your subscription will automatically renew and you authorize us to collect the then-applicable annual or monthly subscription fee for such subscription (as well as any taxes) using any credit card or another payment mechanism we have on record for you. Subscriptions can be canceled at any time, and you will continue to have access to the service through the end of the subscription period."
+            "TITLE": "Produits Payants",
+            "FIRST_PARAGRAPH": "Certains des Produits fournis sur Filo, dans le cadre du Service, sont fournis contre paiement.",
+            "SECOND_PARAGRAPH": "En achetant un abonnement, vous acceptez de payer à Filo les frais d'abonnement mensuels ou annuels indiqués pour ce service. Les paiements seront débités d'avance le jour où vous souscrivez un abonnement et couvriront l'utilisation de ce service pendant une période d'abonnement mensuelle ou annuelle, comme indiqué. Les frais d'abonnement peuvent être remboursés ; vous trouverez plus d'informations sur les remboursements dans la section <strong><a href=\"{{url}}\">Politique de Remboursement</a></strong>.",
+            "THIRD_PARAGRAPH": "À moins que vous n'informiez Filo, avant la fin de la période d'abonnement applicable, que vous souhaitez résilier un abonnement, votre abonnement sera automatiquement renouvelé et vous nous autorisez à percevoir les frais d'abonnement annuels ou mensuels alors applicables à cet abonnement (ainsi que les éventuelles taxes) au moyen de toute carte de crédit ou d'un autre mécanisme de paiement que nous avons enregistré pour vous. Les abonnements peuvent être résiliés à tout moment et vous continuerez à avoir accès au service jusqu'à la fin de la période d'abonnement."
         },
         "PRODUCT_DESCRIPTIONS": {
-            "TITLE": "Product Descriptions",
-            "FIRST_PARAGRAPH": "Filo attempts to be as accurate as possible. However, Filo does not warrant that product descriptions or other content of any Filo Service is accurate, complete, reliable, current, or error-free. If a product offered by Filo itself is not as described, your sole remedy is to cancel your subscription.",
-            "SECOND_PARAGRAPH": "Descriptions of the products are subject to change without notice, at the sole discretion of Filo.",
-            "THIRD_PARAGRAPH": "Filo reserves the right, at any time, to modify, suspend, or discontinue the sale of any product with or without notice.",
-            "FOURTH_PARAGRAPH": "Filo shall not be liable to you or to any third-party for any modification, price change, suspension, or discontinuance of the sale of any product."
+            "TITLE": "Descriptions des Produits",
+            "FIRST_PARAGRAPH": "Filo essaie d'être aussi précis que possible. Toutefois, Filo ne garantit pas que les descriptions des produits ou tout autre contenu d'un Service de Filo soient exacts, complets, fiables, à jour ou exempts d'erreurs. Si un produit proposé par Filo lui-même n'est pas conforme à sa description, votre seul recours est de résilier votre abonnement.",
+            "SECOND_PARAGRAPH": "Les descriptions des produits sont susceptibles d'être modifiées sans préavis, à la seule discrétion de Filo.",
+            "THIRD_PARAGRAPH": "Filo se réserve le droit, à tout moment, de modifier, de suspendre ou d'arrêter la vente de tout produit, avec ou sans préavis.",
+            "FOURTH_PARAGRAPH": "Filo ne sera responsable, ni envers vous ni envers un tiers, d'aucune modification, d'aucun changement de prix, d'aucune suspension ni d'aucun arrêt de la vente d'un produit."
         },
-        "DESCRIPTION": "Our commitment is to ensure clarity and fairness throughout your journey with Filo.",
-        "EFFECTIVE": "Effective",
-        "TITLE": "Terms of Sales",
+        "DESCRIPTION": "Notre engagement est de garantir la clarté et l'équité tout au long de votre parcours avec Filo.",
+        "EFFECTIVE": "Entrée en vigueur",
+        "TITLE": "Conditions de Vente",
         "PURCHASE_OF_PRODUCTS": {
-            "TITLE": "Purchase of Products",
-            "FIRST_PARAGRAPH": "By purchasing a product, you agree to pay Filo the one-time and/or monthly or annual subscription fees indicated (additional payment terms may be included in other communications). Subscription payments will be charged on a pre-pay basis on the day you sign up for an Upgrade and will cover the use of that service for a monthly or annual subscription period as indicated. Payments are refundable, more information about refunds can be found in the <strong><a href=\"{{url}}\">Refund Policy</a></strong> section."
+            "TITLE": "Achat de Produits",
+            "FIRST_PARAGRAPH": "En achetant un produit, vous acceptez de payer à Filo les frais uniques et/ou les frais d'abonnement mensuels ou annuels indiqués (des conditions de paiement supplémentaires peuvent être incluses dans d'autres communications). Les paiements d'abonnement seront débités d'avance le jour où vous souscrivez une Mise à Niveau et couvriront l'utilisation de ce service pendant une période d'abonnement mensuelle ou annuelle, comme indiqué. Les paiements sont remboursables ; vous trouverez plus d'informations sur les remboursements dans la section <strong><a href=\"{{url}}\">Politique de Remboursement</a></strong>."
         },
         "PURCHASE_PROCESS": {
-            "TITLE": "Purchase Process",
-            "FIRST_PARAGRAPH": "The purchase process is as follows:",
+            "TITLE": "Processus d'Achat",
+            "FIRST_PARAGRAPH": "Le processus d'achat est le suivant :",
             "LIST": {
-                "FIRST_ELEMENT": "Users select the product they want to purchase.",
-                "SECOND_ELEMENT": "Users are redirected to the payment page.",
-                "THIRD_ELEMENT": "Users complete the payment process.",
-                "FOURTH_ELEMENT": "Users receive the product."
+                "FIRST_ELEMENT": "Les utilisateurs sélectionnent le produit qu'ils souhaitent acheter.",
+                "SECOND_ELEMENT": "Les utilisateurs sont redirigés vers la page de paiement.",
+                "THIRD_ELEMENT": "Les utilisateurs effectuent le processus de paiement.",
+                "FOURTH_ELEMENT": "Les utilisateurs reçoivent le produit."
             }
         },
         "ORDER_SUBMISSION": {
-            "TITLE": "Order Submission",
-            "FIRST_PARAGRAPH": "When you complete the purchase process, you are making an offer to purchase the product from Filo. Your offer is accepted and a contract is formed between Filo and you when Filo sends you an notification confirming that your order has been accepted and the product has been delivered.",
-            "SECOND_PARAGRAPH": "Filo reserves the right to reject any offer to purchase by you at any time and for any reason."
+            "TITLE": "Passation de Commande",
+            "FIRST_PARAGRAPH": "Lorsque vous terminez le processus d'achat, vous faites à Filo une offre d'achat du produit. Votre offre est acceptée et un contrat est formé entre Filo et vous lorsque Filo vous envoie une notification confirmant que votre commande a été acceptée et que le produit a été livré.",
+            "SECOND_PARAGRAPH": "Filo se réserve le droit de rejeter toute offre d'achat de votre part à tout moment et pour quelque raison que ce soit."
         },
         "PRICES": {
-            "TITLE": "Prices",
-            "FIRST_PARAGRAPH": "Users are responsible for paying all fees and applicable taxes associated with the purchase of the product. Including but not limited to:",
+            "TITLE": "Prix",
+            "FIRST_PARAGRAPH": "Les utilisateurs sont responsables du paiement de tous les frais et de toutes les taxes applicables liés à l'achat du produit, y compris, mais sans s'y limiter :",
             "LIST": {
-                "FIRST_ELEMENT": "Value Added Tax (VAT).",
-                "SECOND_ELEMENT": "Delivery fees.",
-                "THIRD_ELEMENT": "Customs fees.",
-                "FOURTH_ELEMENT": "Import fees.",
-                "FIFTH_ELEMENT": "Other taxes."
+                "FIRST_ELEMENT": "Taxe sur la valeur ajoutée (TVA).",
+                "SECOND_ELEMENT": "Frais de livraison.",
+                "THIRD_ELEMENT": "Frais de douane.",
+                "FOURTH_ELEMENT": "Frais d'importation.",
+                "FIFTH_ELEMENT": "Autres taxes."
             }
         },
         "PAYMENT_METHODS": {
-            "TITLE": "Payment Methods",
-            "FIRST_PARAGRAPH": "Filo accepts the following payment methods:",
+            "TITLE": "Méthodes de Paiement",
+            "FIRST_PARAGRAPH": "Filo accepte les méthodes de paiement suivantes :",
             "LIST": {
-                "FIRST_ELEMENT": "Credit Card.",
-                "SECOND_ELEMENT": "Debit Card.",
+                "FIRST_ELEMENT": "Carte de Crédit.",
+                "SECOND_ELEMENT": "Carte de Débit.",
                 "THIRD_ELEMENT": "PayPal.",
-                "FOURTH_ELEMENT": "Other Payment Methods."
+                "FOURTH_ELEMENT": "Autres Méthodes de Paiement."
             },
-            "SECOND_PARAGRAPH": "The payment methods available to you may change depending on your country or region.",
-            "THIRD_PARAGRAPH": "By submitting an order, you represent and warrant that you are authorized to use the designated payment method and authorize us, or our third-party payment processor, to charge your order (including taxes, delivery fees, customs fees, import fees, and other applicable fees) to that payment method. If the payment method cannot be verified, is invalid, or is otherwise not acceptable, your order may be suspended or canceled.",
-            "FOURTH_PARAGRAPH": "You must resolve any problem we encounter in order to proceed with your order.",
-            "FIFTH_PARAGRAPH": "All payments are processed by third-party payment processors. By submitting an order, you agree to be bound by the terms of service and privacy policy of the third-party payment processor."
+            "SECOND_PARAGRAPH": "Les méthodes de paiement dont vous disposez peuvent changer en fonction de votre pays ou de votre région.",
+            "THIRD_PARAGRAPH": "En passant une commande, vous déclarez et garantissez que vous êtes autorisé à utiliser la méthode de paiement désignée et vous nous autorisez, ou autorisez notre prestataire de paiement tiers, à débiter votre commande (y compris les taxes, les frais de livraison, les frais de douane, les frais d'importation et les autres frais applicables) de cette méthode de paiement. Si la méthode de paiement ne peut pas être vérifiée, n'est pas valide ou n'est pas acceptable pour une autre raison, votre commande peut être suspendue ou annulée.",
+            "FOURTH_PARAGRAPH": "Vous devez résoudre tout problème que nous rencontrons afin que votre commande puisse suivre son cours.",
+            "FIFTH_PARAGRAPH": "Tous les paiements sont traités par des prestataires de paiement tiers. En passant une commande, vous acceptez d'être lié par les conditions d'utilisation et la politique de confidentialité du prestataire de paiement tiers."
         },
         "RETENTION_OF_PRODUCT_OWNERSHIP": {
-            "TITLE": "Retention of Product Ownership",
-            "FIRST_PARAGRAPH": "Products purchased from Filo are owned by Filo until the product is delivered to the user.",
-            "SECOND_PARAGRAPH": "Once the product is delivered to the user, the user becomes the owner of the product."
+            "TITLE": "Réserve de Propriété des Produits",
+            "FIRST_PARAGRAPH": "Les produits achetés auprès de Filo sont la propriété de Filo jusqu'à ce que le produit soit livré à l'utilisateur.",
+            "SECOND_PARAGRAPH": "Une fois le produit livré à l'utilisateur, l'utilisateur devient le propriétaire du produit."
         },
         "RETENTION_OF_USAGE_RIGHTS": {
-            "TITLE": "Retention of Usage Rights",
-            "FIRST_PARAGRAPH": "Users don't acquire any rights to use the purchased Product until the total purchase price is received by the Owner."
+            "TITLE": "Réserve des Droits d'Utilisation",
+            "FIRST_PARAGRAPH": "Les utilisateurs n'acquièrent aucun droit d'utiliser le Produit acheté tant que le prix d'achat total n'a pas été reçu par le Propriétaire."
         },
         "DELIVERY": {
-            "TITLE": "Delivery",
+            "TITLE": "Livraison",
             "DELIVERY_OF_DIGITAL_PRODUCTS": {
-                "TITLE": "Delivery of Digital Products",
-                "FIRST_PARAGRAPH": "Unless otherwise specified, all products are delivered digitally. Digital products are delivered to the email address associated with your account for the Service.",
-                "SECOND_PARAGRAPH": "Delivery of digital products is subject to the availability of the product. Filo reserves the right to change the availability of any product at any time, without notice."
+                "TITLE": "Livraison de Produits Numériques",
+                "FIRST_PARAGRAPH": "Sauf indication contraire, tous les produits sont livrés numériquement. Les produits numériques sont livrés à l'adresse e-mail associée à votre compte pour le Service.",
+                "SECOND_PARAGRAPH": "La livraison des produits numériques est soumise à la disponibilité du produit. Filo se réserve le droit de modifier la disponibilité de tout produit à tout moment, sans préavis."
             },
             "PERFORMED_SERVICES": {
-                "TITLE": "Performed Services",
-                "FIRST_PARAGRAPH": "Unless otherwise specified, all services are performed remotely. Services are performed at the time and date agreed upon by the user and Filo."
+                "TITLE": "Services Exécutés",
+                "FIRST_PARAGRAPH": "Sauf indication contraire, tous les services sont exécutés à distance. Les services sont exécutés à l'heure et à la date convenues entre l'utilisateur et Filo."
             }
         },
         "CONTRACT_DURATION": {
-            "TITLE": "Contract Duration",
+            "TITLE": "Durée du Contrat",
             "SUBSCRIPTIONS": {
-                "TITLE": "Subscriptions",
+                "TITLE": "Abonnements",
                 "FIRST_PARAGRAPH": "Les abonnements sont valables pour la période indiquée au moment de l'achat. Les détails concernant le type d'abonnement et la résiliation sont fournis ci-dessous."
             },
             "ONE_TIME_PURCHASES": {
@@ -667,7 +667,7 @@
                 "FIRST_PARAGRAPH": "Les abonnements sont automatiquement renouvelés pour la même période que la durée initiale de l'abonnement. Le tarif de renouvellement sera le même que celui de la période précédente, sauf si Filo vous en informe au moins 30 jours avant la fin de la période d'abonnement. Le tarif de renouvellement sera automatiquement débité de la méthode de paiement que vous avez enregistrée auprès de Filo."
             },
             "TERMINATION": {
-                "TITLE": "Termination",
+                "TITLE": "Résiliation",
                 "FIRST_PARAGRAPH": "Les abonnements peuvent être résiliés à tout moment et vous continuerez à avoir accès au service jusqu'à la fin de la période d'abonnement."
             }
         },
@@ -1357,7 +1357,6 @@
                 "YOU": "Vous",
                 "MESSAGE": "Votre message"
             },
-            "OPTIONAL": "(facultatif)",
             "NAME": {
                 "LABEL": "Nom",
                 "PLACEHOLDER": "Comment vous appeler",
@@ -1465,8 +1464,6 @@
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "Aller au contenu",
-        "PAUSE_ANIMATIONS": "Mettre les animations en pause",
-        "RESUME_ANIMATIONS": "Reprendre les animations",
         "LANGUAGE": "Langue",
         "MENU": "Menu",
         "CLOSE_MENU": "Fermer le menu",
@@ -1707,8 +1704,7 @@
         "PLANS": "Plans",
         "ABOUT": "À propos",
         "BRAND": "Marque",
-        "SUPPORT": "Assistance",
-        "AUTO_MODERATION": "Auto Modération"
+        "SUPPORT": "Assistance"
     },
     "META": {
         "DEFAULT": {
@@ -1865,374 +1861,374 @@
     "PRIVACY_POLICY": {
         "TITLE": "Politique de Confidentialité",
         "DESCRIPTION": "Votre vie privée nous tient à cœur. Notre page Politique de Confidentialité explique comment nous collectons, utilisons et protégeons vos données lorsque vous interagissez avec Filo.",
-        "EFFECTIVE": "Effective",
+        "EFFECTIVE": "Entrée en vigueur",
         "LAST_UPDATED": "Dernière mise à jour",
-        "DATE": "{{month}}/{{day}}/{{year}}",
+        "DATE": "{{day}}/{{month}}/{{year}}",
         "BEFORE": {
             "FIRST_PARAGRAPH": "Filobot <em>(ci-après « Filo »)</em> collecte certaines Données Personnelles auprès de ses Utilisateurs.",
             "SECOND_PARAGRAPH": "E-mail pour les communications concernant la protection des données : <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>"
         },
         "TYPES_OF_DATA_COLLECTED": {
             "TITLE": "Types de Données collectées",
-            "FIRST_PARAGRAPH": "Parmi les types de données personnelles que Filo collecte, directement ou en recourant à des tiers, figurent : Tracker ; Données d'Utilisation; Nom d'Utilisateur; Serveur.",
+            "FIRST_PARAGRAPH": "Parmi les types de données personnelles que Filo collecte, directement ou en recourant à des tiers, figurent : Traceur ; Données d'Utilisation; Nom d'Utilisateur; Serveur.",
             "SECOND_PARAGRAPH": "Des détails complets sur chaque type de Données Personnelles collectées sont fournis dans les sections dédiées de cette politique de confidentialité ou par des textes d'explication spécifiques affichés avant la collecte des Données.",
-            "THIRD_PARAGRAPH": "Personal Data may be freely provided by the User, or, in case of Usage Data, collected automatically when using Filo.",
-            "FOURTH_PARAGRAPH": "Unless specified otherwise, all Data requested by Filo is mandatory and failure to provide this Data may make it impossible for Filo to provide its services. In cases where Filo specifically states that some Data is not mandatory, Users are free not to communicate this Data without consequences to the availability or the functioning of the Service.",
-            "FIFTH_PARAGRAPH": "Users who are uncertain about which Personal Data is mandatory are welcome to contact the Owner.<br>Any use of Cookies – or of other tracking tools — by Filo or by the owners of third-party services used by Filo serves the purpose of providing the Service required by the User, in addition to any other purposes described in the present document and in the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies Policy</a></strong>.",
-            "SIXTH_PARAGRAPH": "Users are responsible for any third-party Personal Data obtained, published or shared through Filo."
+            "THIRD_PARAGRAPH": "Les Données Personnelles peuvent être librement fournies par l'Utilisateur ou, dans le cas des Données d'Utilisation, collectées automatiquement lors de l'utilisation de Filo.",
+            "FOURTH_PARAGRAPH": "Sauf indication contraire, toutes les Données demandées par Filo sont obligatoires et le défaut de fourniture de ces Données peut mettre Filo dans l'impossibilité de fournir ses services. Dans les cas où Filo indique expressément que certaines Données ne sont pas obligatoires, les Utilisateurs sont libres de ne pas communiquer ces Données, sans conséquences sur la disponibilité ou le fonctionnement du Service.",
+            "FIFTH_PARAGRAPH": "Les Utilisateurs qui ne savent pas avec certitude quelles Données Personnelles sont obligatoires sont invités à contacter le Propriétaire.<br>Toute utilisation de Cookies – ou d'autres outils de suivi – par Filo ou par les propriétaires de services tiers utilisés par Filo a pour but de fournir le Service demandé par l'Utilisateur, en plus de toute autre finalité décrite dans le présent document et dans la <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique des Cookies</a></strong>.",
+            "SIXTH_PARAGRAPH": "Les Utilisateurs sont responsables de toutes les Données Personnelles de tiers obtenues, publiées ou partagées par l'intermédiaire de Filo."
         },
         "MODE_AND_PLACE_OF_PROCESSING_THE_DATA": {
-            "TITLE": "Mode and place of processing the Data",
+            "TITLE": "Mode et lieu de traitement des Données",
             "METHODS_OF_PROCESSING": {
-                "TITLE": "Methods of processing",
+                "TITLE": "Méthodes de traitement",
                 "FIRST_PARAGRAPH": "Le Propriétaire prend les mesures de sécurité appropriées pour empêcher l'accès, la divulgation, la modification ou la destruction non autorisée des Données.",
                 "SECOND_PARAGRAPH": "Le traitement des données est effectué à l'aide d'ordinateurs et/ou d'outils informatiques, selon des procédures et des modes d'organisation strictement liés aux finalités indiquées. Outre le Propriétaire, dans certains cas, les Données peuvent être accessibles à certains types de personnes responsables, impliquées dans le fonctionnement de Filo (administration, ventes, marketing, juridique, administration du système) ou à des parties externes (telles que des tiers prestataires techniques, facteurs, hébergeurs, sociétés informatiques, agences de communication) désignés, le cas échéant, comme sous-traitants par le Propriétaire. La liste actualisée de ces intervenants pourra être demandée à tout moment au Propriétaire."
             },
             "LEGAL_BASIS_OF_PROCESSING": {
-                "TITLE": "Legal basis of processing",
-                "FIRST_PARAGRAPH": "The Owner may process Personal Data relating to Users if one of the following applies:",
+                "TITLE": "Base légale du traitement",
+                "FIRST_PARAGRAPH": "Le Propriétaire peut traiter des Données Personnelles relatives aux Utilisateurs si l'une des conditions suivantes s'applique :",
                 "LIST": {
                     "FIRST_ELEMENT": {
-                        "FIRST_PARAGRAPH": "When the Users have given their consent for one or more specific purposes. Notice: Under various different legislations, the Holder may be authorized to process Personal Data until the User objects to it (\"non-participation option\"), without the need for consent or any other legal basis. However, this will not be applicable when the processing of Personal Data is subject to European regulations on the protection of Personal Data."
+                        "FIRST_PARAGRAPH": "Lorsque les Utilisateurs ont donné leur consentement pour une ou plusieurs finalités spécifiques. Remarque : en vertu de diverses législations, le Titulaire peut être autorisé à traiter des Données Personnelles jusqu'à ce que l'Utilisateur s'y oppose (« option de non-participation »), sans qu'un consentement ou une autre base légale soit nécessaire. Toutefois, cela ne sera pas applicable lorsque le traitement des Données Personnelles est soumis à la réglementation européenne sur la protection des Données Personnelles."
                     },
                     "SECOND_ELEMENT": {
-                        "FIRST_PARAGRAPH": "When obtaining Data is necessary for the fulfillment of a contract between the User and/or any other pre-contractual obligation thereof."
+                        "FIRST_PARAGRAPH": "Lorsque l'obtention de Données est nécessaire à l'exécution d'un contrat avec l'Utilisateur et/ou de toute autre obligation précontractuelle y afférente."
                     },
                     "THIRD_ELEMENT": {
-                        "FIRST_PARAGRAPH": "When the treatment is necessary for the fulfillment of a legal obligation of obligatory fulfillment on the part of the User."
+                        "FIRST_PARAGRAPH": "Lorsque le traitement est nécessaire au respect d'une obligation légale à laquelle l'Utilisateur est tenu de se conformer."
                     },
                     "FOURTH_ELEMENT": {
-                        "FIRST_PARAGRAPH": "When the treatment is related to a task carried out in the public interest or in the exercise of official powers granted to the Holder."
+                        "FIRST_PARAGRAPH": "Lorsque le traitement est lié à une mission exécutée dans l'intérêt public ou dans l'exercice de pouvoirs officiels conférés au Titulaire."
                     },
                     "FIFTH_ELEMENT": {
-                        "FIRST_PARAGRAPH": "When the treatment is necessary for the purpose of a legitimate interest pursued by the Owner or a third party."
+                        "FIRST_PARAGRAPH": "Lorsque le traitement est nécessaire aux fins d'un intérêt légitime poursuivi par le Propriétaire ou par un tiers."
                     }
                 },
-                "SECOND_PARAGRAPH": "In any case, the Owner is at your disposal to define the specific legal bases that apply to the treatment and in particular, if the obtaining of Personal Data is a contractual or statutory requirement or a necessary requirement to formalize a contract."
+                "SECOND_PARAGRAPH": "Dans tous les cas, le Propriétaire est à votre disposition pour déterminer les bases légales spécifiques qui s'appliquent au traitement et, en particulier, si l'obtention de Données Personnelles est une exigence contractuelle ou réglementaire, ou une exigence nécessaire pour formaliser un contrat."
             },
             "PLACE": {
-                "TITLE": "Place",
-                "FIRST_PARAGRAPH": "The Data is processed at the Owner's operating offices and in any other places where the parties involved with the processing are located. For further information, please contact the Owner."
+                "TITLE": "Lieu",
+                "FIRST_PARAGRAPH": "Les Données sont traitées dans les bureaux opérationnels du Propriétaire et en tout autre lieu où se trouvent les parties impliquées dans le traitement. Pour plus d'informations, veuillez contacter le Propriétaire."
             },
             "RETENTION_TIME": {
-                "TITLE": "Retention time",
-                "FIRST_PARAGRAPH": "The Data is kept for the time necessary to provide the service requested by the User, or stated by the purposes outlined in this document, and the User can always request that the Owner suspend or remove the data."
+                "TITLE": "Durée de conservation",
+                "FIRST_PARAGRAPH": "Les Données sont conservées pendant la durée nécessaire à la fourniture du service demandé par l'Utilisateur, ou indiquée par les finalités décrites dans ce document, et l'Utilisateur peut toujours demander au Propriétaire de suspendre ou de supprimer les données."
             }
         },
         "DEFINITIONS_AND_LEGAL_REFERENCES": {
             "EUROPEAN_UNION": {
-                "TITLE": "European Union (or EU)",
-                "FIRST_PARAGRAPH": "Unless otherwise specified, all references made within this document to the European Union include all current member states to the European Union and the European Economic Area."
+                "TITLE": "Union européenne (ou UE)",
+                "FIRST_PARAGRAPH": "Sauf indication contraire, toutes les références faites dans ce document à l'Union européenne incluent tous les États membres actuels de l'Union européenne et de l'Espace économique européen."
             },
             "FILO": {
-                "FIRST_PARAGRAPH": "The means by which the Personal Data of the User is collected and processed.",
-                "TITLE": "Filo (or this Application)"
+                "FIRST_PARAGRAPH": "Le moyen par lequel les Données Personnelles de l'Utilisateur sont collectées et traitées.",
+                "TITLE": "Filo (ou cette Application)"
             },
             "SERVICE": {
                 "TITLE": "Service",
-                "FIRST_PARAGRAPH": "The service provided by Filo as described in the relative terms (if available) and on this site/application."
+                "FIRST_PARAGRAPH": "Le service fourni par Filo tel que décrit dans les conditions correspondantes (si elles sont disponibles) et sur ce site/cette application."
             },
-            "TITLE": "Definitions and legal references",
+            "TITLE": "Définitions et références juridiques",
             "PERSONAL_DATA": {
-                "TITLE": "Personal Data (or Data)",
-                "FIRST_PARAGRAPH": "Any information that directly, indirectly, or in connection with other information — including a personal identification number — allows for the identification or identifiability of a natural person."
+                "TITLE": "Données Personnelles (ou Données)",
+                "FIRST_PARAGRAPH": "Toute information qui, directement, indirectement ou en relation avec d'autres informations — y compris un numéro d'identification personnel —, permet d'identifier une personne physique ou de la rendre identifiable."
             },
             "USAGE_DATA": {
-                "TITLE": "Usage Data",
-                "FIRST_PARAGRAPH": "Information collected automatically through Filo (or third-party services employed in Filo), which can include: the IP addresses or domain names of the computers utilized by the Users who use Filo, the URI addresses (Uniform Resource Identifier), the time of the request, the method utilized to submit the request to the server, the size of the file received in response, the numerical code indicating the status of the server's answer (successful outcome, error, etc.), the country of origin, the features of the browser and the operating system utilized by the User, the various time details per visit (e.g., the time spent on each page within the Application) and the details about the path followed within the Application with special reference to the sequence of pages visited, and other parameters about the device operating system and/or the User's IT environment."
+                "TITLE": "Données d'Utilisation",
+                "FIRST_PARAGRAPH": "Informations collectées automatiquement par l'intermédiaire de Filo (ou de services tiers employés dans Filo), qui peuvent inclure : les adresses IP ou les noms de domaine des ordinateurs utilisés par les Utilisateurs qui utilisent Filo, les adresses URI (Uniform Resource Identifier), l'heure de la requête, la méthode utilisée pour soumettre la requête au serveur, la taille du fichier reçu en réponse, le code numérique indiquant l'état de la réponse du serveur (résultat positif, erreur, etc.), le pays d'origine, les caractéristiques du navigateur et du système d'exploitation utilisés par l'Utilisateur, les différents détails temporels par visite (par exemple, le temps passé sur chaque page dans l'Application) et les détails relatifs au parcours suivi dans l'Application, en particulier la séquence des pages visitées, ainsi que d'autres paramètres relatifs au système d'exploitation de l'appareil et/ou à l'environnement informatique de l'Utilisateur."
             },
             "USER": {
-                "TITLE": "User",
-                "FIRST_PARAGRAPH": "The individual using Filo who, unless otherwise specified, coincides with the Data Subject."
+                "TITLE": "Utilisateur",
+                "FIRST_PARAGRAPH": "La personne utilisant Filo qui, sauf indication contraire, coïncide avec la Personne Concernée."
             },
             "DATA_SUBJECT": {
-                "TITLE": "Data Subject",
-                "FIRST_PARAGRAPH": "The natural person to whom the Personal Data refers."
+                "TITLE": "Personne Concernée",
+                "FIRST_PARAGRAPH": "La personne physique à laquelle se rapportent les Données Personnelles."
             },
             "DATA_PROCESSOR": {
-                "TITLE": "Data Processor (or Data Supervisor)",
-                "FIRST_PARAGRAPH": "The natural or legal person, public authority, agency or other body which processes Personal Data on behalf of the Controller, as described in this privacy policy."
+                "TITLE": "Sous-traitant (ou Superviseur des Données)",
+                "FIRST_PARAGRAPH": "La personne physique ou morale, l'autorité publique, le service ou un autre organisme qui traite des Données Personnelles pour le compte du Responsable du Traitement, comme décrit dans cette politique de confidentialité."
             },
             "DATA_CONTROLLER": {
-                "TITLE": "Data Controller (or Owner)",
-                "FIRST_PARAGRAPH": "The natural or legal person, public authority, agency or other body which, alone or jointly with others, determines the purposes and means of the processing of Personal Data, including the security measures concerning the operation and use of Filo. The Data Controller, unless otherwise specified, is the Owner of Filo."
+                "TITLE": "Responsable du Traitement (ou Propriétaire)",
+                "FIRST_PARAGRAPH": "La personne physique ou morale, l'autorité publique, le service ou un autre organisme qui, seul ou conjointement avec d'autres, détermine les finalités et les moyens du traitement des Données Personnelles, y compris les mesures de sécurité concernant le fonctionnement et l'utilisation de Filo. Le Responsable du Traitement, sauf indication contraire, est le Propriétaire de Filo."
             },
             "COOKIES": {
                 "TITLE": "Cookies",
-                "FIRST_PARAGRAPH": "Small sets of data stored in the User's device."
+                "FIRST_PARAGRAPH": "Petits ensembles de données stockés dans l'appareil de l'Utilisateur."
             },
             "LEGAL_INFORMATION": {
-                "TITLE": "Legal information",
-                "FIRST_PARAGRAPH": "This privacy statement has been prepared based on provisions of multiple legislations, including Art. 13/14 of Regulation (EU) 2016/679 (General Data Protection Regulation).",
-                "SECOND_PARAGRAPH": "This privacy policy relates solely to Filo, if not stated otherwise within this document."
+                "TITLE": "Informations juridiques",
+                "FIRST_PARAGRAPH": "Cette déclaration de confidentialité a été préparée sur la base de dispositions de plusieurs législations, y compris les art. 13/14 du Règlement (UE) 2016/679 (Règlement général sur la protection des données).",
+                "SECOND_PARAGRAPH": "Cette politique de confidentialité concerne uniquement Filo, sauf indication contraire dans ce document."
             }
         },
         "THE_USE_OF_THE_COLLECTED_DATA": {
-            "TITLE": "The use of the collected Data",
-            "FIRST_PARAGRAPH": "The Data concerning the User is collected to allow the Owner to provide its services, as well as for the following purposes: Analytics, Hosting and backend infrastructure, Registration and authentication, Advertising, Displaying content from external platforms, Infrastructure monitoring, Interaction with external social networks and platforms, Remarketing and behavioral targeting, SPAM protection, Tag Management and Traffic optimization and distribution.",
-            "SECOND_PARAGRAPH": "The Personal Data used for each purpose is outlined in the specific sections of this document."
+            "TITLE": "L'utilisation des Données collectées",
+            "FIRST_PARAGRAPH": "Les Données concernant l'Utilisateur sont collectées pour permettre au Propriétaire de fournir ses services, ainsi que pour les finalités suivantes : Mesure d'audience, Hébergement et infrastructure backend, Inscription et authentification, Publicité, Affichage de contenu provenant de plateformes externes, Surveillance de l'infrastructure, Interaction avec des réseaux sociaux et des plateformes externes, Remarketing et ciblage comportemental, Protection contre le SPAM, Gestion des Balises et Optimisation et distribution du trafic.",
+            "SECOND_PARAGRAPH": "Les Données Personnelles utilisées pour chaque finalité sont indiquées dans les sections spécifiques de ce document."
         },
         "DETAILED_INFORMATION_ON_THE_PROCESSING_OF_PERSONAL_DATA": {
-            "TITLE": "Detailed information on the processing of Personal Data",
-            "FIRST_PARAGRAPH": "Personal Data is collected for the following purposes and using the following services:",
+            "TITLE": "Informations détaillées sur le traitement des Données Personnelles",
+            "FIRST_PARAGRAPH": "Les Données Personnelles sont collectées pour les finalités suivantes et au moyen des services suivants :",
             "ADVERTISING": {
-                "TITLE": "Advertising",
-                "FIRST_PARAGRAPH": "This type of service allows User Data to be utilized for advertising communication purposes displayed in the form of banners and other advertisements on Filo, possibly based on User interests.",
-                "SECOND_PARAGRAPH": "This does not mean that all Personal Data are used for this purpose. Information and conditions of use are shown below.",
-                "THIRD_PARAGRAPH": "Some of the services listed below may use Cookies to identify Users or they may use the behavioral retargeting technique, i.e. displaying ads tailored to the User's interests and behavior, including those detected outside Filo. For more information, please check the privacy policies of the relevant services.",
-                "FOURTH_PARAGRAPH": "In addition to any opt-out offered by any of the services below, the User may opt out of a third-party service's use of cookies by visiting the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Network Advertising Initiative opt-out page</a></strong>.",
+                "TITLE": "Publicité",
+                "FIRST_PARAGRAPH": "Ce type de service permet d'utiliser les Données des Utilisateurs à des fins de communication publicitaire, affichée sous forme de bannières et d'autres publicités sur Filo, éventuellement en fonction des centres d'intérêt des Utilisateurs.",
+                "SECOND_PARAGRAPH": "Cela ne signifie pas que toutes les Données Personnelles sont utilisées pour cette finalité. Les informations et conditions d'utilisation sont indiquées ci-dessous.",
+                "THIRD_PARAGRAPH": "Certains des services énumérés ci-dessous peuvent utiliser des Cookies pour identifier les Utilisateurs ou peuvent utiliser la technique du reciblage comportemental, c'est-à-dire l'affichage d'annonces adaptées aux centres d'intérêt et au comportement de l'Utilisateur, y compris ceux détectés en dehors de Filo. Pour plus d'informations, veuillez consulter les politiques de confidentialité des services concernés.",
+                "FOURTH_PARAGRAPH": "En plus de toute possibilité de refus offerte par l'un des services ci-dessous, l'Utilisateur peut refuser l'utilisation de cookies par un service tiers en consultant la <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">page de refus de la Network Advertising Initiative</a></strong>.",
                 "GOOGLE_ADSENSE": {
                     "TITLE": "Google AdSense (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google AdSense is an advertising service provided by Google Inc. This service uses the \"Doubleclick\" Cookies, which tracks use of Filo and User behavior concerning ads, products and services offered.",
-                    "SECOND_PARAGRAPH": "Users may decide to disable all the Doubleclick Cookies by clicking on: <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "FIRST_PARAGRAPH": "Google AdSense est un service publicitaire fourni par Google Inc. Ce service utilise les Cookies « Doubleclick », qui suivent l'utilisation de Filo et le comportement des Utilisateurs à l'égard des annonces, produits et services proposés.",
+                    "SECOND_PARAGRAPH": "Les Utilisateurs peuvent décider de désactiver tous les Cookies Doubleclick en cliquant sur : <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies et Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Refuser</a></strong>."
                 },
                 "GOOGLE_AD_MANAGER": {
                     "TITLE": "Google Ad Manager (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Ad Manager is an advertising service provided by Google Inc. that allows the Owner to run advertising campaigns in conjunction with external advertising networks that the Owner, unless otherwise specified in this document, has no direct relationship with. In order to opt out from being tracked by various advertising networks, Users may make use of <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Your Online Choices</a></strong>. In order to understand Google's use of data, consult Google's partner policy.",
-                    "SECOND_PARAGRAPH": "This service uses the \"DoubleClick\" Cookies, which tracks use of Filo and User behavior concerning ads, products and services offered.",
-                    "THITD_PARAGRAPH": "Users may decide to disable all the DoubleClick Cookies by clicking on: <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "FIRST_PARAGRAPH": "Google Ad Manager est un service publicitaire fourni par Google Inc. qui permet au Propriétaire de mener des campagnes publicitaires conjointement avec des réseaux publicitaires externes avec lesquels le Propriétaire, sauf indication contraire dans ce document, n'a aucune relation directe. Pour refuser d'être suivis par divers réseaux publicitaires, les Utilisateurs peuvent utiliser <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Your Online Choices</a></strong>. Pour comprendre l'utilisation des données par Google, consultez la politique de Google relative aux partenaires.",
+                    "SECOND_PARAGRAPH": "Ce service utilise les Cookies « DoubleClick », qui suivent l'utilisation de Filo et le comportement des Utilisateurs à l'égard des annonces, produits et services proposés.",
+                    "THITD_PARAGRAPH": "Les Utilisateurs peuvent décider de désactiver tous les Cookies DoubleClick en cliquant sur : <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies et Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Refuser</a></strong>."
                 },
                 "GOOGLE_ADS_CONVERSION_TRACKING": {
-                    "TITLE": "Google Ads conversion tracking (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Ads conversion tracking is an analytics service provided by Google Inc. that connects data from the Google Ads advertising network with actions performed on Filo.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "TITLE": "Suivi des conversions Google Ads (Google Inc.)",
+                    "FIRST_PARAGRAPH": "Le suivi des conversions Google Ads est un service de mesure d'audience fourni par Google Inc. qui relie les données du réseau publicitaire Google Ads aux actions effectuées sur Filo.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies et Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Refuser</a></strong>."
                 }
             },
             "ANALYTICS": {
-                "TITLE": "Analytics",
-                "FIRST_PARAGRAPH": "The services contained in this section enable the Owner to monitor and analyze web traffic and can be used to keep track of User behavior.",
+                "TITLE": "Mesure d'audience",
+                "FIRST_PARAGRAPH": "Les services contenus dans cette section permettent au Propriétaire de surveiller et d'analyser le trafic Web et peuvent être utilisés pour suivre le comportement des Utilisateurs.",
                 "GOOGLE_ANALYTICS": {
                     "TITLE": "Google Analytics (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Analytics is a web analysis service provided by Google Inc. (\"Google\"). Google utilizes the Data collected to track and examine the use of Filo, to prepare reports on its activities and share them with other Google services.",
-                    "SECOND_PARAGRAPH": "Google may use the Data collected to contextualize and personalize the ads of its own advertising network.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "FIRST_PARAGRAPH": "Google Analytics est un service d'analyse du Web fourni par Google Inc. (« Google »). Google utilise les Données collectées pour suivre et examiner l'utilisation de Filo, pour préparer des rapports sur ses activités et les partager avec d'autres services Google.",
+                    "SECOND_PARAGRAPH": "Google peut utiliser les Données collectées pour contextualiser et personnaliser les annonces de son propre réseau publicitaire.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies et Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Refuser</a></strong>."
                 }
             },
             "CHAT_SUPPORT": {
-                "TITLE": "Chat support",
-                "FIRST_PARAGRAPH": "This type of service allows Users to interact with third-party live chat platforms directly from the pages of Filo, for contacting and being contacted by Filo support service.",
+                "TITLE": "Assistance par chat",
+                "FIRST_PARAGRAPH": "Ce type de service permet aux Utilisateurs d'interagir, directement depuis les pages de Filo, avec des plateformes tierces de chat en direct, afin de contacter le service d'assistance de Filo et d'être contactés par celui-ci.",
                 "CHATWOOT": {
                     "TITLE": "Chatwoot (Chatwoot Inc.)",
-                    "FIRST_PARAGRAPH": "Chatwoot is a chat support service provided by Chatwoot Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies; Data communicated while using the service; Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Chatwoot est un service d'assistance par chat fourni par Chatwoot Inc.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies ; Données communiquées lors de l'utilisation du service ; Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 }
             },
             "DISPLAYING_CONTENT_FROM_EXTERNAL_PLATFORMS": {
-                "TITLE": "Displaying content from external platforms",
-                "FIRST_PARAGRAPH": "This type of service allows you to view content hosted on external platforms directly from the pages of Filo and interact with them.",
-                "SECOND_PARAGRAPH": "This type of service might still collect web traffic data for the pages where the service is installed, even when Users do not use it.",
+                "TITLE": "Affichage de contenu provenant de plateformes externes",
+                "FIRST_PARAGRAPH": "Ce type de service vous permet de visualiser du contenu hébergé sur des plateformes externes directement depuis les pages de Filo et d'interagir avec elles.",
+                "SECOND_PARAGRAPH": "Ce type de service peut tout de même collecter des données de trafic Web pour les pages où le service est installé, même lorsque les Utilisateurs ne l'utilisent pas.",
                 "STATUSPAGE": {
-                    "TITLE": "Statuspage widget (Atlassian Pty Ltd)",
-                    "FIRST_PARAGRAPH": "Statuspage widget is a content visualization service provided by Atlassian Pty Ltd that allows Filo to incorporate content of this kind on its pages.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Tracker and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "TITLE": "Widget Statuspage (Atlassian Pty Ltd)",
+                    "FIRST_PARAGRAPH": "Le widget Statuspage est un service de visualisation de contenu fourni par Atlassian Pty Ltd qui permet à Filo d'intégrer du contenu de ce type sur ses pages.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Traceur et Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 }
             },
             "HOSTING_AND_BACKEND_INFRASTRUCTURE": {
-                "TITLE": "Hosting and backend infrastructure",
-                "FIRST_PARAGRAPH": "This type of service has the purpose of hosting Data and files that enable Filo to run and be distributed as well as to provide a ready-made infrastructure to run specific features or parts of Filo. Some of these services work through geographically distributed servers, making it difficult to determine the actual location where the Personal Data are stored.",
+                "TITLE": "Hébergement et infrastructure backend",
+                "FIRST_PARAGRAPH": "Ce type de service a pour but d'héberger les Données et les fichiers qui permettent à Filo de fonctionner et d'être distribué, ainsi que de fournir une infrastructure prête à l'emploi pour exécuter des fonctionnalités spécifiques ou des parties de Filo. Certains de ces services fonctionnent au moyen de serveurs répartis géographiquement, ce qui rend difficile la détermination du lieu réel où sont stockées les Données Personnelles.",
                 "GALAXYGATE": {
                     "TITLE": "GalaxyGate (GalaxyGate LLC)",
-                    "FIRST_PARAGRAPH": "GalaxyGate is a hosting and backend service provided by GalaxyGate LLC.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "GalaxyGate est un service d'hébergement et de backend fourni par GalaxyGate LLC.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : divers types de Données, comme indiqué dans la politique de confidentialité du service.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 },
                 "GOOGLE_CLOUD_PLATFORM": {
                     "TITLE": "Google Cloud Platform (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Cloud Platform is a hosting and backend service provided by Google Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Google Cloud Platform est un service d'hébergement et de backend fourni par Google Inc.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : divers types de Données, comme indiqué dans la politique de confidentialité du service.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 },
                 "ORACLE_CLOUD": {
                     "TITLE": "Oracle Cloud (Oracle Corporation)",
-                    "FIRST_PARAGRAPH": "Oracle Cloud is a hosting and backend service provided by Oracle Corporation.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Oracle Cloud est un service d'hébergement et de backend fourni par Oracle Corporation.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : divers types de Données, comme indiqué dans la politique de confidentialité du service.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 }
             },
             "INFRASTRUCTURE_MONITORING": {
-                "TITLE": "Infrastructure monitoring",
-                "FIRST_PARAGRAPH": "This type of service allows Filo to monitor the use and behavior of its components so its performance, operation, maintenance and troubleshooting can be improved.",
-                "SECOND_PARAGRAPH": "Which Personal Data are processed depends on the characteristics and mode of implementation of these services, whose function is to filter the activities of Filo.",
+                "TITLE": "Surveillance de l'infrastructure",
+                "FIRST_PARAGRAPH": "Ce type de service permet à Filo de surveiller l'utilisation et le comportement de ses composants afin que ses performances, son fonctionnement, sa maintenance et son dépannage puissent être améliorés.",
+                "SECOND_PARAGRAPH": "Les Données Personnelles traitées dépendent des caractéristiques et du mode de mise en œuvre de ces services, dont la fonction est de filtrer les activités de Filo.",
                 "SENTRY": {
                     "TITLE": "Sentry (Functional Software Inc.)",
-                    "FIRST_PARAGRAPH": "Sentry is a monitoring service provided by Functional Software Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Tracker and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Sentry est un service de surveillance fourni par Functional Software Inc.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Traceur et Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 }
             },
             "INTERACTION_WITH_EXTERNAL_SOCIAL_NETWORKS_AND_PLATFORMS": {
-                "TITLE": "Interaction with external social networks and platforms",
-                "FIRST_PARAGRAPH": "This type of service allows interaction with social networks or other external platforms directly from the pages of Filo.",
-                "SECOND_PARAGRAPH": "The interaction and information obtained through Filo are always subject to the User's privacy settings for each social network.",
-                "THIRD_PARAGRAPH": "This type of service might still collect traffic data for the pages where the service is installed, even when Users do not use it.",
-                "FOURTH_PARAGRAPH": "It is recommended to log out from the respective services in order to make sure that the processed data on Filo isn't being connected back to the User's profile.",
+                "TITLE": "Interaction avec des réseaux sociaux et des plateformes externes",
+                "FIRST_PARAGRAPH": "Ce type de service permet l'interaction avec des réseaux sociaux ou d'autres plateformes externes directement depuis les pages de Filo.",
+                "SECOND_PARAGRAPH": "L'interaction et les informations obtenues par l'intermédiaire de Filo sont toujours soumises aux paramètres de confidentialité de l'Utilisateur pour chaque réseau social.",
+                "THIRD_PARAGRAPH": "Ce type de service peut tout de même collecter des données de trafic pour les pages où le service est installé, même lorsque les Utilisateurs ne l'utilisent pas.",
+                "FOURTH_PARAGRAPH": "Il est recommandé de se déconnecter des services respectifs afin de s'assurer que les données traitées sur Filo ne sont pas rattachées au profil de l'Utilisateur.",
                 "DISCORD_WIDGET": {
-                    "TITLE": "Discord button and social widgets (Discord Inc.)",
-                    "FIRST_PARAGRAPH": "The Discord button and social widgets are services allowing interaction with the Discord social network provided by Discord Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "TITLE": "Bouton et widgets sociaux Discord (Discord Inc.)",
+                    "FIRST_PARAGRAPH": "Le bouton et les widgets sociaux Discord sont des services permettant l'interaction avec le réseau social Discord fourni par Discord Inc.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies et Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 }
             },
             "REGISTRATION_AND_AUTHENTICATION": {
-                "TITLE": "Registration and authentication",
-                "FIRST_PARAGRAPH": "By registering or authenticating, Users allow Filo to identify them and give them access to dedicated services.",
-                "SECOND_PARAGRAPH": "Depending on what is described below, third parties may provide registration and authentication services. In this case, Filo will be able to access some Data, stored by these third-party services, for registration or identification purposes.",
+                "TITLE": "Inscription et authentification",
+                "FIRST_PARAGRAPH": "En s'inscrivant ou en s'authentifiant, les Utilisateurs permettent à Filo de les identifier et de leur donner accès à des services dédiés.",
+                "SECOND_PARAGRAPH": "Selon ce qui est décrit ci-dessous, des tiers peuvent fournir des services d'inscription et d'authentification. Dans ce cas, Filo pourra accéder à certaines Données, stockées par ces services tiers, à des fins d'inscription ou d'identification.",
                 "DISCORD_AUTH": {
-                    "TITLE": "Discord Authentication (Discord Inc.)",
-                    "FIST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
-                    "FIRST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "TITLE": "Authentification Discord (Discord Inc.)",
+                    "FIST_PARAGRAPH": "L'Authentification Discord est un service d'inscription et d'authentification fourni par Discord Inc. et connecté au réseau Discord.",
+                    "FIRST_PARAGRAPH": "L'Authentification Discord est un service d'inscription et d'authentification fourni par Discord Inc. et connecté au réseau Discord.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : divers types de Données, comme indiqué dans la politique de confidentialité du service.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 }
             },
             "REMARKETING_AND_BEHAVIORAL_TARGETING": {
-                "TITLE": "Remarketing and behavioral targeting",
-                "FIRST_PARAGRAPH": "This type of service allows Filo and its partners to inform, optimize and serve advertising based on past use of Filo by the User.",
-                "SECOND_PARAGRAPH": "This activity is performed by tracking Usage Data and by using Cookies, information that is transferred to the partners that manage the remarketing and behavioral targeting activity.",
-                "THIRD_PARAGRAPH": "In addition to any opt-out offered by any of the services below, the User may opt out of a third-party service's use of cookies by visiting the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Network Advertising Initiative opt-out page</a></strong>.",
+                "TITLE": "Remarketing et ciblage comportemental",
+                "FIRST_PARAGRAPH": "Ce type de service permet à Filo et à ses partenaires d'orienter, d'optimiser et de diffuser de la publicité en fonction de l'utilisation passée de Filo par l'Utilisateur.",
+                "SECOND_PARAGRAPH": "Cette activité est réalisée par le suivi des Données d'Utilisation et par l'utilisation de Cookies, informations qui sont transférées aux partenaires qui gèrent l'activité de remarketing et de ciblage comportemental.",
+                "THIRD_PARAGRAPH": "En plus de toute possibilité de refus offerte par l'un des services ci-dessous, l'Utilisateur peut refuser l'utilisation de cookies par un service tiers en consultant la <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">page de refus de la Network Advertising Initiative</a></strong>.",
                 "GOOGLE_ADS_REMARKETING": {
                     "TITLE": "Google Ads Remarketing (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Ads Remarketing is a remarketing and behavioral targeting service provided by Google Inc. that connects the activity of Filo with the Google Ads advertising network and the DoubleClick Cookies.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "FIRST_PARAGRAPH": "Google Ads Remarketing est un service de remarketing et de ciblage comportemental fourni par Google Inc. qui relie l'activité de Filo au réseau publicitaire Google Ads et aux Cookies DoubleClick.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies et Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Refuser</a></strong>."
                 },
                 "GOOGLE_ANALYTICS_REMARKETING": {
                     "TITLE": "Google Analytics Remarketing (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Analytics Remarketing is a remarketing and behavioral targeting service provided by Google Inc. that connects the tracking activity performed by Google Analytics and its Cookies with the Google Ads advertising network and the Doubleclick Cookies.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "FIRST_PARAGRAPH": "Google Analytics Remarketing est un service de remarketing et de ciblage comportemental fourni par Google Inc. qui relie l'activité de suivi effectuée par Google Analytics et ses Cookies au réseau publicitaire Google Ads et aux Cookies Doubleclick.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies et Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Refuser</a></strong>."
                 }
             },
             "SPAM_PROTECTION": {
-                "TITLE": "SPAM protection",
-                "FIRST_PARAGRAPH": "This type of service analyzes the traffic of Filo, potentially containing Users' Personal Data, with the purpose of filtering it from parts of traffic, messages and content that are recognized as SPAM.",
+                "TITLE": "Protection contre le SPAM",
+                "FIRST_PARAGRAPH": "Ce type de service analyse le trafic de Filo, susceptible de contenir des Données Personnelles des Utilisateurs, dans le but d'en filtrer les parties de trafic, les messages et le contenu reconnus comme du SPAM.",
                 "TURNSTILE": {
                     "TITLE": "Turnstile (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Turnstile is a SPAM protection service provided by Cloudflare Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Turnstile est un service de protection contre le SPAM fourni par Cloudflare Inc.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies et divers types de Données, comme indiqué dans la politique de confidentialité du service.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 }
             },
             "TAG_MANAGEMENT": {
-                "TITLE": "Tag Management",
-                "FIRST_PARAGRAPH": "This type of service helps the Owner to manage the tags or scripts needed on Filo in a centralized fashion.",
-                "SECOND_PARAGRAPH": "This results in the Users' Data flowing through these services, potentially resulting in the retention of this Data.",
+                "TITLE": "Gestion des Balises",
+                "FIRST_PARAGRAPH": "Ce type de service aide le Propriétaire à gérer de manière centralisée les balises ou les scripts nécessaires sur Filo.",
+                "SECOND_PARAGRAPH": "Les Données des Utilisateurs transitent ainsi par ces services, ce qui peut entraîner la conservation de ces Données.",
                 "GOOGLE_TAG_MANAGER": {
                     "TITLE": "Google Tag Manager (Google LLC)",
-                    "FIRST_PARAGRAPH": "Google Tag Manager is a tag management service provided by Google LLC.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "FIRST_PARAGRAPH": "Google Tag Manager est un service de gestion des balises fourni par Google LLC.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies et Données d'Utilisation.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Refuser</a></strong>."
                 }
             },
             "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
-                "TITLE": "Traffic optimization and distribution",
-                "FIRST_PARAGRAPH": "This type of service allows Filo to distribute their content using servers located across different countries and to optimize their performance.",
-                "SECOND_PARAGRAPH": "Which Personal Data are processed depends on the characteristics and the way these services are implemented. Their function is to filter communications between Filo and the User's browser.",
-                "THIRD_PARAGRAPH": "Considering the widespread distribution of this system, it is difficult to determine the locations to which the contents that may contain Personal Information User are transferred.",
+                "TITLE": "Optimisation et distribution du trafic",
+                "FIRST_PARAGRAPH": "Ce type de service permet à Filo de distribuer son contenu à l'aide de serveurs situés dans différents pays et d'optimiser ses performances.",
+                "SECOND_PARAGRAPH": "Les Données Personnelles traitées dépendent des caractéristiques de ces services et de la manière dont ils sont mis en œuvre. Leur fonction est de filtrer les communications entre Filo et le navigateur de l'Utilisateur.",
+                "THIRD_PARAGRAPH": "Compte tenu de la large distribution de ce système, il est difficile de déterminer les lieux vers lesquels sont transférés les contenus susceptibles de contenir des Informations Personnelles de l'Utilisateur.",
                 "CLOUDFLARE": {
                     "TITLE": "Cloudflare (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Cloudflare is a traffic optimization and distribution service provided by Cloudflare Inc.",
-                    "SECOND_PARAGRAPH": "The way Cloudflare is integrated means that it filters all the traffic through Filo, i.e., communication between Filo and the User's browser, while also allowing analytical data from Filo to be collected.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Cloudflare est un service d'optimisation et de distribution du trafic fourni par Cloudflare Inc.",
+                    "SECOND_PARAGRAPH": "La manière dont Cloudflare est intégré implique qu'il filtre tout le trafic passant par Filo, c'est-à-dire la communication entre Filo et le navigateur de l'Utilisateur, tout en permettant également la collecte de données analytiques provenant de Filo.",
+                    "PERSONAL_DATA_COLLECTED": "<strong>Données Personnelles collectées</strong> : Cookies et divers types de Données, comme indiqué dans la politique de confidentialité du service.",
+                    "PLACE_OF_PROCESSING": "<strong>Lieu de traitement</strong> : États-Unis – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique de Confidentialité</a></strong>."
                 }
             }
         },
         "INFORMATION_ON_OPTING_OUT_OF_INTEREST_BASED_ADVERTISING": {
-            "TITLE": "Information on opting out of interest-based advertising",
-            "FIRST_PARAGRAPH": "In addition to any opt-out feature provided by any of the services listed in this document, Users may learn more on how to generally opt out of interest-based advertising within the dedicated section of the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies Policy</a></strong>."
+            "TITLE": "Informations sur le refus de la publicité fondée sur les centres d'intérêt",
+            "FIRST_PARAGRAPH": "En plus de toute fonctionnalité de refus offerte par l'un des services énumérés dans ce document, les Utilisateurs peuvent en savoir plus sur la manière de refuser de façon générale la publicité fondée sur les centres d'intérêt dans la section dédiée de la <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique des Cookies</a></strong>."
         },
         "COOKIES_POLICY": {
-            "TITLE": "Cookies Policy",
-            "FIRST_PARAGRAPH": "Filo uses Cookies. To learn more and for a detailed cookie notice, the User may consult the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies Policy</a></strong>."
+            "TITLE": "Politique des Cookies",
+            "FIRST_PARAGRAPH": "Filo utilise des Cookies. Pour en savoir plus et pour obtenir un avis détaillé sur les cookies, l'Utilisateur peut consulter la <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Politique des Cookies</a></strong>."
         },
         "FURTHER_INFORMATION_FOR_USERS_IN_THE_EU": {
-            "TITLE": "Further Information for Users in the European Union",
-            "FIRST_PARAGRAPH": "This section applies to all Users in the European Union, according to the General Data Protection Regulation (the \"GDPR\"), and, for such Users, supersedes any other possibly divergent or conflicting information contained in the privacy policy. Further details regarding the categories of Data processed, the purposes of processing, the categories of recipients of the Personal Data, if any, and further information about Personal Data can be found in the section titled <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Detailed information on the processing of Personal Data</a></strong> within this document."
+            "TITLE": "Informations supplémentaires pour les Utilisateurs dans l'Union européenne",
+            "FIRST_PARAGRAPH": "Cette section s'applique à tous les Utilisateurs dans l'Union européenne, conformément au Règlement général sur la protection des données (le « RGPD »), et, pour ces Utilisateurs, prévaut sur toute autre information éventuellement divergente ou contradictoire contenue dans la politique de confidentialité. De plus amples détails concernant les catégories de Données traitées, les finalités du traitement, les catégories de destinataires des Données Personnelles, le cas échéant, et des informations supplémentaires sur les Données Personnelles se trouvent dans la section intitulée <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Informations détaillées sur le traitement des Données Personnelles</a></strong> de ce document."
         },
         "LEGAL_BASIS_FOR_PROCESSING": {
             "FURTHER_INFORMATION_ABOUT_RETENTION_TIME": {
-                "FOURTH_PARAGRAPH": "Once the retention period expires, Personal Data shall be deleted. Therefore, the right to access, the right to erasure, the right to rectification and the right to data portability cannot be enforced after expiration of the retention period.",
-                "TITLE": "Further information about retention time",
-                "FIRST_PARAGRAPH": "Personal Data shall be processed and stored for as long as required by the purpose they have been collected for.",
-                "SECOND_PARAGRAPH": "Therefore:",
+                "FOURTH_PARAGRAPH": "Une fois la durée de conservation expirée, les Données Personnelles seront supprimées. Par conséquent, le droit d'accès, le droit à l'effacement, le droit de rectification et le droit à la portabilité des données ne peuvent pas être exercés après l'expiration de la durée de conservation.",
+                "TITLE": "Informations supplémentaires sur la durée de conservation",
+                "FIRST_PARAGRAPH": "Les Données Personnelles seront traitées et stockées aussi longtemps que l'exige la finalité pour laquelle elles ont été collectées.",
+                "SECOND_PARAGRAPH": "Par conséquent :",
                 "LIST": {
-                    "FIRST_ELEMENT": "Personal Data collected for purposes related to the performance of a contract between the Owner and the User shall be retained until such contract has been fully performed.",
-                    "SECOND_ELEMENT": "Personal Data collected for the purposes of the Owner's legitimate interests shall be retained as long as needed to fulfill such purposes. Users may find specific information regarding the legitimate interests pursued by the Owner within the relevant sections of this document or by contacting the Owner."
+                    "FIRST_ELEMENT": "Les Données Personnelles collectées pour des finalités liées à l'exécution d'un contrat entre le Propriétaire et l'Utilisateur seront conservées jusqu'à ce que ce contrat ait été entièrement exécuté.",
+                    "SECOND_ELEMENT": "Les Données Personnelles collectées aux fins des intérêts légitimes du Propriétaire seront conservées aussi longtemps que nécessaire pour atteindre ces finalités. Les Utilisateurs peuvent trouver des informations spécifiques concernant les intérêts légitimes poursuivis par le Propriétaire dans les sections correspondantes de ce document ou en contactant le Propriétaire."
                 },
-                "THIRD_PARAGRAPH": "The Owner may be allowed to retain Personal Data for a longer period whenever the User has given consent to such processing, as long as such consent is not withdrawn. Furthermore, the Owner may be obliged to retain Personal Data for a longer period whenever required to do so for the performance of a legal obligation or upon order of an authority."
+                "THIRD_PARAGRAPH": "Le Propriétaire peut être autorisé à conserver les Données Personnelles pendant une durée plus longue lorsque l'Utilisateur a donné son consentement à ce traitement, tant que ce consentement n'est pas retiré. En outre, le Propriétaire peut être obligé de conserver les Données Personnelles pendant une durée plus longue lorsque cela est requis pour l'exécution d'une obligation légale ou sur ordre d'une autorité."
             },
             "THE_RIGHTS_OF_USERS_BASED_ON_THE_GENERAL_DATA_PROTECTION_REGULATION": {
-                "TITLE": "The rights of Users based on the General Data Protection Regulation (GDPR)",
-                "FIRST_PARAGRAPH": "Users may exercise certain rights regarding their Data processed by the Owner.",
-                "SECOND_PARAGRAPH": "In particular, Users have the right to do the following:",
+                "TITLE": "Les droits des Utilisateurs fondés sur le Règlement général sur la protection des données (RGPD)",
+                "FIRST_PARAGRAPH": "Les Utilisateurs peuvent exercer certains droits concernant leurs Données traitées par le Propriétaire.",
+                "SECOND_PARAGRAPH": "En particulier, les Utilisateurs ont le droit de faire ce qui suit :",
                 "LIST": {
-                    "FIRST_ELEMENT": "Withdraw their consent at any time. Users have the right to withdraw consent where they have previously given their consent to the processing of their Personal Data.",
-                    "SECOND_ELEMENT": "Object to processing of their Data. Users have the right to object to the processing of their Data if the processing is carried out on a legal basis other than consent.",
-                    "THIRD_ELEMENT": "Access their Data. Users have the right to learn if Data is being processed by the Owner, obtain disclosure regarding certain aspects of the processing and obtain a copy of the Data undergoing processing.",
-                    "FOURTH_ELEMENT": "Verify and seek rectification. Users have the right to verify the accuracy of their Data and ask for it to be updated or corrected.",
-                    "FIFTH_ELEMENT": "Restrict the processing of their Data. Users have the right to restrict the processing of their Data. In this case, the Owner will not process their Data for any purpose other than storing it.",
-                    "SIXTH_ELEMENT": "Have their Personal Data deleted or otherwise removed. Users have the right to obtain the erasure of their Data from the Owner.",
-                    "SEVENTH_ELEMENT": "Receive their Data and have it transferred to another controller. Users have the right to receive their Data in a structured, commonly used and machine readable format and, if technically feasible, to have it transmitted to another controller without any hindrance.",
-                    "EIGHTH_ELEMENT": "Lodge a complaint. Users have the right to bring a claim before their competent data protection authority."
+                    "FIRST_ELEMENT": "Retirer leur consentement à tout moment. Les Utilisateurs ont le droit de retirer leur consentement lorsqu'ils ont préalablement donné leur consentement au traitement de leurs Données Personnelles.",
+                    "SECOND_ELEMENT": "S'opposer au traitement de leurs Données. Les Utilisateurs ont le droit de s'opposer au traitement de leurs Données si le traitement est effectué sur une base légale autre que le consentement.",
+                    "THIRD_ELEMENT": "Accéder à leurs Données. Les Utilisateurs ont le droit de savoir si des Données sont traitées par le Propriétaire, d'obtenir des informations sur certains aspects du traitement et d'obtenir une copie des Données faisant l'objet du traitement.",
+                    "FOURTH_ELEMENT": "Vérifier et demander la rectification. Les Utilisateurs ont le droit de vérifier l'exactitude de leurs Données et de demander qu'elles soient mises à jour ou corrigées.",
+                    "FIFTH_ELEMENT": "Limiter le traitement de leurs Données. Les Utilisateurs ont le droit de limiter le traitement de leurs Données. Dans ce cas, le Propriétaire ne traitera leurs Données pour aucune finalité autre que leur stockage.",
+                    "SIXTH_ELEMENT": "Faire supprimer ou retirer d'une autre manière leurs Données Personnelles. Les Utilisateurs ont le droit d'obtenir du Propriétaire l'effacement de leurs Données.",
+                    "SEVENTH_ELEMENT": "Recevoir leurs Données et les faire transférer à un autre responsable du traitement. Les Utilisateurs ont le droit de recevoir leurs Données dans un format structuré, couramment utilisé et lisible par machine et, si cela est techniquement possible, de les faire transmettre à un autre responsable du traitement sans aucun obstacle.",
+                    "EIGHTH_ELEMENT": "Introduire une réclamation. Les Utilisateurs ont le droit de porter une réclamation devant leur autorité compétente en matière de protection des données."
                 },
-                "THIRD_PARAGRAPH": "Users are also entitled to learn about the legal basis for Data transfers abroad including to any international organization governed by public international law or set up by two or more countries, such as the UN, and about the security measures taken by the Owner to safeguard their Data."
+                "THIRD_PARAGRAPH": "Les Utilisateurs ont également le droit de connaître la base légale des transferts de Données à l'étranger, y compris vers toute organisation internationale régie par le droit international public ou créée par deux pays ou plus, telle que l'ONU, ainsi que les mesures de sécurité prises par le Propriétaire pour protéger leurs Données."
             },
-            "TITLE": "Legal basis for processing",
-            "FIRST_PARAGRAPH": "The Owner may process Personal Data relating to Users if one of the following applies:",
+            "TITLE": "Base légale du traitement",
+            "FIRST_PARAGRAPH": "Le Propriétaire peut traiter des Données Personnelles relatives aux Utilisateurs si l'une des conditions suivantes s'applique :",
             "LIST": {
-                "FIRST_ELEMENT": "Users have given their consent for one or more specific purposes.",
-                "SECOND_ELEMENT": "Provision of Data is necessary for the performance of an agreement with the User and/or for any pre-contractual obligations thereof.",
-                "THIRD_ELEMENT": "Processing is necessary for compliance with a legal obligation to which the Owner is subject.",
-                "FOURTH_ELEMENT": "Processing is related to a task that is carried out in the public interest or in the exercise of official authority vested in the Owner.",
-                "FIFTH_ELEMENT": "Processing is necessary for the purposes of the legitimate interests pursued by the Owner or by a third party."
+                "FIRST_ELEMENT": "Les Utilisateurs ont donné leur consentement pour une ou plusieurs finalités spécifiques.",
+                "SECOND_ELEMENT": "La fourniture de Données est nécessaire à l'exécution d'un contrat avec l'Utilisateur et/ou à toute obligation précontractuelle y afférente.",
+                "THIRD_ELEMENT": "Le traitement est nécessaire au respect d'une obligation légale à laquelle le Propriétaire est soumis.",
+                "FOURTH_ELEMENT": "Le traitement est lié à une mission exécutée dans l'intérêt public ou relevant de l'exercice de l'autorité publique dont est investi le Propriétaire.",
+                "FIFTH_ELEMENT": "Le traitement est nécessaire aux fins des intérêts légitimes poursuivis par le Propriétaire ou par un tiers."
             },
-            "SECOND_PARAGRAPH": "In any case, the Owner will gladly help to clarify the specific legal basis that applies to the processing, and in particular whether the provision of Personal Data is a statutory or contractual requirement, or a requirement necessary to enter into a contract.",
+            "SECOND_PARAGRAPH": "Dans tous les cas, le Propriétaire aidera volontiers à clarifier la base légale spécifique qui s'applique au traitement et, en particulier, la question de savoir si la fourniture de Données Personnelles est une exigence réglementaire ou contractuelle, ou une exigence nécessaire à la conclusion d'un contrat.",
             "DETAILS_ABOUT_THE_RIGHT_TO_OBJECT_TO_PROCESSING": {
-                "TITLE": "Details about the right to object to processing",
-                "FIRST_PARAGRAPH": "Where Personal Data is processed for a public interest, in the exercise of an official authority vested in the Owner or for the purposes of the legitimate interests pursued by the Owner, Users may object to such processing by providing a ground related to their particular situation to justify the objection.",
-                "SECOND_PARAGRAPH": "Users must know that, however, should their Personal Data be processed for direct marketing purposes, they can object to that processing at any time without providing any justification. To learn, whether the Owner is processing Personal Data for direct marketing purposes, Users may refer to the relevant sections of this document."
+                "TITLE": "Détails sur le droit de s'opposer au traitement",
+                "FIRST_PARAGRAPH": "Lorsque les Données Personnelles sont traitées dans l'intérêt public, dans l'exercice de l'autorité publique dont est investi le Propriétaire ou aux fins des intérêts légitimes poursuivis par le Propriétaire, les Utilisateurs peuvent s'opposer à ce traitement en fournissant un motif lié à leur situation particulière pour justifier l'opposition.",
+                "SECOND_PARAGRAPH": "Les Utilisateurs doivent toutefois savoir que, si leurs Données Personnelles sont traitées à des fins de prospection directe, ils peuvent s'opposer à ce traitement à tout moment sans fournir aucune justification. Pour savoir si le Propriétaire traite des Données Personnelles à des fins de prospection directe, les Utilisateurs peuvent se référer aux sections correspondantes de ce document."
             },
             "HOW_TO_EXERCISE_THESE_RIGHTS": {
-                "TITLE": "How to exercise these rights",
-                "FIRST_PARAGRAPH": "Any requests to exercise User rights can be directed to the Owner through the contact details provided in this document. These requests can be exercised free of charge and will be addressed by the Owner as early as possible and always within one month."
+                "TITLE": "Comment exercer ces droits",
+                "FIRST_PARAGRAPH": "Toute demande d'exercice des droits des Utilisateurs peut être adressée au Propriétaire au moyen des coordonnées fournies dans ce document. Ces demandes peuvent être présentées gratuitement et le Propriétaire y répondra dès que possible et toujours dans un délai d'un mois."
             }
         },
         "ADDITIONAL_INFORMATION_ABOUT_DATA_COLLECTION_AND_PROCESSING": {
-            "TITLE": "Additional information about Data collection and processing",
+            "TITLE": "Informations supplémentaires sur la collecte et le traitement des Données",
             "LEGAL_ACTION": {
-                "TITLE": "Legal action",
-                "FIRST_PARAGRAPH": "The User's Personal Data may be used for legal purposes by the Owner in Court or in the stages leading to possible legal action arising from improper use of Filo or the related services.",
-                "SECOND_PARAGRAPH": "The User declares to be aware that the Owner may be required to reveal personal data upon request of public authorities."
+                "TITLE": "Action en justice",
+                "FIRST_PARAGRAPH": "Les Données Personnelles de l'Utilisateur peuvent être utilisées à des fins juridiques par le Propriétaire devant un Tribunal ou lors des étapes conduisant à une éventuelle action en justice résultant d'une utilisation inappropriée de Filo ou des services associés.",
+                "SECOND_PARAGRAPH": "L'Utilisateur déclare être conscient que le Propriétaire peut être tenu de révéler des données personnelles à la demande des autorités publiques."
             },
             "ADDITIONAL_INFORMATION_ABOUT_USER_PERSONAL_DATA": {
-                "TITLE": "Additional information about User's Personal Data",
-                "FIRST_PARAGRAPH": "In addition to the information contained in this privacy policy, Filo may provide the User with additional and contextual information concerning particular services or the collection and processing of Personal Data upon request."
+                "TITLE": "Informations supplémentaires sur les Données Personnelles de l'Utilisateur",
+                "FIRST_PARAGRAPH": "En plus des informations contenues dans cette politique de confidentialité, Filo peut fournir à l'Utilisateur, sur demande, des informations supplémentaires et contextuelles concernant des services particuliers ou la collecte et le traitement des Données Personnelles."
             },
             "SYSTEM_LOGS_AND_MAINTENANCE": {
-                "TITLE": "System logs and maintenance",
-                "FIRST_PARAGRAPH": "For operation and maintenance purposes, Filo and any third-party services may collect files that record interaction with Filo (System logs) use other Personal Data (such as the IP Address) for this purpose."
+                "TITLE": "Journaux système et maintenance",
+                "FIRST_PARAGRAPH": "À des fins de fonctionnement et de maintenance, Filo et tout service tiers peuvent collecter des fichiers qui enregistrent l'interaction avec Filo (Journaux système) et utiliser d'autres Données Personnelles (telles que l'Adresse IP) à cette fin."
             },
             "INFORMATION_NOT_CONTAINED_IN_THIS_POLICY": {
-                "TITLE": "Information not contained in this policy",
-                "FIRST_PARAGRAPH": "More details concerning the collection or processing of Personal Data may be requested from the Owner at any time. Please see the contact information at the beginning of this document."
+                "TITLE": "Informations non contenues dans cette politique",
+                "FIRST_PARAGRAPH": "Plus de détails concernant la collecte ou le traitement des Données Personnelles peuvent être demandés au Propriétaire à tout moment. Veuillez consulter les coordonnées figurant au début de ce document."
             },
             "HOW_DO_NOT_TRACK_REQUESTS_ARE_HANDLED": {
-                "TITLE": "How \"Do Not Track\" requests are handled",
-                "FIRST_PARAGRAPH": "Filo does not support \"Do Not Track\" requests. To determine whether any of the third-party services it uses honor the \"Do Not Track\" requests, please read their privacy policies."
+                "TITLE": "Comment les demandes « Do Not Track » sont gérées",
+                "FIRST_PARAGRAPH": "Filo ne prend pas en charge les demandes « Do Not Track ». Pour déterminer si l'un des services tiers qu'il utilise respecte les demandes « Do Not Track », veuillez lire leurs politiques de confidentialité."
             },
             "CHANGES_TO_THIS_PRIVACY_POLICY": {
-                "TITLE": "Changes to this privacy policy",
-                "FIRST_PARAGRAPH": "The Owner reserves the right to make changes to this privacy policy at any time by giving notice to its Users on this page and possibly within Filo and/or - as far as technically and legally feasible - sending a notice to Users via any contact information available to the Owner. It is strongly recommended to check this page often, referring to the date of the last modification listed at the bottom.",
-                "SECOND_PARAGRAPH": "Should the changes affect processing activities performed on the basis of the User's consent, the Owner shall collect new consent from the User, where required."
+                "TITLE": "Modifications de cette politique de confidentialité",
+                "FIRST_PARAGRAPH": "Le Propriétaire se réserve le droit d'apporter des modifications à cette politique de confidentialité à tout moment en informant ses Utilisateurs sur cette page et éventuellement au sein de Filo et/ou - dans la mesure où cela est techniquement et juridiquement possible - en envoyant un avis aux Utilisateurs au moyen de toutes coordonnées dont dispose le Propriétaire. Il est fortement recommandé de consulter souvent cette page, en se référant à la date de la dernière modification indiquée en bas.",
+                "SECOND_PARAGRAPH": "Si les modifications affectent des activités de traitement effectuées sur la base du consentement de l'Utilisateur, le Propriétaire recueillera un nouveau consentement auprès de l'Utilisateur, lorsque cela est requis."
             }
         }
     }

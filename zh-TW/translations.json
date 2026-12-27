@@ -293,7 +293,7 @@
         "HOME": "主頁",
         "INVITE": "邀請",
         "MORE_INFO": "更多敘述",
-        "PRIVACY_POLICY": "隱私政策",
+        "PRIVACY_POLICY": "隱私權政策",
         "STATUS": "狀態",
         "TERMS": "條款",
         "TERMS_AND_CONDITIONS": "條款及細則",
@@ -325,7 +325,6 @@
         "ABOUT": "關於我們",
         "BRAND": "品牌",
         "SUPPORT": "支援",
-        "AUTO_MODERATION": "自動審核",
         "FEATURES": "功能",
         "APPEAL": "申訴",
         "CONGESTED_QUEUE": "佇列壅塞",
@@ -362,8 +361,6 @@
     },
     "A11Y": {
         "SKIP_TO_CONTENT": "跳至主要內容",
-        "PAUSE_ANIMATIONS": "暫停動畫",
-        "RESUME_ANIMATIONS": "繼續播放動畫",
         "LANGUAGE": "語言",
         "MENU": "選單",
         "CLOSE_MENU": "關閉選單",
@@ -722,633 +719,633 @@
         "CLOSE": "關閉評論"
     },
     "PRIVACY_POLICY": {
-        "TITLE": "Privacy Policy",
-        "DESCRIPTION": "Your privacy matters to us. Our Privacy Policy page outlines how we collect, use, and protect your data when you interact with Filo",
-        "EFFECTIVE": "Effective",
-        "LAST_UPDATED": "Last Updated",
-        "DATE": "{{month}}/{{day}}/{{year}}",
+        "TITLE": "隱私權政策",
+        "DESCRIPTION": "您的隱私對我們很重要。我們的隱私權政策頁面概述了當您與 Filo 互動時，我們如何蒐集、使用及保護您的資料",
+        "EFFECTIVE": "生效日期",
+        "LAST_UPDATED": "最後更新",
+        "DATE": "{{year}}/{{month}}/{{day}}",
         "BEFORE": {
-            "FIRST_PARAGRAPH": "Filobot <em>(hereinafter \"Filo\")</em> collects some Personal Data from its Users.",
-            "SECOND_PARAGRAPH": "Email for communications regarding Data Protection: <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>"
+            "FIRST_PARAGRAPH": "Filobot<em>（以下稱「Filo」）</em>會向其使用者蒐集某些個人資料。",
+            "SECOND_PARAGRAPH": "資料保護相關聯絡事宜的電子郵件：<strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>"
         },
         "TYPES_OF_DATA_COLLECTED": {
-            "TITLE": "Types of Data collected",
-            "FIRST_PARAGRAPH": "Among the types of Personal Data that Filo collects, by itself or through third parties, there are: Tracker; Usage Data; Username; Server.",
-            "SECOND_PARAGRAPH": "Complete details on each type of Personal Data collected are provided in the dedicated sections of this privacy policy or by specific explanation texts displayed prior to the Data collection.",
-            "THIRD_PARAGRAPH": "Personal Data may be freely provided by the User, or, in case of Usage Data, collected automatically when using Filo.",
-            "FOURTH_PARAGRAPH": "Unless specified otherwise, all Data requested by Filo is mandatory and failure to provide this Data may make it impossible for Filo to provide its services. In cases where Filo specifically states that some Data is not mandatory, Users are free not to communicate this Data without consequences to the availability or the functioning of the Service.",
-            "FIFTH_PARAGRAPH": "Users who are uncertain about which Personal Data is mandatory are welcome to contact the Owner.<br>Any use of Cookies – or of other tracking tools — by Filo or by the owners of third-party services used by Filo serves the purpose of providing the Service required by the User, in addition to any other purposes described in the present document and in the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies Policy</a></strong>.",
-            "SIXTH_PARAGRAPH": "Users are responsible for any third-party Personal Data obtained, published or shared through Filo."
+            "TITLE": "蒐集的資料類型",
+            "FIRST_PARAGRAPH": "Filo 自行或透過第三方蒐集的個人資料類型包括：追蹤器；使用資料；使用者名稱；伺服器。",
+            "SECOND_PARAGRAPH": "所蒐集的各類個人資料的完整詳細資訊，載於本隱私權政策的專門章節，或載於蒐集資料前所顯示的具體說明文字。",
+            "THIRD_PARAGRAPH": "個人資料可由使用者自由提供，或者，就使用資料而言，在使用 Filo 時自動蒐集。",
+            "FOURTH_PARAGRAPH": "除非另有說明，Filo 要求的所有資料均為必須提供的資料，未提供這些資料可能導致 Filo 無法提供其服務。若 Filo 明確說明某些資料並非必須提供，使用者可自由選擇不提供這些資料，而不會影響本服務的可用性或運作。",
+            "FIFTH_PARAGRAPH": "不確定哪些個人資料為必須提供的使用者，歡迎與所有者聯絡。<br>Filo 或 Filo 所使用之第三方服務的所有者對 Cookie（或其他追蹤工具）的任何使用，除本文件及 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookie 政策</a></strong>中所述的任何其他目的外，亦均以提供使用者所要求的本服務為目的。",
+            "SIXTH_PARAGRAPH": "使用者須對透過 Filo 取得、發布或分享的任何第三方個人資料負責。"
         },
         "MODE_AND_PLACE_OF_PROCESSING_THE_DATA": {
-            "TITLE": "Mode and place of processing the Data",
+            "TITLE": "處理資料的方式與地點",
             "METHODS_OF_PROCESSING": {
-                "TITLE": "Methods of processing",
-                "FIRST_PARAGRAPH": "The Owner takes appropriate security measures to prevent unauthorized access, disclosure, modification, or unauthorized destruction of the Data.",
-                "SECOND_PARAGRAPH": "The Data processing is carried out using computers and/or IT enabled tools, following organizational procedures and modes strictly related to the purposes indicated. In addition to the Owner, in some cases, the Data may be accessible to certain types of persons in charge, involved with the operation of Filo (administration, sales, marketing, legal, system administration) or external parties (such as third-party technical service providers, mail carriers, hosting providers, IT companies, communications agencies) appointed, if necessary, as Data Processors by the Owner. The updated list of these parties may be requested from the Owner at any time."
+                "TITLE": "處理方法",
+                "FIRST_PARAGRAPH": "所有者採取適當的安全措施，以防止資料遭未經授權的存取、揭露、修改或未經授權的銷毀。",
+                "SECOND_PARAGRAPH": "資料處理係使用電腦及／或具備 IT 功能的工具進行，並遵循與所示目的嚴格相關的組織程序及方式。除所有者外，在某些情況下，參與 Filo 營運的特定類型負責人員（行政、銷售、行銷、法務、系統管理），或於必要時由所有者指定為資料處理者的外部各方（例如第三方技術服務提供者、郵遞業者、託管服務提供者、IT 公司、傳播代理商），也可能得以存取資料。可隨時向所有者索取上述各方的最新名單。"
             },
             "LEGAL_BASIS_OF_PROCESSING": {
-                "TITLE": "Legal basis of processing",
-                "FIRST_PARAGRAPH": "The Owner may process Personal Data relating to Users if one of the following applies:",
+                "TITLE": "處理的法律依據",
+                "FIRST_PARAGRAPH": "若符合下列任一情形，所有者可處理與使用者有關的個人資料：",
                 "LIST": {
                     "FIRST_ELEMENT": {
-                        "FIRST_PARAGRAPH": "When the Users have given their consent for one or more specific purposes. Notice: Under various different legislations, the Holder may be authorized to process Personal Data until the User objects to it (\"non-participation option\"), without the need for consent or any other legal basis. However, this will not be applicable when the processing of Personal Data is subject to European regulations on the protection of Personal Data."
+                        "FIRST_PARAGRAPH": "當使用者已就一個或多個特定目的給予同意時。注意：依據各種不同的法令，所有者可能獲准處理個人資料，直到使用者對此表示反對為止（「不參與選項」），而無須取得同意或具備任何其他法律依據。然而，當個人資料的處理受歐洲有關個人資料保護的法規規範時，此規定不適用。"
                     },
                     "SECOND_ELEMENT": {
-                        "FIRST_PARAGRAPH": "When obtaining Data is necessary for the fulfillment of a contract between the User and/or any other pre-contractual obligation thereof."
+                        "FIRST_PARAGRAPH": "當取得資料為履行與使用者之間的契約及／或其任何其他先契約義務所必要時。"
                     },
                     "THIRD_ELEMENT": {
-                        "FIRST_PARAGRAPH": "When the treatment is necessary for the fulfillment of a legal obligation of obligatory fulfillment on the part of the User."
+                        "FIRST_PARAGRAPH": "當處理為履行使用者必須遵守的法律義務所必要時。"
                     },
                     "FOURTH_ELEMENT": {
-                        "FIRST_PARAGRAPH": "When the treatment is related to a task carried out in the public interest or in the exercise of official powers granted to the Holder."
+                        "FIRST_PARAGRAPH": "當處理涉及為公共利益而執行的任務，或涉及行使賦予所有者的公權力時。"
                     },
                     "FIFTH_ELEMENT": {
-                        "FIRST_PARAGRAPH": "When the treatment is necessary for the purpose of a legitimate interest pursued by the Owner or a third party."
+                        "FIRST_PARAGRAPH": "當處理為所有者或第三方所追求的正當利益之目的所必要時。"
                     }
                 },
-                "SECOND_PARAGRAPH": "In any case, the Owner is at your disposal to define the specific legal bases that apply to the treatment and in particular, if the obtaining of Personal Data is a contractual or statutory requirement or a necessary requirement to formalize a contract."
+                "SECOND_PARAGRAPH": "無論如何，所有者隨時樂意為您界定適用於處理的具體法律依據，特別是取得個人資料是否為契約或法定要求，或為締結契約所必要的要求。"
             },
             "PLACE": {
-                "TITLE": "Place",
-                "FIRST_PARAGRAPH": "The Data is processed at the Owner's operating offices and in any other places where the parties involved with the processing are located. For further information, please contact the Owner."
+                "TITLE": "地點",
+                "FIRST_PARAGRAPH": "資料於所有者的營運辦公處所，以及參與處理的各方所在的任何其他地點進行處理。如需進一步資訊，請與所有者聯絡。"
             },
             "RETENTION_TIME": {
-                "TITLE": "Retention time",
-                "FIRST_PARAGRAPH": "The Data is kept for the time necessary to provide the service requested by the User, or stated by the purposes outlined in this document, and the User can always request that the Owner suspend or remove the data."
+                "TITLE": "保存期間",
+                "FIRST_PARAGRAPH": "資料的保存時間為提供使用者所要求的服務所必要的時間，或本文件所述目的所載明的時間，且使用者可隨時要求所有者停用或移除資料。"
             }
         },
         "THE_USE_OF_THE_COLLECTED_DATA": {
-            "TITLE": "The use of the collected Data",
-            "FIRST_PARAGRAPH": "The Data concerning the User is collected to allow the Owner to provide its services, as well as for the following purposes: Analytics, Hosting and backend infrastructure, Registration and authentication, Advertising, Displaying content from external platforms, Infrastructure monitoring, Interaction with external social networks and platforms, Remarketing and behavioral targeting, SPAM protection, Tag Management and Traffic optimization and distribution.",
-            "SECOND_PARAGRAPH": "The Personal Data used for each purpose is outlined in the specific sections of this document."
+            "TITLE": "所蒐集資料的使用",
+            "FIRST_PARAGRAPH": "蒐集與使用者有關的資料，是為了讓所有者能夠提供其服務，以及用於下列目的：分析、託管與後端基礎架構、註冊與身分驗證、廣告、顯示外部平台的內容、基礎架構監控、與外部社群網路及平台互動、再行銷與行為定向、垃圾訊息防護、標籤管理，以及流量最佳化與分配。",
+            "SECOND_PARAGRAPH": "用於各項目的的個人資料，概述於本文件的具體章節。"
         },
         "DETAILED_INFORMATION_ON_THE_PROCESSING_OF_PERSONAL_DATA": {
-            "TITLE": "Detailed information on the processing of Personal Data",
-            "FIRST_PARAGRAPH": "Personal Data is collected for the following purposes and using the following services:",
+            "TITLE": "關於個人資料處理的詳細資訊",
+            "FIRST_PARAGRAPH": "個人資料係為下列目的並使用下列服務而蒐集：",
             "ADVERTISING": {
-                "TITLE": "Advertising",
-                "FIRST_PARAGRAPH": "This type of service allows User Data to be utilized for advertising communication purposes displayed in the form of banners and other advertisements on Filo, possibly based on User interests.",
-                "SECOND_PARAGRAPH": "This does not mean that all Personal Data are used for this purpose. Information and conditions of use are shown below.",
+                "TITLE": "廣告",
+                "FIRST_PARAGRAPH": "此類服務可將使用者資料用於廣告傳播目的，以橫幅及其他廣告的形式顯示於 Filo，並可能以使用者的興趣為依據。",
+                "SECOND_PARAGRAPH": "這並不表示所有個人資料均用於此目的。相關資訊及使用條件如下所示。",
                 "GOOGLE_ADS_CONVERSION_TRACKING": {
-                    "TITLE": "Google Ads conversion tracking (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Ads conversion tracking is an analytics service provided by Google Inc. that connects data from the Google Ads advertising network with actions performed on Filo.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "TITLE": "Google Ads 轉換追蹤（Google Inc.）",
+                    "FIRST_PARAGRAPH": "Google Ads 轉換追蹤是由 Google Inc. 提供的分析服務，可將來自 Google Ads 廣告聯播網的資料與在 Filo 上執行的動作連結。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
                 },
-                "THIRD_PARAGRAPH": "Some of the services listed below may use Cookies to identify Users or they may use the behavioral retargeting technique, i.e. displaying ads tailored to the User's interests and behavior, including those detected outside Filo. For more information, please check the privacy policies of the relevant services.",
-                "FOURTH_PARAGRAPH": "In addition to any opt-out offered by any of the services below, the User may opt out of a third-party service's use of cookies by visiting the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Network Advertising Initiative opt-out page</a></strong>.",
+                "THIRD_PARAGRAPH": "下列某些服務可能使用 Cookie 識別使用者，或可能使用行為重定向技術，亦即顯示依使用者的興趣及行為量身打造的廣告，包括在 Filo 以外偵測到的興趣及行為。如需更多資訊，請查閱相關服務的隱私權政策。",
+                "FOURTH_PARAGRAPH": "除下列任何服務所提供的任何選擇退出機制外，使用者亦可造訪 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Network Advertising Initiative 選擇退出頁面</a></strong>，選擇退出第三方服務對 Cookie 的使用。",
                 "GOOGLE_ADSENSE": {
                     "TITLE": "Google AdSense (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google AdSense is an advertising service provided by Google Inc. This service uses the \"Doubleclick\" Cookies, which tracks use of Filo and User behavior concerning ads, products and services offered.",
-                    "SECOND_PARAGRAPH": "Users may decide to disable all the Doubleclick Cookies by clicking on: <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "FIRST_PARAGRAPH": "Google AdSense 是由 Google Inc. 提供的廣告服務。此服務使用「Doubleclick」Cookie，追蹤 Filo 的使用情形，以及使用者與所提供的廣告、產品及服務有關的行為。",
+                    "SECOND_PARAGRAPH": "使用者可決定停用所有 Doubleclick Cookie，方法是點選：<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
                 },
                 "GOOGLE_AD_MANAGER": {
                     "TITLE": "Google Ad Manager (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Ad Manager is an advertising service provided by Google Inc. that allows the Owner to run advertising campaigns in conjunction with external advertising networks that the Owner, unless otherwise specified in this document, has no direct relationship with. In order to opt out from being tracked by various advertising networks, Users may make use of <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Your Online Choices</a></strong>. In order to understand Google's use of data, consult Google's partner policy.",
-                    "SECOND_PARAGRAPH": "This service uses the \"DoubleClick\" Cookies, which tracks use of Filo and User behavior concerning ads, products and services offered.",
-                    "THITD_PARAGRAPH": "Users may decide to disable all the DoubleClick Cookies by clicking on: <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "FIRST_PARAGRAPH": "Google Ad Manager 是由 Google Inc. 提供的廣告服務，讓所有者能與外部廣告聯播網合作進行廣告活動；除非本文件另有說明，所有者與這些廣告聯播網並無直接關係。若要選擇退出各廣告聯播網的追蹤，使用者可利用 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Your Online Choices</a></strong>。若要瞭解 Google 對資料的使用，請參閱 Google 的合作夥伴政策。",
+                    "SECOND_PARAGRAPH": "此服務使用「DoubleClick」Cookie，追蹤 Filo 的使用情形，以及使用者與所提供的廣告、產品及服務有關的行為。",
+                    "THITD_PARAGRAPH": "使用者可決定停用所有 DoubleClick Cookie，方法是點選：<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
                 }
             },
             "ANALYTICS": {
-                "TITLE": "Analytics",
-                "FIRST_PARAGRAPH": "The services contained in this section enable the Owner to monitor and analyze web traffic and can be used to keep track of User behavior.",
+                "TITLE": "分析",
+                "FIRST_PARAGRAPH": "本節所含的服務讓所有者能監控及分析網路流量，並可用於追蹤使用者行為。",
                 "GOOGLE_ANALYTICS": {
                     "TITLE": "Google Analytics (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Analytics is a web analysis service provided by Google Inc. (\"Google\"). Google utilizes the Data collected to track and examine the use of Filo, to prepare reports on its activities and share them with other Google services.",
-                    "SECOND_PARAGRAPH": "Google may use the Data collected to contextualize and personalize the ads of its own advertising network.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "FIRST_PARAGRAPH": "Google Analytics 是由 Google Inc.（「Google」）提供的網路分析服務。Google 利用所蒐集的資料來追蹤及檢視 Filo 的使用情形、製作有關其活動的報告，並與其他 Google 服務共用這些報告。",
+                    "SECOND_PARAGRAPH": "Google 可能使用所蒐集的資料，將其自有廣告聯播網的廣告情境化及個人化。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
                 }
             },
             "CHAT_SUPPORT": {
-                "TITLE": "Chat support",
-                "FIRST_PARAGRAPH": "This type of service allows Users to interact with third-party live chat platforms directly from the pages of Filo, for contacting and being contacted by Filo support service.",
+                "TITLE": "聊天支援",
+                "FIRST_PARAGRAPH": "此類服務讓使用者能直接從 Filo 的頁面與第三方即時聊天平台互動，以便聯絡 Filo 支援服務及接受其聯絡。",
                 "CHATWOOT": {
                     "TITLE": "Chatwoot (Chatwoot Inc.)",
-                    "FIRST_PARAGRAPH": "Chatwoot is a chat support service provided by Chatwoot Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies; Data communicated while using the service; Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Chatwoot 是由 Chatwoot Inc. 提供的聊天支援服務。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；使用服務時所傳達的資料；使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 }
             },
             "DISPLAYING_CONTENT_FROM_EXTERNAL_PLATFORMS": {
-                "TITLE": "Displaying content from external platforms",
-                "FIRST_PARAGRAPH": "This type of service allows you to view content hosted on external platforms directly from the pages of Filo and interact with them.",
-                "SECOND_PARAGRAPH": "This type of service might still collect web traffic data for the pages where the service is installed, even when Users do not use it.",
+                "TITLE": "顯示外部平台的內容",
+                "FIRST_PARAGRAPH": "此類服務讓您能直接從 Filo 的頁面檢視託管於外部平台的內容，並與其互動。",
+                "SECOND_PARAGRAPH": "即使使用者未使用此類服務，此類服務仍可能蒐集安裝該服務之頁面的網路流量資料。",
                 "STATUSPAGE": {
-                    "TITLE": "Statuspage widget (Atlassian Pty Ltd)",
-                    "FIRST_PARAGRAPH": "Statuspage widget is a content visualization service provided by Atlassian Pty Ltd that allows Filo to incorporate content of this kind on its pages.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Tracker and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "TITLE": "Statuspage 小工具（Atlassian Pty Ltd）",
+                    "FIRST_PARAGRAPH": "Statuspage 小工具是由 Atlassian Pty Ltd 提供的內容視覺化服務，讓 Filo 能在其頁面上納入此類內容。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：追蹤器及使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 }
             },
             "HOSTING_AND_BACKEND_INFRASTRUCTURE": {
-                "TITLE": "Hosting and backend infrastructure",
-                "FIRST_PARAGRAPH": "This type of service has the purpose of hosting Data and files that enable Filo to run and be distributed as well as to provide a ready-made infrastructure to run specific features or parts of Filo. Some of these services work through geographically distributed servers, making it difficult to determine the actual location where the Personal Data are stored.",
+                "TITLE": "託管與後端基礎架構",
+                "FIRST_PARAGRAPH": "此類服務的目的是託管使 Filo 得以執行及散布的資料與檔案，並提供現成的基礎架構，以執行 Filo 的特定功能或部分。其中某些服務透過分布於不同地理位置的伺服器運作，因此難以確定個人資料儲存的實際位置。",
                 "GALAXYGATE": {
                     "TITLE": "GalaxyGate (GalaxyGate LLC)",
-                    "FIRST_PARAGRAPH": "GalaxyGate is a hosting and backend service provided by GalaxyGate LLC.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "GalaxyGate 是由 GalaxyGate LLC 提供的託管與後端服務。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 },
                 "GOOGLE_CLOUD_PLATFORM": {
                     "TITLE": "Google Cloud Platform (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Cloud Platform is a hosting and backend service provided by Google Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Google Cloud Platform 是由 Google Inc. 提供的託管與後端服務。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 },
                 "ORACLE_CLOUD": {
                     "TITLE": "Oracle Cloud (Oracle Corporation)",
-                    "FIRST_PARAGRAPH": "Oracle Cloud is a hosting and backend service provided by Oracle Corporation.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Oracle Cloud 是由 Oracle Corporation 提供的託管與後端服務。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 }
             },
             "INTERACTION_WITH_EXTERNAL_SOCIAL_NETWORKS_AND_PLATFORMS": {
                 "DISCORD_WIDGET": {
-                    "TITLE": "Discord button and social widgets (Discord Inc.)",
-                    "FIRST_PARAGRAPH": "The Discord button and social widgets are services allowing interaction with the Discord social network provided by Discord Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "TITLE": "Discord 按鈕與社群小工具（Discord Inc.）",
+                    "FIRST_PARAGRAPH": "Discord 按鈕與社群小工具是由 Discord Inc. 提供、可與 Discord 社群網路互動的服務。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 },
-                "TITLE": "Interaction with external social networks and platforms",
-                "FIRST_PARAGRAPH": "This type of service allows interaction with social networks or other external platforms directly from the pages of Filo.",
-                "SECOND_PARAGRAPH": "The interaction and information obtained through Filo are always subject to the User's privacy settings for each social network.",
-                "THIRD_PARAGRAPH": "This type of service might still collect traffic data for the pages where the service is installed, even when Users do not use it.",
-                "FOURTH_PARAGRAPH": "It is recommended to log out from the respective services in order to make sure that the processed data on Filo isn't being connected back to the User's profile."
+                "TITLE": "與外部社群網路及平台互動",
+                "FIRST_PARAGRAPH": "此類服務讓使用者能直接從 Filo 的頁面與社群網路或其他外部平台互動。",
+                "SECOND_PARAGRAPH": "透過 Filo 取得的互動及資訊，一律受使用者在各社群網路的隱私設定規範。",
+                "THIRD_PARAGRAPH": "即使使用者未使用此類服務，此類服務仍可能蒐集安裝該服務之頁面的流量資料。",
+                "FOURTH_PARAGRAPH": "建議登出各相關服務，以確保在 Filo 上處理的資料不會被重新連結至使用者的個人檔案。"
             },
             "INFRASTRUCTURE_MONITORING": {
-                "TITLE": "Infrastructure monitoring",
-                "FIRST_PARAGRAPH": "This type of service allows Filo to monitor the use and behavior of its components so its performance, operation, maintenance and troubleshooting can be improved.",
-                "SECOND_PARAGRAPH": "Which Personal Data are processed depends on the characteristics and mode of implementation of these services, whose function is to filter the activities of Filo.",
+                "TITLE": "基礎架構監控",
+                "FIRST_PARAGRAPH": "此類服務讓 Filo 能監控其元件的使用情形及行為，以便改善其效能、運作、維護及疑難排解。",
+                "SECOND_PARAGRAPH": "處理哪些個人資料，取決於這些服務的特性及實作方式，其功能為過濾 Filo 的活動。",
                 "SENTRY": {
                     "TITLE": "Sentry (Functional Software Inc.)",
-                    "FIRST_PARAGRAPH": "Sentry is a monitoring service provided by Functional Software Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Tracker and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Sentry 是由 Functional Software Inc. 提供的監控服務。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：追蹤器及使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 }
             },
             "REGISTRATION_AND_AUTHENTICATION": {
-                "TITLE": "Registration and authentication",
-                "FIRST_PARAGRAPH": "By registering or authenticating, Users allow Filo to identify them and give them access to dedicated services.",
-                "SECOND_PARAGRAPH": "Depending on what is described below, third parties may provide registration and authentication services. In this case, Filo will be able to access some Data, stored by these third-party services, for registration or identification purposes.",
+                "TITLE": "註冊與身分驗證",
+                "FIRST_PARAGRAPH": "使用者註冊或進行身分驗證，即允許 Filo 識別其身分，並讓其存取專屬服務。",
+                "SECOND_PARAGRAPH": "依下文所述，第三方可能提供註冊與身分驗證服務。在此情況下，Filo 將能存取由這些第三方服務儲存的某些資料，以供註冊或識別之用。",
                 "DISCORD_AUTH": {
-                    "TITLE": "Discord Authentication (Discord Inc.)",
-                    "FIST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
-                    "FIRST_PARAGRAPH": "Discord Authentication is a registration and authentication service provided by Discord Inc. and is connected to the Discord network.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "TITLE": "Discord 身分驗證（Discord Inc.）",
+                    "FIST_PARAGRAPH": "Discord 身分驗證是由 Discord Inc. 提供的註冊與身分驗證服務，並與 Discord 網路連結。",
+                    "FIRST_PARAGRAPH": "Discord 身分驗證是由 Discord Inc. 提供的註冊與身分驗證服務，並與 Discord 網路連結。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 }
             },
             "REMARKETING_AND_BEHAVIORAL_TARGETING": {
-                "TITLE": "Remarketing and behavioral targeting",
-                "FIRST_PARAGRAPH": "This type of service allows Filo and its partners to inform, optimize and serve advertising based on past use of Filo by the User.",
-                "SECOND_PARAGRAPH": "This activity is performed by tracking Usage Data and by using Cookies, information that is transferred to the partners that manage the remarketing and behavioral targeting activity.",
-                "THIRD_PARAGRAPH": "In addition to any opt-out offered by any of the services below, the User may opt out of a third-party service's use of cookies by visiting the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Network Advertising Initiative opt-out page</a></strong>.",
+                "TITLE": "再行銷與行為定向",
+                "FIRST_PARAGRAPH": "此類服務讓 Filo 及其合作夥伴能根據使用者過去對 Filo 的使用情形，為廣告提供資訊、將廣告最佳化並投放廣告。",
+                "SECOND_PARAGRAPH": "此活動透過追蹤使用資料及使用 Cookie 進行，相關資訊會移轉給管理再行銷與行為定向活動的合作夥伴。",
+                "THIRD_PARAGRAPH": "除下列任何服務所提供的任何選擇退出機制外，使用者亦可造訪 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Network Advertising Initiative 選擇退出頁面</a></strong>，選擇退出第三方服務對 Cookie 的使用。",
                 "GOOGLE_ADS_REMARKETING": {
-                    "TITLE": "Google Ads Remarketing (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Ads Remarketing is a remarketing and behavioral targeting service provided by Google Inc. that connects the activity of Filo with the Google Ads advertising network and the DoubleClick Cookies.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "TITLE": "Google Ads 再行銷（Google Inc.）",
+                    "FIRST_PARAGRAPH": "Google Ads 再行銷是由 Google Inc. 提供的再行銷與行為定向服務，可將 Filo 的活動與 Google Ads 廣告聯播網及 DoubleClick Cookie 連結。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
                 },
                 "GOOGLE_ANALYTICS_REMARKETING": {
-                    "TITLE": "Google Analytics Remarketing (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Analytics Remarketing is a remarketing and behavioral targeting service provided by Google Inc. that connects the tracking activity performed by Google Analytics and its Cookies with the Google Ads advertising network and the Doubleclick Cookies.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "TITLE": "Google Analytics 再行銷（Google Inc.）",
+                    "FIRST_PARAGRAPH": "Google Analytics 再行銷是由 Google Inc. 提供的再行銷與行為定向服務，可將 Google Analytics 及其 Cookie 所執行的追蹤活動與 Google Ads 廣告聯播網及 Doubleclick Cookie 連結。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
                 }
             },
             "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
-                "FIRST_PARAGRAPH": "This type of service allows Filo to distribute their content using servers located across different countries and to optimize their performance.",
-                "TITLE": "Traffic optimization and distribution",
-                "SECOND_PARAGRAPH": "Which Personal Data are processed depends on the characteristics and the way these services are implemented. Their function is to filter communications between Filo and the User's browser.",
-                "THIRD_PARAGRAPH": "Considering the widespread distribution of this system, it is difficult to determine the locations to which the contents that may contain Personal Information User are transferred.",
+                "FIRST_PARAGRAPH": "此類服務讓 Filo 能使用位於不同國家的伺服器散布其內容，並將其效能最佳化。",
+                "TITLE": "流量最佳化與分配",
+                "SECOND_PARAGRAPH": "處理哪些個人資料，取決於這些服務的特性及實作方式。其功能為過濾 Filo 與使用者瀏覽器之間的通訊。",
+                "THIRD_PARAGRAPH": "鑑於此系統分布廣泛，難以確定可能包含使用者個人資訊的內容會被移轉至哪些地點。",
                 "CLOUDFLARE": {
                     "TITLE": "Cloudflare (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Cloudflare is a traffic optimization and distribution service provided by Cloudflare Inc.",
-                    "SECOND_PARAGRAPH": "The way Cloudflare is integrated means that it filters all the traffic through Filo, i.e., communication between Filo and the User's browser, while also allowing analytical data from Filo to be collected.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Cloudflare 是由 Cloudflare Inc. 提供的流量最佳化與分配服務。",
+                    "SECOND_PARAGRAPH": "Cloudflare 的整合方式意味著其會過濾經由 Filo 的所有流量，亦即 Filo 與使用者瀏覽器之間的通訊，同時也允許蒐集來自 Filo 的分析資料。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及該服務的隱私權政策中所載明的各類資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 }
             },
             "SPAM_PROTECTION": {
-                "TITLE": "SPAM protection",
-                "FIRST_PARAGRAPH": "This type of service analyzes the traffic of Filo, potentially containing Users' Personal Data, with the purpose of filtering it from parts of traffic, messages and content that are recognized as SPAM.",
+                "TITLE": "垃圾訊息防護",
+                "FIRST_PARAGRAPH": "此類服務會分析可能包含使用者個人資料的 Filo 流量，目的是過濾其中被辨識為垃圾訊息的部分流量、訊息及內容。",
                 "TURNSTILE": {
                     "TITLE": "Turnstile (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Turnstile is a SPAM protection service provided by Cloudflare Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Turnstile 是由 Cloudflare Inc. 提供的垃圾訊息防護服務。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及該服務的隱私權政策中所載明的各類資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 }
             },
             "TAG_MANAGEMENT": {
-                "TITLE": "Tag Management",
-                "FIRST_PARAGRAPH": "This type of service helps the Owner to manage the tags or scripts needed on Filo in a centralized fashion.",
-                "SECOND_PARAGRAPH": "This results in the Users' Data flowing through these services, potentially resulting in the retention of this Data.",
+                "TITLE": "標籤管理",
+                "FIRST_PARAGRAPH": "此類服務協助所有者以集中方式管理 Filo 所需的標籤或指令碼。",
+                "SECOND_PARAGRAPH": "這會使使用者的資料流經這些服務，並可能導致這些資料被保存。",
                 "GOOGLE_TAG_MANAGER": {
                     "TITLE": "Google Tag Manager (Google LLC)",
-                    "FIRST_PARAGRAPH": "Google Tag Manager is a tag management service provided by Google LLC.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies and Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                    "FIRST_PARAGRAPH": "Google Tag Manager 是由 Google LLC 提供的標籤管理服務。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
                 }
             }
         },
         "ADDITIONAL_INFORMATION_ABOUT_DATA_COLLECTION_AND_PROCESSING": {
             "LEGAL_ACTION": {
-                "TITLE": "Legal action",
-                "FIRST_PARAGRAPH": "The User's Personal Data may be used for legal purposes by the Owner in Court or in the stages leading to possible legal action arising from improper use of Filo or the related services.",
-                "SECOND_PARAGRAPH": "The User declares to be aware that the Owner may be required to reveal personal data upon request of public authorities."
+                "TITLE": "法律行動",
+                "FIRST_PARAGRAPH": "使用者的個人資料可能由所有者為法律目的，在法院，或在因不當使用 Filo 或相關服務而可能引發之法律行動的前期階段中使用。",
+                "SECOND_PARAGRAPH": "使用者聲明其知悉，所有者可能須應公務機關的要求揭露個人資料。"
             },
-            "TITLE": "Additional information about Data collection and processing",
+            "TITLE": "關於資料蒐集與處理的其他資訊",
             "ADDITIONAL_INFORMATION_ABOUT_USER_PERSONAL_DATA": {
-                "TITLE": "Additional information about User's Personal Data",
-                "FIRST_PARAGRAPH": "In addition to the information contained in this privacy policy, Filo may provide the User with additional and contextual information concerning particular services or the collection and processing of Personal Data upon request."
+                "TITLE": "關於使用者個人資料的其他資訊",
+                "FIRST_PARAGRAPH": "除本隱私權政策所含的資訊外，Filo 亦可應要求向使用者提供有關特定服務或個人資料蒐集與處理的其他資訊及情境資訊。"
             },
             "SYSTEM_LOGS_AND_MAINTENANCE": {
-                "TITLE": "System logs and maintenance",
-                "FIRST_PARAGRAPH": "For operation and maintenance purposes, Filo and any third-party services may collect files that record interaction with Filo (System logs) use other Personal Data (such as the IP Address) for this purpose."
+                "TITLE": "系統日誌與維護",
+                "FIRST_PARAGRAPH": "為營運及維護目的，Filo 及任何第三方服務可能蒐集記錄與 Filo 互動情形的檔案（系統日誌），並為此目的使用其他個人資料（例如 IP 位址）。"
             },
             "INFORMATION_NOT_CONTAINED_IN_THIS_POLICY": {
-                "TITLE": "Information not contained in this policy",
-                "FIRST_PARAGRAPH": "More details concerning the collection or processing of Personal Data may be requested from the Owner at any time. Please see the contact information at the beginning of this document."
+                "TITLE": "本政策未包含的資訊",
+                "FIRST_PARAGRAPH": "可隨時向所有者索取有關個人資料蒐集或處理的更多詳細資訊。請參閱本文件開頭的聯絡資訊。"
             },
             "HOW_DO_NOT_TRACK_REQUESTS_ARE_HANDLED": {
-                "TITLE": "How \"Do Not Track\" requests are handled",
-                "FIRST_PARAGRAPH": "Filo does not support \"Do Not Track\" requests. To determine whether any of the third-party services it uses honor the \"Do Not Track\" requests, please read their privacy policies."
+                "TITLE": "「請勿追蹤」請求的處理方式",
+                "FIRST_PARAGRAPH": "Filo 不支援「請勿追蹤」請求。若要確定其所使用的任何第三方服務是否遵循「請勿追蹤」請求，請閱讀這些服務的隱私權政策。"
             },
             "CHANGES_TO_THIS_PRIVACY_POLICY": {
-                "TITLE": "Changes to this privacy policy",
-                "FIRST_PARAGRAPH": "The Owner reserves the right to make changes to this privacy policy at any time by giving notice to its Users on this page and possibly within Filo and/or - as far as technically and legally feasible - sending a notice to Users via any contact information available to the Owner. It is strongly recommended to check this page often, referring to the date of the last modification listed at the bottom.",
-                "SECOND_PARAGRAPH": "Should the changes affect processing activities performed on the basis of the User's consent, the Owner shall collect new consent from the User, where required."
+                "TITLE": "本隱私權政策的變更",
+                "FIRST_PARAGRAPH": "所有者保留隨時變更本隱私權政策的權利，並會在本頁面上且可能在 Filo 內通知其使用者，及／或在技術及法律可行的範圍內，透過所有者可取得的任何聯絡資訊向使用者發送通知。強烈建議經常查看本頁面，並參照列於底部的最後修改日期。",
+                "SECOND_PARAGRAPH": "若變更影響基於使用者的同意而進行的處理活動，所有者應在有此要求的情況下，向使用者取得新的同意。"
             }
         },
         "DEFINITIONS_AND_LEGAL_REFERENCES": {
             "USAGE_DATA": {
-                "TITLE": "Usage Data",
-                "FIRST_PARAGRAPH": "Information collected automatically through Filo (or third-party services employed in Filo), which can include: the IP addresses or domain names of the computers utilized by the Users who use Filo, the URI addresses (Uniform Resource Identifier), the time of the request, the method utilized to submit the request to the server, the size of the file received in response, the numerical code indicating the status of the server's answer (successful outcome, error, etc.), the country of origin, the features of the browser and the operating system utilized by the User, the various time details per visit (e.g., the time spent on each page within the Application) and the details about the path followed within the Application with special reference to the sequence of pages visited, and other parameters about the device operating system and/or the User's IT environment."
+                "TITLE": "使用資料",
+                "FIRST_PARAGRAPH": "透過 Filo（或 Filo 所採用的第三方服務）自動蒐集的資訊，可能包括：使用 Filo 的使用者所用電腦的 IP 位址或網域名稱、URI 位址（統一資源識別碼）、請求的時間、向伺服器提交請求所用的方法、所收到之回應檔案的大小、表示伺服器回應狀態的數字代碼（成功、錯誤等）、來源國家、使用者所用瀏覽器及作業系統的特徵、每次造訪的各種時間詳細資訊（例如在本應用程式內每個頁面停留的時間）、在本應用程式內所循路徑的詳細資訊（特別是所造訪頁面的順序），以及有關裝置作業系統及／或使用者 IT 環境的其他參數。"
             },
             "SERVICE": {
-                "TITLE": "Service",
-                "FIRST_PARAGRAPH": "The service provided by Filo as described in the relative terms (if available) and on this site/application."
+                "TITLE": "本服務",
+                "FIRST_PARAGRAPH": "由 Filo 提供的服務，如相關條款（如有）及本網站／應用程式中所述。"
             },
-            "TITLE": "Definitions and legal references",
+            "TITLE": "定義與法律參考",
             "PERSONAL_DATA": {
-                "TITLE": "Personal Data (or Data)",
-                "FIRST_PARAGRAPH": "Any information that directly, indirectly, or in connection with other information — including a personal identification number — allows for the identification or identifiability of a natural person."
+                "TITLE": "個人資料（或資料）",
+                "FIRST_PARAGRAPH": "任何可直接、間接或與其他資訊（包括個人識別號碼）結合而識別或得以識別自然人的資訊。"
             },
             "USER": {
-                "TITLE": "User",
-                "FIRST_PARAGRAPH": "The individual using Filo who, unless otherwise specified, coincides with the Data Subject."
+                "TITLE": "使用者",
+                "FIRST_PARAGRAPH": "使用 Filo 的個人；除非另有說明，其與資料當事人為同一人。"
             },
             "DATA_SUBJECT": {
-                "TITLE": "Data Subject",
-                "FIRST_PARAGRAPH": "The natural person to whom the Personal Data refers."
+                "TITLE": "資料當事人",
+                "FIRST_PARAGRAPH": "個人資料所指涉的自然人。"
             },
             "DATA_PROCESSOR": {
-                "TITLE": "Data Processor (or Data Supervisor)",
-                "FIRST_PARAGRAPH": "The natural or legal person, public authority, agency or other body which processes Personal Data on behalf of the Controller, as described in this privacy policy."
+                "TITLE": "資料處理者（或資料監督者）",
+                "FIRST_PARAGRAPH": "如本隱私權政策所述，代表控管者處理個人資料的自然人或法人、公務機關、機構或其他組織。"
             },
             "DATA_CONTROLLER": {
-                "TITLE": "Data Controller (or Owner)",
-                "FIRST_PARAGRAPH": "The natural or legal person, public authority, agency or other body which, alone or jointly with others, determines the purposes and means of the processing of Personal Data, including the security measures concerning the operation and use of Filo. The Data Controller, unless otherwise specified, is the Owner of Filo."
+                "TITLE": "資料控管者（或所有者）",
+                "FIRST_PARAGRAPH": "單獨或與他人共同決定個人資料處理的目的及方法（包括有關 Filo 運作及使用的安全措施）的自然人或法人、公務機關、機構或其他組織。除非另有說明，資料控管者為 Filo 的所有者。"
             },
             "FILO": {
-                "TITLE": "Filo (or this Application)",
-                "FIRST_PARAGRAPH": "The means by which the Personal Data of the User is collected and processed."
+                "TITLE": "Filo（或本應用程式）",
+                "FIRST_PARAGRAPH": "用以蒐集及處理使用者個人資料的工具。"
             },
             "EUROPEAN_UNION": {
-                "TITLE": "European Union (or EU)",
-                "FIRST_PARAGRAPH": "Unless otherwise specified, all references made within this document to the European Union include all current member states to the European Union and the European Economic Area."
+                "TITLE": "歐洲聯盟（或歐盟）",
+                "FIRST_PARAGRAPH": "除非另有說明，本文件中所有提及歐洲聯盟之處，均包括歐洲聯盟及歐洲經濟區的所有現任成員國。"
             },
             "COOKIES": {
-                "TITLE": "Cookies",
-                "FIRST_PARAGRAPH": "Small sets of data stored in the User's device."
+                "TITLE": "Cookie",
+                "FIRST_PARAGRAPH": "儲存於使用者裝置中的小型資料集。"
             },
             "LEGAL_INFORMATION": {
-                "TITLE": "Legal information",
-                "FIRST_PARAGRAPH": "This privacy statement has been prepared based on provisions of multiple legislations, including Art. 13/14 of Regulation (EU) 2016/679 (General Data Protection Regulation).",
-                "SECOND_PARAGRAPH": "This privacy policy relates solely to Filo, if not stated otherwise within this document."
+                "TITLE": "法律資訊",
+                "FIRST_PARAGRAPH": "本隱私權聲明係依據多項法令的規定編製，包括歐盟第 2016/679 號規則（一般資料保護規則）第 13/14 條。",
+                "SECOND_PARAGRAPH": "除非本文件另有說明，本隱私權政策僅與 Filo 有關。"
             }
         },
         "LEGAL_BASIS_FOR_PROCESSING": {
             "LIST": {
-                "SECOND_ELEMENT": "Provision of Data is necessary for the performance of an agreement with the User and/or for any pre-contractual obligations thereof.",
-                "FIRST_ELEMENT": "Users have given their consent for one or more specific purposes.",
-                "THIRD_ELEMENT": "Processing is necessary for compliance with a legal obligation to which the Owner is subject.",
-                "FOURTH_ELEMENT": "Processing is related to a task that is carried out in the public interest or in the exercise of official authority vested in the Owner.",
-                "FIFTH_ELEMENT": "Processing is necessary for the purposes of the legitimate interests pursued by the Owner or by a third party."
+                "SECOND_ELEMENT": "提供資料為履行與使用者之間的協議及／或其任何先契約義務所必要。",
+                "FIRST_ELEMENT": "使用者已就一個或多個特定目的給予同意。",
+                "THIRD_ELEMENT": "處理為遵守所有者所負的法律義務所必要。",
+                "FOURTH_ELEMENT": "處理涉及為公共利益而執行的任務，或涉及行使賦予所有者的公權力。",
+                "FIFTH_ELEMENT": "處理為所有者或第三方所追求的正當利益之目的所必要。"
             },
-            "TITLE": "Legal basis for processing",
-            "FIRST_PARAGRAPH": "The Owner may process Personal Data relating to Users if one of the following applies:",
-            "SECOND_PARAGRAPH": "In any case, the Owner will gladly help to clarify the specific legal basis that applies to the processing, and in particular whether the provision of Personal Data is a statutory or contractual requirement, or a requirement necessary to enter into a contract.",
+            "TITLE": "處理的法律依據",
+            "FIRST_PARAGRAPH": "若符合下列任一情形，所有者可處理與使用者有關的個人資料：",
+            "SECOND_PARAGRAPH": "無論如何，所有者均樂意協助釐清適用於處理的具體法律依據，特別是提供個人資料是否為法定或契約要求，或為締結契約所必要的要求。",
             "FURTHER_INFORMATION_ABOUT_RETENTION_TIME": {
-                "TITLE": "Further information about retention time",
-                "FIRST_PARAGRAPH": "Personal Data shall be processed and stored for as long as required by the purpose they have been collected for.",
-                "SECOND_PARAGRAPH": "Therefore:",
+                "TITLE": "關於保存期間的進一步資訊",
+                "FIRST_PARAGRAPH": "個人資料應於其蒐集目的所需的期間內予以處理及儲存。",
+                "SECOND_PARAGRAPH": "因此：",
                 "LIST": {
-                    "FIRST_ELEMENT": "Personal Data collected for purposes related to the performance of a contract between the Owner and the User shall be retained until such contract has been fully performed.",
-                    "SECOND_ELEMENT": "Personal Data collected for the purposes of the Owner's legitimate interests shall be retained as long as needed to fulfill such purposes. Users may find specific information regarding the legitimate interests pursued by the Owner within the relevant sections of this document or by contacting the Owner."
+                    "FIRST_ELEMENT": "基於與履行所有者和使用者之間的契約有關的目的而蒐集的個人資料，應保存至該契約完全履行為止。",
+                    "SECOND_ELEMENT": "基於所有者正當利益之目的而蒐集的個人資料，應於達成該等目的所需的期間內予以保存。使用者可在本文件的相關章節中，或透過聯絡所有者，取得有關所有者所追求之正當利益的具體資訊。"
                 },
-                "THIRD_PARAGRAPH": "The Owner may be allowed to retain Personal Data for a longer period whenever the User has given consent to such processing, as long as such consent is not withdrawn. Furthermore, the Owner may be obliged to retain Personal Data for a longer period whenever required to do so for the performance of a legal obligation or upon order of an authority.",
-                "FOURTH_PARAGRAPH": "Once the retention period expires, Personal Data shall be deleted. Therefore, the right to access, the right to erasure, the right to rectification and the right to data portability cannot be enforced after expiration of the retention period."
+                "THIRD_PARAGRAPH": "凡使用者已對該等處理給予同意，只要該同意未被撤回，所有者即可能獲准在更長的期間內保存個人資料。此外，凡為履行法律義務或依機關命令而須如此時，所有者可能有義務在更長的期間內保存個人資料。",
+                "FOURTH_PARAGRAPH": "保存期間一旦屆滿，個人資料應予刪除。因此，存取權、刪除權、更正權及資料可攜權於保存期間屆滿後即無法主張。"
             },
             "THE_RIGHTS_OF_USERS_BASED_ON_THE_GENERAL_DATA_PROTECTION_REGULATION": {
-                "TITLE": "The rights of Users based on the General Data Protection Regulation (GDPR)",
-                "FIRST_PARAGRAPH": "Users may exercise certain rights regarding their Data processed by the Owner.",
-                "SECOND_PARAGRAPH": "In particular, Users have the right to do the following:",
+                "TITLE": "使用者依據一般資料保護規則（GDPR）享有的權利",
+                "FIRST_PARAGRAPH": "使用者可就其由所有者處理的資料行使某些權利。",
+                "SECOND_PARAGRAPH": "特別是，使用者有權進行下列事項：",
                 "LIST": {
-                    "FIRST_ELEMENT": "Withdraw their consent at any time. Users have the right to withdraw consent where they have previously given their consent to the processing of their Personal Data.",
-                    "SECOND_ELEMENT": "Object to processing of their Data. Users have the right to object to the processing of their Data if the processing is carried out on a legal basis other than consent.",
-                    "THIRD_ELEMENT": "Access their Data. Users have the right to learn if Data is being processed by the Owner, obtain disclosure regarding certain aspects of the processing and obtain a copy of the Data undergoing processing.",
-                    "FOURTH_ELEMENT": "Verify and seek rectification. Users have the right to verify the accuracy of their Data and ask for it to be updated or corrected.",
-                    "FIFTH_ELEMENT": "Restrict the processing of their Data. Users have the right to restrict the processing of their Data. In this case, the Owner will not process their Data for any purpose other than storing it.",
-                    "SIXTH_ELEMENT": "Have their Personal Data deleted or otherwise removed. Users have the right to obtain the erasure of their Data from the Owner.",
-                    "SEVENTH_ELEMENT": "Receive their Data and have it transferred to another controller. Users have the right to receive their Data in a structured, commonly used and machine readable format and, if technically feasible, to have it transmitted to another controller without any hindrance.",
-                    "EIGHTH_ELEMENT": "Lodge a complaint. Users have the right to bring a claim before their competent data protection authority."
+                    "FIRST_ELEMENT": "隨時撤回其同意。使用者先前已對其個人資料的處理給予同意者，有權撤回同意。",
+                    "SECOND_ELEMENT": "反對處理其資料。若處理係基於同意以外的法律依據進行，使用者有權反對處理其資料。",
+                    "THIRD_ELEMENT": "存取其資料。使用者有權得知所有者是否正在處理資料、就處理的某些方面取得揭露，並取得正在處理之資料的副本。",
+                    "FOURTH_ELEMENT": "查核並請求更正。使用者有權查核其資料的正確性，並要求更新或更正資料。",
+                    "FIFTH_ELEMENT": "限制對其資料的處理。使用者有權限制對其資料的處理。在此情況下，除儲存資料外，所有者不會為任何其他目的處理其資料。",
+                    "SIXTH_ELEMENT": "要求刪除或以其他方式移除其個人資料。使用者有權要求所有者刪除其資料。",
+                    "SEVENTH_ELEMENT": "接收其資料並使資料移轉給另一控管者。使用者有權以結構化、常用且機器可讀的格式接收其資料，並在技術可行的情況下，使資料不受任何阻礙地傳輸給另一控管者。",
+                    "EIGHTH_ELEMENT": "提出申訴。使用者有權向其資料保護主管機關提出請求。"
                 },
-                "THIRD_PARAGRAPH": "Users are also entitled to learn about the legal basis for Data transfers abroad including to any international organization governed by public international law or set up by two or more countries, such as the UN, and about the security measures taken by the Owner to safeguard their Data."
+                "THIRD_PARAGRAPH": "使用者亦有權瞭解將資料移轉至境外（包括移轉至任何受國際公法規範或由兩個或兩個以上國家設立的國際組織，例如聯合國）的法律依據，以及所有者為保護其資料所採取的安全措施。"
             },
             "DETAILS_ABOUT_THE_RIGHT_TO_OBJECT_TO_PROCESSING": {
-                "TITLE": "Details about the right to object to processing",
-                "FIRST_PARAGRAPH": "Where Personal Data is processed for a public interest, in the exercise of an official authority vested in the Owner or for the purposes of the legitimate interests pursued by the Owner, Users may object to such processing by providing a ground related to their particular situation to justify the objection.",
-                "SECOND_PARAGRAPH": "Users must know that, however, should their Personal Data be processed for direct marketing purposes, they can object to that processing at any time without providing any justification. To learn, whether the Owner is processing Personal Data for direct marketing purposes, Users may refer to the relevant sections of this document."
+                "TITLE": "關於反對處理之權利的詳細資訊",
+                "FIRST_PARAGRAPH": "若個人資料係為公共利益、為行使賦予所有者的公權力，或為所有者所追求的正當利益之目的而處理，使用者可提出與其特定情況有關的理由作為反對的正當依據，以反對該等處理。",
+                "SECOND_PARAGRAPH": "然而，使用者必須知悉，若其個人資料係為直接行銷目的而處理，使用者可隨時反對該處理，而無須提出任何理由。若要瞭解所有者是否為直接行銷目的而處理個人資料，使用者可參閱本文件的相關章節。"
             },
             "HOW_TO_EXERCISE_THESE_RIGHTS": {
-                "TITLE": "How to exercise these rights",
-                "FIRST_PARAGRAPH": "Any requests to exercise User rights can be directed to the Owner through the contact details provided in this document. These requests can be exercised free of charge and will be addressed by the Owner as early as possible and always within one month."
+                "TITLE": "如何行使這些權利",
+                "FIRST_PARAGRAPH": "任何行使使用者權利的請求，均可透過本文件中提供的聯絡資訊向所有者提出。這些請求可免費行使，所有者將儘早處理，且一律於一個月內處理。"
             }
         },
         "INFORMATION_ON_OPTING_OUT_OF_INTEREST_BASED_ADVERTISING": {
-            "TITLE": "Information on opting out of interest-based advertising",
-            "FIRST_PARAGRAPH": "In addition to any opt-out feature provided by any of the services listed in this document, Users may learn more on how to generally opt out of interest-based advertising within the dedicated section of the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies Policy</a></strong>."
+            "TITLE": "關於選擇退出興趣導向廣告的資訊",
+            "FIRST_PARAGRAPH": "除本文件所列任何服務所提供的任何選擇退出功能外，使用者亦可在 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookie 政策</a></strong>的專門章節中，進一步瞭解一般如何選擇退出興趣導向廣告。"
         },
         "COOKIES_POLICY": {
-            "TITLE": "Cookies Policy",
-            "FIRST_PARAGRAPH": "Filo uses Cookies. To learn more and for a detailed cookie notice, the User may consult the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookies Policy</a></strong>."
+            "TITLE": "Cookie 政策",
+            "FIRST_PARAGRAPH": "Filo 使用 Cookie。若要進一步瞭解並查看詳細的 Cookie 通知，使用者可參閱 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookie 政策</a></strong>。"
         },
         "FURTHER_INFORMATION_FOR_USERS_IN_THE_EU": {
-            "TITLE": "Further Information for Users in the European Union",
-            "FIRST_PARAGRAPH": "This section applies to all Users in the European Union, according to the General Data Protection Regulation (the \"GDPR\"), and, for such Users, supersedes any other possibly divergent or conflicting information contained in the privacy policy. Further details regarding the categories of Data processed, the purposes of processing, the categories of recipients of the Personal Data, if any, and further information about Personal Data can be found in the section titled <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Detailed information on the processing of Personal Data</a></strong> within this document."
+            "TITLE": "適用於歐洲聯盟境內使用者的進一步資訊",
+            "FIRST_PARAGRAPH": "依據一般資料保護規則（「GDPR」），本節適用於歐洲聯盟境內的所有使用者，且就該等使用者而言，本節取代隱私權政策中任何其他可能有出入或相牴觸的資訊。有關所處理資料的類別、處理目的、個人資料接收者的類別（如有）的進一步詳細資訊，以及有關個人資料的進一步資訊，請參閱本文件中標題為「<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">關於個人資料處理的詳細資訊</a></strong>」的章節。"
         }
     },
     "COOKIES_POLICY": {
         "ANALYTICS": {
-            "TITLE": "Analytics",
-            "FIRST_PARAGRAPH": "The services contained in this section enable the Owner to monitor and analyze web traffic and can be used to keep track of User behavior.",
+            "TITLE": "分析",
+            "FIRST_PARAGRAPH": "本節所含的服務讓所有者能監控及分析網路流量，並可用於追蹤使用者行為。",
             "GOOGLE_ANALYTICS": {
                 "TITLE": "Google Analytics (Google Inc.)",
-                "FIRST_PARAGRAPH": "Google Analytics is a web analysis service provided by Google Inc. (\"Google\"). Google utilizes the Data collected to track and examine the use of this Website, to prepare reports on its activities and share them with other Google services.",
-                "SECOND_PARAGRAPH": "Google may use the Data collected to contextualize and personalize the ads of its own advertising network.",
-                "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies; Usage Data.",
-                "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">Opt Out</a></strong>."
+                "FIRST_PARAGRAPH": "Google Analytics 是由 Google Inc.（「Google」）提供的網路分析服務。Google 利用所蒐集的資料來追蹤及檢視本網站的使用情形、製作有關其活動的報告，並與其他 Google 服務共用這些報告。",
+                "SECOND_PARAGRAPH": "Google 可能使用所蒐集的資料，將其自有廣告聯播網的廣告情境化及個人化。",
+                "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；使用資料。",
+                "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
             }
         },
-        "TITLE": "Cookies Policy",
-        "DESCRIPTION": "This page informs you of our policies regarding the collection, use and disclosure of Personal Information we receive from users of the Website.",
-        "EFFECTIVE": "Effective",
-        "LAST_UPDATED": "Last Updated",
-        "DATE": "{{month}}/{{day}}/{{year}}",
+        "TITLE": "Cookie 政策",
+        "DESCRIPTION": "本頁面向您說明我們對於從本網站使用者處收到的個人資訊，在蒐集、使用及揭露方面的政策。",
+        "EFFECTIVE": "生效日期",
+        "LAST_UPDATED": "最後更新",
+        "DATE": "{{year}}/{{month}}/{{day}}",
         "BEFORE": {
-            "FIRST_PARAGRAPH": "This document informs Users about the technologies that help this Website to achieve the purposes described below. Such technologies allow the Owner to access and store information (for example by using a Cookie) or use resources (for example by running a script) on a User's device as they interact with this Website.",
-            "SECOND_PARAGRAPH": "For simplicity, all such technologies are defined as \"Trackers\" within this document – unless there is a reason to differentiate.",
-            "THIRD_PARAGRAPH": "For example, while Cookies can be used on both web and mobile browsers, it would be inaccurate to talk about Cookies in the context of mobile apps as they are a browser-based Tracker. For this reason, within this document, the term Cookies is only used where it is specifically meant to indicate that particular type of Tracker.",
-            "FOURTH_PARAGRAPH": "Some of the purposes for which Trackers are used may also require the User's consent. Whenever consent is given, it can be freely withdrawn at any time following the instructions provided in this document.",
-            "FIFTH_PARAGRAPH": "This Website only uses Trackers that enable services provided by a third-party (so-called \"third-party\" Trackers). Unless otherwise specified within this document, third-party providers may access their Trackers.",
-            "SIXTH_PARAGRAPH": "The validity and expiration periods of third-party Cookies and other similar Trackers may vary depending on the lifetime set by the relevant provider.",
-            "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner."
+            "FIRST_PARAGRAPH": "本文件向使用者說明協助本網站達成下述目的的技術。當使用者與本網站互動時，該等技術讓所有者能在使用者的裝置上存取及儲存資訊（例如使用 Cookie）或使用資源（例如執行指令碼）。",
+            "SECOND_PARAGRAPH": "為求簡便，除非有理由加以區分，所有該等技術在本文件中均定義為「追蹤器」。",
+            "THIRD_PARAGRAPH": "例如，雖然 Cookie 可用於網頁瀏覽器及行動瀏覽器，但在行動應用程式的情境中談論 Cookie 並不準確，因為 Cookie 是以瀏覽器為基礎的追蹤器。因此，在本文件中，僅在特別意指該特定類型的追蹤器時，才使用 Cookie 一詞。",
+            "FOURTH_PARAGRAPH": "使用追蹤器的某些目的也可能需要使用者的同意。凡已給予同意者，均可依照本文件中提供的說明隨時自由撤回。",
+            "FIFTH_PARAGRAPH": "本網站僅使用可啟用第三方所提供之服務的追蹤器（所謂的「第三方」追蹤器）。除非本文件另有說明，第三方提供者可存取其追蹤器。",
+            "SIXTH_PARAGRAPH": "第三方 Cookie 及其他類似追蹤器的有效期間及到期期間，可能因相關提供者所設定的存續時間而異。",
+            "SEVENTH_PARAGRAPH": "除下列各類別的說明中所載的內容外，使用者亦可在所連結的各第三方提供者的隱私權政策中，或透過聯絡所有者，找到有關存續時間規格的更精確且最新的資訊，以及任何其他相關資訊（例如是否存在其他追蹤器）。"
         },
-        "SEVENTH_PARAGRAPH": "In addition to what's specified in the descriptions within each of the categories below, Users may find more precise and updated information regarding lifetime specification as well as any other relevant information — such as the presence of other Trackers — in the linked privacy policies of the respective third-party providers or by contacting the Owner.",
+        "SEVENTH_PARAGRAPH": "除下列各類別的說明中所載的內容外，使用者亦可在所連結的各第三方提供者的隱私權政策中，或透過聯絡所有者，找到有關存續時間規格的更精確且最新的資訊，以及任何其他相關資訊（例如是否存在其他追蹤器）。",
         "ACTIVITIES_STRICTLY_NECESSARY": {
-            "TITLE": "Activities strictly necessary for the operation of this Website and delivery of the Service",
-            "FIRST_PARAGRAPH": "This Website uses so-called \"technical\" Cookies and other similar Trackers to carry out activities that are strictly necessary for the operation or delivery of the Service."
+            "TITLE": "本網站的運作及本服務的提供所絕對必要的活動",
+            "FIRST_PARAGRAPH": "本網站使用所謂的「技術性」Cookie 及其他類似追蹤器，以進行本服務的運作或提供所絕對必要的活動。"
         },
         "THIRD_PARTY_TRACKER": {
-            "TITLE": "Third-party Tracker",
-            "FIRST_PARAGRAPH": "This Website uses Trackers managed directly by the Owner (so-called \"first-party\" Trackers) and Trackers that enable services provided by a third-party (so-called \"third-party\" Trackers). Unless otherwise specified within this document, third-party providers may access their Trackers.",
+            "TITLE": "第三方追蹤器",
+            "FIRST_PARAGRAPH": "本網站使用由所有者直接管理的追蹤器（所謂的「第一方」追蹤器），以及可啟用第三方所提供之服務的追蹤器（所謂的「第三方」追蹤器）。除非本文件另有說明，第三方提供者可存取其追蹤器。",
             "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
-                "TITLE": "Traffic optimization and distribution",
-                "FIRST_PARAGRAPH": "This type of service allows this Website to distribute their content using servers located across different countries and to optimize their performance.",
-                "SECOND_PARAGRAPH": "Which Personal Data are processed depends on the characteristics and the way these services are implemented. Their function is to filter communications between this Website and the User's browser.",
-                "THIRD_PARAGRAPH": "Considering the widespread distribution of this system, it is difficult to determine the locations to which the contents that may contain Personal Information of the User are transferred.",
+                "TITLE": "流量最佳化與分配",
+                "FIRST_PARAGRAPH": "此類服務讓本網站能使用位於不同國家的伺服器散布其內容，並將其效能最佳化。",
+                "SECOND_PARAGRAPH": "處理哪些個人資料，取決於這些服務的特性及實作方式。其功能為過濾本網站與使用者瀏覽器之間的通訊。",
+                "THIRD_PARAGRAPH": "鑑於此系統分布廣泛，難以確定可能包含使用者個人資訊的內容會被移轉至哪些地點。",
                 "CLOUDFLARE": {
                     "TITLE": "Cloudflare (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Cloudflare is a traffic optimization and distribution service provided by Cloudflare Inc.<br>The way Cloudflare is integrated means that it filters all the traffic through this Website, i.e., communication between this Website and the User's browser, while also allowing analytical data from this Website to be collected.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies; various types of Data as specified in the privacy policy of the service.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Cloudflare 是由 Cloudflare Inc. 提供的流量最佳化與分配服務。<br>Cloudflare 的整合方式意味著其會過濾經由本網站的所有流量，亦即本網站與使用者瀏覽器之間的通訊，同時也允許蒐集來自本網站的分析資料。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；該服務的隱私權政策中所載明的各類資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 }
             },
             "CHAT_SUPPORT": {
-                "TITLE": "Chat support",
-                "FIRST_PARAGRAPH": "This type of service allows Users to interact with third-party live chat platforms directly from the pages of this Website, for contacting and being contacted by this Website support service.",
+                "TITLE": "聊天支援",
+                "FIRST_PARAGRAPH": "此類服務讓使用者能直接從本網站的頁面與第三方即時聊天平台互動，以便聯絡本網站支援服務及接受其聯絡。",
                 "CHATWOOT": {
                     "TITLE": "Chatwoot (Chatwoot Inc.)",
-                    "FIRST_PARAGRAPH": "Chatwoot is a chat support service provided by Chatwoot Inc.",
-                    "PERSONAL_DATA_COLLECTED": "<strong>Personal Data collected</strong>: Cookies; Data communicated while using the service; Usage Data.",
-                    "PLACE_OF_PROCESSING": "<strong>Place of processing</strong>: United States – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>."
+                    "FIRST_PARAGRAPH": "Chatwoot 是由 Chatwoot Inc. 提供的聊天支援服務。",
+                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；使用服務時所傳達的資料；使用資料。",
+                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
                 }
             }
         },
         "DEFINITIONS_AND_LEGAL_REFERENCES": {
             "DATA_SUBJECT": {
-                "TITLE": "Data Subject",
-                "FIRST_PARAGRAPH": "The natural person to whom the Personal Data refers."
+                "TITLE": "資料當事人",
+                "FIRST_PARAGRAPH": "個人資料所指涉的自然人。"
             },
             "DATA_PROCESSOR": {
-                "TITLE": "Data Processor (or Data Supervisor)",
-                "FIRST_PARAGRAPH": "The natural or legal person, public authority, agency or other body which processes Personal Data on behalf of the Controller, as described in this cookies policy."
+                "TITLE": "資料處理者（或資料監督者）",
+                "FIRST_PARAGRAPH": "如本 Cookie 政策所述，代表控管者處理個人資料的自然人或法人、公務機關、機構或其他組織。"
             },
-            "TITLE": "Definitions and legal references",
+            "TITLE": "定義與法律參考",
             "PERSONAL_DATA": {
-                "TITLE": "Personal Data (or Data)",
-                "FIRST_PARAGRAPH": "Any information that directly, indirectly, or in connection with other information — including a personal identification number — allows for the identification or identifiability of a natural person."
+                "TITLE": "個人資料（或資料）",
+                "FIRST_PARAGRAPH": "任何可直接、間接或與其他資訊（包括個人識別號碼）結合而識別或得以識別自然人的資訊。"
             },
             "USAGE_DATA": {
-                "TITLE": "Usage Data",
-                "FIRST_PARAGRAPH": "Information collected automatically through this Website (or third-party services employed in this Website), which can include: the IP addresses or domain names of the computers utilized by the Users who use this Website, the URI addresses (Uniform Resource Identifier), the time of the request, the method utilized to submit the request to the server, the size of the file received in response, the numerical code indicating the status of the server's answer (successful outcome, error, etc.), the country of origin, the features of the browser and the operating system utilized by the User, the various time details per visit (e.g., the time spent on each page within the Application) and the details about the path followed within the Application with special reference to the sequence of pages visited, and other parameters about the device operating system and/or the User's IT environment."
+                "TITLE": "使用資料",
+                "FIRST_PARAGRAPH": "透過本網站（或本網站所採用的第三方服務）自動蒐集的資訊，可能包括：使用本網站的使用者所用電腦的 IP 位址或網域名稱、URI 位址（統一資源識別碼）、請求的時間、向伺服器提交請求所用的方法、所收到之回應檔案的大小、表示伺服器回應狀態的數字代碼（成功、錯誤等）、來源國家、使用者所用瀏覽器及作業系統的特徵、每次造訪的各種時間詳細資訊（例如在本應用程式內每個頁面停留的時間）、在本應用程式內所循路徑的詳細資訊（特別是所造訪頁面的順序），以及有關裝置作業系統及／或使用者 IT 環境的其他參數。"
             },
             "USER": {
-                "TITLE": "User",
-                "FIRST_PARAGRAPH": "The individual using this Website who, unless otherwise specified, coincides with the Data Subject."
+                "TITLE": "使用者",
+                "FIRST_PARAGRAPH": "使用本網站的個人；除非另有說明，其與資料當事人為同一人。"
             },
             "DATA_CONTROLLER": {
-                "TITLE": "Data Controller (or Owner)",
-                "FIRST_PARAGRAPH": "The natural or legal person, public authority, agency or other body which, alone or jointly with others, determines the purposes and means of the processing of Personal Data, including the security measures concerning the operation and use of this Website. The Data Controller, unless otherwise specified, is the Owner of this Website."
+                "TITLE": "資料控管者（或所有者）",
+                "FIRST_PARAGRAPH": "單獨或與他人共同決定個人資料處理的目的及方法（包括有關本網站運作及使用的安全措施）的自然人或法人、公務機關、機構或其他組織。除非另有說明，資料控管者為本網站的所有者。"
             },
             "THIS_WEBSITE": {
-                "TITLE": "This Website (or this Application)",
-                "FIRST_PARAGRAPH": "The means by which the Personal Data of the User is collected and processed."
+                "TITLE": "本網站（或本應用程式）",
+                "FIRST_PARAGRAPH": "用以蒐集及處理使用者個人資料的工具。"
             },
             "SERVICE": {
-                "TITLE": "Service",
-                "FIRST_PARAGRAPH": "The service provided by this Website as described in the relative terms (if available) and on this site/application."
+                "TITLE": "本服務",
+                "FIRST_PARAGRAPH": "由本網站提供的服務，如相關條款（如有）及本網站／應用程式中所述。"
             },
             "EUROPEAN_UNION": {
-                "TITLE": "European Union (or EU)",
-                "FIRST_PARAGRAPH": "Unless otherwise specified, all references made within this document to the European Union include all current member states to the European Union and the European Economic Area."
+                "TITLE": "歐洲聯盟（或歐盟）",
+                "FIRST_PARAGRAPH": "除非另有說明，本文件中所有提及歐洲聯盟之處，均包括歐洲聯盟及歐洲經濟區的所有現任成員國。"
             },
             "COOKIES": {
-                "TITLE": "Cookies",
-                "FIRST_PARAGRAPH": "Cookies are Trackers consisting of small sets of data stored in the User's browser."
+                "TITLE": "Cookie",
+                "FIRST_PARAGRAPH": "Cookie 是由儲存於使用者瀏覽器中的小型資料集所構成的追蹤器。"
             },
             "TRACKER": {
-                "TITLE": "Tracker",
-                "FIRST_PARAGRAPH": "Tracker indicates any technology - e.g Cookies, unique identifiers, web beacons, embedded scripts, e-tags and fingerprinting - that enables the tracking of Users, for example by accessing or storing information on the User's device."
+                "TITLE": "追蹤器",
+                "FIRST_PARAGRAPH": "追蹤器是指任何能夠追蹤使用者的技術（例如 Cookie、唯一識別碼、網路信標、內嵌指令碼、e-tag 及數位指紋技術），追蹤方式例如存取使用者裝置上的資訊或將資訊儲存於使用者裝置。"
             },
             "LEGAL_INFORMATION": {
-                "TITLE": "Legal information",
-                "FIRST_PARAGRAPH": "This cookies policy relates solely to this Website, if not stated otherwise within this document."
+                "TITLE": "法律資訊",
+                "FIRST_PARAGRAPH": "除非本文件另有說明，本 Cookie 政策僅與本網站有關。"
             }
         },
         "OTHER_ACTIVITIES_INVOLVING_THE_USE_OF_TRACKERS": {
-            "TITLE": "Other activities involving the use of Trackers",
-            "FIRST_PARAGRAPH": "This Website uses Trackers to provide a personalized user experience by improving the quality of preference management options, and by enabling interaction with external networks and platforms.",
+            "TITLE": "其他涉及使用追蹤器的活動",
+            "FIRST_PARAGRAPH": "本網站使用追蹤器，透過提升偏好設定管理選項的品質，並啟用與外部網路及平台的互動，以提供個人化的使用者體驗。",
             "MEASUREMENT": {
-                "TITLE": "Measurement",
-                "FIRST_PARAGRAPH": "This Website uses Trackers to measure traffic and analyze User behavior with the goal of improving the Service."
+                "TITLE": "測量",
+                "FIRST_PARAGRAPH": "本網站使用追蹤器測量流量並分析使用者行為，目標為改善本服務。"
             }
         },
         "HOW_TO_MANAGE_PREFENCES_AND_PROVIDE_OR_WITHDRAW_CONSENT": {
-            "TITLE": "How to manage preferences and provide or withdraw consent",
-            "FIRST_PARAGRAPH": "There are various ways to manage Tracker related preferences and to provide and withdraw consent, where relevant:",
-            "SECOND_PARAGRAPH": "Users can manage preferences related to Trackers from directly within their own device settings, for example, by preventing the use or storage of Trackers.",
-            "THIRD_PARAGRAPH": "Additionally, whenever the use of Trackers is based on consent, Users can provide or withdraw such consent by setting their preferences within the cookie notice or by updating such preferences accordingly via the relevant consent-preferences privacy widget, if available.",
-            "FOURTH_PARAGRAPH": "It is also possible, via relevant browser or device features, to delete previously stored Trackers, including those used to remember the User's initial consent preferences.",
-            "FIFTH_PARAGRAPH": "Other Trackers in the browser's local memory may be cleared by deleting the browsing history.",
-            "SIXTH_PARAGRAPH": "With regard to any third-party Trackers, Users can manage their preferences via the related opt-out link (where provided), by using the means indicated in the third party's privacy policy, or by contacting the third party.",
+            "TITLE": "如何管理偏好設定以及給予或撤回同意",
+            "FIRST_PARAGRAPH": "管理與追蹤器相關的偏好設定，以及在相關情況下給予及撤回同意，有多種方式：",
+            "SECOND_PARAGRAPH": "使用者可直接在自己的裝置設定中管理與追蹤器相關的偏好設定，例如阻止使用或儲存追蹤器。",
+            "THIRD_PARAGRAPH": "此外，凡追蹤器的使用係以同意為基礎者，使用者可在 Cookie 通知中設定其偏好，或透過相關的同意偏好設定隱私小工具（如有）相應更新該等偏好設定，以給予或撤回該同意。",
+            "FOURTH_PARAGRAPH": "亦可透過相關的瀏覽器或裝置功能，刪除先前儲存的追蹤器，包括用於記住使用者最初同意偏好設定的追蹤器。",
+            "FIFTH_PARAGRAPH": "瀏覽器本機記憶體中的其他追蹤器，可藉由刪除瀏覽紀錄予以清除。",
+            "SIXTH_PARAGRAPH": "對於任何第三方追蹤器，使用者可透過相關的選擇退出連結（如有提供）、使用該第三方的隱私權政策中指明的方式，或聯絡該第三方，以管理其偏好設定。",
             "LOCATING_TRACKER_SETTINGS": {
-                "TITLE": "Locating Tracker Settings",
-                "FIRST_PARAGRAPH": "Users can, for example, find information about how to manage Cookies in the most commonly used browsers at the following addresses:",
-                "SECOND_PARAGRAPH": "Users may also manage certain categories of Trackers used on mobile apps by opting out through relevant device settings such as the device advertising settings for mobile devices, or tracking settings in general (Users may open the device settings and look for the relevant setting)."
+                "TITLE": "尋找追蹤器設定",
+                "FIRST_PARAGRAPH": "例如，使用者可在下列網址找到有關如何在最常用的瀏覽器中管理 Cookie 的資訊：",
+                "SECOND_PARAGRAPH": "使用者亦可透過相關的裝置設定選擇退出，以管理行動應用程式上使用的某些類別的追蹤器，例如行動裝置的裝置廣告設定，或一般的追蹤設定（使用者可開啟裝置設定並尋找相關設定）。"
             },
             "CONSEQUENCES_OF_DENYING_THE_USE_OF_TRACKERS": {
-                "TITLE": "Consequences of denying the use of Trackers",
-                "FIRST_PARAGRAPH": "Users are free to decide whether or not to allow the use of Trackers. However, please note that Trackers help this Website to provide a better experience and advanced functionalities to Users (in line with the purposes outlined in this document). Therefore, if the User chooses to block the use of Trackers, the Owner may be unable to provide related features."
+                "TITLE": "拒絕使用追蹤器的後果",
+                "FIRST_PARAGRAPH": "使用者可自由決定是否允許使用追蹤器。然而，請注意，追蹤器有助於本網站為使用者提供更佳的體驗及進階功能（符合本文件所述的目的）。因此，若使用者選擇封鎖追蹤器的使用，所有者可能無法提供相關功能。"
             }
         },
         "OWNER_AND_DATA_CONTROLLER": {
-            "TITLE": "Owner and Data Controller",
-            "FIRST_PARAGRAPH": "Email for communications regarding Data Protection: <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>",
-            "SECOND_PARAGRAPH": "Since the use of third-party Trackers through this Website cannot be fully controlled by the Owner, any specific references to third-party Trackers are to be considered indicative. In order to obtain complete information, Users are kindly requested to consult the privacy policies of the respective third-party services listed in this document.",
-            "THIRD_PARAGRAPH": "Given the objective complexity surrounding tracking technologies, Users are encouraged to contact the Owner should they wish to receive any further information on the use of such technologies by this Website."
+            "TITLE": "所有者與資料控管者",
+            "FIRST_PARAGRAPH": "資料保護相關聯絡事宜的電子郵件：<strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>",
+            "SECOND_PARAGRAPH": "由於所有者無法完全控制透過本網站使用的第三方追蹤器，任何對第三方追蹤器的具體提及均應視為參考性質。為取得完整資訊，敬請使用者參閱本文件所列各第三方服務的隱私權政策。",
+            "THIRD_PARAGRAPH": "鑑於追蹤技術在客觀上的複雜性，若使用者希望獲得有關本網站使用該等技術的任何進一步資訊，鼓勵其與所有者聯絡。"
         }
     },
     "TERMS_OF_SALES": {
-        "DATE": "{{month}}/{{day}}/{{year}}",
-        "DESCRIPTION": "Our commitment is to ensure clarity and fairness throughout your journey with Filo.",
-        "EFFECTIVE": "Effective",
-        "TITLE": "Terms of Sales",
-        "LAST_UPDATED": "Last Updated",
+        "DATE": "{{year}}/{{month}}/{{day}}",
+        "DESCRIPTION": "我們的承諾是在您與 Filo 同行的整個旅程中，確保清楚與公平。",
+        "EFFECTIVE": "生效日期",
+        "TITLE": "銷售條款",
+        "LAST_UPDATED": "最後更新",
         "INTRODUCTION": {
-            "TITLE": "Introduction",
-            "FIRST_PARAGRAPH": "These Terms of Sales (\"Terms\") govern your access to and use of Filo, including any content, functionality, and services offered on or through Filo (the \"Services\").",
-            "SECOND_PARAGRAPH": "Remember that Filo is free to use, but we also offer a premium subscription plan that unlocks additional features. By using Filo, you accept and agree to be bound and abide by these Terms and our <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong>, incorporated herein by reference."
+            "TITLE": "簡介",
+            "FIRST_PARAGRAPH": "本銷售條款（「本條款」）規範您對 Filo 的存取與使用，包括在 Filo 上或透過 Filo 提供的任何內容、功能及服務（「本服務」）。",
+            "SECOND_PARAGRAPH": "請記住，Filo 可免費使用，但我們也提供進階訂閱方案，可解鎖更多功能。使用 Filo，即表示您接受並同意遵守本條款及我們的<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>（以引用方式併入本文），並受其拘束。"
         },
         "PAID_PRODUCTS": {
-            "TITLE": "Paid Products",
-            "FIRST_PARAGRAPH": "Some of the Products provided on Filo, as part of the Service, are provided on the basis of payment.",
-            "SECOND_PARAGRAPH": "By purchasing a subscription, you agree to pay Filo the monthly or annual subscription fees indicated for that service. Payments will be charged on a pre-pay basis on the day you sign up for a subscription and will cover the use of that service for a monthly or annual subscription period as indicated. Subscription fees can be refunded, more information about refunds can be found in the <strong><a href=\"{{url}}\">Refund Policy</a></strong> section.",
-            "THIRD_PARAGRAPH": "Unless you notify Filo before the end of the applicable subscription period that you want to cancel a subscription, your subscription will automatically renew and you authorize us to collect the then-applicable annual or monthly subscription fee for such subscription (as well as any taxes) using any credit card or another payment mechanism we have on record for you. Subscriptions can be canceled at any time, and you will continue to have access to the service through the end of the subscription period."
+            "TITLE": "付費產品",
+            "FIRST_PARAGRAPH": "作為本服務的一部分，在 Filo 上提供的某些產品是以付費方式提供。",
+            "SECOND_PARAGRAPH": "購買訂閱，即表示您同意向 Filo 支付就該服務所示的每月或每年訂閱費用。款項將於您註冊訂閱當日以預付方式收取，並涵蓋所示的每月或每年訂閱期間內對該服務的使用。訂閱費用可以退還，有關退款的更多資訊，請參閱<strong><a href=\"{{url}}\">退款政策</a></strong>一節。",
+            "THIRD_PARAGRAPH": "除非您在適用的訂閱期間結束前通知 Filo 您想要取消訂閱，否則您的訂閱將自動續訂，且您授權我們使用我們留存的您的任何信用卡或其他付款機制，收取該訂閱屆時適用的每年或每月訂閱費用（以及任何稅金）。訂閱可隨時取消，且您可繼續使用服務，直到訂閱期間結束為止。"
         },
         "PRODUCT_DESCRIPTIONS": {
-            "TITLE": "Product Descriptions",
-            "FIRST_PARAGRAPH": "Filo attempts to be as accurate as possible. However, Filo does not warrant that product descriptions or other content of any Filo Service is accurate, complete, reliable, current, or error-free. If a product offered by Filo itself is not as described, your sole remedy is to cancel your subscription.",
-            "SECOND_PARAGRAPH": "Descriptions of the products are subject to change without notice, at the sole discretion of Filo.",
-            "THIRD_PARAGRAPH": "Filo reserves the right, at any time, to modify, suspend, or discontinue the sale of any product with or without notice.",
-            "FOURTH_PARAGRAPH": "Filo shall not be liable to you or to any third-party for any modification, price change, suspension, or discontinuance of the sale of any product."
+            "TITLE": "產品說明",
+            "FIRST_PARAGRAPH": "Filo 力求盡可能準確。然而，Filo 不擔保任何 Filo 服務的產品說明或其他內容準確、完整、可靠、最新或沒有錯誤。若 Filo 本身提供的產品與說明不符，您唯一的救濟方式為取消您的訂閱。",
+            "SECOND_PARAGRAPH": "產品說明可能變更，恕不另行通知，並由 Filo 全權決定。",
+            "THIRD_PARAGRAPH": "Filo 保留隨時修改、暫停或停止銷售任何產品的權利，無論是否通知。",
+            "FOURTH_PARAGRAPH": "對於任何產品的任何修改、價格變更、暫停銷售或停止銷售，Filo 對您或任何第三方均不承擔責任。"
         },
         "PURCHASE_OF_PRODUCTS": {
-            "TITLE": "Purchase of Products",
-            "FIRST_PARAGRAPH": "By purchasing a product, you agree to pay Filo the one-time and/or monthly or annual subscription fees indicated (additional payment terms may be included in other communications). Subscription payments will be charged on a pre-pay basis on the day you sign up for an Upgrade and will cover the use of that service for a monthly or annual subscription period as indicated. Payments are refundable, more information about refunds can be found in the <strong><a href=\"{{url}}\">Refund Policy</a></strong> section."
+            "TITLE": "產品的購買",
+            "FIRST_PARAGRAPH": "購買產品，即表示您同意向 Filo 支付所示的一次性及／或每月或每年訂閱費用（其他通訊中可能包含額外的付款條款）。訂閱款項將於您註冊升級當日以預付方式收取，並涵蓋所示的每月或每年訂閱期間內對該服務的使用。款項可以退還，有關退款的更多資訊，請參閱<strong><a href=\"{{url}}\">退款政策</a></strong>一節。"
         },
         "PURCHASE_PROCESS": {
-            "TITLE": "Purchase Process",
-            "FIRST_PARAGRAPH": "The purchase process is as follows:",
+            "TITLE": "購買流程",
+            "FIRST_PARAGRAPH": "購買流程如下：",
             "LIST": {
-                "FIRST_ELEMENT": "Users select the product they want to purchase.",
-                "SECOND_ELEMENT": "Users are redirected to the payment page.",
-                "THIRD_ELEMENT": "Users complete the payment process.",
-                "FOURTH_ELEMENT": "Users receive the product."
+                "FIRST_ELEMENT": "使用者選擇想要購買的產品。",
+                "SECOND_ELEMENT": "使用者被重新導向至付款頁面。",
+                "THIRD_ELEMENT": "使用者完成付款流程。",
+                "FOURTH_ELEMENT": "使用者收到產品。"
             }
         },
         "ORDER_SUBMISSION": {
-            "TITLE": "Order Submission",
-            "FIRST_PARAGRAPH": "When you complete the purchase process, you are making an offer to purchase the product from Filo. Your offer is accepted and a contract is formed between Filo and you when Filo sends you an notification confirming that your order has been accepted and the product has been delivered.",
-            "SECOND_PARAGRAPH": "Filo reserves the right to reject any offer to purchase by you at any time and for any reason."
+            "TITLE": "訂單提交",
+            "FIRST_PARAGRAPH": "當您完成購買流程時，您即向 Filo 提出購買該產品的要約。當 Filo 向您發送通知，確認您的訂單已獲接受且產品已交付時，您的要約即獲接受，Filo 與您之間的契約即告成立。",
+            "SECOND_PARAGRAPH": "Filo 保留隨時以任何理由拒絕您所提出的任何購買要約的權利。"
         },
         "PRICES": {
-            "TITLE": "Prices",
-            "FIRST_PARAGRAPH": "Users are responsible for paying all fees and applicable taxes associated with the purchase of the product. Including but not limited to:",
+            "TITLE": "價格",
+            "FIRST_PARAGRAPH": "使用者有責任支付與購買產品相關的所有費用及適用稅金。包括但不限於：",
             "LIST": {
-                "FIRST_ELEMENT": "Value Added Tax (VAT).",
-                "SECOND_ELEMENT": "Delivery fees.",
-                "THIRD_ELEMENT": "Customs fees.",
-                "FOURTH_ELEMENT": "Import fees.",
-                "FIFTH_ELEMENT": "Other taxes."
+                "FIRST_ELEMENT": "加值稅（VAT）。",
+                "SECOND_ELEMENT": "運送費用。",
+                "THIRD_ELEMENT": "海關費用。",
+                "FOURTH_ELEMENT": "進口費用。",
+                "FIFTH_ELEMENT": "其他稅金。"
             }
         },
         "PAYMENT_METHODS": {
-            "TITLE": "Payment Methods",
-            "FIRST_PARAGRAPH": "Filo accepts the following payment methods:",
+            "TITLE": "付款方式",
+            "FIRST_PARAGRAPH": "Filo 接受下列付款方式：",
             "LIST": {
-                "FIRST_ELEMENT": "Credit Card.",
-                "SECOND_ELEMENT": "Debit Card.",
-                "THIRD_ELEMENT": "PayPal.",
-                "FOURTH_ELEMENT": "Other Payment Methods."
+                "FIRST_ELEMENT": "信用卡。",
+                "SECOND_ELEMENT": "簽帳金融卡。",
+                "THIRD_ELEMENT": "PayPal。",
+                "FOURTH_ELEMENT": "其他付款方式。"
             },
-            "SECOND_PARAGRAPH": "The payment methods available to you may change depending on your country or region.",
-            "THIRD_PARAGRAPH": "By submitting an order, you represent and warrant that you are authorized to use the designated payment method and authorize us, or our third-party payment processor, to charge your order (including taxes, delivery fees, customs fees, import fees, and other applicable fees) to that payment method. If the payment method cannot be verified, is invalid, or is otherwise not acceptable, your order may be suspended or canceled.",
-            "FOURTH_PARAGRAPH": "You must resolve any problem we encounter in order to proceed with your order.",
-            "FIFTH_PARAGRAPH": "All payments are processed by third-party payment processors. By submitting an order, you agree to be bound by the terms of service and privacy policy of the third-party payment processor."
+            "SECOND_PARAGRAPH": "您可使用的付款方式可能因您的國家或地區而有所不同。",
+            "THIRD_PARAGRAPH": "提交訂單，即表示您聲明並保證您獲授權使用指定的付款方式，並授權我們或我們的第三方付款處理商，以該付款方式收取您的訂單款項（包括稅金、運送費用、海關費用、進口費用及其他適用費用）。若該付款方式無法驗證、無效或因其他原因不被接受，您的訂單可能會被暫停或取消。",
+            "FOURTH_PARAGRAPH": "您必須解決我們遇到的任何問題，才能繼續進行您的訂單。",
+            "FIFTH_PARAGRAPH": "所有付款均由第三方付款處理商處理。提交訂單，即表示您同意受該第三方付款處理商的服務條款及隱私權政策拘束。"
         },
         "RETENTION_OF_PRODUCT_OWNERSHIP": {
-            "TITLE": "Retention of Product Ownership",
-            "FIRST_PARAGRAPH": "Products purchased from Filo are owned by Filo until the product is delivered to the user.",
-            "SECOND_PARAGRAPH": "Once the product is delivered to the user, the user becomes the owner of the product."
+            "TITLE": "產品所有權的保留",
+            "FIRST_PARAGRAPH": "向 Filo 購買的產品，在產品交付給使用者之前，為 Filo 所有。",
+            "SECOND_PARAGRAPH": "產品一旦交付給使用者，使用者即成為該產品的所有權人。"
         },
         "RETENTION_OF_USAGE_RIGHTS": {
-            "TITLE": "Retention of Usage Rights",
-            "FIRST_PARAGRAPH": "Users don't acquire any rights to use the purchased Product until the total purchase price is received by the Owner."
+            "TITLE": "使用權的保留",
+            "FIRST_PARAGRAPH": "在所有者收到購買總價之前，使用者不會取得使用所購產品的任何權利。"
         },
         "DELIVERY": {
-            "TITLE": "Delivery",
+            "TITLE": "交付",
             "DELIVERY_OF_DIGITAL_PRODUCTS": {
-                "TITLE": "Delivery of Digital Products",
-                "FIRST_PARAGRAPH": "Unless otherwise specified, all products are delivered digitally. Digital products are delivered to the email address associated with your account for the Service.",
-                "SECOND_PARAGRAPH": "Delivery of digital products is subject to the availability of the product. Filo reserves the right to change the availability of any product at any time, without notice."
+                "TITLE": "數位產品的交付",
+                "FIRST_PARAGRAPH": "除非另有說明，所有產品均以數位方式交付。數位產品會交付至與您的本服務帳戶相關聯的電子郵件地址。",
+                "SECOND_PARAGRAPH": "數位產品的交付取決於產品的供應情況。Filo 保留隨時變更任何產品的供應情況的權利，恕不另行通知。"
             },
             "PERFORMED_SERVICES": {
-                "TITLE": "Performed Services",
-                "FIRST_PARAGRAPH": "Unless otherwise specified, all services are performed remotely. Services are performed at the time and date agreed upon by the user and Filo."
+                "TITLE": "服務的履行",
+                "FIRST_PARAGRAPH": "除非另有說明，所有服務均以遠端方式履行。服務於使用者與 Filo 約定的時間及日期履行。"
             }
         },
         "CONTRACT_DURATION": {
-            "TITLE": "Contract Duration",
+            "TITLE": "契約期間",
             "SUBSCRIPTIONS": {
-                "TITLE": "Subscriptions",
-                "FIRST_PARAGRAPH": "Subscriptions are valid for the period of time indicated at the time of purchase. Details regarding the type of subscription and termination are provided below."
+                "TITLE": "訂閱",
+                "FIRST_PARAGRAPH": "訂閱在購買時所示的期間內有效。有關訂閱類型及終止的詳細資訊如下。"
             },
             "ONE_TIME_PURCHASES": {
-                "TITLE": "One-Time Purchases",
-                "FIRST_PARAGRAPH": "One-time purchases are valid for the period of time indicated at the time of purchase. Details regarding the type of subscription and termination are provided below."
+                "TITLE": "一次性購買",
+                "FIRST_PARAGRAPH": "一次性購買在購買時所示的期間內有效。有關訂閱類型及終止的詳細資訊如下。"
             },
             "AUTOMATIC_RENEWAL": {
-                "TITLE": "Automatic Renewal",
-                "FIRST_PARAGRAPH": "Subscriptions automatically renew for the same period of time as the original subscription term. The renewal rate will be the same as the prior term's rate, unless Filo notifies you at least 30 days prior to the end of the subscription term. The renewal rate will be charged automatically to the payment method you have on file with Filo."
+                "TITLE": "自動續訂",
+                "FIRST_PARAGRAPH": "訂閱會自動續訂，續訂期間與原訂閱期間相同。續訂價格將與前一期間的價格相同，除非 Filo 在訂閱期間結束前至少 30 天通知您。續訂價格將自動以您在 Filo 留存的付款方式收取。"
             },
             "TERMINATION": {
-                "TITLE": "Termination",
-                "FIRST_PARAGRAPH": "Subscriptions can be terminated at any time, and you will continue to have access to the service through the end of the subscription period."
+                "TITLE": "終止",
+                "FIRST_PARAGRAPH": "訂閱可隨時終止，且您可繼續使用服務，直到訂閱期間結束為止。"
             }
         },
         "REFUND_POLICY": {
-            "TITLE": "Refund Policy",
-            "FIRST_PARAGRAPH": "Subscriptions can be refunded within 5 days of the purchase date. Keep in mind that refunds are not guaranteed and are subject to the sole discretion of Filo.",
-            "SECOND_PARAGRAPH": "Filo reserves the right to refuse a refund request if we find that the request is fraudulent or if we find that the user is abusing the refund policy.",
-            "THIRD_PARAGRAPH": "Refunds are a One-Time-Only offer. If you request a refund for a subscription, you will not be able to request a refund for the same subscription again."
+            "TITLE": "退款政策",
+            "FIRST_PARAGRAPH": "訂閱可於購買日起 5 天內退款。請注意，我們不保證一定退款，是否退款由 Filo 全權決定。",
+            "SECOND_PARAGRAPH": "若我們發現退款申請具詐欺性質，或發現使用者濫用退款政策，Filo 保留拒絕退款申請的權利。",
+            "THIRD_PARAGRAPH": "退款是僅限一次的優惠。若您就某項訂閱申請退款，您將無法再次就同一訂閱申請退款。"
         }
     },
     "ABOUT": {
@@ -2030,7 +2027,6 @@
                 "YOU": "您的資料",
                 "MESSAGE": "您的訊息"
             },
-            "OPTIONAL": "（選填）",
             "NAME": {
                 "LABEL": "名字",
                 "PLACEHOLDER": "我們該怎麼稱呼您",
@@ -2057,7 +2053,7 @@
                 "ERROR": "請寫下您的訊息。"
             },
             "CONSENT": {
-                "LABEL": "我已閱讀並同意<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">隱私政策</a></strong>",
+                "LABEL": "我已閱讀並同意<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>",
                 "ERROR": "請先勾選此項目才能送出。"
             },
             "TERMS": {
@@ -2129,111 +2125,111 @@
     "TERMS_OF_SERVICE": {
         "RIGHTS_TO_USE_THE_SERVICE": {
             "LIST": {
-                "TENTH_ELEMENT": "You make inappropriate use of the Service, sent advertising to an external service (or yourself).",
-                "EIGHTH_ELEMENT": "You participate in paid (or unpaid) boost activities; you own a community on which boost activities are performed.",
-                "FIRST_ELEMENT": "You are under 13 years old.",
-                "SECOND_ELEMENT": "You engage in illegal, fraudulent, or otherwise harmful activities to a person or entity.",
-                "THIRD_ELEMENT": "You defame, slander, mock, harass, threaten, intimidate, or abuse the rights of a person or entity.",
-                "FOURTH_ELEMENT": "You infringe Filo's intellectual property or services related to Filo; you have a Discord community in which there are subjects that violate Filo's intellectual property or services related to Filo. We don't grant the right to use Filo's resources. There are exceptions.",
-                "FIFTH_ELEMENT": "You participate in the (intentional) interruption of the work of the Filo's staff; you use the Service to interrupt the work of Filo's staff; you use social networks to interrupt the work of Filo's staff.",
-                "SIXTH_ELEMENT": "You develop and distribute copyrighted material.",
-                "SEVENTH_ELEMENT": "You exploit, argue, announce a critical service error; you don't inform Filo's staff of a critical error (and perform the actions mentioned above); you refuse to give Filo's staff details about the critical error found.",
-                "NINTH_ELEMENT": "You compromise the security, integrity, functionality of the Service.",
-                "ELEVENTH_ELEMENT": "You try to evade a suspension; you use the Service despite being suspended.",
-                "TWELFTH_ELEMENT": "You use the support methods offered by Filo's staff in an erroneous and intentional manner."
+                "TENTH_ELEMENT": "您不當使用本服務、向外部服務（或您自己）發送廣告。",
+                "EIGHTH_ELEMENT": "您參與付費（或無償）的加成活動；您擁有進行加成活動的社群。",
+                "FIRST_ELEMENT": "您未滿 13 歲。",
+                "SECOND_ELEMENT": "您從事違法、詐欺或以其他方式對個人或實體有害的活動。",
+                "THIRD_ELEMENT": "您誹謗、中傷、嘲弄、騷擾、威脅、恐嚇個人或實體，或侵害其權利。",
+                "FOURTH_ELEMENT": "您侵害 Filo 的智慧財產權或與 Filo 相關的服務；您擁有的 Discord 社群中存在侵害 Filo 的智慧財產權或與 Filo 相關的服務的主題。我們不授予使用 Filo 資源的權利。有例外情況。",
+                "FIFTH_ELEMENT": "您參與（蓄意）干擾 Filo 工作人員的工作；您使用本服務干擾 Filo 工作人員的工作；您使用社群網路干擾 Filo 工作人員的工作。",
+                "SIXTH_ELEMENT": "您開發並散布受著作權保護的素材。",
+                "SEVENTH_ELEMENT": "您利用、爭論、公布嚴重的服務錯誤；您未將嚴重錯誤告知 Filo 的工作人員（並從事上述行為）；您拒絕向 Filo 的工作人員提供所發現之嚴重錯誤的詳細資訊。",
+                "NINTH_ELEMENT": "您危害本服務的安全性、完整性、功能性。",
+                "ELEVENTH_ELEMENT": "您試圖規避停權；您在已遭停權的情況下仍使用本服務。",
+                "TWELFTH_ELEMENT": "您以錯誤且蓄意的方式使用 Filo 工作人員所提供的支援管道。"
             },
-            "TITLE": "Rights to use the Service",
-            "FIRST_PARAGRAPH": "We grant limited, non-exclusive and irrevocable right to use the Service. We can revoke your access to this service if:",
-            "SECOND_PARAGRAPH": "We reserve the right to modify or suspend, temporarily or permanently, the Service (or any part thereof) with or without notice. We reserve the right to reject the use of the services without notification for any reason, including, but not limited to, a possible violation of the conditions. If you violate these conditions, we reserve the right to issue a warning regarding the violation or immediately suspend your account that you have created through the Service offered by Discord. You agree that we have no obligation to inform you before suspending your account(s), but that you may do so."
+            "TITLE": "使用本服務的權利",
+            "FIRST_PARAGRAPH": "我們授予使用本服務的有限、非專屬且不可撤銷的權利。在下列情況下，我們可撤銷您對本服務的存取權：",
+            "SECOND_PARAGRAPH": "我們保留暫時或永久修改或暫停本服務（或其任何部分）的權利，無論是否通知。我們保留以任何理由拒絕服務的使用而不另行通知的權利，包括但不限於可能違反條件的情形。若您違反這些條件，我們保留就該違反行為發出警告，或立即將您透過 Discord 所提供的本服務建立的帳戶停權的權利。您同意，我們並無義務在將您的帳戶停權之前通知您，但您可以這麼做。"
         },
-        "TITLE": "Terms of Service",
-        "DESCRIPTION": "These Terms govern your access to and use of Filo and the services, and any information, text, graphics, or other materials uploaded, downloaded or appearing on the services (collectively referred to as \"Content\"). Your access to and use of the services are conditioned on your acceptance of and compliance with these Terms. By accessing or using the services you agree to be bound by these Terms.",
-        "EFFECTIVE": "Effective",
-        "LAST_UPDATED": "Last Updated",
-        "DATE": "{{month}}/{{day}}/{{year}}",
+        "TITLE": "服務條款",
+        "DESCRIPTION": "本條款規範您對 Filo 及服務的存取與使用，以及在服務中上傳、下載或顯示的任何資訊、文字、圖形或其他素材（統稱為「內容」）。您對服務的存取與使用，以您接受並遵守本條款為條件。存取或使用服務，即表示您同意受本條款拘束。",
+        "EFFECTIVE": "生效日期",
+        "LAST_UPDATED": "最後更新",
+        "DATE": "{{year}}/{{month}}/{{day}}",
         "INTRODUCTION": {
-            "TITLE": "Introduction",
-            "FIRST_PARAGRAPH": "These Terms of Service (\"Terms\"), are a legal agreement between Filobot (\"Us\", \"We\" or \"Our\") and you (\"You\", \"Your\", the \"User\", or the \"End User\"). By using or interacting with Filo (the \"Bot\") or the website located at <strong>{{url}}</strong> (the \"Site\") or any of its aliases, which are collectively referred to as the \"Service\", you agree:",
+            "TITLE": "簡介",
+            "FIRST_PARAGRAPH": "本服務條款（「本條款」）是 Filobot（「我們」或「我們的」）與您（「您」、「您的」、「使用者」或「終端使用者」）之間的法律協議。使用 Filo（「機器人」）、位於 <strong>{{url}}</strong> 的網站（「本網站」）或其任何別名（統稱為「本服務」），或與其互動，即表示您同意：",
             "LIST": {
-                "FIRST_ELEMENT": "That you are 13 years of age or older.",
-                "SECOND_ELEMENT": "If you are the age of majority in your jurisdiction or over, that you have read, understood, and accept to be bound by the Terms.",
-                "THIRD_ELEMENT": "If you are between 13 and the age of majority in your jurisdiction, that your legal guardian has reviewed and agrees to these Terms."
+                "FIRST_ELEMENT": "您已年滿 13 歲。",
+                "SECOND_ELEMENT": "若您已達到或超過您所在司法管轄區的成年年齡，您已閱讀、理解並接受本條款的拘束。",
+                "THIRD_ELEMENT": "若您的年齡介於 13 歲與您所在司法管轄區的成年年齡之間，您的法定監護人已審閱並同意本條款。"
             },
-            "SECOND_PARAGRAPH": "We reserve the right, at our sole discretion, to modify or revise these Terms at any time, and you agree to be bound by such modifications or revisions. Any such change or modification will be effective immediately, and your continued use of the Service will constite your acceptance of, and agreement to, such changes or modifications. If you object to any change or modification, your sole recourse shall be to cease using the Service.",
-            "THIRD_PARAGRAPH": "We integrate with various platforms (\"platforms\") to provide you with our services. Neither platform endorses Filo, nor does Filo endorse these platforms. Discord isn't affiliated with Filo."
+            "SECOND_PARAGRAPH": "我們保留全權決定隨時修改或修訂本條款的權利，且您同意受該等修改或修訂拘束。任何該等變更或修改將立即生效，且您繼續使用本服務，即構成您對該等變更或修改的接受及同意。若您反對任何變更或修改，您唯一的救濟方式為停止使用本服務。",
+            "THIRD_PARAGRAPH": "我們與各種平台（「平台」）整合，以向您提供我們的服務。任何平台均未為 Filo 背書，Filo 亦未為這些平台背書。Discord 與 Filo 沒有關聯。"
         },
         "FEEDBACKS": {
             "LIST": {
-                "THIRD_ELEMENT": "The Feedback don't contain confidential or proprietary information of any third party.",
-                "FIRST_ELEMENT": "You have the right to share the Feedback.",
-                "SECOND_ELEMENT": "The Feedback don't infringe the intellectual property rights of any third party.",
-                "FOURTH_ELEMENT": "Your views won't be used for the purpose of advertising or promoting a product or service, or for any other commercial purpose.",
-                "FIFTH_ELEMENT": "We aren't obligated to review, consider, or implement your Feedback, but we may use your Feedback for any purpose without compensation to you."
+                "THIRD_ELEMENT": "該意見回饋不含任何第三方的機密或專有資訊。",
+                "FIRST_ELEMENT": "您有權分享該意見回饋。",
+                "SECOND_ELEMENT": "該意見回饋未侵害任何第三方的智慧財產權。",
+                "FOURTH_ELEMENT": "您的意見不會用於廣告或推廣產品或服務的目的，亦不會用於任何其他商業目的。",
+                "FIFTH_ELEMENT": "我們沒有義務審閱、考慮或實施您的意見回饋，但我們可為任何目的使用您的意見回饋，而不給予您補償。"
             },
-            "TITLE": "Feedbacks",
-            "FIRST_PARAGRAPH": "We appreciate your feedback, ideas, suggestions (\"Feedback\"). If you decide to send us Feedback, you declare and guarantee that:",
-            "SECOND_PARAGRAPH": "We reserve the right to remove any Feedback that we consider to be inappropriate or offensive. We aren't responsible for the information you choose to share with us as part of your Feedback or for any loss or damage you may suffer as a result of sharing such Feedback."
+            "TITLE": "意見回饋",
+            "FIRST_PARAGRAPH": "我們感謝您的回饋、想法、建議（「意見回饋」）。若您決定向我們傳送意見回饋，您聲明並保證：",
+            "SECOND_PARAGRAPH": "我們保留移除任何我們認為不當或具冒犯性的意見回饋的權利。對於您選擇在意見回饋中與我們分享的資訊，或您因分享該意見回饋而可能遭受的任何損失或損害，我們概不負責。"
         },
         "TERMS_OF_SALES": {
-            "TITLE": "Virtual currencies, virtual goods, and Terms of Sales",
-            "FIRST_PARAGRAPH": "The Service is free to use, but we may offer additional services for a fee. Please read the <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Terms of Sales</a></strong> carefully before purchasing Virtual Currency or Virtual Goods (as defined below) from Filo."
+            "TITLE": "虛擬貨幣、虛擬商品與銷售條款",
+            "FIRST_PARAGRAPH": "本服務可免費使用，但我們可能提供須付費的額外服務。在向 Filo 購買虛擬貨幣或虛擬商品（定義如下）之前，請仔細閱讀<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">銷售條款</a></strong>。"
         },
         "THIRD_PARTY_SERVICES": {
-            "TITLE": "Third-party Services",
-            "FIRST_PARAGRAPH": "We use third-party services to help us provide the Service, but such use doesn't indicate that we endorse them or are responsible or liable for their actions. In addition, the Service may link to third-party websites to facilitate its provision of services to you. If you use these links, you will leave the Service. We aren't responsible for nor do we endorse these third-party websites or the organizations sponsoring such third-party websites or their products or services, whether or not we are affiliated with such third-party websites. You agree that we aren't responsible or liable for any loss or damage of any sort incurred as a result of any such dealings you may have on or through a third-party website or as a result of the presence of any third-party advertising on the Service."
+            "TITLE": "第三方服務",
+            "FIRST_PARAGRAPH": "我們使用第三方服務來協助我們提供本服務，但此種使用並不表示我們為其背書，或對其行為負責或承擔法律責任。此外，本服務可能連結至第三方網站，以利其向您提供服務。若您使用這些連結，您將離開本服務。無論我們是否與該等第三方網站有關聯，我們均不對這些第三方網站、贊助該等第三方網站的組織，或其產品或服務負責，亦不為其背書。您同意，對於因您在第三方網站上或透過第三方網站進行的任何該等往來，或因本服務上出現任何第三方廣告，而招致的任何種類的損失或損害，我們概不負責，亦不承擔法律責任。"
         },
         "CONFIDENTIAL_INFORMATION": {
-            "TITLE": "Confidential Information",
-            "FIRST_PARAGRAPH": "You agree that you won't disclose Filo's confidential information without our prior written consent. \"Confidential information\" includes, but isn't limited to, the following:",
+            "TITLE": "機密資訊",
+            "FIRST_PARAGRAPH": "您同意，未經我們事先書面同意，您不會揭露 Filo 的機密資訊。「機密資訊」包括但不限於下列各項：",
             "LIST": {
-                "FIRST_ELEMENT": "Any software, technology, programming, specifications, materials, guidelines and documentation relating to the Service.",
-                "SECOND_ELEMENT": "Statistics relating to the performance of the Service.",
-                "THIRD_ELEMENT": "The existence of, and information about, beta features in a Service.",
-                "FOURTH_ELEMENT": "Any other information made available by Filo that is marked confidential or would normally be considered confidential under the circumstances in which it is presented."
+                "FIRST_ELEMENT": "與本服務有關的任何軟體、技術、程式設計、規格、素材、指引及文件。",
+                "SECOND_ELEMENT": "與本服務效能有關的統計數據。",
+                "THIRD_ELEMENT": "某項服務中 Beta 版功能的存在及其相關資訊。",
+                "FOURTH_ELEMENT": "Filo 提供的任何其他標示為機密，或依其提出時的情況通常會被視為機密的資訊。"
             },
-            "SECOND_PARAGRAPH": "Confidential information doesn't include information that you already knew prior to your use of the Service, that becomes public through no fault of yours, that was independently developed by you, or that was lawfully given to you by a third party. Notwithstanding the foregoing, you may accurately disclose the amount of Filo's gross payments resulting from your use of the Service."
+            "SECOND_PARAGRAPH": "機密資訊不包括您在使用本服務之前已知悉的資訊、非因您的過失而公開的資訊、由您獨立開發的資訊，或由第三方合法提供給您的資訊。儘管有前述規定，您仍可如實揭露 Filo 因您使用本服務而產生的付款總額。"
         },
         "COPYRIGHT": {
-            "TITLE": "Copyright",
-            "FIRST_PARAGRAPH": "We generally accept requests to remove content from our service by sending an email to <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>. The use, distribution, sale, publication of any content of our service isn't allowed. There are exceptions. We appreciate that you don't use our content to supplement, create or distribute yours. All intellectual property rights are reserved."
+            "TITLE": "著作權",
+            "FIRST_PARAGRAPH": "我們通常接受寄送電子郵件至 <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong> 提出的移除我們服務內容的請求。不允許使用、散布、銷售、發布我們服務的任何內容。有例外情況。若您不使用我們的內容來補充、創作或散布您的內容，我們將十分感謝。保留所有智慧財產權。"
         },
         "PRIVACY_POLICY": {
-            "TITLE": "Privacy Policy",
-            "FIRST_PARAGRAPH": "Please refer to our <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a></strong> for information on how we collect, use and disclose information from our users."
+            "TITLE": "隱私權政策",
+            "FIRST_PARAGRAPH": "有關我們如何蒐集、使用及揭露來自使用者的資訊，請參閱我們的<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
         },
         "EXPERIMENTAL_FEATURES": {
-            "TITLE": "Experimental Features or Beta Services",
-            "FIRST_PARAGRAPH": "We may offer you access to features or services that are considered experimental or in a beta state (\"Beta Features\"). Beta Features may have reduced or different security, privacy, accessibility, availability and reliability standards, and may not operate correctly or in the way that a generally available feature or service would operate. Our inclusion of Beta Features shouldn't be construed as an endorsement, guarantee, warranty, or recommendation of them by us or any third party. All Beta Features are provided \"as is\" and at your own risk, and you agree that we have no liability arising from your use of or access to any Beta Features.",
-            "SECOND_PARAGRAPH": "We may also terminate, suspend, or modify any Beta Features at any time without prior notice to you. We may also decide not to make a Beta Feature generally available. We may add or remove Beta Features from the Service at any time in our sole discretion. If you decide to use any Beta Features, you do so at your sole risk."
+            "TITLE": "實驗性功能或 Beta 版服務",
+            "FIRST_PARAGRAPH": "我們可能讓您存取被視為實驗性或處於 Beta 版狀態的功能或服務（「Beta 版功能」）。Beta 版功能的安全性、隱私、無障礙、可用性及可靠性標準可能較低或有所不同，且可能無法正確運作，或無法以全面推出的功能或服務的方式運作。我們納入 Beta 版功能，不應解釋為我們或任何第三方對其背書、保證、擔保或推薦。所有 Beta 版功能均依「現狀」提供，風險由您自行承擔，且您同意，對於因您使用或存取任何 Beta 版功能所引起的情事，我們不承擔任何責任。",
+            "SECOND_PARAGRAPH": "我們亦可隨時終止、暫停或修改任何 Beta 版功能，而不事先通知您。我們亦可決定不全面推出某項 Beta 版功能。我們可全權決定隨時在本服務中新增或移除 Beta 版功能。若您決定使用任何 Beta 版功能，風險完全由您自行承擔。"
         },
         "DISCLAIMER_OF_WARRANTY": {
-            "TITLE": "Disclaimer of Warranty",
-            "FIRST_PARAGRAPH": "The services and the materials of the Service are provided \"as is\" and \"as available\", without any warranties of any kind, either express or implied, including, but not limited, implied warranties, suitable and suitable for any kind. No infringement. Use of the Service is at your sole risk. Further, even though we try to provide a good user experience, we can't and don't represent or guarantee that the Service will always be safe and error-free or that the Service will always operate with no delays, interruptions or defects. The foregoing disclaimers will apply to the extent permitted by applicable law.",
-            "SECOND_PARAGRAPH": "We aren't responsible for outages of the Service."
+            "TITLE": "擔保免責聲明",
+            "FIRST_PARAGRAPH": "服務及本服務的素材均依「現狀」及「現有」提供，不附帶任何種類的擔保，無論明示或默示，包括但不限於默示擔保、適合性及對任何種類的適合性。不侵權。使用本服務的風險完全由您自行承擔。此外，儘管我們努力提供良好的使用者體驗，我們無法且不會聲明或保證本服務將始終安全且無錯誤，或本服務將始終在沒有延遲、中斷或瑕疵的情況下運作。前述免責聲明將在適用法律允許的範圍內適用。",
+            "SECOND_PARAGRAPH": "我們不對本服務的中斷負責。"
         },
         "LIMITATION_OF_LIABILITY": {
-            "TITLE": "Limitation of Liability",
-            "FIRST_PARAGRAPH": "You expressly acknowledge that we won't be responsible for user content, including without limitation its content, as well as for defamatory, offensive or illegal conduct of any third party and that the risk of damage or prejudice of the foregoing rests entirely with you."
+            "TITLE": "責任限制",
+            "FIRST_PARAGRAPH": "您明確承認，我們不對使用者內容（包括但不限於其內容）以及任何第三方的誹謗、冒犯或違法行為負責，且前述情事所致的損害或不利的風險完全由您承擔。"
         },
         "INDEMNIFICATION": {
-            "TITLE": "Indemnification",
-            "FIRST_PARAGRAPH": "You agree to defend, indemnify and hold harmless Filobot and its subsidiaries, agents, licensors, managers, and other affiliated companies, and their employees, contractors, agents, officers and directors, from and against any and all claims, damages, obligations, losses, liabilities, costs or debt, and expenses (including but not limited to attorney's fees) arising from:",
+            "TITLE": "賠償",
+            "FIRST_PARAGRAPH": "您同意就因下列事項所引起的任何及所有請求、損害賠償、義務、損失、責任、成本或債務，以及費用（包括但不限於律師費），為 Filobot 及其子公司、代理人、授權人、管理者及其他關係企業，以及其員工、承包商、代理人、高階主管及董事進行抗辯、予以賠償並使其免受損害：",
             "LIST": {
-                "FIRST_ELEMENT": "Your use of and access to the Service, including any data or content transmitted or received by you.",
-                "SECOND_ELEMENT": "Your violation of any term of this Agreement, including without limitation your breach of any of the representations and warranties above.",
-                "THIRD_ELEMENT": "Your violation of any third-party right, including without limitation any right of privacy or intellectual property rights.",
-                "FOURTH_ELEMENT": "Your violation of any applicable law, rule or regulation.",
-                "FIFTH_ELEMENT": "Any claim or damages that arise as a result of any of your user content or any that is submitted via your account."
+                "FIRST_ELEMENT": "您對本服務的使用及存取，包括由您傳輸或接收的任何資料或內容。",
+                "SECOND_ELEMENT": "您違反本協議的任何條款，包括但不限於您違反上述任何聲明與保證。",
+                "THIRD_ELEMENT": "您侵害任何第三方權利，包括但不限於任何隱私權或智慧財產權。",
+                "FOURTH_ELEMENT": "您違反任何適用的法律、規則或法規。",
+                "FIFTH_ELEMENT": "因您的任何使用者內容或任何透過您的帳戶提交的使用者內容所引起的任何請求或損害賠償。"
             },
-            "SECOND_PARAGRAPH": "This defense and indemnification obligation will survive this Agreement and your use of the Service."
+            "SECOND_PARAGRAPH": "此抗辯及賠償義務於本協議及您對本服務的使用結束後仍繼續有效。"
         },
         "TERMINATION": {
-            "TITLE": "Termination",
-            "FIRST_PARAGRAPH": "We may terminate or suspend your access to the Service at any time, including in the event of your actual or suspected unauthorized use of the Service or non-compliance with these Terms. If you or Filobot terminate your use of the Service, we may delete any content or other materials relating to your use of the Service and we will have no liability to you or any third party for doing so."
+            "TITLE": "終止",
+            "FIRST_PARAGRAPH": "我們可隨時終止或暫停您對本服務的存取，包括在您實際或疑似未經授權使用本服務，或未遵守本條款的情況下。若您或 Filobot 終止您對本服務的使用，我們可刪除與您使用本服務有關的任何內容或其他素材，且我們不會因此對您或任何第三方承擔任何責任。"
         },
         "CONTACT": {
-            "TITLE": "Contact",
-            "FIRST_PARAGRAPH": "If you have any questions about these Terms, please contact us at <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>."
+            "TITLE": "聯絡方式",
+            "FIRST_PARAGRAPH": "若您對本條款有任何疑問，請透過 <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong> 與我們聯絡。"
         }
     }
 }
