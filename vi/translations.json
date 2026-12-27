@@ -25,10 +25,21 @@
         "PREVIOUS": "Trước",
         "NEXT": "Tiếp theo",
         "PREVIOUS_REVIEW": "Đánh giá trước",
-        "NEXT_REVIEW": "Đánh giá tiếp theo"
+        "NEXT_REVIEW": "Đánh giá tiếp theo",
+        "IMAGES": {
+            "FILO_CLOUD": "Filo mỉm cười trong một đám mây",
+            "FILO_HEART": "Filo ôm một trái tim",
+            "PLAY_CLOUD": "Đám mây có biểu tượng phát",
+            "LANDSCAPE": "Ngọn núi với cây cối và hồ nước",
+            "WIDGET": "Widget của {{name}}"
+        }
     },
     "TOPBAR": {
-        "DISCORD_ONLINE": "Discord trực tuyến"
+        "DISCORD_ONLINE": "Discord trực tuyến",
+        "HELP": {
+            "MESSAGE": "Bạn cần trợ giúp về Filo? Chúng tôi luôn sẵn sàng giúp bạn!",
+            "ACTION": "Liên hệ với chúng tôi"
+        }
     },
     "FEATURES": {
         "ANTI_MASS_MENTIONS": {

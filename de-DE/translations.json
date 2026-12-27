@@ -1917,10 +1917,21 @@
         "PREVIOUS": "Zurück",
         "NEXT": "Weiter",
         "PREVIOUS_REVIEW": "Vorherige Bewertung",
-        "NEXT_REVIEW": "Nächste Bewertung"
+        "NEXT_REVIEW": "Nächste Bewertung",
+        "IMAGES": {
+            "FILO_CLOUD": "Filo lächelt in einer Wolke",
+            "FILO_HEART": "Filo umarmt ein Herz",
+            "PLAY_CLOUD": "Wolke mit einem Wiedergabesymbol",
+            "LANDSCAPE": "Berg mit Bäumen und einem See",
+            "WIDGET": "{{name}}-Widget"
+        }
     },
     "TOPBAR": {
-        "DISCORD_ONLINE": "Discord online"
+        "DISCORD_ONLINE": "Discord online",
+        "HELP": {
+            "MESSAGE": "Brauchen Sie Hilfe mit Filo? Wir sind für Sie da!",
+            "ACTION": "Kontaktieren Sie uns"
+        }
     },
     "HERO": {
         "TITLE": "Erhöhen Sie Ihre Discord-Community",

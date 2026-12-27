@@ -376,10 +376,21 @@
         "PREVIOUS": "上一個",
         "NEXT": "下一個",
         "PREVIOUS_REVIEW": "上一則評論",
-        "NEXT_REVIEW": "下一則評論"
+        "NEXT_REVIEW": "下一則評論",
+        "IMAGES": {
+            "FILO_CLOUD": "在雲朵裡微笑的 Filo",
+            "FILO_HEART": "抱著愛心的 Filo",
+            "PLAY_CLOUD": "帶有播放圖示的雲朵",
+            "LANDSCAPE": "有樹木和湖泊的山",
+            "WIDGET": "{{name}} 小工具"
+        }
     },
     "TOPBAR": {
-        "DISCORD_ONLINE": "Discord 線上"
+        "DISCORD_ONLINE": "Discord 線上",
+        "HELP": {
+            "MESSAGE": "使用 Filo 時需要協助嗎？我們隨時為您服務！",
+            "ACTION": "聯絡我們"
+        }
     },
     "HERO": {
         "TITLE": "提升您的 Discord 社群",

@@ -2168,10 +2168,21 @@
         "PREVIOUS": "Anterior",
         "NEXT": "Siguiente",
         "PREVIOUS_REVIEW": "Reseña anterior",
-        "NEXT_REVIEW": "Reseña siguiente"
+        "NEXT_REVIEW": "Reseña siguiente",
+        "IMAGES": {
+            "FILO_CLOUD": "Filo sonriendo dentro de una nube",
+            "FILO_HEART": "Filo abrazando un corazón",
+            "PLAY_CLOUD": "Nube con un icono de reproducción",
+            "LANDSCAPE": "Montaña con árboles y un lago",
+            "WIDGET": "Widget de {{name}}"
+        }
     },
     "TOPBAR": {
-        "DISCORD_ONLINE": "Discord en línea"
+        "DISCORD_ONLINE": "Discord en línea",
+        "HELP": {
+            "MESSAGE": "¿Necesitas ayuda con Filo? ¡Estamos aquí para ayudarte!",
+            "ACTION": "Contacta con nosotros"
+        }
     },
     "HERO": {
         "TITLE": "Eleva tu comunidad de Discord",

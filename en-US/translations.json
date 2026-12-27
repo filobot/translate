@@ -205,10 +205,21 @@
     "PREVIOUS": "Previous",
     "NEXT": "Next",
     "PREVIOUS_REVIEW": "Previous review",
-    "NEXT_REVIEW": "Next review"
+    "NEXT_REVIEW": "Next review",
+    "IMAGES": {
+      "FILO_CLOUD": "Filo smiling inside a cloud",
+      "FILO_HEART": "Filo hugging a heart",
+      "PLAY_CLOUD": "Cloud with a play icon",
+      "LANDSCAPE": "Mountain with trees and a lake",
+      "WIDGET": "{{name}} widget"
+    }
   },
   "TOPBAR": {
-    "DISCORD_ONLINE": "Discord online"
+    "DISCORD_ONLINE": "Discord online",
+    "HELP": {
+      "MESSAGE": "Do you need help with Filo? We are here to help you!",
+      "ACTION": "Contact us"
+    }
   },
   "HERO": {
     "TITLE": "Elevate your Discord community",

@@ -1322,10 +1322,21 @@
         "PREVIOUS": "上一个",
         "NEXT": "下一个",
         "PREVIOUS_REVIEW": "上一条评论",
-        "NEXT_REVIEW": "下一条评论"
+        "NEXT_REVIEW": "下一条评论",
+        "IMAGES": {
+            "FILO_CLOUD": "在云朵里微笑的 Filo",
+            "FILO_HEART": "抱着爱心的 Filo",
+            "PLAY_CLOUD": "带有播放图标的云朵",
+            "LANDSCAPE": "有树木和湖泊的山",
+            "WIDGET": "{{name}} 小组件"
+        }
     },
     "TOPBAR": {
-        "DISCORD_ONLINE": "Discord 在线"
+        "DISCORD_ONLINE": "Discord 在线",
+        "HELP": {
+            "MESSAGE": "使用 Filo 时需要帮助吗？我们随时为您服务！",
+            "ACTION": "联系我们"
+        }
     },
     "HERO": {
         "TITLE": "提升您的 Discord 社区",
