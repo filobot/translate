@@ -2065,10 +2065,21 @@
         "PREVIOUS": "Önceki",
         "NEXT": "Sonraki",
         "PREVIOUS_REVIEW": "Önceki yorum",
-        "NEXT_REVIEW": "Sonraki yorum"
+        "NEXT_REVIEW": "Sonraki yorum",
+        "IMAGES": {
+            "FILO_CLOUD": "Bir bulutun içinde gülümseyen Filo",
+            "FILO_HEART": "Bir kalbe sarılan Filo",
+            "PLAY_CLOUD": "Oynatma simgeli bulut",
+            "LANDSCAPE": "Ağaçları ve gölü olan bir dağ",
+            "WIDGET": "{{name}} widget'ı"
+        }
     },
     "TOPBAR": {
-        "DISCORD_ONLINE": "Discord çevrimiçi"
+        "DISCORD_ONLINE": "Discord çevrimiçi",
+        "HELP": {
+            "MESSAGE": "Filo ile ilgili yardıma mı ihtiyacınız var? Size yardımcı olmak için buradayız!",
+            "ACTION": "Bize ulaşın"
+        }
     },
     "HERO": {
         "TITLE": "Discord topluluğunuzu yükseltin",

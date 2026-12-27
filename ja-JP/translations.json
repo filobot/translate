@@ -376,10 +376,21 @@
         "PREVIOUS": "前へ",
         "NEXT": "次へ",
         "PREVIOUS_REVIEW": "前のレビュー",
-        "NEXT_REVIEW": "次のレビュー"
+        "NEXT_REVIEW": "次のレビュー",
+        "IMAGES": {
+            "FILO_CLOUD": "雲の中でほほえむ Filo",
+            "FILO_HEART": "ハートを抱きしめる Filo",
+            "PLAY_CLOUD": "再生アイコンの付いた雲",
+            "LANDSCAPE": "木々と湖のある山",
+            "WIDGET": "{{name}} のウィジェット"
+        }
     },
     "TOPBAR": {
-        "DISCORD_ONLINE": "Discord オンライン"
+        "DISCORD_ONLINE": "Discord オンライン",
+        "HELP": {
+            "MESSAGE": "Filo についてお困りですか？私たちがお手伝いします！",
+            "ACTION": "お問い合わせ"
+        }
     },
     "HERO": {
         "TITLE": "Discord コミュニティのレベルアップ",

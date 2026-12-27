@@ -1065,10 +1065,21 @@
         "PREVIOUS": "Anterior",
         "NEXT": "Següent",
         "PREVIOUS_REVIEW": "Ressenya anterior",
-        "NEXT_REVIEW": "Ressenya següent"
+        "NEXT_REVIEW": "Ressenya següent",
+        "IMAGES": {
+            "FILO_CLOUD": "Filo somrient dins d'un núvol",
+            "FILO_HEART": "Filo abraçant un cor",
+            "PLAY_CLOUD": "Núvol amb una icona de reproducció",
+            "LANDSCAPE": "Muntanya amb arbres i un llac",
+            "WIDGET": "Giny de {{name}}"
+        }
     },
     "TOPBAR": {
-        "DISCORD_ONLINE": "Discord en línia"
+        "DISCORD_ONLINE": "Discord en línia",
+        "HELP": {
+            "MESSAGE": "Necessites ajuda amb Filo? Som aquí per ajudar-te!",
+            "ACTION": "Contacta amb nosaltres"
+        }
     },
     "HERO": {
         "TITLE": "Eleva la teva comunitat de Discord",
