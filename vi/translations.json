@@ -1,12 +1,12 @@
 {
     "BUTTON_LABELS": {
-        "INVITE": "Invite",
-        "FEATURES": "Features",
-        "VIEW_MORE": "View more",
-        "GETTING_STARTED": "Getting started",
-        "DOCUMENTATION": "Documentation",
-        "DISCORD_SERVER": "Discord server",
-        "GO_HOME": "Go home",
+        "INVITE": "Mời",
+        "FEATURES": "Tính năng",
+        "VIEW_MORE": "Xem thêm",
+        "GETTING_STARTED": "Bắt đầu",
+        "DOCUMENTATION": "Tài liệu",
+        "DISCORD_SERVER": "Server Discord",
+        "GO_HOME": "Về trang chủ",
         "CONTINUE": "Tiếp tục"
     },
     "A11Y": {
@@ -102,137 +102,137 @@
     },
     "ERROR": {
         "508": {
-            "DESCRIPTION": "Loop Detected"
+            "DESCRIPTION": "Phát hiện vòng lặp"
         },
-        "TITLE": "Error",
+        "TITLE": "Lỗi",
         "200": {
             "DESCRIPTION": "OK"
         },
         "400": {
-            "DESCRIPTION": "Bad Request"
+            "DESCRIPTION": "Yêu cầu không hợp lệ"
         },
         "401": {
-            "DESCRIPTION": "Unauthorized"
+            "DESCRIPTION": "Chưa được xác thực"
         },
         "402": {
-            "DESCRIPTION": "Payment Required"
+            "DESCRIPTION": "Yêu cầu thanh toán"
         },
         "403": {
-            "DESCRIPTION": "Forbidden"
+            "DESCRIPTION": "Bị cấm truy cập"
         },
         "404": {
-            "DESCRIPTION": "Not Found"
+            "DESCRIPTION": "Không tìm thấy"
         },
         "405": {
-            "DESCRIPTION": "Method Not Allowed"
+            "DESCRIPTION": "Phương thức không được phép"
         },
         "406": {
-            "DESCRIPTION": "Not Acceptable"
+            "DESCRIPTION": "Không thể chấp nhận"
         },
         "407": {
-            "DESCRIPTION": "Proxy Authentication Required"
+            "DESCRIPTION": "Yêu cầu xác thực proxy"
         },
         "408": {
-            "DESCRIPTION": "Request Timeout"
+            "DESCRIPTION": "Yêu cầu đã hết thời gian chờ"
         },
         "409": {
-            "DESCRIPTION": "Conflict"
+            "DESCRIPTION": "Xung đột"
         },
         "410": {
-            "DESCRIPTION": "Gone"
+            "DESCRIPTION": "Không còn tồn tại"
         },
         "411": {
-            "DESCRIPTION": "Length Required"
+            "DESCRIPTION": "Yêu cầu có độ dài nội dung"
         },
         "412": {
-            "DESCRIPTION": "Precondition Failed"
+            "DESCRIPTION": "Điều kiện tiên quyết không được đáp ứng"
         },
         "413": {
-            "DESCRIPTION": "Payload Too Large"
+            "DESCRIPTION": "Nội dung quá lớn"
         },
         "414": {
-            "DESCRIPTION": "Request-URI Too Long"
+            "DESCRIPTION": "Địa chỉ yêu cầu quá dài"
         },
         "415": {
-            "DESCRIPTION": "Unsupported Media Type"
+            "DESCRIPTION": "Kiểu nội dung không được hỗ trợ"
         },
         "416": {
-            "DESCRIPTION": "Requested Range Not Satisfiable"
+            "DESCRIPTION": "Không thể đáp ứng phạm vi được yêu cầu"
         },
         "417": {
-            "DESCRIPTION": "Expectation Failed"
+            "DESCRIPTION": "Không đáp ứng được kỳ vọng"
         },
         "418": {
-            "DESCRIPTION": "I'm a teapot"
+            "DESCRIPTION": "Tôi là một ấm trà"
         },
         "420": {
-            "DESCRIPTION": "Unsupported Browser"
+            "DESCRIPTION": "Trình duyệt không được hỗ trợ"
         },
         "421": {
-            "DESCRIPTION": "Misdirected Request"
+            "DESCRIPTION": "Yêu cầu bị gửi nhầm máy chủ"
         },
         "422": {
-            "DESCRIPTION": "Unprocessable Entity"
+            "DESCRIPTION": "Không thể xử lý nội dung"
         },
         "423": {
-            "DESCRIPTION": "Locked"
+            "DESCRIPTION": "Đã bị khóa"
         },
         "424": {
-            "DESCRIPTION": "Failed Dependency"
+            "DESCRIPTION": "Yêu cầu phụ thuộc bị lỗi"
         },
         "425": {
-            "DESCRIPTION": "Too Early"
+            "DESCRIPTION": "Quá sớm"
         },
         "426": {
-            "DESCRIPTION": "Upgrade Required"
+            "DESCRIPTION": "Yêu cầu nâng cấp giao thức"
         },
         "428": {
-            "DESCRIPTION": "Precondition Required"
+            "DESCRIPTION": "Yêu cầu có điều kiện tiên quyết"
         },
         "429": {
-            "DESCRIPTION": "Too Many Request"
+            "DESCRIPTION": "Quá nhiều yêu cầu"
         },
         "431": {
-            "DESCRIPTION": "Request Header Fields Too Large"
+            "DESCRIPTION": "Tiêu đề của yêu cầu quá lớn"
         },
         "444": {
-            "DESCRIPTION": "Connection Closed Without Response"
+            "DESCRIPTION": "Kết nối bị đóng mà không có phản hồi"
         },
         "451": {
-            "DESCRIPTION": "Unavailable For Legal Reasons"
+            "DESCRIPTION": "Không khả dụng vì lý do pháp lý"
         },
         "500": {
-            "DESCRIPTION": "Internal Server Error"
+            "DESCRIPTION": "Lỗi máy chủ nội bộ"
         },
         "501": {
-            "DESCRIPTION": "Not Implemented"
+            "DESCRIPTION": "Chưa được triển khai"
         },
         "502": {
-            "DESCRIPTION": "Bad Gateway"
+            "DESCRIPTION": "Cổng kết nối không hợp lệ"
         },
         "503": {
-            "DESCRIPTION": "Service Unavailable"
+            "DESCRIPTION": "Dịch vụ không khả dụng"
         },
         "504": {
-            "DESCRIPTION": "Gateway Timeout"
+            "DESCRIPTION": "Cổng kết nối hết thời gian chờ"
         },
         "505": {
-            "DESCRIPTION": "HTTP Version Not Supported"
+            "DESCRIPTION": "Phiên bản HTTP không được hỗ trợ"
         },
         "506": {
-            "DESCRIPTION": "Variant Also Negotiates"
+            "DESCRIPTION": "Biến thể cũng thương lượng"
         },
         "507": {
-            "DESCRIPTION": "Insufficient Storage"
+            "DESCRIPTION": "Không đủ dung lượng lưu trữ"
         },
         "510": {
-            "DESCRIPTION": "Not Extended"
+            "DESCRIPTION": "Chưa được mở rộng"
         },
         "511": {
-            "DESCRIPTION": "Network Authentication Required"
+            "DESCRIPTION": "Yêu cầu xác thực mạng"
         },
         "599": {
-            "DESCRIPTION": "Network Connect Timeout Error"
+            "DESCRIPTION": "Hết thời gian chờ kết nối mạng"
         }
     },
     "PRIVACY_POLICY": {
@@ -861,37 +861,37 @@
         }
     },
     "TITLE": {
-        "GENERIC": "{{title}} | Filo — The Discord Bot",
-        "GENERIC_ALT": "Filo — The Discord Bot",
-        "SERVICE_STATUS": "Service status",
-        "VOTE": "Vote",
+        "GENERIC": "{{title}} | Filo — Bot Discord",
+        "GENERIC_ALT": "Filo — Bot Discord",
+        "SERVICE_STATUS": "Trạng thái dịch vụ",
+        "VOTE": "Bình chọn",
         "BLOG": "Blog",
-        "TERMS_OF_SERVICE": "Terms of Service",
-        "PRIVACY_POLICY": "Privacy Policy",
-        "COOKIES_POLICY": "Cookies Policy",
-        "TERMS_OF_SALES": "Terms of Sales",
-        "HOME": "Home",
-        "INVITE": "Invite",
-        "DOCUMENTATION": "Documentation",
+        "TERMS_OF_SERVICE": "Điều khoản dịch vụ",
+        "PRIVACY_POLICY": "Chính sách quyền riêng tư",
+        "COOKIES_POLICY": "Chính sách cookie",
+        "TERMS_OF_SALES": "Điều khoản bán hàng",
+        "HOME": "Trang chủ",
+        "INVITE": "Mời",
+        "DOCUMENTATION": "Tài liệu",
         "DOCS": "Tài liệu",
-        "CONTACT": "Contact",
-        "DISCORD_SERVER": "Discord server",
-        "THANKS": "Thanks",
-        "ERROR": "Error",
-        "LINK_SHORTENER": "Link shortener",
-        "FEATURES": "Features",
-        "APPEAL": "Appeal",
-        "CONGESTED_QUEUE": "Congested queue",
-        "DONATE": "Donate",
-        "SYNC_ACCOUNT": "Sync account",
+        "CONTACT": "Liên hệ",
+        "DISCORD_SERVER": "Server Discord",
+        "THANKS": "Cảm ơn",
+        "ERROR": "Lỗi",
+        "LINK_SHORTENER": "Rút gọn link",
+        "FEATURES": "Tính năng",
+        "APPEAL": "Kháng cáo",
+        "CONGESTED_QUEUE": "Hàng đợi quá tải",
+        "DONATE": "Ủng hộ",
+        "SYNC_ACCOUNT": "Đồng bộ tài khoản",
         "GITHUB": "GitHub",
-        "TRANSLATE": "Translate",
+        "TRANSLATE": "Dịch thuật",
         "TWITTER": "Twitter",
         "TWITCH": "Twitch",
         "YOUTUBE": "YouTube",
-        "CONTACT_US": "Contact us",
-        "REVIEW": "Review",
-        "APP_DIRECTORY": "App directory",
+        "CONTACT_US": "Liên hệ với chúng tôi",
+        "REVIEW": "Đánh giá",
+        "APP_DIRECTORY": "Danh mục ứng dụng",
         "PLANS": "Gói dịch vụ",
         "ABOUT": "Về chúng tôi",
         "BRAND": "Thương hiệu",
@@ -899,11 +899,11 @@
         "AUTO_MODERATION": "Kiểm duyệt tự động"
     },
     "FOOTER": {
-        "ABOUT_FILO": "About Filo",
-        "HELPFUL_LINKS": "Helpful links",
-        "IMPORTANT_LINKS": "Important links",
-        "ABOUT_FILO_DESCRIPTION": "Filo is a powerful multipurpose Discord bot serving Discord guilds since 2019. Featuring a wide range of admin and moderation modules to make things easier for you",
-        "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
+        "ABOUT_FILO": "Về Filo",
+        "HELPFUL_LINKS": "Liên kết hữu ích",
+        "IMPORTANT_LINKS": "Liên kết quan trọng",
+        "ABOUT_FILO_DESCRIPTION": "Filo là một bot Discord đa năng mạnh mẽ, phục vụ các server Discord từ năm 2019. Filo có rất nhiều mô-đun quản trị và kiểm duyệt để mọi việc trở nên dễ dàng hơn với bạn",
+        "COPYRIGHT": "Filobot © {{year}}. Mọi quyền được bảo lưu",
         "FILO": "Filo"
     },
     "PREFERENCES": {
@@ -913,44 +913,44 @@
     },
     "META": {
         "DEFAULT": {
-            "DESCRIPTION": "Elevate your Discord community with powerful and seamless moderation tools, available in multiple languages.",
-            "ABSTRACT": "Empower your Discord community with versatile, multilingual moderation solutions.",
-            "KEYWORDS": "filo bot, discord, discord bot, discord bots, moderation bot, multilingual bot, anime bot, best moderation bot discord, best discord bots for moderation, powerful discord bot"
+            "DESCRIPTION": "Nâng tầm cộng đồng Discord của bạn với các công cụ kiểm duyệt mạnh mẽ và mượt mà, có sẵn bằng nhiều ngôn ngữ.",
+            "ABSTRACT": "Tiếp sức cho cộng đồng Discord của bạn với các giải pháp kiểm duyệt linh hoạt và đa ngôn ngữ.",
+            "KEYWORDS": "filo bot, discord, bot discord, các bot discord, bot kiểm duyệt, bot đa ngôn ngữ, bot anime, bot kiểm duyệt discord tốt nhất, những bot discord kiểm duyệt tốt nhất, bot discord mạnh mẽ"
         },
         "FEATURES": {
-            "DESCRIPTION": "Explore Filo's rich array of Discord bot features - from enhanced moderation to community engagement tools, unleash the full potential of your community management.",
-            "ABSTRACT": "Discover the full spectrum of features that Filo offers, empowering you to elevate your Discord community's management, moderation, and community engagement.",
-            "KEYWORDS": "discord bot, community management, moderation tools, community engagement, multilingual support, anti-spam, member counting, welcoming messages, security measures, customization options"
+            "DESCRIPTION": "Khám phá các tính năng phong phú của bot Discord Filo - từ kiểm duyệt nâng cao đến công cụ gắn kết cộng đồng, hãy khai thác trọn vẹn khả năng quản lý cộng đồng của bạn.",
+            "ABSTRACT": "Khám phá toàn bộ tính năng của Filo, giúp bạn nâng cao việc quản lý, kiểm duyệt và gắn kết cộng đồng Discord của mình.",
+            "KEYWORDS": "bot discord, quản lý cộng đồng, công cụ kiểm duyệt, gắn kết cộng đồng, hỗ trợ đa ngôn ngữ, chống spam, đếm thành viên, tin nhắn chào mừng, biện pháp bảo mật, tùy chọn tùy chỉnh"
         },
         "COOKIES_POLICY": {
-            "DESCRIPTION": "Learn how we prioritize your privacy, manage data tracking, and provide options for personalized online experiences through transparent cookie policies.",
-            "ABSTRACT": "Explore how we utilize cookies, respect user preferences, and prioritize data protection for a tailored online experience.",
-            "KEYWORDS": "cookies, data tracking, privacy settings, cookie policy, user preferences, website analytics, consent management, online experience, data protection, cookie usage"
+            "DESCRIPTION": "Tìm hiểu cách chúng tôi ưu tiên quyền riêng tư của bạn, quản lý việc theo dõi dữ liệu và mang đến các tùy chọn cho trải nghiệm trực tuyến được cá nhân hóa thông qua chính sách cookie minh bạch.",
+            "ABSTRACT": "Khám phá cách chúng tôi sử dụng cookie, tôn trọng lựa chọn của người dùng và ưu tiên bảo vệ dữ liệu để mang lại trải nghiệm trực tuyến phù hợp.",
+            "KEYWORDS": "cookie, theo dõi dữ liệu, cài đặt quyền riêng tư, chính sách cookie, lựa chọn của người dùng, phân tích trang web, quản lý sự đồng ý, trải nghiệm trực tuyến, bảo vệ dữ liệu, sử dụng cookie"
         },
         "TERMS_OF_SERVICE": {
-            "DESCRIPTION": "Learn about acceptable use policies, community management rules, and compliance requirements to ensure a respectful and secure Discord experience.",
-            "ABSTRACT": "Explore the details of acceptable use, community management rules, and compliance requirements for a harmonious and secure online environment.",
-            "KEYWORDS": "terms of service, user agreement, discord bot usage, community guidelines, code of conduct, acceptable use, legal terms, agreement terms, community management rules, compliance requirements"
+            "DESCRIPTION": "Tìm hiểu về chính sách sử dụng hợp lệ, quy tắc quản lý cộng đồng và các yêu cầu tuân thủ để bảo đảm trải nghiệm Discord tôn trọng và an toàn.",
+            "ABSTRACT": "Khám phá chi tiết về việc sử dụng hợp lệ, quy tắc quản lý cộng đồng và các yêu cầu tuân thủ cho một môi trường trực tuyến hài hòa và an toàn.",
+            "KEYWORDS": "điều khoản dịch vụ, thỏa thuận người dùng, sử dụng bot discord, nguyên tắc cộng đồng, quy tắc ứng xử, sử dụng hợp lệ, điều khoản pháp lý, điều khoản thỏa thuận, quy tắc quản lý cộng đồng, yêu cầu tuân thủ"
         },
         "PRIVACY_POLICY": {
-            "DESCRIPTION": "Learn about our commitment to transparency, consent management, and stringent measures to ensure the security of your information in compliance with data protection standards.",
-            "ABSTRACT": "Discover our practices in transparency, consent management, and stringent security measures, all aligned with data protection standards to ensure your online privacy.",
-            "KEYWORDS": "privacy policy, data protection, user information, information security, consent management, personal data, transparency, online privacy, data processing, compliance measures"
+            "DESCRIPTION": "Tìm hiểu về cam kết của chúng tôi đối với sự minh bạch, việc quản lý sự đồng ý và các biện pháp nghiêm ngặt nhằm bảo đảm an toàn cho thông tin của bạn theo các tiêu chuẩn bảo vệ dữ liệu.",
+            "ABSTRACT": "Khám phá cách chúng tôi thực hiện sự minh bạch, quản lý sự đồng ý và các biện pháp bảo mật nghiêm ngặt, tất cả đều theo các tiêu chuẩn bảo vệ dữ liệu để bảo đảm quyền riêng tư trực tuyến của bạn.",
+            "KEYWORDS": "chính sách quyền riêng tư, bảo vệ dữ liệu, thông tin người dùng, bảo mật thông tin, quản lý sự đồng ý, dữ liệu cá nhân, minh bạch, quyền riêng tư trực tuyến, xử lý dữ liệu, biện pháp tuân thủ"
         },
         "TERMS_OF_SALES": {
-            "DESCRIPTION": "Learn about our billing and refund policies, license agreements, and renewal terms to make informed decisions about your subscriptions.",
-            "ABSTRACT": "Uncover insights into billing, refund policies, license agreements, and renewal terms, empowering you to make informed decisions about your subscriptions.",
-            "KEYWORDS": "sales terms, pricing details, payment policies, subscription plans, billing information, refund policy, license agreements, premium features, renewal terms, transaction terms"
+            "DESCRIPTION": "Tìm hiểu về chính sách thanh toán và hoàn tiền, thỏa thuận cấp phép và điều khoản gia hạn để đưa ra quyết định sáng suốt về gói đăng ký của bạn.",
+            "ABSTRACT": "Hiểu rõ về thanh toán, chính sách hoàn tiền, thỏa thuận cấp phép và điều khoản gia hạn để bạn đưa ra quyết định sáng suốt về gói đăng ký của mình.",
+            "KEYWORDS": "điều khoản bán hàng, thông tin giá, chính sách thanh toán, gói đăng ký, thông tin thanh toán, chính sách hoàn tiền, thỏa thuận cấp phép, tính năng cao cấp, điều khoản gia hạn, điều khoản giao dịch"
         },
         "SERVICE_STATUS": {
-            "DESCRIPTION": "Stay informed about Filo's service status, maintenance schedules, and updates to ensure a seamless and uninterrupted Discord experience.",
-            "ABSTRACT": "Keep up to date with Filo's service status, maintenance schedules, and updates to ensure a smooth and uninterrupted Discord experience.",
-            "KEYWORDS": "service status, maintenance schedules, service updates, discord bot status, discord bot maintenance, discord bot updates, service interruptions, discord service status"
+            "DESCRIPTION": "Luôn nắm được trạng thái dịch vụ, lịch bảo trì và các bản cập nhật của Filo để có trải nghiệm Discord liền mạch và không gián đoạn.",
+            "ABSTRACT": "Cập nhật trạng thái dịch vụ, lịch bảo trì và các bản cập nhật của Filo để có trải nghiệm Discord mượt mà và không gián đoạn.",
+            "KEYWORDS": "trạng thái dịch vụ, lịch bảo trì, cập nhật dịch vụ, trạng thái bot discord, bảo trì bot discord, cập nhật bot discord, gián đoạn dịch vụ, trạng thái dịch vụ discord"
         },
         "BLOG": {
-            "DESCRIPTION": "Stay updated on the latest news, feature releases, and community highlights with Filo's blog, your go-to source for all things Discord.",
-            "ABSTRACT": "Stay informed about the latest news, feature releases, and community highlights with Filo's blog, your ultimate source for all things Discord.",
-            "KEYWORDS": "discord news, feature releases, community highlights, discord bot updates, blog posts, discord community, discord bot features, discord bot news, discord bot community"
+            "DESCRIPTION": "Cập nhật tin tức mới nhất, các tính năng mới ra mắt và những điểm nổi bật của cộng đồng với blog của Filo, nguồn thông tin quen thuộc về mọi thứ liên quan đến Discord.",
+            "ABSTRACT": "Nắm bắt tin tức mới nhất, các tính năng mới ra mắt và những điểm nổi bật của cộng đồng với blog của Filo, nguồn thông tin đầy đủ nhất về mọi thứ liên quan đến Discord.",
+            "KEYWORDS": "tin tức discord, tính năng mới, điểm nổi bật của cộng đồng, cập nhật bot discord, bài viết blog, cộng đồng discord, tính năng bot discord, tin tức bot discord, cộng đồng bot discord"
         },
         "PLANS": {
             "DESCRIPTION": "Bạn có thể dùng Filo miễn phí. Hãy so sánh gói miễn phí với Filo Premium và xem gói đăng ký mang lại thêm những gì cho cộng đồng Discord của bạn.",
@@ -1054,77 +1054,77 @@
         }
     },
     "HERO": {
-        "TITLE": "Elevate your Discord community",
-        "DESCRIPTION": "Unlock powerful and seamless moderation tools, available in multiple languages, as well as containing multiple commands and purposes"
+        "TITLE": "Nâng tầm cộng đồng Discord của bạn",
+        "DESCRIPTION": "Khai thác các công cụ kiểm duyệt mạnh mẽ và mượt mà, có sẵn bằng nhiều ngôn ngữ, cùng nhiều lệnh cho nhiều mục đích khác nhau"
     },
     "FEATURED_COMMUNITIES": {
-        "TITLE": "Featured communities",
-        "DESCRIPTION": "Be inspired by our selection: featured communities who trust and work with Filo"
+        "TITLE": "Cộng đồng nổi bật",
+        "DESCRIPTION": "Tìm cảm hứng từ lựa chọn của chúng tôi: những cộng đồng nổi bật tin tưởng và đồng hành cùng Filo"
     },
     "STATISTICS": {
-        "TITLE": "Statistics",
-        "SERVERS": "Servers",
-        "USERS": "Users"
+        "TITLE": "Thống kê",
+        "SERVERS": "Server",
+        "USERS": "Người dùng"
     },
     "VOTE": {
-        "TITLE": "Vote for Filo",
-        "DESCRIPTION": "Help us grow and improve by voting for Filo"
+        "TITLE": "Bình chọn cho Filo",
+        "DESCRIPTION": "Bình chọn để giúp Filo phát triển và cải thiện"
     },
     "REVIEW": {
-        "TITLE": "Leave us a review",
-        "DESCRIPTION": "Share your thoughts and experiences with Filo"
+        "TITLE": "Đánh giá Filo",
+        "DESCRIPTION": "Chia sẻ suy nghĩ và trải nghiệm của bạn với Filo"
     },
     "FRIENDLY_WEBSITES": {
-        "TITLE": "Friendly websites we recommend",
-        "DESCRIPTION": "Explore a curated list of websites that we consider friendly and valuable"
+        "TITLE": "Những trang web thân thiện chúng tôi giới thiệu",
+        "DESCRIPTION": "Khám phá danh sách chọn lọc những trang web mà chúng tôi thấy thân thiện và hữu ích"
     },
     "FAQ": {
-        "TITLE": "Frequently asked questions",
-        "DESCRIPTION": "Explore our FAQ section for quick solutions to common queries about Filo, Discord bot features, and much more",
+        "TITLE": "Câu hỏi thường gặp",
+        "DESCRIPTION": "Xem các câu hỏi thường gặp để nhanh chóng tìm lời giải cho những thắc mắc phổ biến về Filo, các tính năng của bot Discord và nhiều điều khác",
         "QUESTIONS": {
             "FIRST": {
-                "QUESTION": "What is Filo, and what can it do for my Discord community?",
-                "ANSWER": "Filo is a powerful multipurpose Discord bot designed to simplify community moderation and administration"
+                "QUESTION": "Filo là gì và có thể làm gì cho cộng đồng Discord của tôi?",
+                "ANSWER": "Filo là một bot Discord đa năng mạnh mẽ, được thiết kế để đơn giản hóa việc kiểm duyệt và quản trị cộng đồng"
             },
             "SECOND": {
-                "QUESTION": "How do I invite Filo to my Discord community?",
-                "ANSWER": "Inviting Filo is easy! Just click the \"Invite\" link in the navigation bar and follow the steps. You can customize its settings to fit your community's needs"
+                "QUESTION": "Làm thế nào để mời Filo vào cộng đồng Discord của tôi?",
+                "ANSWER": "Mời Filo rất dễ! Chỉ cần nhấp vào liên kết \"Mời\" trên thanh điều hướng và làm theo các bước. Bạn có thể tùy chỉnh cài đặt để phù hợp với nhu cầu của cộng đồng mình"
             },
             "THIRD": {
-                "QUESTION": "How can I get support or report an issue with Filo?",
-                "ANSWER": "We're here to help! If you have any questions, concerns, or need assistance, you can join our support server or contact our team through the provided channels. We're committed to ensuring a smooth experience for our users"
+                "QUESTION": "Làm thế nào để được hỗ trợ hoặc báo lỗi về Filo?",
+                "ANSWER": "Chúng tôi luôn sẵn sàng giúp đỡ! Nếu bạn có câu hỏi, điều băn khoăn hoặc cần hỗ trợ, bạn có thể tham gia server hỗ trợ của chúng tôi hoặc liên hệ với đội ngũ qua các kênh được cung cấp. Chúng tôi cam kết mang lại trải nghiệm mượt mà cho người dùng"
             },
             "FOURTH": {
-                "QUESTION": "Does Filo have multilingual support for non-English-speaking communities?",
-                "ANSWER": "Yes, Filo offers multilingual support, making it accessible to a wide range of language communities. You can configure Filo to use your preferred language (must be available) for a more inclusive experience"
+                "QUESTION": "Filo có hỗ trợ đa ngôn ngữ cho các cộng đồng không nói tiếng Anh không?",
+                "ANSWER": "Có, Filo hỗ trợ đa ngôn ngữ để nhiều cộng đồng thuộc các ngôn ngữ khác nhau đều có thể sử dụng. Bạn có thể cài đặt để Filo dùng ngôn ngữ bạn muốn (nếu ngôn ngữ đó có sẵn), giúp mọi người đều cảm thấy được chào đón"
             },
             "FIFTH": {
-                "QUESTION": "Can I customize Filo's moderation settings to suit my community's specific needs?",
-                "ANSWER": "Absolutely! Filo allows you to customize its moderation settings to align with your community's rules and requirements. You can fine-tune the filters and settings to maintain a safe and welcoming environment"
+                "QUESTION": "Tôi có thể tùy chỉnh cài đặt kiểm duyệt của Filo theo nhu cầu riêng của cộng đồng mình không?",
+                "ANSWER": "Tất nhiên rồi! Filo cho phép bạn tùy chỉnh cài đặt kiểm duyệt theo nội quy và yêu cầu của cộng đồng. Bạn có thể tinh chỉnh các bộ lọc và cài đặt để duy trì một môi trường an toàn và thân thiện"
             },
             "SIXTH": {
-                "QUESTION": "What are some key features that Filo offers for community management?",
-                "ANSWER": "Filo provides a wide range of features, including automatic moderation, multilingual support, member counting, anti-spam measures, and more. These features enhance community functionality and safety"
+                "QUESTION": "Filo có những tính năng chính nào để quản lý cộng đồng?",
+                "ANSWER": "Filo có rất nhiều tính năng, bao gồm kiểm duyệt tự động, hỗ trợ đa ngôn ngữ, đếm thành viên, các biện pháp chống spam và nhiều hơn nữa. Những tính năng này giúp cộng đồng hoạt động tốt hơn và an toàn hơn"
             },
             "SEVENTH": {
-                "QUESTION": "How can Filo help me maintain a safe and enjoyable environment in my community?",
-                "ANSWER": "Filo's features include tools to combat spam, protect against external links, and manage community security, ensuring a positive and secure Discord experience for your community"
+                "QUESTION": "Filo có thể giúp tôi duy trì một môi trường an toàn và dễ chịu trong cộng đồng như thế nào?",
+                "ANSWER": "Các tính năng của Filo gồm những công cụ chống spam, bảo vệ trước các liên kết ngoài và quản lý sự an toàn của cộng đồng, mang lại trải nghiệm Discord tích cực và an toàn cho cộng đồng của bạn"
             },
             "EIGHTH": {
-                "QUESTION": "Can I integrate Filo's features seamlessly into my existing community setup, or is it a complex process?",
-                "ANSWER": "Filo is designed to be user-friendly and easy to integrate into your community. The setup process is straightforward and intuitive"
+                "QUESTION": "Tôi có thể dễ dàng tích hợp các tính năng của Filo vào cộng đồng hiện có không, hay đó là một quá trình phức tạp?",
+                "ANSWER": "Filo được thiết kế để dễ sử dụng và dễ tích hợp vào cộng đồng của bạn. Quá trình cài đặt đơn giản và trực quan"
             }
         }
     },
     "REVIEWS": {
-        "TITLE": "What our users are saying",
-        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide",
+        "TITLE": "Người dùng nói gì về chúng tôi",
+        "DESCRIPTION": "Khám phá trải nghiệm của những người dùng hài lòng. Đọc các đánh giá và lời chứng thực của họ để thấy Filo đã thay đổi các cộng đồng Discord trên khắp thế giới như thế nào",
         "READ_MORE": "Đọc thêm",
         "CLOSE": "Đóng đánh giá"
     },
     "READY": {
-        "TITLE": "Ready to unlock the full potential of your community?",
-        "DESCRIPTION": "Invite Filo today to supercharge your Discord experience with powerful moderation and community-enhancing features"
+        "TITLE": "Bạn đã sẵn sàng khai phá toàn bộ tiềm năng của cộng đồng mình chưa?",
+        "DESCRIPTION": "Mời Filo ngay hôm nay để nâng cấp trải nghiệm Discord của bạn với các tính năng kiểm duyệt mạnh mẽ và phát triển cộng đồng"
     },
     "PLANS": {
         "TITLE": "Gói dịch vụ",
@@ -1193,12 +1193,12 @@
         }
     },
     "THANKS": {
-        "TITLE": "Welcome to the Filo's community!",
-        "DESCRIPTION": "We're thrilled you've added Filo to your community. Get ready to experience the power of Filo"
+        "TITLE": "Chào mừng bạn đến với cộng đồng của Filo!",
+        "DESCRIPTION": "Chúng tôi rất vui vì bạn đã thêm Filo vào cộng đồng của mình. Hãy sẵn sàng trải nghiệm sức mạnh của Filo"
     },
     "LINK_SHORTENER": {
-        "TITLE": "Redirecting",
-        "DESCRIPTION": "We are preparing the stars that will guide you on your journey towards the definitive redirection!"
+        "TITLE": "Đang chuyển hướng",
+        "DESCRIPTION": "Chúng tôi đang chuẩn bị những vì sao sẽ dẫn lối cho bạn trên hành trình đến điểm chuyển hướng cuối cùng!"
     },
     "TERMS_OF_SALES": {
         "TITLE": "Terms of Sales",

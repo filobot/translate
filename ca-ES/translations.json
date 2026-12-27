@@ -151,7 +151,7 @@
     "VOTE": {
         "TITLE": "Vota per Filo",
         "SUBTITLE": "Demostra el teu suport a Filo votant per ella!",
-        "DESCRIPTION": "Help us grow and improve by voting for Filo"
+        "DESCRIPTION": "Ajuda'ns a créixer i millorar votant per Filo"
     },
     "FRIENDLY_WEBSITES": {
         "TITLE": "Llocs web amics que recomanem",
@@ -163,7 +163,7 @@
         "SUBTITLE": "Milloreu l'experiència i professionalitzeu el vostre servidor amb Filo avui mateix!",
         "INVITE": "Fem-ho!",
         "GETTING_STARTED": "Començant",
-        "DESCRIPTION": "Invite Filo today to supercharge your Discord experience with powerful moderation and community-enhancing features"
+        "DESCRIPTION": "Convida Filo avui mateix i potencia la teva experiència a Discord amb funcions potents de moderació i de millora de la comunitat"
     },
     "PLANS": {
         "TITLE": "Plans",
@@ -270,14 +270,14 @@
         "TITLE": "Gràcies per afegir a Filo!",
         "SUBTITLE": "Estem molt agraïts que hagis decidit confiar en Filo.",
         "DISCORD_REDIRECT_INFO": "Seràs redirigit al nostre servidor de Discord.",
-        "DESCRIPTION": "We're thrilled you've added Filo to your community. Get ready to experience the power of Filo"
+        "DESCRIPTION": "Estem encantats que hagis afegit Filo a la teva comunitat. Prepara't per descobrir tot el que pot fer Filo"
     },
     "FOOTER": {
         "HELPFUL_LINKS": "Enllaços Útils",
         "IMPORTANT_LINKS": "Enllaços Importants",
         "ABOUT_FILO": "Sobre Filo",
-        "ABOUT_FILO_DESCRIPTION": "Filo is a powerful multipurpose Discord bot serving Discord guilds since 2019. Featuring a wide range of admin and moderation modules to make things easier for you",
-        "COPYRIGHT": "Filobot © {{year}}. All rights reserved",
+        "ABOUT_FILO_DESCRIPTION": "Filo és un potent bot de Discord multipropòsit al servei dels servidors de Discord des del 2019. Té una àmplia varietat de mòduls d'administració i moderació per posar-te les coses més fàcils",
+        "COPYRIGHT": "Filobot © {{year}}. Tots els drets reservats",
         "FILO": "Filo"
     },
     "PREFERENCES": {
@@ -310,7 +310,7 @@
     "LINK_SHORTENER": {
         "TITLE": "Redireccionant",
         "SUBTITLE": "Seràs redirigit al link original en uns segons",
-        "DESCRIPTION": "We are preparing the stars that will guide you on your journey towards the definitive redirection!"
+        "DESCRIPTION": "Estem preparant les estrelles que et guiaran en el teu viatge cap a la redirecció definitiva!"
     },
     "PRIVACY_POLICY": {
         "MODE_AND_PLACE_OF_PROCESSING_THE_DATA": {
@@ -693,8 +693,8 @@
                 "ANSWER": "Estem aquí per ajudar! Si tens alguna pregunta, inquietut, o necessites ajuda, pots unir-te al nostre servidor de support o contactar amb el nostre servidor de support o contactar amb el nostre equip a través dels canals proporcionats. Estem comprometits a garantitzar una experiència fluida per els nostres usuaris"
             },
             "SEVENTH": {
-                "QUESTION": "How can Filo help me maintain a safe and enjoyable environment in my community?",
-                "ANSWER": "Filo's features include tools to combat spam, protect against external links, and manage community security, ensuring a positive and secure Discord experience for your community"
+                "QUESTION": "Com em pot ajudar Filo a mantenir un entorn segur i agradable a la meva comunitat?",
+                "ANSWER": "Les característiques de Filo inclouen eines per combatre el spam, protegir contra enllaços externs i gestionar la seguretat de la comunitat, perquè la teva comunitat gaudeixi d'una experiència positiva i segura a Discord"
             },
             "FIRST": {
                 "QUESTION": "Que es Filo i que pot fer per la meva comunitat de Discord?",
@@ -705,20 +705,20 @@
                 "ANSWER": "Invitar a Filo es fàcil! Simplement fes clic en l'enllaç \"Convidar\" en la barra de navegació i segueix els passos. Pots personalitzar la configuració per adaptarla a a les nessesitats de la teva comunitat"
             },
             "FOURTH": {
-                "QUESTION": "Does Filo have multilingual support for non-English-speaking communities?",
-                "ANSWER": "Yes, Filo offers multilingual support, making it accessible to a wide range of language communities. You can configure Filo to use your preferred language (must be available) for a more inclusive experience"
+                "QUESTION": "Filo ofereix suport en diversos idiomes per a comunitats que no parlen anglès?",
+                "ANSWER": "Sí, Filo està disponible en diversos idiomes, cosa que el fa accessible per a comunitats de moltes llengües. Pots configurar Filo perquè utilitzi la teva llengua preferida (ha d'estar disponible) i oferir una experiència més inclusiva"
             },
             "FIFTH": {
-                "QUESTION": "Can I customize Filo's moderation settings to suit my community's specific needs?",
-                "ANSWER": "Absolutely! Filo allows you to customize its moderation settings to align with your community's rules and requirements. You can fine-tune the filters and settings to maintain a safe and welcoming environment"
+                "QUESTION": "Puc personalitzar la moderació de Filo segons les necessitats de la meva comunitat?",
+                "ANSWER": "I tant! Filo et permet personalitzar la moderació perquè s'ajusti a les normes i els requisits de la teva comunitat. Pots afinar els filtres i la configuració per mantenir un entorn segur i acollidor"
             },
             "SIXTH": {
-                "QUESTION": "What are some key features that Filo offers for community management?",
-                "ANSWER": "Filo provides a wide range of features, including automatic moderation, multilingual support, member counting, anti-spam measures, and more. These features enhance community functionality and safety"
+                "QUESTION": "Quines són les característiques principals que ofereix Filo per gestionar comunitats?",
+                "ANSWER": "Filo ofereix una àmplia varietat de característiques, com ara moderació automàtica, suport en diversos idiomes, comptador de membres, mesures contra el spam i moltes més. Aquestes característiques milloren el funcionament i la seguretat de la comunitat"
             },
             "EIGHTH": {
-                "QUESTION": "Can I integrate Filo's features seamlessly into my existing community setup, or is it a complex process?",
-                "ANSWER": "Filo is designed to be user-friendly and easy to integrate into your community. The setup process is straightforward and intuitive"
+                "QUESTION": "Puc integrar fàcilment les característiques de Filo a la meva comunitat o és un procés complicat?",
+                "ANSWER": "Filo està pensat per ser fàcil d'utilitzar i d'integrar a la teva comunitat. El procés de configuració és senzill i intuïtiu"
             }
         },
         "TITLE": "Preguntes freqüents",
@@ -726,137 +726,137 @@
     },
     "ERROR": {
         "412": {
-            "DESCRIPTION": "Precondition Failed"
+            "DESCRIPTION": "Condició Prèvia no Complerta"
         },
         "413": {
-            "DESCRIPTION": "Payload Too Large"
+            "DESCRIPTION": "Contingut Massa Gran"
         },
         "414": {
-            "DESCRIPTION": "Request-URI Too Long"
+            "DESCRIPTION": "Adreça de la Sol·licitud Massa Llarga"
         },
         "415": {
-            "DESCRIPTION": "Unsupported Media Type"
+            "DESCRIPTION": "Tipus de Contingut no Compatible"
         },
         "506": {
-            "DESCRIPTION": "Variant Also Negotiates"
+            "DESCRIPTION": "La Variant També Negocia"
         },
         "507": {
-            "DESCRIPTION": "Insufficient Storage"
+            "DESCRIPTION": "Emmagatzematge Insuficient"
         },
         "508": {
-            "DESCRIPTION": "Loop Detected"
+            "DESCRIPTION": "Bucle Detectat"
         },
         "510": {
-            "DESCRIPTION": "Not Extended"
+            "DESCRIPTION": "No Estès"
         },
         "511": {
-            "DESCRIPTION": "Network Authentication Required"
+            "DESCRIPTION": "Autenticació de Xarxa Requerida"
         },
         "599": {
-            "DESCRIPTION": "Network Connect Timeout Error"
+            "DESCRIPTION": "Temps d'Espera de la Connexió de Xarxa Esgotat"
         },
         "TITLE": "Error",
         "200": {
             "DESCRIPTION": "OK"
         },
         "400": {
-            "DESCRIPTION": "Bad Request"
+            "DESCRIPTION": "Sol·licitud Incorrecta"
         },
         "401": {
-            "DESCRIPTION": "Unauthorized"
+            "DESCRIPTION": "No Autoritzat"
         },
         "402": {
-            "DESCRIPTION": "Payment Required"
+            "DESCRIPTION": "Pagament Requerit"
         },
         "403": {
-            "DESCRIPTION": "Forbidden"
+            "DESCRIPTION": "Prohibit"
         },
         "404": {
-            "DESCRIPTION": "Not Found"
+            "DESCRIPTION": "No Trobat"
         },
         "405": {
-            "DESCRIPTION": "Method Not Allowed"
+            "DESCRIPTION": "Mètode no Permès"
         },
         "406": {
-            "DESCRIPTION": "Not Acceptable"
+            "DESCRIPTION": "No Acceptable"
         },
         "407": {
-            "DESCRIPTION": "Proxy Authentication Required"
+            "DESCRIPTION": "Autenticació de Proxy Requerida"
         },
         "408": {
-            "DESCRIPTION": "Request Timeout"
+            "DESCRIPTION": "Temps d'Espera de la Sol·licitud Esgotat"
         },
         "409": {
-            "DESCRIPTION": "Conflict"
+            "DESCRIPTION": "Conflicte"
         },
         "410": {
-            "DESCRIPTION": "Gone"
+            "DESCRIPTION": "Ja no Existeix"
         },
         "411": {
-            "DESCRIPTION": "Length Required"
+            "DESCRIPTION": "Longitud Requerida"
         },
         "416": {
-            "DESCRIPTION": "Requested Range Not Satisfiable"
+            "DESCRIPTION": "Interval Sol·licitat no Disponible"
         },
         "417": {
-            "DESCRIPTION": "Expectation Failed"
+            "DESCRIPTION": "Expectativa no Complerta"
         },
         "418": {
-            "DESCRIPTION": "I'm a teapot"
+            "DESCRIPTION": "Soc una Tetera"
         },
         "420": {
-            "DESCRIPTION": "Unsupported Browser"
+            "DESCRIPTION": "Navegador no Compatible"
         },
         "421": {
-            "DESCRIPTION": "Misdirected Request"
+            "DESCRIPTION": "Sol·licitud Mal Dirigida"
         },
         "422": {
-            "DESCRIPTION": "Unprocessable Entity"
+            "DESCRIPTION": "Contingut no Processable"
         },
         "423": {
-            "DESCRIPTION": "Locked"
+            "DESCRIPTION": "Bloquejat"
         },
         "424": {
-            "DESCRIPTION": "Failed Dependency"
+            "DESCRIPTION": "Dependència Fallida"
         },
         "425": {
-            "DESCRIPTION": "Too Early"
+            "DESCRIPTION": "Massa Aviat"
         },
         "426": {
-            "DESCRIPTION": "Upgrade Required"
+            "DESCRIPTION": "Actualització Requerida"
         },
         "428": {
-            "DESCRIPTION": "Precondition Required"
+            "DESCRIPTION": "Condició Prèvia Requerida"
         },
         "429": {
-            "DESCRIPTION": "Too Many Request"
+            "DESCRIPTION": "Massa Sol·licituds"
         },
         "431": {
-            "DESCRIPTION": "Request Header Fields Too Large"
+            "DESCRIPTION": "Capçaleres de la Sol·licitud Massa Grans"
         },
         "444": {
-            "DESCRIPTION": "Connection Closed Without Response"
+            "DESCRIPTION": "Connexió Tancada sense Resposta"
         },
         "451": {
-            "DESCRIPTION": "Unavailable For Legal Reasons"
+            "DESCRIPTION": "No Disponible per Motius Legals"
         },
         "500": {
-            "DESCRIPTION": "Internal Server Error"
+            "DESCRIPTION": "Error Intern del Servidor"
         },
         "501": {
-            "DESCRIPTION": "Not Implemented"
+            "DESCRIPTION": "No Implementat"
         },
         "502": {
-            "DESCRIPTION": "Bad Gateway"
+            "DESCRIPTION": "Porta d'Enllaç Incorrecta"
         },
         "503": {
-            "DESCRIPTION": "Service Unavailable"
+            "DESCRIPTION": "Servei no Disponible"
         },
         "504": {
-            "DESCRIPTION": "Gateway Timeout"
+            "DESCRIPTION": "Temps d'Espera de la Porta d'Enllaç Esgotat"
         },
         "505": {
-            "DESCRIPTION": "HTTP Version Not Supported"
+            "DESCRIPTION": "Versió d'HTTP no Compatible"
         }
     },
     "META": {
@@ -1079,8 +1079,8 @@
         "DESCRIPTION": "Inspirat amb la nostra selecció: comunitats destacades que confien i treballen amb Filo"
     },
     "REVIEWS": {
-        "TITLE": "What our users are saying",
-        "DESCRIPTION": "Discover the experiences of our satisfied users. Read their reviews and testimonials to see how Filo has transformed Discord communities worldwide",
+        "TITLE": "Què diuen els nostres usuaris",
+        "DESCRIPTION": "Descobreix les experiències dels nostres usuaris satisfets. Llegeix les seves ressenyes i testimonis per veure com Filo ha transformat comunitats de Discord d'arreu del món",
         "READ_MORE": "Llegir més",
         "CLOSE": "Tancar la ressenya"
     },
