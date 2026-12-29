@@ -10,8 +10,10 @@
     "channel": {
       "description": "Set the channel where the farewell messages will be sent.",
       "arguments": {
-        "name": "channel",
-        "description": "Channel where farewell messages will be sent."
+        "channel": {
+          "name": "channel",
+          "description": "Channel where farewell messages will be sent."
+        }
       }
     },
     "message": {
@@ -22,7 +24,11 @@
       "arguments": {
         "type": {
           "name": "type",
-          "description": "Way in which the welcome farewell will be sent."
+          "description": "Way in which the welcome farewell will be sent.",
+          "choices": {
+            "normal": "Normal",
+            "embed": "Embed"
+          }
         }
       }
     },
@@ -37,7 +43,11 @@
       "arguments": {
         "confirmation": {
           "name": "confirmation",
-          "description": "Are you really sure you want to reset the data for this module?"
+          "description": "Are you really sure you want to reset the data for this module?",
+          "choices": {
+            "true": "Yes",
+            "false": "No"
+          }
         }
       }
     }
