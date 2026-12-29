@@ -12,7 +12,11 @@
       "arguments": {
         "action": {
           "name": "action",
-          "description": "Enables or disables an event."
+          "description": "Enables or disables an event.",
+          "choices": {
+            "enable": "Enable",
+            "disable": "Disable"
+          }
         }
       }
     },
@@ -36,7 +40,11 @@
       "arguments": {
         "confirmation": {
           "name": "confirmation",
-          "description": "Are you really sure you want to reset the data for this module?"
+          "description": "Are you really sure you want to reset the data for this module?",
+          "choices": {
+            "true": "Yes",
+            "false": "No"
+          }
         }
       }
     }
