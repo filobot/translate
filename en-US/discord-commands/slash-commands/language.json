@@ -13,8 +13,10 @@
     "reset": {
       "description": "Restores the module settings to the original ones (data can't be recovered).",
       "arguments": {
-        "name": "confirmation",
-        "description": "Are you really sure you want to reset the data for this module?"
+        "confirmation": {
+          "name": "confirmation",
+          "description": "Are you really sure you want to reset the data for this module?"
+        }
       }
     }
   }
