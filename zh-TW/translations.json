@@ -1,2235 +1,2235 @@
 {
-    "ERROR_DESCRIPTIONS": {
-        "200": "OK",
-        "400": "Bad Request",
-        "401": "Unauthorized",
-        "402": "Payment Required",
-        "403": "Forbidden",
-        "404": "Not Found",
-        "405": "Method Not Allowed",
-        "406": "Not Acceptable",
-        "407": "Proxy Authentication Required",
-        "408": "Request Timeout",
-        "409": "Conflict",
-        "410": "Gone",
-        "411": "Length Required",
-        "412": "Precondition Failed",
-        "413": "Payload Too Large",
-        "414": "Request-URI Too Long",
-        "415": "Unsupported Media Type",
-        "416": "Requested Range Not Satisfiable",
-        "417": "Expectation Failed",
-        "418": "I'm a teapot",
-        "420": "Unsupported Browser",
-        "421": "Misdirected Request",
-        "422": "Unprocessable Entity",
-        "423": "Locked",
-        "424": "Failed Dependency",
-        "425": "Too Early",
-        "426": "Upgrade Required",
-        "428": "Precondition Required",
-        "429": "Too Many Request",
-        "431": "Request Header Fields Too Large",
-        "444": "Connection Closed Without Response",
-        "451": "Unavailable For Legal Reasons",
-        "500": "Internal Server Error",
-        "501": "Not Implemented",
-        "502": "Bad Gateway",
-        "503": "Service Unavailable",
-        "504": "Gateway Timeout",
-        "505": "HTTP Version Not Supported",
-        "506": "Variant Also Negotiates",
-        "507": "Insufficient Storage",
-        "508": "Loop Detected",
-        "510": "Not Extended",
-        "511": "Network Authentication Required",
-        "599": "Network Connect Timeout Error"
+  "ERROR_DESCRIPTIONS": {
+    "200": "OK",
+    "400": "Bad Request",
+    "401": "Unauthorized",
+    "402": "Payment Required",
+    "403": "Forbidden",
+    "404": "Not Found",
+    "405": "Method Not Allowed",
+    "406": "Not Acceptable",
+    "407": "Proxy Authentication Required",
+    "408": "Request Timeout",
+    "409": "Conflict",
+    "410": "Gone",
+    "411": "Length Required",
+    "412": "Precondition Failed",
+    "413": "Payload Too Large",
+    "414": "Request-URI Too Long",
+    "415": "Unsupported Media Type",
+    "416": "Requested Range Not Satisfiable",
+    "417": "Expectation Failed",
+    "418": "I'm a teapot",
+    "420": "Unsupported Browser",
+    "421": "Misdirected Request",
+    "422": "Unprocessable Entity",
+    "423": "Locked",
+    "424": "Failed Dependency",
+    "425": "Too Early",
+    "426": "Upgrade Required",
+    "428": "Precondition Required",
+    "429": "Too Many Request",
+    "431": "Request Header Fields Too Large",
+    "444": "Connection Closed Without Response",
+    "451": "Unavailable For Legal Reasons",
+    "500": "Internal Server Error",
+    "501": "Not Implemented",
+    "502": "Bad Gateway",
+    "503": "Service Unavailable",
+    "504": "Gateway Timeout",
+    "505": "HTTP Version Not Supported",
+    "506": "Variant Also Negotiates",
+    "507": "Insufficient Storage",
+    "508": "Loop Detected",
+    "510": "Not Extended",
+    "511": "Network Authentication Required",
+    "599": "Network Connect Timeout Error"
+  },
+  "FILO": {
+    "CLASSIC_DESCRIPTION": "Filo is a powerful multipurpose Discord bot. Customizable, multiple languages, report, logging, welcomes and farewells, member counter, anti-invites, auto-mod, anti-evasion. +190 commands.",
+    "DESCRIPTION": "Filo 是一個功能強大且多用途的 Discord 機器人，自 2019 年以來就一直努力不懈的在 Discord 伺服器上服務。她擁有廣泛的管理和審核模塊，讓您工作更輕鬆。"
+  },
+  "MAIN_HEADER": {
+    "TITLE": "Filo is a powerful multipurpose Discord bot",
+    "SUBTITLE": "她擁有廣泛的管理和審核模塊，讓您工作更輕鬆"
+  },
+  "FEATURES": {
+    "DESCRIPTION": "透過 Filo 豐富的功能，探索無限可能",
+    "MORE_INFO": "更多敘述",
+    "REPORTS": {
+      "TITLE": "檢舉",
+      "DESCRIPTION": "讓使用者檢舉不當行為，提升您社群的安全性與透明度"
     },
-    "FILO": {
-        "CLASSIC_DESCRIPTION": "Filo is a powerful multipurpose Discord bot. Customizable, multiple languages, report, logging, welcomes and farewells, member counter, anti-invites, auto-mod, anti-evasion. +190 commands.",
-        "DESCRIPTION": "Filo 是一個功能強大且多用途的 Discord 機器人，自 2019 年以來就一直努力不懈的在 Discord 伺服器上服務。她擁有廣泛的管理和審核模塊，讓您工作更輕鬆。"
+    "LOGGING": {
+      "TITLE": "記錄",
+      "DESCRIPTION": "掌握您社群的動態。記錄重要的事件與操作，維持透明與責任"
     },
-    "MAIN_HEADER": {
-        "TITLE": "Filo is a powerful multipurpose Discord bot",
-        "SUBTITLE": "她擁有廣泛的管理和審核模塊，讓您工作更輕鬆"
+    "ANTI_INVITES": {
+      "TITLE": "防邀請連結",
+      "DESCRIPTION": "保護您的社群不受不必要的邀請打擾。防止未經授權的邀請被分享，讓社群保持專注與安全"
     },
-    "FEATURES": {
-        "DESCRIPTION": "透過 Filo 豐富的功能，探索無限可能",
-        "MORE_INFO": "更多敘述",
-        "REPORTS": {
-            "TITLE": "檢舉",
-            "DESCRIPTION": "讓使用者檢舉不當行為，提升您社群的安全性與透明度"
-        },
-        "LOGGING": {
-            "TITLE": "記錄",
-            "DESCRIPTION": "掌握您社群的動態。記錄重要的事件與操作，維持透明與責任"
-        },
-        "ANTI_INVITES": {
-            "TITLE": "防邀請連結",
-            "DESCRIPTION": "保護您的社群不受不必要的邀請打擾。防止未經授權的邀請被分享，讓社群保持專注與安全"
-        },
-        "ANTI_SPAM": {
-            "TITLE": "防洗版",
-            "DESCRIPTION": "防止洗版干擾您社群的活動。享受更乾淨、更愉快的社群體驗"
-        },
-        "ANTI_BAD_WORDS": {
-            "TITLE": "防不當字詞",
-            "DESCRIPTION": "在您的社群中維持乾淨且互相尊重的環境。自動過濾並封鎖不當言語，打造友善又安全的空間"
-        },
-        "ANTI_SCAM_LINKS": {
-            "TITLE": "防詐騙連結",
-            "DESCRIPTION": "保護您的社群遠離潛在的詐騙與欺詐連結。讓社群安全無虞"
-        },
-        "AUTO_MODERATION": {
-            "TITLE": "自動審核",
-            "DESCRIPTION": "讓社群的安全與秩序自動運作。輕鬆落實社群規範，維持友善的環境"
-        },
-        "ANTI_EVASION": {
-            "TITLE": "防規避處分",
-            "DESCRIPTION": "比搗亂的使用者更快一步。鞏固您社群的防護，對抗想規避管理措施的違規者"
-        },
-        "TITLE": "功能",
-        "TITLE_ALTERNATIVE": "最棒的功能",
-        "DESCRIPTION_ALTERNATIVE": "探索 Filo 最出色的功能，更有效率地管理社群",
-        "MULTI_LANGUAGE": {
-            "TITLE": "多語言",
-            "DESCRIPTION": "體驗將不同文化與語言的社群凝聚在一起的美好。這不只是一項功能，更是我們的使命！"
-        },
-        "WELCOMES": {
-            "TITLE": "歡迎",
-            "DESCRIPTION": "在您的社群中營造友善的氣氛。問候新成員，展現社群的個性，讓每個人都有回家的感覺"
-        },
-        "WELCOMES_ROLE": {
-            "TITLE": "歡迎身分組",
-            "DESCRIPTION": "自動給予新成員身分組，讓他們一加入您的社群就有回家的感覺"
-        },
-        "FAREWELLS": {
-            "TITLE": "道別",
-            "DESCRIPTION": "為離開的成員獻上溫暖的道別。向離開社群的成員說再見，讓社群的精神延續下去"
-        },
-        "MEMBER_COUNTER": {
-            "TITLE": "成員計數器",
-            "DESCRIPTION": "即時顯示成員人數，慶祝里程碑並掌握您社群的成長"
-        },
-        "ANTI_MASS_MENTIONS": {
-            "TITLE": "防大量提及",
-            "DESCRIPTION": "保護您的社群不受過多提及與干擾影響。享受沒有洗版、專注的社群環境"
-        },
-        "ANTI_REPEATED_TEXT": {
-            "TITLE": "防重複文字",
-            "DESCRIPTION": "告別重複又單調的訊息。讓您社群中的對話更有趣、更愉快"
-        },
-        "ANTI_EXTERNAL_LINKS": {
-            "TITLE": "防外部連結",
-            "DESCRIPTION": "保護您的社群遠離不必要的外部連結。維持安全且專注的社群環境"
-        }
+    "ANTI_SPAM": {
+      "TITLE": "防洗版",
+      "DESCRIPTION": "防止洗版干擾您社群的活動。享受更乾淨、更愉快的社群體驗"
     },
-    "STATISTICS": {
-        "TITLE": "統計資料",
-        "SERVERS": "伺服器",
-        "USERS": "使用者"
+    "ANTI_BAD_WORDS": {
+      "TITLE": "防不當字詞",
+      "DESCRIPTION": "在您的社群中維持乾淨且互相尊重的環境。自動過濾並封鎖不當言語，打造友善又安全的空間"
     },
-    "DONATE": {
-        "TITLE": "捐款給我們",
-        "SUBTITLE": "幫助 Filo 繼續維持成長，我們需要您的支持",
-        "WARNING": "捐款時，即代表您已同意 Filo 的捐贈條款及細則",
-        "PER_MONTH": "每月",
-        "VAT_NOT_INCLUDED": "不含稅",
-        "SUBSCRIBE": "訂閱",
-        "ROLE_REWARD": "伺服器的專屬徽章",
-        "FILO_SUPPORT": "展示出您對 Filo 的支持",
-        "SOON_MORE": "即將到來 Soon™",
-        "PREVIOUS_PLAN_REWARD": "本訂閱會包含前面等級的所有福利",
-        "NICKNAME_REWARD": "在 Filo 官方伺服器更改暱稱",
-        "EMOJIS_REWARD": "在我們的伺服器使用外部表情符號"
+    "ANTI_SCAM_LINKS": {
+      "TITLE": "防詐騙連結",
+      "DESCRIPTION": "保護您的社群遠離潛在的詐騙與欺詐連結。讓社群安全無虞"
     },
-    "REVIEW": {
-        "TITLE": "留個評論給我們吧！",
-        "SUBTITLE": "顯示您對 Filo 有著多少的好感",
-        "DESCRIPTION": "分享您對 Filo 的想法與使用經驗"
+    "AUTO_MODERATION": {
+      "TITLE": "自動審核",
+      "DESCRIPTION": "讓社群的安全與秩序自動運作。輕鬆落實社群規範，維持友善的環境"
     },
-    "VOTE": {
-        "TITLE": "為 Filo 投下寶貴的一票",
-        "SUBTITLE": "每日投票即可獲得大量投票獎勵",
-        "DESCRIPTION": "投票支持 Filo，幫助我們成長與進步"
+    "ANTI_EVASION": {
+      "TITLE": "防規避處分",
+      "DESCRIPTION": "比搗亂的使用者更快一步。鞏固您社群的防護，對抗想規避管理措施的違規者"
     },
-    "FRIENDLY_WEBSITES": {
-        "TITLE": "友情網站",
-        "SUBTITLE": "他們都是讓 Filo 壯大的網站",
-        "DESCRIPTION": "探索我們精心挑選、認為友善且實用的網站"
+    "TITLE": "功能",
+    "TITLE_ALTERNATIVE": "最棒的功能",
+    "DESCRIPTION_ALTERNATIVE": "探索 Filo 最出色的功能，更有效率地管理社群",
+    "MULTI_LANGUAGE": {
+      "TITLE": "多語言",
+      "DESCRIPTION": "體驗將不同文化與語言的社群凝聚在一起的美好。這不只是一項功能，更是我們的使命！"
     },
-    "READY": {
-        "TITLE": "準備好發揮您社群的全部潛力了嗎？",
-        "SUBTITLE": "Enhance the experience and professionalize your server with Filo today!",
-        "INVITE": "Let's do it!",
-        "GETTING_STARTED": "入門指南",
-        "DESCRIPTION": "立即邀請 Filo，用強大的管理與社群強化功能，讓您的 Discord 體驗更上一層樓"
+    "WELCOMES": {
+      "TITLE": "歡迎",
+      "DESCRIPTION": "在您的社群中營造友善的氣氛。問候新成員，展現社群的個性，讓每個人都有回家的感覺"
     },
-    "PLANS": {
-        "TITLE": "方案",
-        "DESCRIPTION": "Filo 可免費使用。進階訂閱可解鎖更多功能，也能幫助我們讓 Filo 持續上線運作。",
-        "BILLING_PERIOD": "計費週期",
-        "MONTHLY": "月繳",
-        "YEARLY": "年繳",
-        "MOST_POPULAR": "最受歡迎",
-        "SUBSCRIBE": "訂閱",
-        "FREE": {
-            "NAME": "Filo",
-            "TAGLINE": "管理社群所需的一切",
-            "PRICE_NOTE": "免費"
-        },
-        "PREMIUM": {
-            "NAME": "Filo Premium",
-            "TAGLINE": "展示出您對 Filo 的支持",
-            "PER_MONTH": "每月 · 不含稅",
-            "PER_YEAR": "每年 · 不含稅",
-            "PRICE_PER_MONTH": "每月 {{price}}",
-            "PRICE_AT_CHECKOUT": "價格將於結帳時顯示"
-        },
-        "PERKS": {
-            "REPORTS_AND_LOGS": "檢舉與日誌",
-            "WELCOMES_AND_FAREWELLS": "歡迎與道別訊息",
-            "WELCOMES_AND_COUNTER": "歡迎與道別訊息、成員計數器",
-            "EVERYTHING_BEFORE": "本訂閱會包含前面等級的所有福利",
-            "ROLE": "伺服器的專屬徽章",
-            "NICKNAME": "在 Filo 官方伺服器更改暱稱",
-            "EMOJIS": "在我們的伺服器使用外部表情符號",
-            "MORE": "即將到來 Soon™"
-        },
-        "COMPARE": {
-            "TITLE": "方案比較",
-            "DESCRIPTION": "各方案包含的內容，一目瞭然",
-            "SWIPE": "左右滑動表格，即可查看兩個方案",
-            "FEATURES": "功能",
-            "PRICE": "價格"
-        },
-        "FAQ": {
-            "TITLE": "方案相關問題",
-            "DESCRIPTION": "銷售條款的重點整理，不必看密密麻麻的小字",
-            "QUESTIONS": {
-                "FREE": {
-                    "QUESTION": "Filo 是免費的嗎？",
-                    "ANSWER": "是的。Filo 可免費使用，但我們也提供進階訂閱方案，可解鎖更多功能。"
-                },
-                "CANCEL": {
-                    "QUESTION": "我可以隨時取消嗎？",
-                    "ANSWER": "可以。您可以隨時取消訂閱，並可繼續使用服務，直到訂閱期間結束為止。"
-                },
-                "RENEWAL": {
-                    "QUESTION": "訂閱會自動續訂嗎？",
-                    "ANSWER": "會。除非您在訂閱期間結束前取消，否則訂閱將自動續訂，續訂期間與原訂閱期間相同。"
-                },
-                "REFUND": {
-                    "QUESTION": "我可以申請退款嗎？",
-                    "ANSWER": "訂閱可於購買日起 5 天內退款。我們不保證一定退款，是否退款由 Filo 全權決定。"
-                }
-            },
-            "TERMS_NOTE": "所有捐款均受<strong><a href=\"/terms-of-sales\">銷售條款</a></strong>規範。"
-        },
-        "CLOSING": {
-            "TITLE": "還有其他問題嗎？",
-            "DESCRIPTION": "歡迎寫信給我們，或到我們的 Discord 伺服器走一趟，我們會協助您選擇"
-        }
+    "WELCOMES_ROLE": {
+      "TITLE": "歡迎身分組",
+      "DESCRIPTION": "自動給予新成員身分組，讓他們一加入您的社群就有回家的感覺"
     },
-    "CALCULATOR": {
-        "TITLE": "Filo's 權限計算機",
-        "VIEW_CASES": "查看",
-        "EDIT_CASES": "編輯",
-        "MANAGE_CASES": "管理",
-        "ADMINISTRATOR": "管理員",
-        "BAN_MEMBERS": "Ban成員",
-        "TEMPBAN_MEMBERS": "暫時Ban成員",
-        "SOFTBAN_MEMBERS": "Softban成員",
-        "UNBAN_MEMBERS": "解除成員Ban",
-        "KICK_MEMBERS": "提出成員",
-        "MUTE_MEMBERS": "靜音成員",
-        "TEMPMUTE_MEMBERS": "暫時靜音成員",
-        "UNMUTE_MEMBERS": "解除成員靜音",
-        "WARN_MEMBERS": "警告成員",
-        "UNWARN_MEMBERS": "解除成員警告",
-        "PURGE_WARNS": "清除警告",
-        "ADD_ROLES": "新增身分組",
-        "REMOVE_ROLES": "移增身分組",
-        "PURGE_MESSAGES": "清除訊息",
-        "MANAGE_NICKNAMES": "管理暱稱",
-        "MANAGE_CHANNELS": "管理頻道",
-        "PIN_MESSAGES": "釘選頻道",
-        "UNPIN_MESSAGES": "取消釘選頻道",
-        "VIEW_HISTORY": "查看歷史",
-        "EVADE_SANCTIONS": "Evade sanctions",
-        "REPORT_MEMBERS": "Report members",
-        "REPORT_MESSAGES": "Report messages",
-        "BYPASS_REPORTS_COOLDOWN": "Bypass reports cooldown",
-        "APPROVE_REPORTS": "Approve reports",
-        "DENY_REPORTS": "Deny reports",
-        "MANAGE_REPORTS": "Manage reports",
-        "TIMEOUT_MEMBERS": "Timeout members",
-        "UNTIMEOUT_MEMBERS": "Untimeout members"
+    "FAREWELLS": {
+      "TITLE": "道別",
+      "DESCRIPTION": "為離開的成員獻上溫暖的道別。向離開社群的成員說再見，讓社群的精神延續下去"
     },
-    "THANKS": {
-        "TITLE": "感謝您邀請 Filo！",
-        "SUBTITLE": "我們很高興你相信 Filo。",
-        "DISCORD_REDIRECT_INFO": "您將被重新導向到邀請頁面.",
-        "DESCRIPTION": "很高興您將 Filo 加入您的社群。準備好體驗 Filo 的強大吧"
+    "MEMBER_COUNTER": {
+      "TITLE": "成員計數器",
+      "DESCRIPTION": "即時顯示成員人數，慶祝里程碑並掌握您社群的成長"
     },
-    "FOOTER": {
-        "HELPFUL_LINKS": "實用連結",
-        "IMPORTANT_LINKS": "公司",
-        "ABOUT_FILO": "關於 Filo",
-        "ABOUT_FILO_DESCRIPTION": "Filo 是一款強大的多功能 Discord 機器人，自 2019 年起為 Discord 伺服器服務。提供豐富的行政與管理模組，讓您更輕鬆",
-        "COPYRIGHT": "Filobot © {{year}}。保留所有權利",
-        "FILO": "Filo"
+    "ANTI_MASS_MENTIONS": {
+      "TITLE": "防大量提及",
+      "DESCRIPTION": "保護您的社群不受過多提及與干擾影響。享受沒有洗版、專注的社群環境"
     },
-    "PREFERENCES": {
-        "TITLE": "偏好設定",
-        "ANIMATIONS": "動畫",
-        "ANIMATIONS_HINT": "網站的動態與特效"
+    "ANTI_REPEATED_TEXT": {
+      "TITLE": "防重複文字",
+      "DESCRIPTION": "告別重複又單調的訊息。讓您社群中的對話更有趣、更愉快"
     },
-    "GENERAL": {
-        "BLOG": "部落格",
-        "DISCORD_SERVER": "Discord伺服器",
-        "DONATE": "捐款",
-        "FEATURES": "功能",
-        "HOME": "主頁",
-        "INVITE": "邀請",
-        "MORE_INFO": "更多敘述",
-        "PRIVACY_POLICY": "隱私權政策",
-        "STATUS": "狀態",
-        "TERMS": "條款",
-        "TERMS_AND_CONDITIONS": "條款及細則",
-        "VOTE": "投票",
-        "WIKI": "指南"
+    "ANTI_EXTERNAL_LINKS": {
+      "TITLE": "防外部連結",
+      "DESCRIPTION": "保護您的社群遠離不必要的外部連結。維持安全且專注的社群環境"
+    }
+  },
+  "STATISTICS": {
+    "TITLE": "統計資料",
+    "SERVERS": "伺服器",
+    "USERS": "使用者"
+  },
+  "DONATE": {
+    "TITLE": "捐款給我們",
+    "SUBTITLE": "幫助 Filo 繼續維持成長，我們需要您的支持",
+    "WARNING": "捐款時，即代表您已同意 Filo 的捐贈條款及細則",
+    "PER_MONTH": "每月",
+    "VAT_NOT_INCLUDED": "不含稅",
+    "SUBSCRIBE": "訂閱",
+    "ROLE_REWARD": "伺服器的專屬徽章",
+    "FILO_SUPPORT": "展示出您對 Filo 的支持",
+    "SOON_MORE": "即將到來 Soon™",
+    "PREVIOUS_PLAN_REWARD": "本訂閱會包含前面等級的所有福利",
+    "NICKNAME_REWARD": "在 Filo 官方伺服器更改暱稱",
+    "EMOJIS_REWARD": "在我們的伺服器使用外部表情符號"
+  },
+  "REVIEW": {
+    "TITLE": "留個評論給我們吧！",
+    "SUBTITLE": "顯示您對 Filo 有著多少的好感",
+    "DESCRIPTION": "分享您對 Filo 的想法與使用經驗"
+  },
+  "VOTE": {
+    "TITLE": "為 Filo 投下寶貴的一票",
+    "SUBTITLE": "每日投票即可獲得大量投票獎勵",
+    "DESCRIPTION": "投票支持 Filo，幫助我們成長與進步"
+  },
+  "FRIENDLY_WEBSITES": {
+    "TITLE": "友情網站",
+    "SUBTITLE": "他們都是讓 Filo 壯大的網站",
+    "DESCRIPTION": "探索我們精心挑選、認為友善且實用的網站"
+  },
+  "READY": {
+    "TITLE": "準備好發揮您社群的全部潛力了嗎？",
+    "SUBTITLE": "Enhance the experience and professionalize your server with Filo today!",
+    "INVITE": "Let's do it!",
+    "GETTING_STARTED": "入門指南",
+    "DESCRIPTION": "立即邀請 Filo，用強大的管理與社群強化功能，讓您的 Discord 體驗更上一層樓"
+  },
+  "PLANS": {
+    "TITLE": "方案",
+    "DESCRIPTION": "Filo 可免費使用。進階訂閱可解鎖更多功能，也能幫助我們讓 Filo 持續上線運作。",
+    "BILLING_PERIOD": "計費週期",
+    "MONTHLY": "月繳",
+    "YEARLY": "年繳",
+    "MOST_POPULAR": "最受歡迎",
+    "SUBSCRIBE": "訂閱",
+    "FREE": {
+      "NAME": "Filo",
+      "TAGLINE": "管理社群所需的一切",
+      "PRICE_NOTE": "免費"
     },
-    "PAGE_TITLES": {
-        "A_DISCORD_BOT": "Discord 機器人",
-        "CALCULATOR": "Calculator",
-        "STATISTICS": "統計資料",
-        "THANKS": "Thanks",
-        "LINK_SHORTENER": "Link Shortener"
+    "PREMIUM": {
+      "NAME": "Filo Premium",
+      "TAGLINE": "展示出您對 Filo 的支持",
+      "PER_MONTH": "每月 · 不含稅",
+      "PER_YEAR": "每年 · 不含稅",
+      "PRICE_PER_MONTH": "每月 {{price}}",
+      "PRICE_AT_CHECKOUT": "價格將於結帳時顯示"
     },
-    "LINK_SHORTENER": {
-        "TITLE": "正在重新導向",
-        "SUBTITLE": "You'll be redirected to the original link in a few seconds",
-        "DESCRIPTION": "我們正在準備星星，引領您踏上通往最終目的地的旅程！"
+    "PERKS": {
+      "REPORTS_AND_LOGS": "檢舉與日誌",
+      "WELCOMES_AND_FAREWELLS": "歡迎與道別訊息",
+      "WELCOMES_AND_COUNTER": "歡迎與道別訊息、成員計數器",
+      "EVERYTHING_BEFORE": "本訂閱會包含前面等級的所有福利",
+      "ROLE": "伺服器的專屬徽章",
+      "NICKNAME": "在 Filo 官方伺服器更改暱稱",
+      "EMOJIS": "在我們的伺服器使用外部表情符號",
+      "MORE": "即將到來 Soon™"
     },
-    "TITLE": {
-        "GITHUB": "GitHub",
-        "TRANSLATE": "翻譯",
-        "TWITTER": "Twitter",
-        "TWITCH": "Twitch",
-        "YOUTUBE": "YouTube",
-        "CONTACT_US": "聯絡我們",
-        "REVIEW": "評論",
-        "APP_DIRECTORY": "應用程式目錄",
-        "PLANS": "方案",
-        "ABOUT": "關於我們",
-        "BRAND": "品牌",
-        "SUPPORT": "支援",
-        "FEATURES": "功能",
-        "APPEAL": "申訴",
-        "CONGESTED_QUEUE": "佇列壅塞",
-        "DONATE": "贊助",
-        "SYNC_ACCOUNT": "同步帳號",
-        "GENERIC": "{{title}} | Filo — Discord 機器人",
-        "GENERIC_ALT": "Filo — Discord 機器人",
-        "SERVICE_STATUS": "服務狀態",
-        "VOTE": "投票",
-        "BLOG": "部落格",
-        "TERMS_OF_SERVICE": "服務條款",
-        "PRIVACY_POLICY": "隱私權政策",
-        "COOKIES_POLICY": "Cookie 政策",
-        "TERMS_OF_SALES": "銷售條款",
-        "HOME": "首頁",
-        "INVITE": "邀請",
-        "DOCUMENTATION": "文件",
-        "DOCS": "文件",
-        "CONTACT": "聯絡",
-        "DISCORD_SERVER": "Discord 伺服器",
-        "THANKS": "感謝",
-        "ERROR": "錯誤",
-        "LINK_SHORTENER": "短網址"
-    },
-    "BUTTON_LABELS": {
-        "VIEW_MORE": "查看更多",
-        "GETTING_STARTED": "開始使用",
-        "DOCUMENTATION": "文件",
-        "DISCORD_SERVER": "Discord 伺服器",
-        "GO_HOME": "返回首頁",
-        "CONTINUE": "繼續",
-        "INVITE": "邀請",
-        "FEATURES": "功能"
-    },
-    "A11Y": {
-        "SKIP_TO_CONTENT": "跳至主要內容",
-        "LANGUAGE": "語言",
-        "MENU": "選單",
-        "CLOSE_MENU": "關閉選單",
-        "MAIN_NAVIGATION": "主要",
-        "HOME_LOGO": "Filo.gg，主頁",
-        "LOADING": "載入中",
-        "SKIP_LOADING": "略過載入動畫",
-        "INCLUDED": "已包含",
-        "NOT_INCLUDED": "未包含",
-        "PREVIOUS": "上一個",
-        "NEXT": "下一個",
-        "PREVIOUS_REVIEW": "上一則評論",
-        "NEXT_REVIEW": "下一則評論",
-        "IMAGES": {
-            "FILO_CLOUD": "在雲朵裡微笑的 Filo",
-            "FILO_HEART": "抱著愛心的 Filo",
-            "PLAY_CLOUD": "帶有播放圖示的雲朵",
-            "LANDSCAPE": "有樹木和湖泊的山",
-            "WIDGET": "{{name}} 小工具"
-        }
-    },
-    "TOPBAR": {
-        "DISCORD_ONLINE": "Discord 線上",
-        "HELP": {
-            "MESSAGE": "使用 Filo 時需要協助嗎？我們隨時為您服務！",
-            "ACTION": "聯絡我們"
-        }
-    },
-    "HERO": {
-        "TITLE": "提升您的 Discord 社群",
-        "DESCRIPTION": "解鎖強大又流暢的管理工具，支援多種語言，並提供適合各種用途的眾多指令"
-    },
-    "META": {
-        "DEFAULT": {
-            "DESCRIPTION": "使用強大又流暢的管理工具提升您的 Discord 社群，並支援多種語言。",
-            "ABSTRACT": "以靈活且支援多語言的管理方案，為您的 Discord 社群注入力量。",
-            "KEYWORDS": "filo 機器人, discord, discord 機器人, discord bot, 管理機器人, 多語言機器人, 動漫機器人, 最佳 discord 管理機器人, 最佳管理用 discord 機器人, 強大的 discord 機器人"
-        },
-        "FEATURES": {
-            "DESCRIPTION": "探索 Filo 豐富的 Discord 機器人功能 - 從進階管理到社群互動工具，充分發揮您社群管理的潛力。",
-            "ABSTRACT": "探索 Filo 提供的所有功能，協助您提升 Discord 社群的經營、管理與互動。",
-            "KEYWORDS": "discord 機器人, 社群管理, 管理工具, 社群互動, 多語言支援, 防洗版, 成員計數, 歡迎訊息, 安全措施, 自訂選項"
-        },
-        "COOKIES_POLICY": {
-            "DESCRIPTION": "了解我們如何透過透明的 Cookie 政策重視您的隱私、管理資料追蹤，並提供個人化線上體驗的選項。",
-            "ABSTRACT": "了解我們如何使用 Cookie、尊重使用者的偏好，並優先保護資料，帶來量身打造的線上體驗。",
-            "KEYWORDS": "cookie, 資料追蹤, 隱私設定, cookie 政策, 使用者偏好, 網站分析, 同意管理, 線上體驗, 資料保護, cookie 使用"
-        },
-        "TERMS_OF_SERVICE": {
-            "DESCRIPTION": "了解可接受的使用政策、社群管理規則與遵循要求，確保互相尊重且安全的 Discord 體驗。",
-            "ABSTRACT": "了解可接受的使用方式、社群管理規則與遵循要求的詳細內容，共同維護和諧安全的線上環境。",
-            "KEYWORDS": "服務條款, 使用者協議, discord 機器人使用, 社群規範, 行為準則, 可接受的使用, 法律條款, 協議條款, 社群管理規則, 遵循要求"
-        },
-        "PRIVACY_POLICY": {
-            "DESCRIPTION": "了解我們對透明度的承諾、同意管理，以及依照資料保護標準確保您資訊安全的嚴格措施。",
-            "ABSTRACT": "了解我們在透明度、同意管理與嚴格安全措施方面的做法，全部符合資料保護標準，確保您的線上隱私。",
-            "KEYWORDS": "隱私權政策, 資料保護, 使用者資訊, 資訊安全, 同意管理, 個人資料, 透明度, 線上隱私, 資料處理, 遵循措施"
-        },
-        "TERMS_OF_SALES": {
-            "DESCRIPTION": "了解我們的帳單與退款政策、授權協議與續訂條款，讓您在訂閱時做出明智的決定。",
-            "ABSTRACT": "深入了解帳單、退款政策、授權協議與續訂條款，協助您在訂閱時做出明智的決定。",
-            "KEYWORDS": "銷售條款, 價格資訊, 付款政策, 訂閱方案, 帳單資訊, 退款政策, 授權協議, 進階功能, 續訂條款, 交易條款"
-        },
-        "SERVICE_STATUS": {
-            "DESCRIPTION": "隨時掌握 Filo 的服務狀態、維護時程與更新，確保順暢不中斷的 Discord 體驗。",
-            "ABSTRACT": "隨時了解 Filo 的服務狀態、維護時程與最新更新，享受順暢不中斷的 Discord 體驗。",
-            "KEYWORDS": "服務狀態, 維護時程, 服務更新, discord 機器人狀態, discord 機器人維護, discord 機器人更新, 服務中斷, discord 服務狀態"
-        },
-        "BLOG": {
-            "DESCRIPTION": "透過 Filo 的部落格掌握最新消息、功能發布與社群亮點，一站了解 Discord 的大小事。",
-            "ABSTRACT": "透過 Filo 的部落格了解最新消息、功能發布與社群亮點，這裡是您掌握 Discord 一切資訊的最佳來源。",
-            "KEYWORDS": "discord 新聞, 功能發布, 社群亮點, discord 機器人更新, 部落格文章, discord 社群, discord 機器人功能, discord 機器人新聞, discord 機器人社群"
-        },
-        "PLANS": {
-            "DESCRIPTION": "Filo 可免費使用。比較免費方案與 Filo Premium，看看訂閱能為您的 Discord 社群帶來什麼。",
-            "ABSTRACT": "比較 Filo 的免費方案與進階訂閱，選出最適合您 Discord 社群的方案。",
-            "KEYWORDS": "filo 方案, filo premium, discord 機器人價格, 免費 discord 機器人, 付費 discord 機器人, 管理機器人訂閱, filo 訂閱"
-        },
-        "ABOUT": {
-            "DESCRIPTION": "認識 Filo：自 2019 年起持續服務 Discord 社群的多用途 Discord 機器人，擁有廣泛的管理和審核模組。",
-            "ABSTRACT": "了解 Filo 是什麼、服務了多少社群與使用者，以及如何聯絡背後的團隊。",
-            "KEYWORDS": "關於 filo, filo 機器人, filo 團隊, 2019 年成立的 discord 機器人, 多用途 discord 機器人, 管理機器人, discord 社群, filo 統計資料"
-        },
-        "AUTO_MODERATION": {
-            "DESCRIPTION": "透過 Filo 的自動審核功能，自動維護 Discord 社群的安全與秩序：選擇符合您規則的過濾器，維持友善的環境。",
-            "ABSTRACT": "了解 Filo 的自動審核如何自動落實您的社群守則，以及有哪些功能可以與它搭配使用。",
-            "KEYWORDS": "filo 自動審核, discord 自動審核, discord automod 機器人, 審核過濾器, discord 防洗版, discord 社群安全, discord 管理機器人"
-        },
-        "BRAND": {
-            "DESCRIPTION": "Filo 的品牌資源：標誌、圖形標誌、色彩與字型，並附上使用說明。",
-            "ABSTRACT": "取得 Filo 的標誌、圖形標誌、品牌色彩與字型，並了解正確的使用方式。",
-            "KEYWORDS": "filo 品牌, filo logo, filo 圖形標誌, 品牌規範, 品牌色彩, filo 字型, 品牌資源, discord 機器人品牌"
-        },
-        "CONTACT": {
-            "DESCRIPTION": "對 Filo 有任何問題、想法或提案嗎？歡迎寫信給團隊，或到我們的 Discord 伺服器走一趟，快速獲得解答。",
-            "ABSTRACT": "聯絡 Filo 團隊：傳訊息給我們，或加入我們的 Discord 伺服器，讓您的社群快速獲得協助。",
-            "KEYWORDS": "聯絡 filo, filo 支援, filo 機器人協助, discord 機器人支援, filo discord 伺服器, filo 電子郵件, 管理機器人聯絡方式"
-        },
-        "ANTI_SPAM": {
-            "DESCRIPTION": "當有人一再傳送相同的訊息，或連續傳送大量訊息時，Filo 會察覺並在頻道被洗版之前加以阻止。",
-            "ABSTRACT": "防止洗版干擾社群的活動，享受更乾淨、更愉快的社群體驗。",
-            "KEYWORDS": "filo anti spam, discord 防洗版, 防洗版機器人, 阻止 discord 洗版, 重複訊息, discord 管理機器人"
-        },
-        "ANTI_INVITES": {
-            "DESCRIPTION": "Filo 會找出成員所寫內容中其他伺服器的邀請並加以移除，這樣就沒有人能利用您的社群替自己打廣告。",
-            "ABSTRACT": "防止其他伺服器的不必要邀請出現在您的社群中。",
-            "KEYWORDS": "filo anti invites, discord 封鎖邀請, 封鎖 discord 邀請連結, 防廣告機器人, 邀請過濾, discord 管理機器人"
-        },
-        "ANTI_BAD_WORDS": {
-            "DESCRIPTION": "Filo 會將每則訊息與您的字詞清單比對，找到相符的字詞時就採取行動，不必有人逐則閱讀，也能讓對話保持尊重。",
-            "ABSTRACT": "過濾不當字詞，讓對話保持尊重。",
-            "KEYWORDS": "filo anti bad words, discord 髒話過濾, 髒話過濾機器人, 封鎖 discord 字詞, 禁用字詞, discord 管理機器人"
-        },
-        "ANTI_EXTERNAL_LINKS": {
-            "DESCRIPTION": "除了您允許的連結之外，Filo 會移除通往其他網站的連結。成員可以把別人帶到哪裡，由您決定。",
-            "ABSTRACT": "掌控哪些外部連結可以在您的社群中分享。",
-            "KEYWORDS": "filo anti external links, 封鎖 discord 連結, discord 連結過濾, 防連結機器人, 允許的連結, discord 管理機器人"
-        },
-        "ANTI_SCAM_LINKS": {
-            "DESCRIPTION": "Filo 會將每則訊息中的連結與已知詐騙網站清單比對，在有人上當之前移除危險的連結。",
-            "ABSTRACT": "保護您的成員遠離詐騙連結與危險網站。",
-            "KEYWORDS": "filo anti scam links, discord 詐騙連結, 防釣魚機器人, 阻止 discord 詐騙, 假 nitro 連結, discord 安全機器人"
-        },
-        "ANTI_MASS_MENTIONS": {
-            "DESCRIPTION": "Filo 會計算一則訊息中提及的成員人數，太多時就採取行動，這樣就沒有人能一次打擾半個伺服器。",
-            "ABSTRACT": "防止大量提及打擾您的社群。",
-            "KEYWORDS": "filo anti mass mentions, discord 大量提及, 提及洗版, 限制 discord 提及, 防 ping 機器人, discord 管理機器人"
-        },
-        "ANTI_REPEATED_TEXT": {
-            "DESCRIPTION": "Filo 能辨識只為了佔版面而不斷重複相同字詞的訊息，並將其從對話中移除。",
-            "ABSTRACT": "讓對話不被重複相同文字的訊息淹沒。",
-            "KEYWORDS": "filo anti repeated text, discord 重複文字, 複製文過濾, 文字洗版, discord 文字過濾, discord 管理機器人"
-        },
-        "ANTI_EVASION": {
-            "DESCRIPTION": "有些成員會在禁言期間離開伺服器，再若無其事地回來。Filo 會察覺他們離開並將其停權。",
-            "ABSTRACT": "比想規避處分的人更快一步，鞏固您社群的防護。",
-            "KEYWORDS": "filo anti evasion, 規避 discord 禁言, 規避停權, 退出伺服器逃避禁言, discord 處分, discord 管理機器人"
-        },
-        "WELCOMES": {
-            "DESCRIPTION": "有人加入時，Filo 會在您選擇的頻道中，用您寫的訊息向對方打招呼。",
-            "ABSTRACT": "在社群中營造友善的氣氛：問候新成員，讓每個人都有回家的感覺。",
-            "KEYWORDS": "filo welcomes, discord 歡迎機器人, discord 歡迎訊息, 問候新成員, 自訂歡迎訊息, discord 社群機器人"
-        },
-        "WELCOMES_ROLE": {
-            "DESCRIPTION": "新成員一加入，Filo 就會給予身分組，不必等任何人就能看到自己的頻道。",
-            "ABSTRACT": "自動給新成員身分組，讓他們一開始就融入社群。",
-            "KEYWORDS": "filo welcomes role, discord 自動身分組, 自動身分組機器人, 新成員身分組, 加入時給予身分組, discord 社群機器人"
-        },
-        "FAREWELLS": {
-            "DESCRIPTION": "有人離開時，Filo 會在您選擇的頻道中道別，讓社群知道，也不會有人默默離開。",
-            "ABSTRACT": "向離開的成員道別，延續社群的精神。",
-            "KEYWORDS": "filo farewells, discord 道別機器人, discord 離開訊息, 道別訊息, 自訂道別訊息, discord 社群機器人"
-        },
-        "MEMBER_COUNTER": {
-            "DESCRIPTION": "Filo 會把成員人數寫在大家都看得到的語音頻道名稱中，並隨著成員進出而更新。",
-            "ABSTRACT": "即時顯示成員人數，慶祝里程碑並掌握社群的成長。",
-            "KEYWORDS": "filo member counter, discord 成員數, 成員計數機器人, 成員數頻道, 伺服器統計, discord 社群機器人"
-        },
-        "LOGGING": {
-            "DESCRIPTION": "Filo 會把您伺服器上發生的事記錄在私人頻道中，讓您的團隊知道什麼時候有了什麼變化。",
-            "ABSTRACT": "掌握社群的動態，記錄重要事件，維持公開透明。",
-            "KEYWORDS": "filo logging, discord 記錄機器人, discord 審核日誌, 已刪除訊息記錄, 伺服器記錄, discord 管理機器人"
-        },
-        "REPORTS": {
-            "DESCRIPTION": "成員可以直接從 Discord 的選單檢舉訊息或其他成員，檢舉會送到私人頻道，由您的團隊審查。",
-            "ABSTRACT": "讓成員回報問題，您的團隊就能迅速處理。",
-            "KEYWORDS": "filo reports, discord 檢舉機器人, 在 discord 檢舉成員, 檢舉訊息, 管理團隊, discord 管理機器人"
-        },
-        "MULTI_LANGUAGE": {
-            "DESCRIPTION": "選擇您伺服器的語言，Filo 就會在撰寫的所有內容中使用該語言：回覆、處分、記錄和檢舉。",
-            "ABSTRACT": "以您社群的語言使用 Filo，讓每個人都能看懂。",
-            "KEYWORDS": "filo 語言, 多語言 discord 機器人, 西班牙文 discord 機器人, 越南文 discord 機器人, 中文 discord 機器人, 翻譯 discord 機器人"
-        }
-    },
-    "ERROR": {
-        "422": {
-            "DESCRIPTION": "無法處理的內容"
-        },
-        "416": {
-            "DESCRIPTION": "無法滿足請求的範圍"
-        },
-        "417": {
-            "DESCRIPTION": "不符合預期"
-        },
-        "418": {
-            "DESCRIPTION": "我是一個茶壺"
-        },
-        "420": {
-            "DESCRIPTION": "不支援的瀏覽器"
-        },
-        "421": {
-            "DESCRIPTION": "請求傳送到錯誤的伺服器"
-        },
-        "414": {
-            "DESCRIPTION": "請求網址過長"
-        },
-        "415": {
-            "DESCRIPTION": "不支援的媒體類型"
-        },
-        "TITLE": "錯誤",
-        "200": {
-            "DESCRIPTION": "OK"
-        },
-        "400": {
-            "DESCRIPTION": "錯誤的請求"
-        },
-        "401": {
-            "DESCRIPTION": "未經授權"
-        },
-        "402": {
-            "DESCRIPTION": "需要付款"
-        },
-        "403": {
-            "DESCRIPTION": "禁止存取"
-        },
-        "404": {
-            "DESCRIPTION": "找不到頁面"
-        },
-        "405": {
-            "DESCRIPTION": "不允許的方法"
-        },
-        "406": {
-            "DESCRIPTION": "無法接受"
-        },
-        "407": {
-            "DESCRIPTION": "需要代理伺服器驗證"
-        },
-        "408": {
-            "DESCRIPTION": "請求逾時"
-        },
-        "409": {
-            "DESCRIPTION": "衝突"
-        },
-        "410": {
-            "DESCRIPTION": "已不存在"
-        },
-        "411": {
-            "DESCRIPTION": "需要內容長度"
-        },
-        "412": {
-            "DESCRIPTION": "先決條件失敗"
-        },
-        "413": {
-            "DESCRIPTION": "內容過大"
-        },
-        "423": {
-            "DESCRIPTION": "已鎖定"
-        },
-        "424": {
-            "DESCRIPTION": "相依的請求失敗"
-        },
-        "425": {
-            "DESCRIPTION": "太早了"
-        },
-        "426": {
-            "DESCRIPTION": "需要升級通訊協定"
-        },
-        "428": {
-            "DESCRIPTION": "需要先決條件"
-        },
-        "429": {
-            "DESCRIPTION": "請求過多"
-        },
-        "431": {
-            "DESCRIPTION": "請求標頭過大"
-        },
-        "444": {
-            "DESCRIPTION": "連線已關閉且沒有回應"
-        },
-        "451": {
-            "DESCRIPTION": "因法律因素無法提供"
-        },
-        "500": {
-            "DESCRIPTION": "伺服器內部錯誤"
-        },
-        "501": {
-            "DESCRIPTION": "尚未實作"
-        },
-        "502": {
-            "DESCRIPTION": "錯誤的閘道"
-        },
-        "503": {
-            "DESCRIPTION": "服務無法使用"
-        },
-        "504": {
-            "DESCRIPTION": "閘道逾時"
-        },
-        "505": {
-            "DESCRIPTION": "不支援的 HTTP 版本"
-        },
-        "506": {
-            "DESCRIPTION": "變體也在協商"
-        },
-        "507": {
-            "DESCRIPTION": "儲存空間不足"
-        },
-        "508": {
-            "DESCRIPTION": "偵測到迴圈"
-        },
-        "510": {
-            "DESCRIPTION": "未擴充"
-        },
-        "511": {
-            "DESCRIPTION": "需要網路驗證"
-        },
-        "599": {
-            "DESCRIPTION": "網路連線逾時"
-        }
+    "COMPARE": {
+      "TITLE": "方案比較",
+      "DESCRIPTION": "各方案包含的內容，一目瞭然",
+      "SWIPE": "左右滑動表格，即可查看兩個方案",
+      "FEATURES": "功能",
+      "PRICE": "價格"
     },
     "FAQ": {
-        "DESCRIPTION": "瀏覽常見問題，快速找到關於 Filo、Discord 機器人功能等常見疑問的解答",
-        "QUESTIONS": {
-            "FIRST": {
-                "QUESTION": "Filo 是什麼？能為我的 Discord 社群做什麼？",
-                "ANSWER": "Filo 是一款強大的多功能 Discord 機器人，專為簡化社群的管理與行政工作而設計"
-            },
-            "SECOND": {
-                "QUESTION": "如何邀請 Filo 加入我的 Discord 社群？",
-                "ANSWER": "邀請 Filo 很簡單！只要點擊導覽列上的「邀請」連結並依照步驟操作即可。您可以自訂設定，以符合您社群的需求"
-            },
-            "THIRD": {
-                "QUESTION": "如何取得支援或回報 Filo 的問題？",
-                "ANSWER": "我們很樂意協助！如果您有任何問題、疑慮或需要協助，可以加入我們的支援伺服器，或透過提供的管道聯絡我們的團隊。我們致力於為使用者帶來順暢的體驗"
-            },
-            "FOURTH": {
-                "QUESTION": "Filo 是否為非英語社群提供多語言支援？",
-                "ANSWER": "是的，Filo 提供多語言支援，讓使用各種語言的社群都能使用。您可以將 Filo 設定為您偏好的語言（須為可用語言），打造更包容的體驗"
-            },
-            "FIFTH": {
-                "QUESTION": "我可以依照社群的特定需求自訂 Filo 的管理設定嗎？",
-                "ANSWER": "當然可以！Filo 讓您依照社群的規則與需求自訂管理設定。您可以微調過濾器與設定，維持安全又友善的環境"
-            },
-            "SIXTH": {
-                "QUESTION": "Filo 為社群管理提供哪些主要功能？",
-                "ANSWER": "Filo 提供豐富的功能，包括自動審核、多語言支援、成員計數、防洗版措施等。這些功能讓社群運作得更好、更安全"
-            },
-            "SEVENTH": {
-                "QUESTION": "Filo 如何協助我在社群中維持安全又愉快的環境？",
-                "ANSWER": "Filo 的功能包含對抗洗版、防範外部連結與管理社群安全的工具，為您的社群確保正面且安全的 Discord 體驗"
-            },
-            "EIGHTH": {
-                "QUESTION": "我可以把 Filo 的功能順利整合到現有的社群中嗎？過程會很複雜嗎？",
-                "ANSWER": "Filo 的設計簡單好用，很容易整合到您的社群中。設定過程簡單又直覺"
-            }
+      "TITLE": "方案相關問題",
+      "DESCRIPTION": "銷售條款的重點整理，不必看密密麻麻的小字",
+      "QUESTIONS": {
+        "FREE": {
+          "QUESTION": "Filo 是免費的嗎？",
+          "ANSWER": "是的。Filo 可免費使用，但我們也提供進階訂閱方案，可解鎖更多功能。"
         },
-        "TITLE": "常見問題"
-    },
-    "FEATURED_COMMUNITIES": {
-        "TITLE": "精選社群",
-        "DESCRIPTION": "從我們的精選中獲得靈感：信任 Filo 並與 Filo 合作的社群"
-    },
-    "REVIEWS": {
-        "TITLE": "使用者怎麼說",
-        "DESCRIPTION": "看看滿意的使用者有什麼體驗。閱讀他們的評論與心得，了解 Filo 如何改變了世界各地的 Discord 社群",
-        "READ_MORE": "閱讀全文",
-        "CLOSE": "關閉評論"
-    },
-    "PRIVACY_POLICY": {
-        "TITLE": "隱私權政策",
-        "DESCRIPTION": "您的隱私對我們很重要。我們的隱私權政策頁面概述了當您與 Filo 互動時，我們如何蒐集、使用及保護您的資料",
-        "EFFECTIVE": "生效日期",
-        "LAST_UPDATED": "最後更新",
-        "DATE": "{{year}}/{{month}}/{{day}}",
-        "BEFORE": {
-            "FIRST_PARAGRAPH": "Filobot<em>（以下稱「Filo」）</em>會向其使用者蒐集某些個人資料。",
-            "SECOND_PARAGRAPH": "資料保護相關聯絡事宜的電子郵件：<strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>"
+        "CANCEL": {
+          "QUESTION": "我可以隨時取消嗎？",
+          "ANSWER": "可以。您可以隨時取消訂閱，並可繼續使用服務，直到訂閱期間結束為止。"
         },
-        "TYPES_OF_DATA_COLLECTED": {
-            "TITLE": "蒐集的資料類型",
-            "FIRST_PARAGRAPH": "Filo 自行或透過第三方蒐集的個人資料類型包括：追蹤器；使用資料；使用者名稱；伺服器。",
-            "SECOND_PARAGRAPH": "所蒐集的各類個人資料的完整詳細資訊，載於本隱私權政策的專門章節，或載於蒐集資料前所顯示的具體說明文字。",
-            "THIRD_PARAGRAPH": "個人資料可由使用者自由提供，或者，就使用資料而言，在使用 Filo 時自動蒐集。",
-            "FOURTH_PARAGRAPH": "除非另有說明，Filo 要求的所有資料均為必須提供的資料，未提供這些資料可能導致 Filo 無法提供其服務。若 Filo 明確說明某些資料並非必須提供，使用者可自由選擇不提供這些資料，而不會影響本服務的可用性或運作。",
-            "FIFTH_PARAGRAPH": "不確定哪些個人資料為必須提供的使用者，歡迎與所有者聯絡。<br>Filo 或 Filo 所使用之第三方服務的所有者對 Cookie（或其他追蹤工具）的任何使用，除本文件及 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookie 政策</a></strong>中所述的任何其他目的外，亦均以提供使用者所要求的本服務為目的。",
-            "SIXTH_PARAGRAPH": "使用者須對透過 Filo 取得、發布或分享的任何第三方個人資料負責。"
+        "RENEWAL": {
+          "QUESTION": "訂閱會自動續訂嗎？",
+          "ANSWER": "會。除非您在訂閱期間結束前取消，否則訂閱將自動續訂，續訂期間與原訂閱期間相同。"
         },
-        "MODE_AND_PLACE_OF_PROCESSING_THE_DATA": {
-            "TITLE": "處理資料的方式與地點",
-            "METHODS_OF_PROCESSING": {
-                "TITLE": "處理方法",
-                "FIRST_PARAGRAPH": "所有者採取適當的安全措施，以防止資料遭未經授權的存取、揭露、修改或未經授權的銷毀。",
-                "SECOND_PARAGRAPH": "資料處理係使用電腦及／或具備 IT 功能的工具進行，並遵循與所示目的嚴格相關的組織程序及方式。除所有者外，在某些情況下，參與 Filo 營運的特定類型負責人員（行政、銷售、行銷、法務、系統管理），或於必要時由所有者指定為資料處理者的外部各方（例如第三方技術服務提供者、郵遞業者、託管服務提供者、IT 公司、傳播代理商），也可能得以存取資料。可隨時向所有者索取上述各方的最新名單。"
-            },
-            "LEGAL_BASIS_OF_PROCESSING": {
-                "TITLE": "處理的法律依據",
-                "FIRST_PARAGRAPH": "若符合下列任一情形，所有者可處理與使用者有關的個人資料：",
-                "LIST": {
-                    "FIRST_ELEMENT": {
-                        "FIRST_PARAGRAPH": "當使用者已就一個或多個特定目的給予同意時。注意：依據各種不同的法令，所有者可能獲准處理個人資料，直到使用者對此表示反對為止（「不參與選項」），而無須取得同意或具備任何其他法律依據。然而，當個人資料的處理受歐洲有關個人資料保護的法規規範時，此規定不適用。"
-                    },
-                    "SECOND_ELEMENT": {
-                        "FIRST_PARAGRAPH": "當取得資料為履行與使用者之間的契約及／或其任何其他先契約義務所必要時。"
-                    },
-                    "THIRD_ELEMENT": {
-                        "FIRST_PARAGRAPH": "當處理為履行使用者必須遵守的法律義務所必要時。"
-                    },
-                    "FOURTH_ELEMENT": {
-                        "FIRST_PARAGRAPH": "當處理涉及為公共利益而執行的任務，或涉及行使賦予所有者的公權力時。"
-                    },
-                    "FIFTH_ELEMENT": {
-                        "FIRST_PARAGRAPH": "當處理為所有者或第三方所追求的正當利益之目的所必要時。"
-                    }
-                },
-                "SECOND_PARAGRAPH": "無論如何，所有者隨時樂意為您界定適用於處理的具體法律依據，特別是取得個人資料是否為契約或法定要求，或為締結契約所必要的要求。"
-            },
-            "PLACE": {
-                "TITLE": "地點",
-                "FIRST_PARAGRAPH": "資料於所有者的營運辦公處所，以及參與處理的各方所在的任何其他地點進行處理。如需進一步資訊，請與所有者聯絡。"
-            },
-            "RETENTION_TIME": {
-                "TITLE": "保存期間",
-                "FIRST_PARAGRAPH": "資料的保存時間為提供使用者所要求的服務所必要的時間，或本文件所述目的所載明的時間，且使用者可隨時要求所有者停用或移除資料。"
-            }
-        },
-        "THE_USE_OF_THE_COLLECTED_DATA": {
-            "TITLE": "所蒐集資料的使用",
-            "FIRST_PARAGRAPH": "蒐集與使用者有關的資料，是為了讓所有者能夠提供其服務，以及用於下列目的：分析、託管與後端基礎架構、註冊與身分驗證、廣告、顯示外部平台的內容、基礎架構監控、與外部社群網路及平台互動、再行銷與行為定向、垃圾訊息防護、標籤管理，以及流量最佳化與分配。",
-            "SECOND_PARAGRAPH": "用於各項目的的個人資料，概述於本文件的具體章節。"
-        },
-        "DETAILED_INFORMATION_ON_THE_PROCESSING_OF_PERSONAL_DATA": {
-            "TITLE": "關於個人資料處理的詳細資訊",
-            "FIRST_PARAGRAPH": "個人資料係為下列目的並使用下列服務而蒐集：",
-            "ADVERTISING": {
-                "TITLE": "廣告",
-                "FIRST_PARAGRAPH": "此類服務可將使用者資料用於廣告傳播目的，以橫幅及其他廣告的形式顯示於 Filo，並可能以使用者的興趣為依據。",
-                "SECOND_PARAGRAPH": "這並不表示所有個人資料均用於此目的。相關資訊及使用條件如下所示。",
-                "GOOGLE_ADS_CONVERSION_TRACKING": {
-                    "TITLE": "Google Ads 轉換追蹤（Google Inc.）",
-                    "FIRST_PARAGRAPH": "Google Ads 轉換追蹤是由 Google Inc. 提供的分析服務，可將來自 Google Ads 廣告聯播網的資料與在 Filo 上執行的動作連結。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
-                },
-                "THIRD_PARAGRAPH": "下列某些服務可能使用 Cookie 識別使用者，或可能使用行為重定向技術，亦即顯示依使用者的興趣及行為量身打造的廣告，包括在 Filo 以外偵測到的興趣及行為。如需更多資訊，請查閱相關服務的隱私權政策。",
-                "FOURTH_PARAGRAPH": "除下列任何服務所提供的任何選擇退出機制外，使用者亦可造訪 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Network Advertising Initiative 選擇退出頁面</a></strong>，選擇退出第三方服務對 Cookie 的使用。",
-                "GOOGLE_ADSENSE": {
-                    "TITLE": "Google AdSense (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google AdSense 是由 Google Inc. 提供的廣告服務。此服務使用「Doubleclick」Cookie，追蹤 Filo 的使用情形，以及使用者與所提供的廣告、產品及服務有關的行為。",
-                    "SECOND_PARAGRAPH": "使用者可決定停用所有 Doubleclick Cookie，方法是點選：<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
-                },
-                "GOOGLE_AD_MANAGER": {
-                    "TITLE": "Google Ad Manager (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Ad Manager 是由 Google Inc. 提供的廣告服務，讓所有者能與外部廣告聯播網合作進行廣告活動；除非本文件另有說明，所有者與這些廣告聯播網並無直接關係。若要選擇退出各廣告聯播網的追蹤，使用者可利用 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Your Online Choices</a></strong>。若要瞭解 Google 對資料的使用，請參閱 Google 的合作夥伴政策。",
-                    "SECOND_PARAGRAPH": "此服務使用「DoubleClick」Cookie，追蹤 Filo 的使用情形，以及使用者與所提供的廣告、產品及服務有關的行為。",
-                    "THITD_PARAGRAPH": "使用者可決定停用所有 DoubleClick Cookie，方法是點選：<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
-                }
-            },
-            "ANALYTICS": {
-                "TITLE": "分析",
-                "FIRST_PARAGRAPH": "本節所含的服務讓所有者能監控及分析網路流量，並可用於追蹤使用者行為。",
-                "GOOGLE_ANALYTICS": {
-                    "TITLE": "Google Analytics (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Analytics 是由 Google Inc.（「Google」）提供的網路分析服務。Google 利用所蒐集的資料來追蹤及檢視 Filo 的使用情形、製作有關其活動的報告，並與其他 Google 服務共用這些報告。",
-                    "SECOND_PARAGRAPH": "Google 可能使用所蒐集的資料，將其自有廣告聯播網的廣告情境化及個人化。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
-                }
-            },
-            "CHAT_SUPPORT": {
-                "TITLE": "聊天支援",
-                "FIRST_PARAGRAPH": "此類服務讓使用者能直接從 Filo 的頁面與第三方即時聊天平台互動，以便聯絡 Filo 支援服務及接受其聯絡。",
-                "CHATWOOT": {
-                    "TITLE": "Chatwoot (Chatwoot Inc.)",
-                    "FIRST_PARAGRAPH": "Chatwoot 是由 Chatwoot Inc. 提供的聊天支援服務。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；使用服務時所傳達的資料；使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                }
-            },
-            "DISPLAYING_CONTENT_FROM_EXTERNAL_PLATFORMS": {
-                "TITLE": "顯示外部平台的內容",
-                "FIRST_PARAGRAPH": "此類服務讓您能直接從 Filo 的頁面檢視託管於外部平台的內容，並與其互動。",
-                "SECOND_PARAGRAPH": "即使使用者未使用此類服務，此類服務仍可能蒐集安裝該服務之頁面的網路流量資料。",
-                "STATUSPAGE": {
-                    "TITLE": "Statuspage 小工具（Atlassian Pty Ltd）",
-                    "FIRST_PARAGRAPH": "Statuspage 小工具是由 Atlassian Pty Ltd 提供的內容視覺化服務，讓 Filo 能在其頁面上納入此類內容。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：追蹤器及使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                }
-            },
-            "HOSTING_AND_BACKEND_INFRASTRUCTURE": {
-                "TITLE": "託管與後端基礎架構",
-                "FIRST_PARAGRAPH": "此類服務的目的是託管使 Filo 得以執行及散布的資料與檔案，並提供現成的基礎架構，以執行 Filo 的特定功能或部分。其中某些服務透過分布於不同地理位置的伺服器運作，因此難以確定個人資料儲存的實際位置。",
-                "GALAXYGATE": {
-                    "TITLE": "GalaxyGate (GalaxyGate LLC)",
-                    "FIRST_PARAGRAPH": "GalaxyGate 是由 GalaxyGate LLC 提供的託管與後端服務。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                },
-                "GOOGLE_CLOUD_PLATFORM": {
-                    "TITLE": "Google Cloud Platform (Google Inc.)",
-                    "FIRST_PARAGRAPH": "Google Cloud Platform 是由 Google Inc. 提供的託管與後端服務。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                },
-                "ORACLE_CLOUD": {
-                    "TITLE": "Oracle Cloud (Oracle Corporation)",
-                    "FIRST_PARAGRAPH": "Oracle Cloud 是由 Oracle Corporation 提供的託管與後端服務。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                }
-            },
-            "INTERACTION_WITH_EXTERNAL_SOCIAL_NETWORKS_AND_PLATFORMS": {
-                "DISCORD_WIDGET": {
-                    "TITLE": "Discord 按鈕與社群小工具（Discord Inc.）",
-                    "FIRST_PARAGRAPH": "Discord 按鈕與社群小工具是由 Discord Inc. 提供、可與 Discord 社群網路互動的服務。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                },
-                "TITLE": "與外部社群網路及平台互動",
-                "FIRST_PARAGRAPH": "此類服務讓使用者能直接從 Filo 的頁面與社群網路或其他外部平台互動。",
-                "SECOND_PARAGRAPH": "透過 Filo 取得的互動及資訊，一律受使用者在各社群網路的隱私設定規範。",
-                "THIRD_PARAGRAPH": "即使使用者未使用此類服務，此類服務仍可能蒐集安裝該服務之頁面的流量資料。",
-                "FOURTH_PARAGRAPH": "建議登出各相關服務，以確保在 Filo 上處理的資料不會被重新連結至使用者的個人檔案。"
-            },
-            "INFRASTRUCTURE_MONITORING": {
-                "TITLE": "基礎架構監控",
-                "FIRST_PARAGRAPH": "此類服務讓 Filo 能監控其元件的使用情形及行為，以便改善其效能、運作、維護及疑難排解。",
-                "SECOND_PARAGRAPH": "處理哪些個人資料，取決於這些服務的特性及實作方式，其功能為過濾 Filo 的活動。",
-                "SENTRY": {
-                    "TITLE": "Sentry (Functional Software Inc.)",
-                    "FIRST_PARAGRAPH": "Sentry 是由 Functional Software Inc. 提供的監控服務。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：追蹤器及使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                }
-            },
-            "REGISTRATION_AND_AUTHENTICATION": {
-                "TITLE": "註冊與身分驗證",
-                "FIRST_PARAGRAPH": "使用者註冊或進行身分驗證，即允許 Filo 識別其身分，並讓其存取專屬服務。",
-                "SECOND_PARAGRAPH": "依下文所述，第三方可能提供註冊與身分驗證服務。在此情況下，Filo 將能存取由這些第三方服務儲存的某些資料，以供註冊或識別之用。",
-                "DISCORD_AUTH": {
-                    "TITLE": "Discord 身分驗證（Discord Inc.）",
-                    "FIST_PARAGRAPH": "Discord 身分驗證是由 Discord Inc. 提供的註冊與身分驗證服務，並與 Discord 網路連結。",
-                    "FIRST_PARAGRAPH": "Discord 身分驗證是由 Discord Inc. 提供的註冊與身分驗證服務，並與 Discord 網路連結。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                }
-            },
-            "REMARKETING_AND_BEHAVIORAL_TARGETING": {
-                "TITLE": "再行銷與行為定向",
-                "FIRST_PARAGRAPH": "此類服務讓 Filo 及其合作夥伴能根據使用者過去對 Filo 的使用情形，為廣告提供資訊、將廣告最佳化並投放廣告。",
-                "SECOND_PARAGRAPH": "此活動透過追蹤使用資料及使用 Cookie 進行，相關資訊會移轉給管理再行銷與行為定向活動的合作夥伴。",
-                "THIRD_PARAGRAPH": "除下列任何服務所提供的任何選擇退出機制外，使用者亦可造訪 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Network Advertising Initiative 選擇退出頁面</a></strong>，選擇退出第三方服務對 Cookie 的使用。",
-                "GOOGLE_ADS_REMARKETING": {
-                    "TITLE": "Google Ads 再行銷（Google Inc.）",
-                    "FIRST_PARAGRAPH": "Google Ads 再行銷是由 Google Inc. 提供的再行銷與行為定向服務，可將 Filo 的活動與 Google Ads 廣告聯播網及 DoubleClick Cookie 連結。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
-                },
-                "GOOGLE_ANALYTICS_REMARKETING": {
-                    "TITLE": "Google Analytics 再行銷（Google Inc.）",
-                    "FIRST_PARAGRAPH": "Google Analytics 再行銷是由 Google Inc. 提供的再行銷與行為定向服務，可將 Google Analytics 及其 Cookie 所執行的追蹤活動與 Google Ads 廣告聯播網及 Doubleclick Cookie 連結。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
-                }
-            },
-            "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
-                "FIRST_PARAGRAPH": "此類服務讓 Filo 能使用位於不同國家的伺服器散布其內容，並將其效能最佳化。",
-                "TITLE": "流量最佳化與分配",
-                "SECOND_PARAGRAPH": "處理哪些個人資料，取決於這些服務的特性及實作方式。其功能為過濾 Filo 與使用者瀏覽器之間的通訊。",
-                "THIRD_PARAGRAPH": "鑑於此系統分布廣泛，難以確定可能包含使用者個人資訊的內容會被移轉至哪些地點。",
-                "CLOUDFLARE": {
-                    "TITLE": "Cloudflare (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Cloudflare 是由 Cloudflare Inc. 提供的流量最佳化與分配服務。",
-                    "SECOND_PARAGRAPH": "Cloudflare 的整合方式意味著其會過濾經由 Filo 的所有流量，亦即 Filo 與使用者瀏覽器之間的通訊，同時也允許蒐集來自 Filo 的分析資料。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及該服務的隱私權政策中所載明的各類資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                }
-            },
-            "SPAM_PROTECTION": {
-                "TITLE": "垃圾訊息防護",
-                "FIRST_PARAGRAPH": "此類服務會分析可能包含使用者個人資料的 Filo 流量，目的是過濾其中被辨識為垃圾訊息的部分流量、訊息及內容。",
-                "TURNSTILE": {
-                    "TITLE": "Turnstile (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Turnstile 是由 Cloudflare Inc. 提供的垃圾訊息防護服務。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及該服務的隱私權政策中所載明的各類資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                }
-            },
-            "TAG_MANAGEMENT": {
-                "TITLE": "標籤管理",
-                "FIRST_PARAGRAPH": "此類服務協助所有者以集中方式管理 Filo 所需的標籤或指令碼。",
-                "SECOND_PARAGRAPH": "這會使使用者的資料流經這些服務，並可能導致這些資料被保存。",
-                "GOOGLE_TAG_MANAGER": {
-                    "TITLE": "Google Tag Manager (Google LLC)",
-                    "FIRST_PARAGRAPH": "Google Tag Manager 是由 Google LLC 提供的標籤管理服務。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
-                }
-            }
-        },
-        "ADDITIONAL_INFORMATION_ABOUT_DATA_COLLECTION_AND_PROCESSING": {
-            "LEGAL_ACTION": {
-                "TITLE": "法律行動",
-                "FIRST_PARAGRAPH": "使用者的個人資料可能由所有者為法律目的，在法院，或在因不當使用 Filo 或相關服務而可能引發之法律行動的前期階段中使用。",
-                "SECOND_PARAGRAPH": "使用者聲明其知悉，所有者可能須應公務機關的要求揭露個人資料。"
-            },
-            "TITLE": "關於資料蒐集與處理的其他資訊",
-            "ADDITIONAL_INFORMATION_ABOUT_USER_PERSONAL_DATA": {
-                "TITLE": "關於使用者個人資料的其他資訊",
-                "FIRST_PARAGRAPH": "除本隱私權政策所含的資訊外，Filo 亦可應要求向使用者提供有關特定服務或個人資料蒐集與處理的其他資訊及情境資訊。"
-            },
-            "SYSTEM_LOGS_AND_MAINTENANCE": {
-                "TITLE": "系統日誌與維護",
-                "FIRST_PARAGRAPH": "為營運及維護目的，Filo 及任何第三方服務可能蒐集記錄與 Filo 互動情形的檔案（系統日誌），並為此目的使用其他個人資料（例如 IP 位址）。"
-            },
-            "INFORMATION_NOT_CONTAINED_IN_THIS_POLICY": {
-                "TITLE": "本政策未包含的資訊",
-                "FIRST_PARAGRAPH": "可隨時向所有者索取有關個人資料蒐集或處理的更多詳細資訊。請參閱本文件開頭的聯絡資訊。"
-            },
-            "HOW_DO_NOT_TRACK_REQUESTS_ARE_HANDLED": {
-                "TITLE": "「請勿追蹤」請求的處理方式",
-                "FIRST_PARAGRAPH": "Filo 不支援「請勿追蹤」請求。若要確定其所使用的任何第三方服務是否遵循「請勿追蹤」請求，請閱讀這些服務的隱私權政策。"
-            },
-            "CHANGES_TO_THIS_PRIVACY_POLICY": {
-                "TITLE": "本隱私權政策的變更",
-                "FIRST_PARAGRAPH": "所有者保留隨時變更本隱私權政策的權利，並會在本頁面上且可能在 Filo 內通知其使用者，及／或在技術及法律可行的範圍內，透過所有者可取得的任何聯絡資訊向使用者發送通知。強烈建議經常查看本頁面，並參照列於底部的最後修改日期。",
-                "SECOND_PARAGRAPH": "若變更影響基於使用者的同意而進行的處理活動，所有者應在有此要求的情況下，向使用者取得新的同意。"
-            }
-        },
-        "DEFINITIONS_AND_LEGAL_REFERENCES": {
-            "USAGE_DATA": {
-                "TITLE": "使用資料",
-                "FIRST_PARAGRAPH": "透過 Filo（或 Filo 所採用的第三方服務）自動蒐集的資訊，可能包括：使用 Filo 的使用者所用電腦的 IP 位址或網域名稱、URI 位址（統一資源識別碼）、請求的時間、向伺服器提交請求所用的方法、所收到之回應檔案的大小、表示伺服器回應狀態的數字代碼（成功、錯誤等）、來源國家、使用者所用瀏覽器及作業系統的特徵、每次造訪的各種時間詳細資訊（例如在本應用程式內每個頁面停留的時間）、在本應用程式內所循路徑的詳細資訊（特別是所造訪頁面的順序），以及有關裝置作業系統及／或使用者 IT 環境的其他參數。"
-            },
-            "SERVICE": {
-                "TITLE": "本服務",
-                "FIRST_PARAGRAPH": "由 Filo 提供的服務，如相關條款（如有）及本網站／應用程式中所述。"
-            },
-            "TITLE": "定義與法律參考",
-            "PERSONAL_DATA": {
-                "TITLE": "個人資料（或資料）",
-                "FIRST_PARAGRAPH": "任何可直接、間接或與其他資訊（包括個人識別號碼）結合而識別或得以識別自然人的資訊。"
-            },
-            "USER": {
-                "TITLE": "使用者",
-                "FIRST_PARAGRAPH": "使用 Filo 的個人；除非另有說明，其與資料當事人為同一人。"
-            },
-            "DATA_SUBJECT": {
-                "TITLE": "資料當事人",
-                "FIRST_PARAGRAPH": "個人資料所指涉的自然人。"
-            },
-            "DATA_PROCESSOR": {
-                "TITLE": "資料處理者（或資料監督者）",
-                "FIRST_PARAGRAPH": "如本隱私權政策所述，代表控管者處理個人資料的自然人或法人、公務機關、機構或其他組織。"
-            },
-            "DATA_CONTROLLER": {
-                "TITLE": "資料控管者（或所有者）",
-                "FIRST_PARAGRAPH": "單獨或與他人共同決定個人資料處理的目的及方法（包括有關 Filo 運作及使用的安全措施）的自然人或法人、公務機關、機構或其他組織。除非另有說明，資料控管者為 Filo 的所有者。"
-            },
-            "FILO": {
-                "TITLE": "Filo（或本應用程式）",
-                "FIRST_PARAGRAPH": "用以蒐集及處理使用者個人資料的工具。"
-            },
-            "EUROPEAN_UNION": {
-                "TITLE": "歐洲聯盟（或歐盟）",
-                "FIRST_PARAGRAPH": "除非另有說明，本文件中所有提及歐洲聯盟之處，均包括歐洲聯盟及歐洲經濟區的所有現任成員國。"
-            },
-            "COOKIES": {
-                "TITLE": "Cookie",
-                "FIRST_PARAGRAPH": "儲存於使用者裝置中的小型資料集。"
-            },
-            "LEGAL_INFORMATION": {
-                "TITLE": "法律資訊",
-                "FIRST_PARAGRAPH": "本隱私權聲明係依據多項法令的規定編製，包括歐盟第 2016/679 號規則（一般資料保護規則）第 13/14 條。",
-                "SECOND_PARAGRAPH": "除非本文件另有說明，本隱私權政策僅與 Filo 有關。"
-            }
-        },
-        "LEGAL_BASIS_FOR_PROCESSING": {
-            "LIST": {
-                "SECOND_ELEMENT": "提供資料為履行與使用者之間的協議及／或其任何先契約義務所必要。",
-                "FIRST_ELEMENT": "使用者已就一個或多個特定目的給予同意。",
-                "THIRD_ELEMENT": "處理為遵守所有者所負的法律義務所必要。",
-                "FOURTH_ELEMENT": "處理涉及為公共利益而執行的任務，或涉及行使賦予所有者的公權力。",
-                "FIFTH_ELEMENT": "處理為所有者或第三方所追求的正當利益之目的所必要。"
-            },
-            "TITLE": "處理的法律依據",
-            "FIRST_PARAGRAPH": "若符合下列任一情形，所有者可處理與使用者有關的個人資料：",
-            "SECOND_PARAGRAPH": "無論如何，所有者均樂意協助釐清適用於處理的具體法律依據，特別是提供個人資料是否為法定或契約要求，或為締結契約所必要的要求。",
-            "FURTHER_INFORMATION_ABOUT_RETENTION_TIME": {
-                "TITLE": "關於保存期間的進一步資訊",
-                "FIRST_PARAGRAPH": "個人資料應於其蒐集目的所需的期間內予以處理及儲存。",
-                "SECOND_PARAGRAPH": "因此：",
-                "LIST": {
-                    "FIRST_ELEMENT": "基於與履行所有者和使用者之間的契約有關的目的而蒐集的個人資料，應保存至該契約完全履行為止。",
-                    "SECOND_ELEMENT": "基於所有者正當利益之目的而蒐集的個人資料，應於達成該等目的所需的期間內予以保存。使用者可在本文件的相關章節中，或透過聯絡所有者，取得有關所有者所追求之正當利益的具體資訊。"
-                },
-                "THIRD_PARAGRAPH": "凡使用者已對該等處理給予同意，只要該同意未被撤回，所有者即可能獲准在更長的期間內保存個人資料。此外，凡為履行法律義務或依機關命令而須如此時，所有者可能有義務在更長的期間內保存個人資料。",
-                "FOURTH_PARAGRAPH": "保存期間一旦屆滿，個人資料應予刪除。因此，存取權、刪除權、更正權及資料可攜權於保存期間屆滿後即無法主張。"
-            },
-            "THE_RIGHTS_OF_USERS_BASED_ON_THE_GENERAL_DATA_PROTECTION_REGULATION": {
-                "TITLE": "使用者依據一般資料保護規則（GDPR）享有的權利",
-                "FIRST_PARAGRAPH": "使用者可就其由所有者處理的資料行使某些權利。",
-                "SECOND_PARAGRAPH": "特別是，使用者有權進行下列事項：",
-                "LIST": {
-                    "FIRST_ELEMENT": "隨時撤回其同意。使用者先前已對其個人資料的處理給予同意者，有權撤回同意。",
-                    "SECOND_ELEMENT": "反對處理其資料。若處理係基於同意以外的法律依據進行，使用者有權反對處理其資料。",
-                    "THIRD_ELEMENT": "存取其資料。使用者有權得知所有者是否正在處理資料、就處理的某些方面取得揭露，並取得正在處理之資料的副本。",
-                    "FOURTH_ELEMENT": "查核並請求更正。使用者有權查核其資料的正確性，並要求更新或更正資料。",
-                    "FIFTH_ELEMENT": "限制對其資料的處理。使用者有權限制對其資料的處理。在此情況下，除儲存資料外，所有者不會為任何其他目的處理其資料。",
-                    "SIXTH_ELEMENT": "要求刪除或以其他方式移除其個人資料。使用者有權要求所有者刪除其資料。",
-                    "SEVENTH_ELEMENT": "接收其資料並使資料移轉給另一控管者。使用者有權以結構化、常用且機器可讀的格式接收其資料，並在技術可行的情況下，使資料不受任何阻礙地傳輸給另一控管者。",
-                    "EIGHTH_ELEMENT": "提出申訴。使用者有權向其資料保護主管機關提出請求。"
-                },
-                "THIRD_PARAGRAPH": "使用者亦有權瞭解將資料移轉至境外（包括移轉至任何受國際公法規範或由兩個或兩個以上國家設立的國際組織，例如聯合國）的法律依據，以及所有者為保護其資料所採取的安全措施。"
-            },
-            "DETAILS_ABOUT_THE_RIGHT_TO_OBJECT_TO_PROCESSING": {
-                "TITLE": "關於反對處理之權利的詳細資訊",
-                "FIRST_PARAGRAPH": "若個人資料係為公共利益、為行使賦予所有者的公權力，或為所有者所追求的正當利益之目的而處理，使用者可提出與其特定情況有關的理由作為反對的正當依據，以反對該等處理。",
-                "SECOND_PARAGRAPH": "然而，使用者必須知悉，若其個人資料係為直接行銷目的而處理，使用者可隨時反對該處理，而無須提出任何理由。若要瞭解所有者是否為直接行銷目的而處理個人資料，使用者可參閱本文件的相關章節。"
-            },
-            "HOW_TO_EXERCISE_THESE_RIGHTS": {
-                "TITLE": "如何行使這些權利",
-                "FIRST_PARAGRAPH": "任何行使使用者權利的請求，均可透過本文件中提供的聯絡資訊向所有者提出。這些請求可免費行使，所有者將儘早處理，且一律於一個月內處理。"
-            }
-        },
-        "INFORMATION_ON_OPTING_OUT_OF_INTEREST_BASED_ADVERTISING": {
-            "TITLE": "關於選擇退出興趣導向廣告的資訊",
-            "FIRST_PARAGRAPH": "除本文件所列任何服務所提供的任何選擇退出功能外，使用者亦可在 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookie 政策</a></strong>的專門章節中，進一步瞭解一般如何選擇退出興趣導向廣告。"
-        },
-        "COOKIES_POLICY": {
-            "TITLE": "Cookie 政策",
-            "FIRST_PARAGRAPH": "Filo 使用 Cookie。若要進一步瞭解並查看詳細的 Cookie 通知，使用者可參閱 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookie 政策</a></strong>。"
-        },
-        "FURTHER_INFORMATION_FOR_USERS_IN_THE_EU": {
-            "TITLE": "適用於歐洲聯盟境內使用者的進一步資訊",
-            "FIRST_PARAGRAPH": "依據一般資料保護規則（「GDPR」），本節適用於歐洲聯盟境內的所有使用者，且就該等使用者而言，本節取代隱私權政策中任何其他可能有出入或相牴觸的資訊。有關所處理資料的類別、處理目的、個人資料接收者的類別（如有）的進一步詳細資訊，以及有關個人資料的進一步資訊，請參閱本文件中標題為「<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">關於個人資料處理的詳細資訊</a></strong>」的章節。"
+        "REFUND": {
+          "QUESTION": "我可以申請退款嗎？",
+          "ANSWER": "訂閱可於購買日起 5 天內退款。我們不保證一定退款，是否退款由 Filo 全權決定。"
         }
+      },
+      "TERMS_NOTE": "所有捐款均受<strong><a href=\"/terms-of-sales\">銷售條款</a></strong>規範。"
+    },
+    "CLOSING": {
+      "TITLE": "還有其他問題嗎？",
+      "DESCRIPTION": "歡迎寫信給我們，或到我們的 Discord 伺服器走一趟，我們會協助您選擇"
+    }
+  },
+  "CALCULATOR": {
+    "TITLE": "Filo's 權限計算機",
+    "VIEW_CASES": "查看",
+    "EDIT_CASES": "編輯",
+    "MANAGE_CASES": "管理",
+    "ADMINISTRATOR": "管理員",
+    "BAN_MEMBERS": "Ban成員",
+    "TEMPBAN_MEMBERS": "暫時Ban成員",
+    "SOFTBAN_MEMBERS": "Softban成員",
+    "UNBAN_MEMBERS": "解除成員Ban",
+    "KICK_MEMBERS": "提出成員",
+    "MUTE_MEMBERS": "靜音成員",
+    "TEMPMUTE_MEMBERS": "暫時靜音成員",
+    "UNMUTE_MEMBERS": "解除成員靜音",
+    "WARN_MEMBERS": "警告成員",
+    "UNWARN_MEMBERS": "解除成員警告",
+    "PURGE_WARNS": "清除警告",
+    "ADD_ROLES": "新增身分組",
+    "REMOVE_ROLES": "移增身分組",
+    "PURGE_MESSAGES": "清除訊息",
+    "MANAGE_NICKNAMES": "管理暱稱",
+    "MANAGE_CHANNELS": "管理頻道",
+    "PIN_MESSAGES": "釘選頻道",
+    "UNPIN_MESSAGES": "取消釘選頻道",
+    "VIEW_HISTORY": "查看歷史",
+    "EVADE_SANCTIONS": "Evade sanctions",
+    "REPORT_MEMBERS": "Report members",
+    "REPORT_MESSAGES": "Report messages",
+    "BYPASS_REPORTS_COOLDOWN": "Bypass reports cooldown",
+    "APPROVE_REPORTS": "Approve reports",
+    "DENY_REPORTS": "Deny reports",
+    "MANAGE_REPORTS": "Manage reports",
+    "TIMEOUT_MEMBERS": "Timeout members",
+    "UNTIMEOUT_MEMBERS": "Untimeout members"
+  },
+  "THANKS": {
+    "TITLE": "感謝您邀請 Filo！",
+    "SUBTITLE": "我們很高興你相信 Filo。",
+    "DISCORD_REDIRECT_INFO": "您將被重新導向到邀請頁面.",
+    "DESCRIPTION": "很高興您將 Filo 加入您的社群。準備好體驗 Filo 的強大吧"
+  },
+  "FOOTER": {
+    "HELPFUL_LINKS": "實用連結",
+    "IMPORTANT_LINKS": "公司",
+    "ABOUT_FILO": "關於 Filo",
+    "ABOUT_FILO_DESCRIPTION": "Filo 是一款強大的多功能 Discord 機器人，自 2019 年起為 Discord 伺服器服務。提供豐富的行政與管理模組，讓您更輕鬆",
+    "COPYRIGHT": "Filobot © {{year}}。保留所有權利",
+    "FILO": "Filo"
+  },
+  "PREFERENCES": {
+    "TITLE": "偏好設定",
+    "ANIMATIONS": "動畫",
+    "ANIMATIONS_HINT": "網站的動態與特效"
+  },
+  "GENERAL": {
+    "BLOG": "部落格",
+    "DISCORD_SERVER": "Discord伺服器",
+    "DONATE": "捐款",
+    "FEATURES": "功能",
+    "HOME": "主頁",
+    "INVITE": "邀請",
+    "MORE_INFO": "更多敘述",
+    "PRIVACY_POLICY": "隱私權政策",
+    "STATUS": "狀態",
+    "TERMS": "條款",
+    "TERMS_AND_CONDITIONS": "條款及細則",
+    "VOTE": "投票",
+    "WIKI": "指南"
+  },
+  "PAGE_TITLES": {
+    "A_DISCORD_BOT": "Discord 機器人",
+    "CALCULATOR": "Calculator",
+    "STATISTICS": "統計資料",
+    "THANKS": "Thanks",
+    "LINK_SHORTENER": "Link Shortener"
+  },
+  "LINK_SHORTENER": {
+    "TITLE": "正在重新導向",
+    "SUBTITLE": "You'll be redirected to the original link in a few seconds",
+    "DESCRIPTION": "我們正在準備星星，引領您踏上通往最終目的地的旅程！"
+  },
+  "TITLE": {
+    "GITHUB": "GitHub",
+    "TRANSLATE": "翻譯",
+    "TWITTER": "Twitter",
+    "TWITCH": "Twitch",
+    "YOUTUBE": "YouTube",
+    "CONTACT_US": "聯絡我們",
+    "REVIEW": "評論",
+    "APP_DIRECTORY": "應用程式目錄",
+    "PLANS": "方案",
+    "ABOUT": "關於我們",
+    "BRAND": "品牌",
+    "SUPPORT": "支援",
+    "FEATURES": "功能",
+    "APPEAL": "申訴",
+    "CONGESTED_QUEUE": "佇列壅塞",
+    "DONATE": "贊助",
+    "SYNC_ACCOUNT": "同步帳號",
+    "GENERIC": "{{title}} | Filo — Discord 機器人",
+    "GENERIC_ALT": "Filo — Discord 機器人",
+    "SERVICE_STATUS": "服務狀態",
+    "VOTE": "投票",
+    "BLOG": "部落格",
+    "TERMS_OF_SERVICE": "服務條款",
+    "PRIVACY_POLICY": "隱私權政策",
+    "COOKIES_POLICY": "Cookie 政策",
+    "TERMS_OF_SALES": "銷售條款",
+    "HOME": "首頁",
+    "INVITE": "邀請",
+    "DOCUMENTATION": "文件",
+    "DOCS": "文件",
+    "CONTACT": "聯絡",
+    "DISCORD_SERVER": "Discord 伺服器",
+    "THANKS": "感謝",
+    "ERROR": "錯誤",
+    "LINK_SHORTENER": "短網址"
+  },
+  "BUTTON_LABELS": {
+    "VIEW_MORE": "查看更多",
+    "GETTING_STARTED": "開始使用",
+    "DOCUMENTATION": "文件",
+    "DISCORD_SERVER": "Discord 伺服器",
+    "GO_HOME": "返回首頁",
+    "CONTINUE": "繼續",
+    "INVITE": "邀請",
+    "FEATURES": "功能"
+  },
+  "A11Y": {
+    "SKIP_TO_CONTENT": "跳至主要內容",
+    "LANGUAGE": "語言",
+    "MENU": "選單",
+    "CLOSE_MENU": "關閉選單",
+    "MAIN_NAVIGATION": "主要",
+    "HOME_LOGO": "Filo.gg，主頁",
+    "LOADING": "載入中",
+    "SKIP_LOADING": "略過載入動畫",
+    "INCLUDED": "已包含",
+    "NOT_INCLUDED": "未包含",
+    "PREVIOUS": "上一個",
+    "NEXT": "下一個",
+    "PREVIOUS_REVIEW": "上一則評論",
+    "NEXT_REVIEW": "下一則評論",
+    "IMAGES": {
+      "FILO_CLOUD": "在雲朵裡微笑的 Filo",
+      "FILO_HEART": "抱著愛心的 Filo",
+      "PLAY_CLOUD": "帶有播放圖示的雲朵",
+      "LANDSCAPE": "有樹木和湖泊的山",
+      "WIDGET": "{{name}} 小工具"
+    }
+  },
+  "TOPBAR": {
+    "DISCORD_ONLINE": "Discord 線上",
+    "HELP": {
+      "MESSAGE": "使用 Filo 時需要協助嗎？我們隨時為您服務！",
+      "ACTION": "聯絡我們"
+    }
+  },
+  "HERO": {
+    "TITLE": "提升您的 Discord 社群",
+    "DESCRIPTION": "解鎖強大又流暢的管理工具，支援多種語言，並提供適合各種用途的眾多指令"
+  },
+  "META": {
+    "DEFAULT": {
+      "DESCRIPTION": "使用強大又流暢的管理工具提升您的 Discord 社群，並支援多種語言。",
+      "ABSTRACT": "以靈活且支援多語言的管理方案，為您的 Discord 社群注入力量。",
+      "KEYWORDS": "filo 機器人, discord, discord 機器人, discord bot, 管理機器人, 多語言機器人, 動漫機器人, 最佳 discord 管理機器人, 最佳管理用 discord 機器人, 強大的 discord 機器人"
+    },
+    "FEATURES": {
+      "DESCRIPTION": "探索 Filo 豐富的 Discord 機器人功能 - 從進階管理到社群互動工具，充分發揮您社群管理的潛力。",
+      "ABSTRACT": "探索 Filo 提供的所有功能，協助您提升 Discord 社群的經營、管理與互動。",
+      "KEYWORDS": "discord 機器人, 社群管理, 管理工具, 社群互動, 多語言支援, 防洗版, 成員計數, 歡迎訊息, 安全措施, 自訂選項"
     },
     "COOKIES_POLICY": {
-        "ANALYTICS": {
-            "TITLE": "分析",
-            "FIRST_PARAGRAPH": "本節所含的服務讓所有者能監控及分析網路流量，並可用於追蹤使用者行為。",
-            "GOOGLE_ANALYTICS": {
-                "TITLE": "Google Analytics (Google Inc.)",
-                "FIRST_PARAGRAPH": "Google Analytics 是由 Google Inc.（「Google」）提供的網路分析服務。Google 利用所蒐集的資料來追蹤及檢視本網站的使用情形、製作有關其活動的報告，並與其他 Google 服務共用這些報告。",
-                "SECOND_PARAGRAPH": "Google 可能使用所蒐集的資料，將其自有廣告聯播網的廣告情境化及個人化。",
-                "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；使用資料。",
-                "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
-            }
-        },
-        "TITLE": "Cookie 政策",
-        "DESCRIPTION": "本頁面向您說明我們對於從本網站使用者處收到的個人資訊，在蒐集、使用及揭露方面的政策。",
-        "EFFECTIVE": "生效日期",
-        "LAST_UPDATED": "最後更新",
-        "DATE": "{{year}}/{{month}}/{{day}}",
-        "BEFORE": {
-            "FIRST_PARAGRAPH": "本文件向使用者說明協助本網站達成下述目的的技術。當使用者與本網站互動時，該等技術讓所有者能在使用者的裝置上存取及儲存資訊（例如使用 Cookie）或使用資源（例如執行指令碼）。",
-            "SECOND_PARAGRAPH": "為求簡便，除非有理由加以區分，所有該等技術在本文件中均定義為「追蹤器」。",
-            "THIRD_PARAGRAPH": "例如，雖然 Cookie 可用於網頁瀏覽器及行動瀏覽器，但在行動應用程式的情境中談論 Cookie 並不準確，因為 Cookie 是以瀏覽器為基礎的追蹤器。因此，在本文件中，僅在特別意指該特定類型的追蹤器時，才使用 Cookie 一詞。",
-            "FOURTH_PARAGRAPH": "使用追蹤器的某些目的也可能需要使用者的同意。凡已給予同意者，均可依照本文件中提供的說明隨時自由撤回。",
-            "FIFTH_PARAGRAPH": "本網站僅使用可啟用第三方所提供之服務的追蹤器（所謂的「第三方」追蹤器）。除非本文件另有說明，第三方提供者可存取其追蹤器。",
-            "SIXTH_PARAGRAPH": "第三方 Cookie 及其他類似追蹤器的有效期間及到期期間，可能因相關提供者所設定的存續時間而異。",
-            "SEVENTH_PARAGRAPH": "除下列各類別的說明中所載的內容外，使用者亦可在所連結的各第三方提供者的隱私權政策中，或透過聯絡所有者，找到有關存續時間規格的更精確且最新的資訊，以及任何其他相關資訊（例如是否存在其他追蹤器）。"
-        },
-        "SEVENTH_PARAGRAPH": "除下列各類別的說明中所載的內容外，使用者亦可在所連結的各第三方提供者的隱私權政策中，或透過聯絡所有者，找到有關存續時間規格的更精確且最新的資訊，以及任何其他相關資訊（例如是否存在其他追蹤器）。",
-        "ACTIVITIES_STRICTLY_NECESSARY": {
-            "TITLE": "本網站的運作及本服務的提供所絕對必要的活動",
-            "FIRST_PARAGRAPH": "本網站使用所謂的「技術性」Cookie 及其他類似追蹤器，以進行本服務的運作或提供所絕對必要的活動。"
-        },
-        "THIRD_PARTY_TRACKER": {
-            "TITLE": "第三方追蹤器",
-            "FIRST_PARAGRAPH": "本網站使用由所有者直接管理的追蹤器（所謂的「第一方」追蹤器），以及可啟用第三方所提供之服務的追蹤器（所謂的「第三方」追蹤器）。除非本文件另有說明，第三方提供者可存取其追蹤器。",
-            "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
-                "TITLE": "流量最佳化與分配",
-                "FIRST_PARAGRAPH": "此類服務讓本網站能使用位於不同國家的伺服器散布其內容，並將其效能最佳化。",
-                "SECOND_PARAGRAPH": "處理哪些個人資料，取決於這些服務的特性及實作方式。其功能為過濾本網站與使用者瀏覽器之間的通訊。",
-                "THIRD_PARAGRAPH": "鑑於此系統分布廣泛，難以確定可能包含使用者個人資訊的內容會被移轉至哪些地點。",
-                "CLOUDFLARE": {
-                    "TITLE": "Cloudflare (Cloudflare Inc.)",
-                    "FIRST_PARAGRAPH": "Cloudflare 是由 Cloudflare Inc. 提供的流量最佳化與分配服務。<br>Cloudflare 的整合方式意味著其會過濾經由本網站的所有流量，亦即本網站與使用者瀏覽器之間的通訊，同時也允許蒐集來自本網站的分析資料。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；該服務的隱私權政策中所載明的各類資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                }
-            },
-            "CHAT_SUPPORT": {
-                "TITLE": "聊天支援",
-                "FIRST_PARAGRAPH": "此類服務讓使用者能直接從本網站的頁面與第三方即時聊天平台互動，以便聯絡本網站支援服務及接受其聯絡。",
-                "CHATWOOT": {
-                    "TITLE": "Chatwoot (Chatwoot Inc.)",
-                    "FIRST_PARAGRAPH": "Chatwoot 是由 Chatwoot Inc. 提供的聊天支援服務。",
-                    "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；使用服務時所傳達的資料；使用資料。",
-                    "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-                }
-            }
-        },
-        "DEFINITIONS_AND_LEGAL_REFERENCES": {
-            "DATA_SUBJECT": {
-                "TITLE": "資料當事人",
-                "FIRST_PARAGRAPH": "個人資料所指涉的自然人。"
-            },
-            "DATA_PROCESSOR": {
-                "TITLE": "資料處理者（或資料監督者）",
-                "FIRST_PARAGRAPH": "如本 Cookie 政策所述，代表控管者處理個人資料的自然人或法人、公務機關、機構或其他組織。"
-            },
-            "TITLE": "定義與法律參考",
-            "PERSONAL_DATA": {
-                "TITLE": "個人資料（或資料）",
-                "FIRST_PARAGRAPH": "任何可直接、間接或與其他資訊（包括個人識別號碼）結合而識別或得以識別自然人的資訊。"
-            },
-            "USAGE_DATA": {
-                "TITLE": "使用資料",
-                "FIRST_PARAGRAPH": "透過本網站（或本網站所採用的第三方服務）自動蒐集的資訊，可能包括：使用本網站的使用者所用電腦的 IP 位址或網域名稱、URI 位址（統一資源識別碼）、請求的時間、向伺服器提交請求所用的方法、所收到之回應檔案的大小、表示伺服器回應狀態的數字代碼（成功、錯誤等）、來源國家、使用者所用瀏覽器及作業系統的特徵、每次造訪的各種時間詳細資訊（例如在本應用程式內每個頁面停留的時間）、在本應用程式內所循路徑的詳細資訊（特別是所造訪頁面的順序），以及有關裝置作業系統及／或使用者 IT 環境的其他參數。"
-            },
-            "USER": {
-                "TITLE": "使用者",
-                "FIRST_PARAGRAPH": "使用本網站的個人；除非另有說明，其與資料當事人為同一人。"
-            },
-            "DATA_CONTROLLER": {
-                "TITLE": "資料控管者（或所有者）",
-                "FIRST_PARAGRAPH": "單獨或與他人共同決定個人資料處理的目的及方法（包括有關本網站運作及使用的安全措施）的自然人或法人、公務機關、機構或其他組織。除非另有說明，資料控管者為本網站的所有者。"
-            },
-            "THIS_WEBSITE": {
-                "TITLE": "本網站（或本應用程式）",
-                "FIRST_PARAGRAPH": "用以蒐集及處理使用者個人資料的工具。"
-            },
-            "SERVICE": {
-                "TITLE": "本服務",
-                "FIRST_PARAGRAPH": "由本網站提供的服務，如相關條款（如有）及本網站／應用程式中所述。"
-            },
-            "EUROPEAN_UNION": {
-                "TITLE": "歐洲聯盟（或歐盟）",
-                "FIRST_PARAGRAPH": "除非另有說明，本文件中所有提及歐洲聯盟之處，均包括歐洲聯盟及歐洲經濟區的所有現任成員國。"
-            },
-            "COOKIES": {
-                "TITLE": "Cookie",
-                "FIRST_PARAGRAPH": "Cookie 是由儲存於使用者瀏覽器中的小型資料集所構成的追蹤器。"
-            },
-            "TRACKER": {
-                "TITLE": "追蹤器",
-                "FIRST_PARAGRAPH": "追蹤器是指任何能夠追蹤使用者的技術（例如 Cookie、唯一識別碼、網路信標、內嵌指令碼、e-tag 及數位指紋技術），追蹤方式例如存取使用者裝置上的資訊或將資訊儲存於使用者裝置。"
-            },
-            "LEGAL_INFORMATION": {
-                "TITLE": "法律資訊",
-                "FIRST_PARAGRAPH": "除非本文件另有說明，本 Cookie 政策僅與本網站有關。"
-            }
-        },
-        "OTHER_ACTIVITIES_INVOLVING_THE_USE_OF_TRACKERS": {
-            "TITLE": "其他涉及使用追蹤器的活動",
-            "FIRST_PARAGRAPH": "本網站使用追蹤器，透過提升偏好設定管理選項的品質，並啟用與外部網路及平台的互動，以提供個人化的使用者體驗。",
-            "MEASUREMENT": {
-                "TITLE": "測量",
-                "FIRST_PARAGRAPH": "本網站使用追蹤器測量流量並分析使用者行為，目標為改善本服務。"
-            }
-        },
-        "HOW_TO_MANAGE_PREFENCES_AND_PROVIDE_OR_WITHDRAW_CONSENT": {
-            "TITLE": "如何管理偏好設定以及給予或撤回同意",
-            "FIRST_PARAGRAPH": "管理與追蹤器相關的偏好設定，以及在相關情況下給予及撤回同意，有多種方式：",
-            "SECOND_PARAGRAPH": "使用者可直接在自己的裝置設定中管理與追蹤器相關的偏好設定，例如阻止使用或儲存追蹤器。",
-            "THIRD_PARAGRAPH": "此外，凡追蹤器的使用係以同意為基礎者，使用者可在 Cookie 通知中設定其偏好，或透過相關的同意偏好設定隱私小工具（如有）相應更新該等偏好設定，以給予或撤回該同意。",
-            "FOURTH_PARAGRAPH": "亦可透過相關的瀏覽器或裝置功能，刪除先前儲存的追蹤器，包括用於記住使用者最初同意偏好設定的追蹤器。",
-            "FIFTH_PARAGRAPH": "瀏覽器本機記憶體中的其他追蹤器，可藉由刪除瀏覽紀錄予以清除。",
-            "SIXTH_PARAGRAPH": "對於任何第三方追蹤器，使用者可透過相關的選擇退出連結（如有提供）、使用該第三方的隱私權政策中指明的方式，或聯絡該第三方，以管理其偏好設定。",
-            "LOCATING_TRACKER_SETTINGS": {
-                "TITLE": "尋找追蹤器設定",
-                "FIRST_PARAGRAPH": "例如，使用者可在下列網址找到有關如何在最常用的瀏覽器中管理 Cookie 的資訊：",
-                "SECOND_PARAGRAPH": "使用者亦可透過相關的裝置設定選擇退出，以管理行動應用程式上使用的某些類別的追蹤器，例如行動裝置的裝置廣告設定，或一般的追蹤設定（使用者可開啟裝置設定並尋找相關設定）。"
-            },
-            "CONSEQUENCES_OF_DENYING_THE_USE_OF_TRACKERS": {
-                "TITLE": "拒絕使用追蹤器的後果",
-                "FIRST_PARAGRAPH": "使用者可自由決定是否允許使用追蹤器。然而，請注意，追蹤器有助於本網站為使用者提供更佳的體驗及進階功能（符合本文件所述的目的）。因此，若使用者選擇封鎖追蹤器的使用，所有者可能無法提供相關功能。"
-            }
-        },
-        "OWNER_AND_DATA_CONTROLLER": {
-            "TITLE": "所有者與資料控管者",
-            "FIRST_PARAGRAPH": "資料保護相關聯絡事宜的電子郵件：<strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>",
-            "SECOND_PARAGRAPH": "由於所有者無法完全控制透過本網站使用的第三方追蹤器，任何對第三方追蹤器的具體提及均應視為參考性質。為取得完整資訊，敬請使用者參閱本文件所列各第三方服務的隱私權政策。",
-            "THIRD_PARAGRAPH": "鑑於追蹤技術在客觀上的複雜性，若使用者希望獲得有關本網站使用該等技術的任何進一步資訊，鼓勵其與所有者聯絡。"
-        }
-    },
-    "TERMS_OF_SALES": {
-        "DATE": "{{year}}/{{month}}/{{day}}",
-        "DESCRIPTION": "我們的承諾是在您與 Filo 同行的整個旅程中，確保清楚與公平。",
-        "EFFECTIVE": "生效日期",
-        "TITLE": "銷售條款",
-        "LAST_UPDATED": "最後更新",
-        "INTRODUCTION": {
-            "TITLE": "簡介",
-            "FIRST_PARAGRAPH": "本銷售條款（「本條款」）規範您對 Filo 的存取與使用，包括在 Filo 上或透過 Filo 提供的任何內容、功能及服務（「本服務」）。",
-            "SECOND_PARAGRAPH": "請記住，Filo 可免費使用，但我們也提供進階訂閱方案，可解鎖更多功能。使用 Filo，即表示您接受並同意遵守本條款及我們的<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>（以引用方式併入本文），並受其拘束。"
-        },
-        "PAID_PRODUCTS": {
-            "TITLE": "付費產品",
-            "FIRST_PARAGRAPH": "作為本服務的一部分，在 Filo 上提供的某些產品是以付費方式提供。",
-            "SECOND_PARAGRAPH": "購買訂閱，即表示您同意向 Filo 支付就該服務所示的每月或每年訂閱費用。款項將於您註冊訂閱當日以預付方式收取，並涵蓋所示的每月或每年訂閱期間內對該服務的使用。訂閱費用可以退還，有關退款的更多資訊，請參閱<strong><a href=\"{{url}}\">退款政策</a></strong>一節。",
-            "THIRD_PARAGRAPH": "除非您在適用的訂閱期間結束前通知 Filo 您想要取消訂閱，否則您的訂閱將自動續訂，且您授權我們使用我們留存的您的任何信用卡或其他付款機制，收取該訂閱屆時適用的每年或每月訂閱費用（以及任何稅金）。訂閱可隨時取消，且您可繼續使用服務，直到訂閱期間結束為止。"
-        },
-        "PRODUCT_DESCRIPTIONS": {
-            "TITLE": "產品說明",
-            "FIRST_PARAGRAPH": "Filo 力求盡可能準確。然而，Filo 不擔保任何 Filo 服務的產品說明或其他內容準確、完整、可靠、最新或沒有錯誤。若 Filo 本身提供的產品與說明不符，您唯一的救濟方式為取消您的訂閱。",
-            "SECOND_PARAGRAPH": "產品說明可能變更，恕不另行通知，並由 Filo 全權決定。",
-            "THIRD_PARAGRAPH": "Filo 保留隨時修改、暫停或停止銷售任何產品的權利，無論是否通知。",
-            "FOURTH_PARAGRAPH": "對於任何產品的任何修改、價格變更、暫停銷售或停止銷售，Filo 對您或任何第三方均不承擔責任。"
-        },
-        "PURCHASE_OF_PRODUCTS": {
-            "TITLE": "產品的購買",
-            "FIRST_PARAGRAPH": "購買產品，即表示您同意向 Filo 支付所示的一次性及／或每月或每年訂閱費用（其他通訊中可能包含額外的付款條款）。訂閱款項將於您註冊升級當日以預付方式收取，並涵蓋所示的每月或每年訂閱期間內對該服務的使用。款項可以退還，有關退款的更多資訊，請參閱<strong><a href=\"{{url}}\">退款政策</a></strong>一節。"
-        },
-        "PURCHASE_PROCESS": {
-            "TITLE": "購買流程",
-            "FIRST_PARAGRAPH": "購買流程如下：",
-            "LIST": {
-                "FIRST_ELEMENT": "使用者選擇想要購買的產品。",
-                "SECOND_ELEMENT": "使用者被重新導向至付款頁面。",
-                "THIRD_ELEMENT": "使用者完成付款流程。",
-                "FOURTH_ELEMENT": "使用者收到產品。"
-            }
-        },
-        "ORDER_SUBMISSION": {
-            "TITLE": "訂單提交",
-            "FIRST_PARAGRAPH": "當您完成購買流程時，您即向 Filo 提出購買該產品的要約。當 Filo 向您發送通知，確認您的訂單已獲接受且產品已交付時，您的要約即獲接受，Filo 與您之間的契約即告成立。",
-            "SECOND_PARAGRAPH": "Filo 保留隨時以任何理由拒絕您所提出的任何購買要約的權利。"
-        },
-        "PRICES": {
-            "TITLE": "價格",
-            "FIRST_PARAGRAPH": "使用者有責任支付與購買產品相關的所有費用及適用稅金。包括但不限於：",
-            "LIST": {
-                "FIRST_ELEMENT": "加值稅（VAT）。",
-                "SECOND_ELEMENT": "運送費用。",
-                "THIRD_ELEMENT": "海關費用。",
-                "FOURTH_ELEMENT": "進口費用。",
-                "FIFTH_ELEMENT": "其他稅金。"
-            }
-        },
-        "PAYMENT_METHODS": {
-            "TITLE": "付款方式",
-            "FIRST_PARAGRAPH": "Filo 接受下列付款方式：",
-            "LIST": {
-                "FIRST_ELEMENT": "信用卡。",
-                "SECOND_ELEMENT": "簽帳金融卡。",
-                "THIRD_ELEMENT": "PayPal。",
-                "FOURTH_ELEMENT": "其他付款方式。"
-            },
-            "SECOND_PARAGRAPH": "您可使用的付款方式可能因您的國家或地區而有所不同。",
-            "THIRD_PARAGRAPH": "提交訂單，即表示您聲明並保證您獲授權使用指定的付款方式，並授權我們或我們的第三方付款處理商，以該付款方式收取您的訂單款項（包括稅金、運送費用、海關費用、進口費用及其他適用費用）。若該付款方式無法驗證、無效或因其他原因不被接受，您的訂單可能會被暫停或取消。",
-            "FOURTH_PARAGRAPH": "您必須解決我們遇到的任何問題，才能繼續進行您的訂單。",
-            "FIFTH_PARAGRAPH": "所有付款均由第三方付款處理商處理。提交訂單，即表示您同意受該第三方付款處理商的服務條款及隱私權政策拘束。"
-        },
-        "RETENTION_OF_PRODUCT_OWNERSHIP": {
-            "TITLE": "產品所有權的保留",
-            "FIRST_PARAGRAPH": "向 Filo 購買的產品，在產品交付給使用者之前，為 Filo 所有。",
-            "SECOND_PARAGRAPH": "產品一旦交付給使用者，使用者即成為該產品的所有權人。"
-        },
-        "RETENTION_OF_USAGE_RIGHTS": {
-            "TITLE": "使用權的保留",
-            "FIRST_PARAGRAPH": "在所有者收到購買總價之前，使用者不會取得使用所購產品的任何權利。"
-        },
-        "DELIVERY": {
-            "TITLE": "交付",
-            "DELIVERY_OF_DIGITAL_PRODUCTS": {
-                "TITLE": "數位產品的交付",
-                "FIRST_PARAGRAPH": "除非另有說明，所有產品均以數位方式交付。數位產品會交付至與您的本服務帳戶相關聯的電子郵件地址。",
-                "SECOND_PARAGRAPH": "數位產品的交付取決於產品的供應情況。Filo 保留隨時變更任何產品的供應情況的權利，恕不另行通知。"
-            },
-            "PERFORMED_SERVICES": {
-                "TITLE": "服務的履行",
-                "FIRST_PARAGRAPH": "除非另有說明，所有服務均以遠端方式履行。服務於使用者與 Filo 約定的時間及日期履行。"
-            }
-        },
-        "CONTRACT_DURATION": {
-            "TITLE": "契約期間",
-            "SUBSCRIPTIONS": {
-                "TITLE": "訂閱",
-                "FIRST_PARAGRAPH": "訂閱在購買時所示的期間內有效。有關訂閱類型及終止的詳細資訊如下。"
-            },
-            "ONE_TIME_PURCHASES": {
-                "TITLE": "一次性購買",
-                "FIRST_PARAGRAPH": "一次性購買在購買時所示的期間內有效。有關訂閱類型及終止的詳細資訊如下。"
-            },
-            "AUTOMATIC_RENEWAL": {
-                "TITLE": "自動續訂",
-                "FIRST_PARAGRAPH": "訂閱會自動續訂，續訂期間與原訂閱期間相同。續訂價格將與前一期間的價格相同，除非 Filo 在訂閱期間結束前至少 30 天通知您。續訂價格將自動以您在 Filo 留存的付款方式收取。"
-            },
-            "TERMINATION": {
-                "TITLE": "終止",
-                "FIRST_PARAGRAPH": "訂閱可隨時終止，且您可繼續使用服務，直到訂閱期間結束為止。"
-            }
-        },
-        "REFUND_POLICY": {
-            "TITLE": "退款政策",
-            "FIRST_PARAGRAPH": "訂閱可於購買日起 5 天內退款。請注意，我們不保證一定退款，是否退款由 Filo 全權決定。",
-            "SECOND_PARAGRAPH": "若我們發現退款申請具詐欺性質，或發現使用者濫用退款政策，Filo 保留拒絕退款申請的權利。",
-            "THIRD_PARAGRAPH": "退款是僅限一次的優惠。若您就某項訂閱申請退款，您將無法再次就同一訂閱申請退款。"
-        }
-    },
-    "ABOUT": {
-        "DESCRIPTION": "自 {{year}} 年起服務 Discord 社群",
-        "MODULES": "可自訂、多語言、檢舉、日誌、歡迎與道別訊息、成員計數器、防邀請連結、自動審核與防規避處分。",
-        "FIGURES": {
-            "TITLE": "從數字看 Filo",
-            "SINCE": "始於"
-        },
-        "TEAM": {
-            "TITLE": "團隊",
-            "DESCRIPTION": "打造 Filo 的幕後推手",
-            "OTHERS": "團隊其他成員",
-            "VIEW_PROFILE": "查看個人檔案",
-            "SINCE": "{{year}} 年加入團隊",
-            "ROLES": {
-                "PENDING": "[職位]"
-            },
-            "BIOS": {
-                "PENDING": "[簡短介紹：是誰、在 Filo 做什麼、喜歡什麼。]"
-            }
-        },
-        "CLOSING": {
-            "TITLE": "想了解更多嗎？",
-            "DESCRIPTION": "歡迎寫信給我們：我們很喜歡和使用 Filo 的社群聊聊"
-        }
-    },
-    "FEATURE_DETAIL": {
-        "BREADCRUMB": "麵包屑導覽",
-        "HOW_IT_WORKS": "運作方式",
-        "PLAY_VIDEO": "播放影片",
-        "MORE_FEATURES": "更多功能",
-        "RELATED": {
-            "TITLE": "相關防護功能",
-            "LABEL": "相關功能",
-            "DESCRIPTION": "與這項功能一起保護您社群的其他 Filo 功能",
-            "COMMUNITY_TITLE": "很適合搭配",
-            "COMMUNITY_DESCRIPTION": "協助您經營社群的其他 Filo 功能"
-        },
-        "GALLERY": {
-            "TITLE": "實際畫面一覽",
-            "DESCRIPTION": "設定畫面與 Filo 實際運作的螢幕截圖"
-        },
-        "AUTO_MODERATION": {
-            "HOW_IT_WORKS": "Filo 讓您自訂審核設定，以符合社群的規則與需求。您可以微調過濾器與各項設定，維持安全又友善的環境。",
-            "RELATED_DESCRIPTION": "其他可與自動審核搭配使用的 Filo 功能",
-            "STEPS": {
-                "INVITE": "<strong>邀請 Filo</strong> 加入您的社群，並依照步驟操作。",
-                "FILTERS": "依照您的規則<strong>選擇過濾器</strong>。",
-                "SETTINGS": "社群有所變化時，隨時<strong>調整設定</strong>。"
-            }
-        },
-        "SCENE": {
-            "LABEL": "這項功能在 Discord 上的範例",
-            "EXAMPLE": "範例",
-            "DELETED": "訊息已由 Filo 刪除",
-            "APPROVE": "核准",
-            "DENY": "拒絕",
-            "IGNORE": "忽略",
-            "CASE_ID": "個案 ID",
-            "REASON": "原因",
-            "EVENT": "事件觸發",
-            "AUTHOR": "作者",
-            "CHANNEL": "頻道",
-            "MESSAGE": "訊息",
-            "MEMBER": "成員",
-            "STATUS": "狀態",
-            "SANCTIONS": {
-                "WARN": "<strong>kai</strong> 已在伺服器中被警告。",
-                "MUTE": "<strong>kai</strong> 已在伺服器中被禁言。",
-                "BAN": "<strong>kai</strong> 已被伺服器暫時停權。"
-            },
-            "KAI_LEFT": "<strong>kai</strong> 離開了伺服器",
-            "LEO_LEFT": "<strong>leo</strong> 離開了伺服器",
-            "NOA_JOINED": "<strong>noa</strong> 加入了伺服器",
-            "CHANNELS": {
-                "GENERAL": "一般",
-                "WELCOME": "歡迎",
-                "LOGS": "記錄",
-                "EVENTS": "活動",
-                "LOUNGE": "交誼廳"
-            }
-        },
-        "OPTIONS": {
-            "TITLE": "依您的社群調整",
-            "DESCRIPTION": "一切都能在 Discord 中用指令變更",
-            "DEFAULT": "預設",
-            "EXCEPTIONS": {
-                "TITLE": "排除的頻道與身分組",
-                "DESCRIPTION": "最多可選擇 <strong>100 個頻道</strong>和 <strong>100 個身分組</strong>，不受這個過濾器檢查。"
-            }
-        },
-        "ACTIONS": {
-            "TITLE": "Filo 會怎麼做",
-            "DESCRIPTION": "選擇如何處理違反規則的人",
-            "CHOICES": {
-                "DELETE": "刪除訊息",
-                "WARN": "警告",
-                "DELETE_WARN": "刪除並警告",
-                "KICK": "踢出",
-                "MUTE": "禁言",
-                "TEMPMUTE": "限時禁言",
-                "SOFTBAN": "軟停權",
-                "TEMPBAN": "限時停權",
-                "BAN": "停權"
-            }
-        },
-        "QUESTIONS": {
-            "EXEMPT": {
-                "QUESTION": "對管理員也有效嗎？",
-                "ANSWER": "不會。Filo 會排除伺服器擁有者、擁有「管理者」或「管理伺服器」權限的成員、身分組與 Filo 同級或更高的成員，以及任何由您授予 Filo 免受處分權限的人"
-            },
-            "EDITED": {
-                "QUESTION": "如果有人事後編輯訊息怎麼辦？",
-                "ANSWER": "Filo 會再檢查一次。編輯過的訊息和新訊息會經過相同的過濾器"
-            },
-            "PERMISSIONS": {
-                "QUESTION": "Filo 需要哪些權限？",
-                "ANSWER": "檢視頻道、傳送訊息、嵌入連結和管理訊息。如果您選擇踢出、禁言或停權，Filo 也需要對應的權限"
-            },
-            "WARNINGS": {
-                "QUESTION": "警告有什麼用途？",
-                "ANSWER": "警告會累積。搭配「自動審核」，當成員達到您設定的警告次數時，Filo 就會給予更重的處分"
-            }
-        },
-        "ANTI_SPAM": {
-            "HOW_IT_WORKS": "當有人一再傳送相同的訊息，或連續傳送大量訊息時，Filo 會察覺並在頻道被洗版之前加以阻止。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-spam enable</code> <strong>啟用</strong>",
-                "LIMIT": "用 <code>/anti-spam duplicates</code> <strong>設定</strong>相同訊息的<strong>上限</strong>",
-                "ACTION": "用 <code>/anti-spam action</code> <strong>選擇 Filo 的處理方式</strong>"
-            },
-            "OPTIONS": {
-                "LIMIT": {
-                    "TITLE": "相同的訊息",
-                    "DESCRIPTION": "Filo 會在 5 秒內出現<strong>第四則相同訊息</strong>時採取行動。您可以設定 2 到 60 之間的任何數字。"
-                },
-                "FLOOD": {
-                    "TITLE": "連續的訊息",
-                    "DESCRIPTION": "即使每則內容都不同，5 秒內出現<strong>五則訊息</strong>時也會採取行動。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "今晚有人要一起玩遊戲嗎？",
-                "BEFORE": "我的個人檔案有免費禮物！！<br>我的個人檔案有免費禮物！！<br>我的個人檔案有免費禮物！！",
-                "LAST": "我的個人檔案有免費禮物！！",
-                "REASON": "您傳送的訊息與先前的訊息非常相似。"
-            }
-        },
-        "ANTI_INVITES": {
-            "HOW_IT_WORKS": "Filo 會找出成員所寫內容中其他伺服器的邀請並加以移除，這樣就沒有人能利用您的社群替自己打廣告。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-invites enable</code> <strong>啟用</strong>",
-                "ACTION": "用 <code>/anti-invites action</code> <strong>選擇 Filo 的處理方式</strong>",
-                "ALLOW": "用 <code>/anti-invites guild</code> <strong>允許友好的伺服器</strong>"
-            },
-            "OPTIONS": {
-                "SERVERS": {
-                    "TITLE": "允許的伺服器",
-                    "DESCRIPTION": "最多可新增 <strong>100 個伺服器</strong>，它們的邀請可以分享。您自己伺服器的邀請一律允許。"
-                },
-                "OFFICIAL": {
-                    "TITLE": "官方伺服器",
-                    "DESCRIPTION": "<strong>預設</strong>允許 Discord 官方伺服器和 Filo 伺服器的邀請。您可以變更。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "你們看到新活動了嗎？",
-                "INVITE": "來我的伺服器吧，這裡更好玩！ <a>discord.gg/example</a>",
-                "REASON": "您傳送的訊息包含伺服器邀請。"
-            },
-            "QUESTIONS": {
-                "LINKS": {
-                    "QUESTION": "可以辨識哪些邀請？",
-                    "ANSWER": "以 discord.gg、discord.com/invite 和 discordapp.com/invite 開頭的邀請"
-                }
-            }
-        },
-        "ANTI_BAD_WORDS": {
-            "HOW_IT_WORKS": "Filo 會將每則訊息與您的字詞清單比對，找到相符的字詞時就採取行動，不必有人逐則閱讀，也能讓對話保持尊重。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-bad-words enable</code> <strong>啟用</strong>",
-                "WORDS": "用 <code>/anti-bad-words word</code> <strong>新增您的字詞</strong>",
-                "ACTION": "用 <code>/anti-bad-words action</code> <strong>選擇 Filo 的處理方式</strong>"
-            },
-            "OPTIONS": {
-                "WORDS": {
-                    "TITLE": "您自己的清單",
-                    "DESCRIPTION": "內建一份<strong>英文字詞</strong>清單供您起步。您可以隨意新增或移除，最多 100 個。"
-                },
-                "AGGRESSIVE": {
-                    "TITLE": "強力過濾器",
-                    "DESCRIPTION": "能找出<strong>藏在其他字詞中</strong>的字詞。可以攔截更多內容，但也比較容易誤判。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "我覺得另一隊打得比較好",
-                "INSULT": "閉嘴，你這個******",
-                "REASON": "您傳送的訊息包含不當字詞。"
-            },
-            "QUESTIONS": {
-                "LANGUAGES": {
-                    "QUESTION": "支援其他語言嗎？",
-                    "ANSWER": "支援。內建的清單是英文，但您可以新增任何語言的字詞"
-                }
-            }
-        },
-        "ANTI_EXTERNAL_LINKS": {
-            "HOW_IT_WORKS": "除了您允許的連結之外，Filo 會移除通往其他網站的連結。成員可以把別人帶到哪裡，由您決定。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-external-links enable</code> <strong>啟用</strong>",
-                "ALLOW": "用 <code>/anti-external-links link</code> <strong>允許您信任的網站</strong>",
-                "ACTION": "用 <code>/anti-external-links action</code> <strong>選擇 Filo 的處理方式</strong>"
-            },
-            "OPTIONS": {
-                "LINKS": {
-                    "TITLE": "允許的連結",
-                    "DESCRIPTION": "最多 <strong>100 個連結</strong>。您可以允許整個網站、網站的一部分或單一頁面。"
-                },
-                "OFFICIAL": {
-                    "TITLE": "Discord 與 Filo 的連結",
-                    "DESCRIPTION": "<strong>預設</strong>允許。您可以變更。"
-                }
-            },
-            "SCENE": {
-                "LINK": "便宜帳號在這裡： <a>https://shop.example</a>",
-                "REASON": "您傳送的訊息包含連結。",
-                "ALLOWED": "我是在 <a>https://docs.filo.gg</a> 找到的"
-            },
-            "QUESTIONS": {
-                "SCAM": {
-                    "QUESTION": "與「防詐騙連結」有什麼不同？",
-                    "ANSWER": "這項功能會移除所有您未允許的連結。「防詐騙連結」只移除已知的詐騙連結，其餘都會放行"
-                }
-            }
-        },
-        "ANTI_SCAM_LINKS": {
-            "HOW_IT_WORKS": "Filo 會將每則訊息中的連結與已知詐騙網站清單比對，在有人上當之前移除危險的連結。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-scam-links enable</code> <strong>啟用</strong>",
-                "ACTION": "用 <code>/anti-scam-links action</code> <strong>選擇 Filo 的處理方式</strong>",
-                "AGGRESSIVE": "<strong>想要更多保護？</strong>啟用 <code>/anti-scam-links aggressive-filter</code>"
-            },
-            "OPTIONS": {
-                "LIST": {
-                    "TITLE": "隨時保持最新",
-                    "DESCRIPTION": "詐騙網站清單<strong>每小時</strong>更新一次，您不必自行維護。"
-                },
-                "AGGRESSIVE": {
-                    "TITLE": "強力過濾器",
-                    "DESCRIPTION": "也會移除<strong>模仿知名名稱</strong>的網址，但比較容易誤判。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "有人試過新的更新了嗎？",
-                "LINK": "人人都有免費 Nitro！ <a>https://free-gift.example</a>",
-                "REASON": "您傳送的訊息包含詐騙連結。"
-            }
-        },
-        "ANTI_MASS_MENTIONS": {
-            "HOW_IT_WORKS": "Filo 會計算一則訊息中提及的成員人數，太多時就採取行動，這樣就沒有人能一次打擾半個伺服器。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-mass-mentions enable</code> <strong>啟用</strong>",
-                "LIMIT": "用 <code>/anti-mass-mentions threshold</code> <strong>設定上限</strong>",
-                "ACTION": "用 <code>/anti-mass-mentions action</code> <strong>選擇 Filo 的處理方式</strong>"
-            },
-            "OPTIONS": {
-                "LIMIT": {
-                    "TITLE": "每則訊息的提及數",
-                    "DESCRIPTION": "一次最多可提及 <strong>3 位成員</strong>。您可以設定 2 到 60 之間的任何數字。"
-                },
-                "COUNT": {
-                    "TITLE": "哪些不列入計算",
-                    "DESCRIPTION": "提及<strong>自己、機器人或 Filo</strong> 不會列入上限。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "<mark>@noa</mark> 你要來嗎？",
-                "MENTIONS": "<mark>@luna</mark> <mark>@noa</mark> <mark>@leo</mark> <mark>@mia</mark> 快看這個！！",
-                "REASON": "您傳送的訊息包含太多提及。"
-            }
-        },
-        "ANTI_REPEATED_TEXT": {
-            "HOW_IT_WORKS": "Filo 能辨識只為了佔版面而不斷重複相同字詞的訊息，並將其從對話中移除。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-repeated-text enable</code> <strong>啟用</strong>",
-                "ACTION": "用 <code>/anti-repeated-text action</code> <strong>選擇 Filo 的處理方式</strong>",
-                "ALLOW": "用 <code>/anti-repeated-text channel</code> <strong>排除</strong>玩笑<strong>頻道</strong>"
-            },
-            "OPTIONS": {
-                "LENGTH": {
-                    "TITLE": "只檢查長訊息",
-                    "DESCRIPTION": "檢查<strong>超過 7 個字詞</strong>且幾乎全部重複的訊息。「哈哈哈」永遠不會有問題。"
-                }
-            },
-            "SCENE": {
-                "HELLO": "哈哈哈，太讚了",
-                "REPEATED": "哈囉 哈囉 哈囉 哈囉 哈囉 哈囉 哈囉 哈囉 哈囉 哈囉",
-                "REASON": "您傳送的訊息包含重複的文字。"
-            },
-            "QUESTIONS": {
-                "SPAM": {
-                    "QUESTION": "與「防洗版」有什麼不同？",
-                    "ANSWER": "「防重複文字」檢查單一訊息的內容，「防洗版」檢查連續的多則訊息"
-                }
-            }
-        },
-        "ANTI_EVASION": {
-            "HOW_IT_WORKS": "有些成員會在禁言期間離開伺服器，再若無其事地回來。Filo 會察覺他們離開並將其停權。",
-            "STEPS": {
-                "ENABLE": "用 <code>/anti-evasion enable</code> <strong>啟用</strong>",
-                "ACTION": "用 <code>/anti-evasion action</code> <strong>選擇停權方式</strong>：限時或永久",
-                "REST": "<strong>就這麼簡單。</strong>每當被禁言的成員離開時，其餘的都交給 Filo"
-            },
-            "OPTIONS": {
-                "LENGTH": {
-                    "TITLE": "停權時長",
-                    "DESCRIPTION": "預設為 <strong>24 小時</strong>。您可以選擇其他時長或設為永久。"
-                },
-                "RECORD": {
-                    "TITLE": "一切都有記錄",
-                    "DESCRIPTION": "與 Filo 的其他處分一樣，停權也有<strong>自己的個案</strong>和原因。"
-                }
-            },
-            "SCENE": {
-                "REASON": "該使用者為了規避生效中的處分而離開了伺服器。"
-            },
-            "QUESTIONS": {
-                "WHO": {
-                    "QUESTION": "會將所有離開的人停權嗎？",
-                    "ANSWER": "不會，只有離開時正被 Filo 禁言的成員。其他人可以自由離開和回來"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些權限？",
-                    "ANSWER": "對成員停權"
-                }
-            },
-            "ACTIONS": {
-                "TITLE": "Filo 會怎麼做",
-                "DESCRIPTION": "選擇如何處理在禁言期間離開的人",
-                "CHOICES": {
-                    "TEMPBAN": "限時停權",
-                    "BAN": "永久停權"
-                }
-            }
-        },
-        "WELCOMES": {
-            "HOW_IT_WORKS": "有人加入時，Filo 會在您選擇的頻道中，用您寫的訊息向對方打招呼。",
-            "STEPS": {
-                "ENABLE": "用 <code>/welcomes enable module:Welcome message</code> <strong>啟用</strong>",
-                "CHANNEL": "用 <code>/welcomes channel</code> <strong>選擇頻道</strong>",
-                "MESSAGE": "用 <code>/welcomes message</code> <strong>撰寫您的訊息</strong>"
-            },
-            "OPTIONS": {
-                "MESSAGE": {
-                    "TITLE": "屬於您自己的訊息",
-                    "DESCRIPTION": "超過 <strong>40 個變數</strong>會自動填入，例如 <code>&#123;&#123;user.tag&#125;&#125;</code> 或 <code>&#123;&#123;server.members&#125;&#125;</code>。"
-                },
-                "TYPE": {
-                    "TITLE": "一般或加上外框",
-                    "DESCRIPTION": "可以當作一般訊息傳送，也可以用您選擇的顏色以<strong>嵌入訊息</strong>傳送。"
-                }
-            },
-            "SCENE": {
-                "MESSAGE": "歡迎 <mark>@noa</mark> 來到 <strong>Stargazers</strong> 伺服器！ 😉<br>有了你，我們現在共有 <strong>1,284</strong> 位成員！ 🎉",
-                "REPLY": "嗨，noa！很高興你來了 👋"
-            },
-            "QUESTIONS": {
-                "DEFAULT": {
-                    "QUESTION": "我必須自己寫訊息嗎？",
-                    "ANSWER": "不必。Filo 內建一則英文訊息，您可以隨時變更"
-                },
-                "ROLE": {
-                    "QUESTION": "也能給予身分組嗎？",
-                    "ANSWER": "可以。使用「歡迎身分組」，Filo 會給每位加入的人一個身分組"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些權限？",
-                    "ANSWER": "在您選擇的頻道中需要檢視頻道和傳送訊息權限；如果是嵌入訊息，還需要嵌入連結權限"
-                }
-            }
-        },
-        "WELCOMES_ROLE": {
-            "HOW_IT_WORKS": "新成員一加入，Filo 就會給予身分組，不必等任何人就能看到自己的頻道。",
-            "STEPS": {
-                "ENABLE": "用 <code>/welcomes enable module:Welcome role</code> <strong>啟用</strong>",
-                "ROLE": "用 <code>/welcomes role</code> <strong>選擇身分組</strong>",
-                "ORDER": "在伺服器設定中<strong>將 Filo 的身分組移到它上方</strong>"
-            },
-            "OPTIONS": {
-                "ROLE": {
-                    "TITLE": "您想要的身分組",
-                    "DESCRIPTION": "任何<strong>低於 Filo</strong> 的身分組都可以，@everyone 和由其他應用程式管理的除外。"
-                },
-                "TOGETHER": {
-                    "TITLE": "有沒有訊息都可以",
-                    "DESCRIPTION": "身分組和歡迎訊息<strong>分開</strong>啟用。可以只用其中一個，也可以兩個都用。"
-                }
-            },
-            "SCENE": {
-                "ROLE": "探險家"
-            },
-            "QUESTIONS": {
-                "FAILS": {
-                    "QUESTION": "為什麼 Filo 沒有給予身分組？",
-                    "ANSWER": "請確認 Filo 擁有「管理身分組」權限，而且它的身分組高於您要給予的身分組"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些權限？",
-                    "ANSWER": "管理身分組"
-                }
-            }
-        },
-        "FAREWELLS": {
-            "HOW_IT_WORKS": "有人離開時，Filo 會在您選擇的頻道中道別，讓社群知道，也不會有人默默離開。",
-            "STEPS": {
-                "ENABLE": "用 <code>/farewells enable</code> <strong>啟用</strong>",
-                "CHANNEL": "用 <code>/farewells channel</code> <strong>選擇頻道</strong>",
-                "MESSAGE": "用 <code>/farewells message</code> <strong>撰寫您的訊息</strong>"
-            },
-            "OPTIONS": {
-                "MESSAGE": {
-                    "TITLE": "屬於您自己的訊息",
-                    "DESCRIPTION": "超過 <strong>40 個變數</strong>會自動填入，例如 <code>&#123;&#123;user.tag&#125;&#125;</code> 或 <code>&#123;&#123;server.members&#125;&#125;</code>。"
-                },
-                "TYPE": {
-                    "TITLE": "一般或加上外框",
-                    "DESCRIPTION": "可以當作一般訊息傳送，也可以用您選擇的顏色以<strong>嵌入訊息</strong>傳送。"
-                }
-            },
-            "SCENE": {
-                "MESSAGE": "再見，<strong>leo</strong>！ 😧<br>我們期待你重返 <strong>Stargazers</strong>。 👋",
-                "REPLY": "我們會想你的，leo！"
-            },
-            "QUESTIONS": {
-                "DEFAULT": {
-                    "QUESTION": "我必須自己寫訊息嗎？",
-                    "ANSWER": "不必。Filo 內建一則英文訊息，您可以隨時變更"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些權限？",
-                    "ANSWER": "在您選擇的頻道中需要檢視頻道和傳送訊息權限；如果是嵌入訊息，還需要嵌入連結權限"
-                }
-            }
-        },
-        "MEMBER_COUNTER": {
-            "HOW_IT_WORKS": "Filo 會把成員人數寫在大家都看得到的語音頻道名稱中，並隨著成員進出而更新。",
-            "STEPS": {
-                "ENABLE": "用 <code>/member-counter enable</code> <strong>啟用</strong>",
-                "CHANNEL": "用 <code>/member-counter channel</code> <strong>選擇語音頻道</strong>",
-                "NAME": "用 <code>/member-counter name</code> <strong>變更文字</strong>"
-            },
-            "OPTIONS": {
-                "NAME": {
-                    "TITLE": "您想要的文字",
-                    "DESCRIPTION": "最多 <strong>100 個字元</strong>。在要顯示數字的位置寫上 <code>&#123;&#123;members&#125;&#125;</code>。"
-                },
-                "NICKNAME": {
-                    "TITLE": "也能放在 Filo 的暱稱",
-                    "DESCRIPTION": "計數器可以顯示在 <strong>Filo 的暱稱</strong>中，並使用自己的文字，最多 32 個字元。"
-                }
-            },
-            "SCENE": {
-                "COUNTER": "👥 成員：1,284"
-            },
-            "QUESTIONS": {
-                "DELAY": {
-                    "QUESTION": "為什麼數字沒有立刻改變？",
-                    "ANSWER": "Filo 最快每 15 分鐘更新一次"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些權限？",
-                    "ANSWER": "檢視頻道、連接和管理頻道；如果使用暱稱，還需要變更暱稱"
-                }
-            }
-        },
-        "LOGGING": {
-            "HOW_IT_WORKS": "Filo 會把您伺服器上發生的事記錄在私人頻道中，讓您的團隊知道什麼時候有了什麼變化。",
-            "STEPS": {
-                "ENABLE": "用 <code>/logging enable</code> <strong>啟用</strong>",
-                "EVENTS": "用 <code>/logging events</code> <strong>選擇要記錄的內容</strong>",
-                "CHANNEL": "用 <code>/logging channel</code> <strong>選擇記錄位置</strong>"
-            },
-            "OPTIONS": {
-                "EVENTS": {
-                    "TITLE": "25 種事件",
-                    "DESCRIPTION": "從編輯訊息到新增身分組，<strong>只啟用您需要的</strong>。"
-                },
-                "CHANNELS": {
-                    "TITLE": "各就各位",
-                    "DESCRIPTION": "可以把所有內容傳送到一個頻道，也可以<strong>讓每種事件都有自己的頻道</strong>。"
-                }
-            },
-            "SCENE": {
-                "MESSAGE_LOG": "訊息記錄",
-                "DELETED": "訊息刪除。",
-                "TEXT": "忘了我剛剛說的吧",
-                "MEMBER_LOG": "成員記錄",
-                "JOINED": "成員加入。"
-            },
-            "QUESTIONS": {
-                "PRIVATE": {
-                    "QUESTION": "誰可以看到記錄？",
-                    "ANSWER": "能看到該頻道的人。我們建議使用只有您的團隊才能開啟的頻道"
-                },
-                "PERMISSIONS": {
-                    "QUESTION": "Filo 需要哪些權限？",
-                    "ANSWER": "管理 Webhook，因為 Filo 就是透過它在頻道中寫入內容"
-                }
-            },
-            "KINDS": {
-                "TITLE": "可以記錄什麼",
-                "DESCRIPTION": "以下任何一項的變更",
-                "CHOICES": {
-                    "MESSAGES": "訊息",
-                    "MEMBERS": "成員",
-                    "CHANNELS": "頻道",
-                    "ROLES": "身分組",
-                    "SANCTIONS": "處分",
-                    "BANS": "停權",
-                    "INVITES": "邀請",
-                    "THREADS": "討論串",
-                    "STAGES": "舞台"
-                }
-            }
-        },
-        "REPORTS": {
-            "HOW_IT_WORKS": "成員可以直接從 Discord 的選單檢舉訊息或其他成員，檢舉會送到私人頻道，由您的團隊審查。",
-            "STEPS": {
-                "ENABLE": "用 <code>/setup</code> <strong>開啟設定</strong>，然後前往 Community modules → Reports",
-                "CHANNEL": "<strong>選擇</strong>接收檢舉的<strong>頻道</strong>",
-                "REVIEW": "用按鈕<strong>逐一審查</strong>：核准、拒絕或忽略"
-            },
-            "OPTIONS": {
-                "SEPARATE": {
-                    "TITLE": "訊息與成員",
-                    "DESCRIPTION": "每種檢舉都有<strong>自己的設定</strong>和自己的頻道。"
-                },
-                "NOTIFY": {
-                    "TITLE": "通知您的團隊",
-                    "DESCRIPTION": "收到檢舉時，最多可提及 <strong>5 個身分組</strong>。"
-                },
-                "DETAIL": {
-                    "TITLE": "更好的檢舉",
-                    "DESCRIPTION": "設定原因需要多長，並<strong>要求</strong>用連結<strong>提供證據</strong>。"
-                }
-            },
-            "SCENE": {
-                "INSULT": "這裡沒有人歡迎你，走開",
-                "REPLY": "回覆",
-                "CHANNEL": "檢舉，您團隊的私人頻道",
-                "TITLE": "檢舉記錄",
-                "PENDING": "待處理。",
-                "REASON": "一直辱罵 noa。"
-            },
-            "QUESTIONS": {
-                "ABUSE": {
-                    "QUESTION": "如果有人送出太多檢舉怎麼辦？",
-                    "ANSWER": "每次檢舉之間需要等待一分鐘，而且「忽略」按鈕會給該成員您所選的身分組，讓對方無法再檢舉"
-                },
-                "ANSWER": {
-                    "QUESTION": "成員會知道處理結果嗎？",
-                    "ANSWER": "如果您願意，在您核准或拒絕檢舉時，Filo 會傳送私人訊息給該成員"
-                }
-            }
-        },
-        "MULTI_LANGUAGE": {
-            "HOW_IT_WORKS": "選擇您伺服器的語言，Filo 就會在撰寫的所有內容中使用該語言：回覆、處分、記錄和檢舉。",
-            "STEPS": {
-                "ENABLE": "用 <code>/setup</code> <strong>開啟設定</strong>",
-                "MENU": "<strong>前往</strong> Community modules → Language",
-                "CHOOSE": "<strong>選擇語言</strong>，Filo 就會開始使用"
-            },
-            "OPTIONS": {
-                "SERVER": {
-                    "TITLE": "整個伺服器共用一種語言",
-                    "DESCRIPTION": "所有人看到的 Filo 都使用<strong>相同的語言</strong>，包括您的記錄和檢舉。"
-                },
-                "BACK": {
-                    "TITLE": "隨時都能變更",
-                    "DESCRIPTION": "您可以隨時切換回預設語言<strong>英文</strong>。"
-                }
-            },
-            "QUESTIONS": {
-                "MISSING": {
-                    "QUESTION": "如果沒有我的語言，或翻譯不完整怎麼辦？",
-                    "ANSWER": "您可以在 filo.gg/translate 協助翻譯 Filo"
-                },
-                "OWN": {
-                    "QUESTION": "會改變我寫的訊息嗎？",
-                    "ANSWER": "不會。您的歡迎和道別訊息會保持原樣"
-                }
-            },
-            "LANGUAGES": {
-                "TITLE": "可用的語言",
-                "DESCRIPTION": "Filo 在 Discord 上會說這些語言"
-            }
-        }
-    },
-    "BRAND": {
-        "TITLE": "品牌",
-        "DESCRIPTION": "介紹 Filo 時需要的一切：標誌、圖形標誌、色彩與字型，全都可以直接使用。",
-        "DOWNLOAD_KIT": "下載素材包",
-        "DOWNLOAD_LOGO": "下載標誌",
-        "ANIMATION": "Filo 圖形標誌逐筆描繪成形的動畫",
-        "VARIANTS": {
-            "SKY_ON_DARK": "深色底淺藍色",
-            "WHITE_ON_SKY": "淺藍底白色",
-            "DARK_ON_WHITE": "白底深藍色",
-            "BLACK_ON_WHITE": "白底黑色",
-            "WHITE_ON_BLACK": "黑底白色"
-        },
-        "LOGO": {
-            "TITLE": "我們的標誌",
-            "DESCRIPTION": "品牌的主要版本。只要空間足夠，請優先使用",
-            "ALT": "Filo 標誌",
-            "DOWNLOAD": "下載 PNG 格式的標誌（{{variant}}）"
-        },
-        "MARK": {
-            "TITLE": "我們的圖形標誌",
-            "DESCRIPTION": "精簡版本，適用於頭像、應用程式圖示與狹小空間",
-            "ALT": "Filo 圖形標誌",
-            "DOWNLOAD": "下載 PNG 格式的圖形標誌（{{variant}}）"
-        },
-        "SPACING": {
-            "TITLE": "安全空間",
-            "DESCRIPTION": "請務必讓標誌周圍標示的區域保持淨空，任何文字、圖片或邊框都不應進入這個範圍",
-            "LOGO_ALT": "Filo 標誌及其安全空間",
-            "MARK_ALT": "Filo 圖形標誌及其安全空間",
-            "MEASURE": "<strong>x</strong> = {{measure}}"
-        },
-        "COLORS": {
-            "TITLE": "色彩",
-            "DESCRIPTION": "點一下顏色即可複製色碼",
-            "DESCRIPTION_STATIC": "品牌色彩及其色碼",
-            "COPIED": "已複製{{name}} {{hex}}",
-            "COPY_FAILED": "無法複製{{name}}，其色碼為 {{hex}}",
-            "NAMES": {
-                "LIGHT_BLUE": "淺藍色",
-                "DARK_BLUE": "深藍色",
-                "WHITE": "白色",
-                "BLACK": "黑色"
-            },
-            "COPY": "複製 HEX 色碼"
-        },
-        "TYPOGRAPHY": {
-            "TITLE": "字型",
-            "DESCRIPTION": "兩個字型家族：一個個性鮮明，用於標題；一個親切易讀，用於內文",
-            "HEADINGS": {
-                "LABEL": "標題",
-                "WEIGHTS": "字重 900、800 與 700"
-            },
-            "TEXT": {
-                "LABEL": "內文",
-                "WEIGHTS": "字重 400 與 700"
-            }
-        },
-        "MISUSE": {
-            "TITLE": "應避免的用法",
-            "DESCRIPTION": "讓 Filo 在任何地方都能維持一致的辨識度",
-            "DISTORT": "請勿扭曲變形",
-            "ROTATE": "請勿旋轉",
-            "RECOLOR": "請勿更改顏色",
-            "LOW_CONTRAST": "請勿用在對比不足的背景上"
-        }
-    },
-    "CONTACT": {
-        "TITLE": "聯絡我們",
-        "DESCRIPTION": "有任何問題、想法或提案嗎？歡迎寫信給我們，每一則我們都會讀。",
-        "ASIDE": {
-            "TITLE": "要聊聊嗎？",
-            "DESCRIPTION": "想快速得到答覆，最好的方式就是到我們的 Discord 伺服器走一趟。",
-            "STATUS": "查看服務狀態"
-        },
-        "FORM": {
-            "LABEL": "聯絡表單",
-            "REQUIRED_NOTE": "必填欄位",
-            "STEPS": {
-                "YOU": "您的資料",
-                "MESSAGE": "您的訊息"
-            },
-            "NAME": {
-                "LABEL": "名字",
-                "PLACEHOLDER": "我們該怎麼稱呼您",
-                "ERROR": "請輸入您的名字。"
-            },
-            "DISCORD": {
-                "LABEL": "Discord 使用者名稱",
-                "PLACEHOLDER": "your_username"
-            },
-            "EMAIL": {
-                "LABEL": "電子郵件地址",
-                "PLACEHOLDER": "you@example.com",
-                "ERROR": "請輸入有效的電子郵件地址，例如 you@example.com。",
-                "HINT": "我們會回覆到這個信箱。"
-            },
-            "SUBJECT": {
-                "LABEL": "主旨",
-                "PLACEHOLDER": "您想聊些什麼",
-                "ERROR": "請告訴我們您想聊些什麼。"
-            },
-            "MESSAGE": {
-                "LABEL": "訊息",
-                "PLACEHOLDER": "慢慢寫，不用急",
-                "ERROR": "請寫下您的訊息。"
-            },
-            "CONSENT": {
-                "LABEL": "我已閱讀並同意<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>",
-                "ERROR": "請先勾選此項目才能送出。"
-            },
-            "TERMS": {
-                "LABEL": "我已閱讀並同意<strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">服務條款</a></strong>",
-                "ERROR": "請先勾選此項目才能送出。"
-            },
-            "CHALLENGE": {
-                "ERROR": "請先通過驗證才能送出。",
-                "BROKEN": "驗證無法載入。請檢查您的瀏覽器是否封鎖了 Cloudflare。"
-            },
-            "NEXT": "下一步",
-            "BACK": "返回",
-            "SEND": "送出",
-            "INVALID": "尚未送出：請檢查標示的欄位。",
-            "SEND_FAILED": "我們無法送出您的訊息。您寫的內容還在這裡：請再試一次，或到我們的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 伺服器</a>留言給我們。",
-            "MAIL_FAILED": "我們無法開啟您的郵件應用程式。您寫的內容還在這裡：請寫信至 <a href=\"mailto:{{email}}\">{{email}}</a>，或到我們的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 伺服器</a>來找我們。"
-        },
-        "SENDING": "正在送出您的訊息…",
-        "SENT": {
-            "TITLE": "訊息已送出！",
-            "DESCRIPTION": "感謝您的來信，我們已收到您的訊息。",
-            "AGAIN": "再送出一則訊息"
-        },
-        "MAIL": {
-            "TITLE": "已開啟您的郵件應用程式",
-            "DESCRIPTION": "您的訊息已在那裡準備就緒，隨時可以寄出。本頁面並未送出任何內容：請在郵件應用程式中按下「傳送」，才算完成。",
-            "NOTHING": "什麼都沒開啟嗎？請寫信至 <a href=\"mailto:{{email}}\">{{email}}</a>，或到我們的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 伺服器</a>來找我們。",
-            "BACK": "返回表單"
-        },
-        "HELP": {
-            "TITLE": "也許問題早已有解答",
-            "DESCRIPTION": "來信之前，不妨先看看說明文件與常見問題",
-            "FAQ": "常見問題"
-        }
-    },
-    "CONSENT": {
-        "BANNER": {
-            "LABEL": "Cookie 通知",
-            "TITLE": "Cookie",
-            "DESCRIPTION": "我們使用本網站必要的 Cookie；如果您同意，還會使用其他 Cookie 來提供服務狀態通知與分析。"
-        },
-        "ACCEPT_ALL": "接受",
-        "REJECT_ALL": "拒絕",
-        "CUSTOMIZE": "自訂",
-        "PREFERENCES": {
-            "TITLE": "Cookie 偏好設定",
-            "DESCRIPTION": "請選擇 Filo 可以在此裝置上使用的項目。您可以隨時透過角落的 Cookie 按鈕變更選擇。",
-            "ALWAYS_ACTIVE": "一律啟用",
-            "SERVICES": "使用方：{{services}}",
-            "SAVE": "儲存我的選擇",
-            "CLOSE": "關閉 Cookie 偏好設定",
-            "SAVED": "您的 Cookie 偏好設定已儲存。"
-        },
-        "CATEGORIES": {
-            "NECESSARY": {
-                "NAME": "必要",
-                "DESCRIPTION": "讓網站維持運作並受到保護，並記住您的語言、Cookie 選擇，以及您是否暫停了動畫。無法關閉。"
-            },
-            "STATUS": {
-                "NAME": "服務狀態通知",
-                "DESCRIPTION": "當 Filo 發生事故或進行排定的維護時顯示通知。"
-            },
-            "ANALYTICS": {
-                "NAME": "分析",
-                "DESCRIPTION": "統計造訪次數與網站的使用情形，協助我們改善網站。"
-            }
-        }
+      "DESCRIPTION": "了解我們如何透過透明的 Cookie 政策重視您的隱私、管理資料追蹤，並提供個人化線上體驗的選項。",
+      "ABSTRACT": "了解我們如何使用 Cookie、尊重使用者的偏好，並優先保護資料，帶來量身打造的線上體驗。",
+      "KEYWORDS": "cookie, 資料追蹤, 隱私設定, cookie 政策, 使用者偏好, 網站分析, 同意管理, 線上體驗, 資料保護, cookie 使用"
     },
     "TERMS_OF_SERVICE": {
-        "RIGHTS_TO_USE_THE_SERVICE": {
-            "LIST": {
-                "TENTH_ELEMENT": "您不當使用本服務、向外部服務（或您自己）發送廣告。",
-                "EIGHTH_ELEMENT": "您參與付費（或無償）的加成活動；您擁有進行加成活動的社群。",
-                "FIRST_ELEMENT": "您未滿 13 歲。",
-                "SECOND_ELEMENT": "您從事違法、詐欺或以其他方式對個人或實體有害的活動。",
-                "THIRD_ELEMENT": "您誹謗、中傷、嘲弄、騷擾、威脅、恐嚇個人或實體，或侵害其權利。",
-                "FOURTH_ELEMENT": "您侵害 Filo 的智慧財產權或與 Filo 相關的服務；您擁有的 Discord 社群中存在侵害 Filo 的智慧財產權或與 Filo 相關的服務的主題。我們不授予使用 Filo 資源的權利。有例外情況。",
-                "FIFTH_ELEMENT": "您參與（蓄意）干擾 Filo 工作人員的工作；您使用本服務干擾 Filo 工作人員的工作；您使用社群網路干擾 Filo 工作人員的工作。",
-                "SIXTH_ELEMENT": "您開發並散布受著作權保護的素材。",
-                "SEVENTH_ELEMENT": "您利用、爭論、公布嚴重的服務錯誤；您未將嚴重錯誤告知 Filo 的工作人員（並從事上述行為）；您拒絕向 Filo 的工作人員提供所發現之嚴重錯誤的詳細資訊。",
-                "NINTH_ELEMENT": "您危害本服務的安全性、完整性、功能性。",
-                "ELEVENTH_ELEMENT": "您試圖規避停權；您在已遭停權的情況下仍使用本服務。",
-                "TWELFTH_ELEMENT": "您以錯誤且蓄意的方式使用 Filo 工作人員所提供的支援管道。"
-            },
-            "TITLE": "使用本服務的權利",
-            "FIRST_PARAGRAPH": "我們授予使用本服務的有限、非專屬且不可撤銷的權利。在下列情況下，我們可撤銷您對本服務的存取權：",
-            "SECOND_PARAGRAPH": "我們保留暫時或永久修改或暫停本服務（或其任何部分）的權利，無論是否通知。我們保留以任何理由拒絕服務的使用而不另行通知的權利，包括但不限於可能違反條件的情形。若您違反這些條件，我們保留就該違反行為發出警告，或立即將您透過 Discord 所提供的本服務建立的帳戶停權的權利。您同意，我們並無義務在將您的帳戶停權之前通知您，但您可以這麼做。"
-        },
-        "TITLE": "服務條款",
-        "DESCRIPTION": "本條款規範您對 Filo 及服務的存取與使用，以及在服務中上傳、下載或顯示的任何資訊、文字、圖形或其他素材（統稱為「內容」）。您對服務的存取與使用，以您接受並遵守本條款為條件。存取或使用服務，即表示您同意受本條款拘束。",
-        "EFFECTIVE": "生效日期",
-        "LAST_UPDATED": "最後更新",
-        "DATE": "{{year}}/{{month}}/{{day}}",
-        "INTRODUCTION": {
-            "TITLE": "簡介",
-            "FIRST_PARAGRAPH": "本服務條款（「本條款」）是 Filobot（「我們」或「我們的」）與您（「您」、「您的」、「使用者」或「終端使用者」）之間的法律協議。使用 Filo（「機器人」）、位於 <strong>{{url}}</strong> 的網站（「本網站」）或其任何別名（統稱為「本服務」），或與其互動，即表示您同意：",
-            "LIST": {
-                "FIRST_ELEMENT": "您已年滿 13 歲。",
-                "SECOND_ELEMENT": "若您已達到或超過您所在司法管轄區的成年年齡，您已閱讀、理解並接受本條款的拘束。",
-                "THIRD_ELEMENT": "若您的年齡介於 13 歲與您所在司法管轄區的成年年齡之間，您的法定監護人已審閱並同意本條款。"
-            },
-            "SECOND_PARAGRAPH": "我們保留全權決定隨時修改或修訂本條款的權利，且您同意受該等修改或修訂拘束。任何該等變更或修改將立即生效，且您繼續使用本服務，即構成您對該等變更或修改的接受及同意。若您反對任何變更或修改，您唯一的救濟方式為停止使用本服務。",
-            "THIRD_PARAGRAPH": "我們與各種平台（「平台」）整合，以向您提供我們的服務。任何平台均未為 Filo 背書，Filo 亦未為這些平台背書。Discord 與 Filo 沒有關聯。"
-        },
-        "FEEDBACKS": {
-            "LIST": {
-                "THIRD_ELEMENT": "該意見回饋不含任何第三方的機密或專有資訊。",
-                "FIRST_ELEMENT": "您有權分享該意見回饋。",
-                "SECOND_ELEMENT": "該意見回饋未侵害任何第三方的智慧財產權。",
-                "FOURTH_ELEMENT": "您的意見不會用於廣告或推廣產品或服務的目的，亦不會用於任何其他商業目的。",
-                "FIFTH_ELEMENT": "我們沒有義務審閱、考慮或實施您的意見回饋，但我們可為任何目的使用您的意見回饋，而不給予您補償。"
-            },
-            "TITLE": "意見回饋",
-            "FIRST_PARAGRAPH": "我們感謝您的回饋、想法、建議（「意見回饋」）。若您決定向我們傳送意見回饋，您聲明並保證：",
-            "SECOND_PARAGRAPH": "我們保留移除任何我們認為不當或具冒犯性的意見回饋的權利。對於您選擇在意見回饋中與我們分享的資訊，或您因分享該意見回饋而可能遭受的任何損失或損害，我們概不負責。"
-        },
-        "TERMS_OF_SALES": {
-            "TITLE": "虛擬貨幣、虛擬商品與銷售條款",
-            "FIRST_PARAGRAPH": "本服務可免費使用，但我們可能提供須付費的額外服務。在向 Filo 購買虛擬貨幣或虛擬商品（定義如下）之前，請仔細閱讀<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">銷售條款</a></strong>。"
-        },
-        "THIRD_PARTY_SERVICES": {
-            "TITLE": "第三方服務",
-            "FIRST_PARAGRAPH": "我們使用第三方服務來協助我們提供本服務，但此種使用並不表示我們為其背書，或對其行為負責或承擔法律責任。此外，本服務可能連結至第三方網站，以利其向您提供服務。若您使用這些連結，您將離開本服務。無論我們是否與該等第三方網站有關聯，我們均不對這些第三方網站、贊助該等第三方網站的組織，或其產品或服務負責，亦不為其背書。您同意，對於因您在第三方網站上或透過第三方網站進行的任何該等往來，或因本服務上出現任何第三方廣告，而招致的任何種類的損失或損害，我們概不負責，亦不承擔法律責任。"
-        },
-        "CONFIDENTIAL_INFORMATION": {
-            "TITLE": "機密資訊",
-            "FIRST_PARAGRAPH": "您同意，未經我們事先書面同意，您不會揭露 Filo 的機密資訊。「機密資訊」包括但不限於下列各項：",
-            "LIST": {
-                "FIRST_ELEMENT": "與本服務有關的任何軟體、技術、程式設計、規格、素材、指引及文件。",
-                "SECOND_ELEMENT": "與本服務效能有關的統計數據。",
-                "THIRD_ELEMENT": "某項服務中 Beta 版功能的存在及其相關資訊。",
-                "FOURTH_ELEMENT": "Filo 提供的任何其他標示為機密，或依其提出時的情況通常會被視為機密的資訊。"
-            },
-            "SECOND_PARAGRAPH": "機密資訊不包括您在使用本服務之前已知悉的資訊、非因您的過失而公開的資訊、由您獨立開發的資訊，或由第三方合法提供給您的資訊。儘管有前述規定，您仍可如實揭露 Filo 因您使用本服務而產生的付款總額。"
-        },
-        "COPYRIGHT": {
-            "TITLE": "著作權",
-            "FIRST_PARAGRAPH": "我們通常接受寄送電子郵件至 <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong> 提出的移除我們服務內容的請求。不允許使用、散布、銷售、發布我們服務的任何內容。有例外情況。若您不使用我們的內容來補充、創作或散布您的內容，我們將十分感謝。保留所有智慧財產權。"
-        },
-        "PRIVACY_POLICY": {
-            "TITLE": "隱私權政策",
-            "FIRST_PARAGRAPH": "有關我們如何蒐集、使用及揭露來自使用者的資訊，請參閱我們的<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
-        },
-        "EXPERIMENTAL_FEATURES": {
-            "TITLE": "實驗性功能或 Beta 版服務",
-            "FIRST_PARAGRAPH": "我們可能讓您存取被視為實驗性或處於 Beta 版狀態的功能或服務（「Beta 版功能」）。Beta 版功能的安全性、隱私、無障礙、可用性及可靠性標準可能較低或有所不同，且可能無法正確運作，或無法以全面推出的功能或服務的方式運作。我們納入 Beta 版功能，不應解釋為我們或任何第三方對其背書、保證、擔保或推薦。所有 Beta 版功能均依「現狀」提供，風險由您自行承擔，且您同意，對於因您使用或存取任何 Beta 版功能所引起的情事，我們不承擔任何責任。",
-            "SECOND_PARAGRAPH": "我們亦可隨時終止、暫停或修改任何 Beta 版功能，而不事先通知您。我們亦可決定不全面推出某項 Beta 版功能。我們可全權決定隨時在本服務中新增或移除 Beta 版功能。若您決定使用任何 Beta 版功能，風險完全由您自行承擔。"
-        },
-        "DISCLAIMER_OF_WARRANTY": {
-            "TITLE": "擔保免責聲明",
-            "FIRST_PARAGRAPH": "服務及本服務的素材均依「現狀」及「現有」提供，不附帶任何種類的擔保，無論明示或默示，包括但不限於默示擔保、適合性及對任何種類的適合性。不侵權。使用本服務的風險完全由您自行承擔。此外，儘管我們努力提供良好的使用者體驗，我們無法且不會聲明或保證本服務將始終安全且無錯誤，或本服務將始終在沒有延遲、中斷或瑕疵的情況下運作。前述免責聲明將在適用法律允許的範圍內適用。",
-            "SECOND_PARAGRAPH": "我們不對本服務的中斷負責。"
-        },
-        "LIMITATION_OF_LIABILITY": {
-            "TITLE": "責任限制",
-            "FIRST_PARAGRAPH": "您明確承認，我們不對使用者內容（包括但不限於其內容）以及任何第三方的誹謗、冒犯或違法行為負責，且前述情事所致的損害或不利的風險完全由您承擔。"
-        },
-        "INDEMNIFICATION": {
-            "TITLE": "賠償",
-            "FIRST_PARAGRAPH": "您同意就因下列事項所引起的任何及所有請求、損害賠償、義務、損失、責任、成本或債務，以及費用（包括但不限於律師費），為 Filobot 及其子公司、代理人、授權人、管理者及其他關係企業，以及其員工、承包商、代理人、高階主管及董事進行抗辯、予以賠償並使其免受損害：",
-            "LIST": {
-                "FIRST_ELEMENT": "您對本服務的使用及存取，包括由您傳輸或接收的任何資料或內容。",
-                "SECOND_ELEMENT": "您違反本協議的任何條款，包括但不限於您違反上述任何聲明與保證。",
-                "THIRD_ELEMENT": "您侵害任何第三方權利，包括但不限於任何隱私權或智慧財產權。",
-                "FOURTH_ELEMENT": "您違反任何適用的法律、規則或法規。",
-                "FIFTH_ELEMENT": "因您的任何使用者內容或任何透過您的帳戶提交的使用者內容所引起的任何請求或損害賠償。"
-            },
-            "SECOND_PARAGRAPH": "此抗辯及賠償義務於本協議及您對本服務的使用結束後仍繼續有效。"
-        },
-        "TERMINATION": {
-            "TITLE": "終止",
-            "FIRST_PARAGRAPH": "我們可隨時終止或暫停您對本服務的存取，包括在您實際或疑似未經授權使用本服務，或未遵守本條款的情況下。若您或 Filobot 終止您對本服務的使用，我們可刪除與您使用本服務有關的任何內容或其他素材，且我們不會因此對您或任何第三方承擔任何責任。"
-        },
-        "CONTACT": {
-            "TITLE": "聯絡方式",
-            "FIRST_PARAGRAPH": "若您對本條款有任何疑問，請透過 <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong> 與我們聯絡。"
-        }
+      "DESCRIPTION": "了解可接受的使用政策、社群管理規則與遵循要求，確保互相尊重且安全的 Discord 體驗。",
+      "ABSTRACT": "了解可接受的使用方式、社群管理規則與遵循要求的詳細內容，共同維護和諧安全的線上環境。",
+      "KEYWORDS": "服務條款, 使用者協議, discord 機器人使用, 社群規範, 行為準則, 可接受的使用, 法律條款, 協議條款, 社群管理規則, 遵循要求"
+    },
+    "PRIVACY_POLICY": {
+      "DESCRIPTION": "了解我們對透明度的承諾、同意管理，以及依照資料保護標準確保您資訊安全的嚴格措施。",
+      "ABSTRACT": "了解我們在透明度、同意管理與嚴格安全措施方面的做法，全部符合資料保護標準，確保您的線上隱私。",
+      "KEYWORDS": "隱私權政策, 資料保護, 使用者資訊, 資訊安全, 同意管理, 個人資料, 透明度, 線上隱私, 資料處理, 遵循措施"
+    },
+    "TERMS_OF_SALES": {
+      "DESCRIPTION": "了解我們的帳單與退款政策、授權協議與續訂條款，讓您在訂閱時做出明智的決定。",
+      "ABSTRACT": "深入了解帳單、退款政策、授權協議與續訂條款，協助您在訂閱時做出明智的決定。",
+      "KEYWORDS": "銷售條款, 價格資訊, 付款政策, 訂閱方案, 帳單資訊, 退款政策, 授權協議, 進階功能, 續訂條款, 交易條款"
+    },
+    "SERVICE_STATUS": {
+      "DESCRIPTION": "隨時掌握 Filo 的服務狀態、維護時程與更新，確保順暢不中斷的 Discord 體驗。",
+      "ABSTRACT": "隨時了解 Filo 的服務狀態、維護時程與最新更新，享受順暢不中斷的 Discord 體驗。",
+      "KEYWORDS": "服務狀態, 維護時程, 服務更新, discord 機器人狀態, discord 機器人維護, discord 機器人更新, 服務中斷, discord 服務狀態"
+    },
+    "BLOG": {
+      "DESCRIPTION": "透過 Filo 的部落格掌握最新消息、功能發布與社群亮點，一站了解 Discord 的大小事。",
+      "ABSTRACT": "透過 Filo 的部落格了解最新消息、功能發布與社群亮點，這裡是您掌握 Discord 一切資訊的最佳來源。",
+      "KEYWORDS": "discord 新聞, 功能發布, 社群亮點, discord 機器人更新, 部落格文章, discord 社群, discord 機器人功能, discord 機器人新聞, discord 機器人社群"
+    },
+    "PLANS": {
+      "DESCRIPTION": "Filo 可免費使用。比較免費方案與 Filo Premium，看看訂閱能為您的 Discord 社群帶來什麼。",
+      "ABSTRACT": "比較 Filo 的免費方案與進階訂閱，選出最適合您 Discord 社群的方案。",
+      "KEYWORDS": "filo 方案, filo premium, discord 機器人價格, 免費 discord 機器人, 付費 discord 機器人, 管理機器人訂閱, filo 訂閱"
+    },
+    "ABOUT": {
+      "DESCRIPTION": "認識 Filo：自 2019 年起持續服務 Discord 社群的多用途 Discord 機器人，擁有廣泛的管理和審核模組。",
+      "ABSTRACT": "了解 Filo 是什麼、服務了多少社群與使用者，以及如何聯絡背後的團隊。",
+      "KEYWORDS": "關於 filo, filo 機器人, filo 團隊, 2019 年成立的 discord 機器人, 多用途 discord 機器人, 管理機器人, discord 社群, filo 統計資料"
+    },
+    "AUTO_MODERATION": {
+      "DESCRIPTION": "透過 Filo 的自動審核功能，自動維護 Discord 社群的安全與秩序：選擇符合您規則的過濾器，維持友善的環境。",
+      "ABSTRACT": "了解 Filo 的自動審核如何自動落實您的社群守則，以及有哪些功能可以與它搭配使用。",
+      "KEYWORDS": "filo 自動審核, discord 自動審核, discord automod 機器人, 審核過濾器, discord 防洗版, discord 社群安全, discord 管理機器人"
+    },
+    "BRAND": {
+      "DESCRIPTION": "Filo 的品牌資源：標誌、圖形標誌、色彩與字型，並附上使用說明。",
+      "ABSTRACT": "取得 Filo 的標誌、圖形標誌、品牌色彩與字型，並了解正確的使用方式。",
+      "KEYWORDS": "filo 品牌, filo logo, filo 圖形標誌, 品牌規範, 品牌色彩, filo 字型, 品牌資源, discord 機器人品牌"
+    },
+    "CONTACT": {
+      "DESCRIPTION": "對 Filo 有任何問題、想法或提案嗎？歡迎寫信給團隊，或到我們的 Discord 伺服器走一趟，快速獲得解答。",
+      "ABSTRACT": "聯絡 Filo 團隊：傳訊息給我們，或加入我們的 Discord 伺服器，讓您的社群快速獲得協助。",
+      "KEYWORDS": "聯絡 filo, filo 支援, filo 機器人協助, discord 機器人支援, filo discord 伺服器, filo 電子郵件, 管理機器人聯絡方式"
+    },
+    "ANTI_SPAM": {
+      "DESCRIPTION": "當有人一再傳送相同的訊息，或連續傳送大量訊息時，Filo 會察覺並在頻道被洗版之前加以阻止。",
+      "ABSTRACT": "防止洗版干擾社群的活動，享受更乾淨、更愉快的社群體驗。",
+      "KEYWORDS": "filo anti spam, discord 防洗版, 防洗版機器人, 阻止 discord 洗版, 重複訊息, discord 管理機器人"
+    },
+    "ANTI_INVITES": {
+      "DESCRIPTION": "Filo 會找出成員所寫內容中其他伺服器的邀請並加以移除，這樣就沒有人能利用您的社群替自己打廣告。",
+      "ABSTRACT": "防止其他伺服器的不必要邀請出現在您的社群中。",
+      "KEYWORDS": "filo anti invites, discord 封鎖邀請, 封鎖 discord 邀請連結, 防廣告機器人, 邀請過濾, discord 管理機器人"
+    },
+    "ANTI_BAD_WORDS": {
+      "DESCRIPTION": "Filo 會將每則訊息與您的字詞清單比對，找到相符的字詞時就採取行動，不必有人逐則閱讀，也能讓對話保持尊重。",
+      "ABSTRACT": "過濾不當字詞，讓對話保持尊重。",
+      "KEYWORDS": "filo anti bad words, discord 髒話過濾, 髒話過濾機器人, 封鎖 discord 字詞, 禁用字詞, discord 管理機器人"
+    },
+    "ANTI_EXTERNAL_LINKS": {
+      "DESCRIPTION": "除了您允許的連結之外，Filo 會移除通往其他網站的連結。成員可以把別人帶到哪裡，由您決定。",
+      "ABSTRACT": "掌控哪些外部連結可以在您的社群中分享。",
+      "KEYWORDS": "filo anti external links, 封鎖 discord 連結, discord 連結過濾, 防連結機器人, 允許的連結, discord 管理機器人"
+    },
+    "ANTI_SCAM_LINKS": {
+      "DESCRIPTION": "Filo 會將每則訊息中的連結與已知詐騙網站清單比對，在有人上當之前移除危險的連結。",
+      "ABSTRACT": "保護您的成員遠離詐騙連結與危險網站。",
+      "KEYWORDS": "filo anti scam links, discord 詐騙連結, 防釣魚機器人, 阻止 discord 詐騙, 假 nitro 連結, discord 安全機器人"
+    },
+    "ANTI_MASS_MENTIONS": {
+      "DESCRIPTION": "Filo 會計算一則訊息中提及的成員人數，太多時就採取行動，這樣就沒有人能一次打擾半個伺服器。",
+      "ABSTRACT": "防止大量提及打擾您的社群。",
+      "KEYWORDS": "filo anti mass mentions, discord 大量提及, 提及洗版, 限制 discord 提及, 防 ping 機器人, discord 管理機器人"
+    },
+    "ANTI_REPEATED_TEXT": {
+      "DESCRIPTION": "Filo 能辨識只為了佔版面而不斷重複相同字詞的訊息，並將其從對話中移除。",
+      "ABSTRACT": "讓對話不被重複相同文字的訊息淹沒。",
+      "KEYWORDS": "filo anti repeated text, discord 重複文字, 複製文過濾, 文字洗版, discord 文字過濾, discord 管理機器人"
+    },
+    "ANTI_EVASION": {
+      "DESCRIPTION": "有些成員會在禁言期間離開伺服器，再若無其事地回來。Filo 會察覺他們離開並將其停權。",
+      "ABSTRACT": "比想規避處分的人更快一步，鞏固您社群的防護。",
+      "KEYWORDS": "filo anti evasion, 規避 discord 禁言, 規避停權, 退出伺服器逃避禁言, discord 處分, discord 管理機器人"
+    },
+    "WELCOMES": {
+      "DESCRIPTION": "有人加入時，Filo 會在您選擇的頻道中，用您寫的訊息向對方打招呼。",
+      "ABSTRACT": "在社群中營造友善的氣氛：問候新成員，讓每個人都有回家的感覺。",
+      "KEYWORDS": "filo welcomes, discord 歡迎機器人, discord 歡迎訊息, 問候新成員, 自訂歡迎訊息, discord 社群機器人"
+    },
+    "WELCOMES_ROLE": {
+      "DESCRIPTION": "新成員一加入，Filo 就會給予身分組，不必等任何人就能看到自己的頻道。",
+      "ABSTRACT": "自動給新成員身分組，讓他們一開始就融入社群。",
+      "KEYWORDS": "filo welcomes role, discord 自動身分組, 自動身分組機器人, 新成員身分組, 加入時給予身分組, discord 社群機器人"
+    },
+    "FAREWELLS": {
+      "DESCRIPTION": "有人離開時，Filo 會在您選擇的頻道中道別，讓社群知道，也不會有人默默離開。",
+      "ABSTRACT": "向離開的成員道別，延續社群的精神。",
+      "KEYWORDS": "filo farewells, discord 道別機器人, discord 離開訊息, 道別訊息, 自訂道別訊息, discord 社群機器人"
+    },
+    "MEMBER_COUNTER": {
+      "DESCRIPTION": "Filo 會把成員人數寫在大家都看得到的語音頻道名稱中，並隨著成員進出而更新。",
+      "ABSTRACT": "即時顯示成員人數，慶祝里程碑並掌握社群的成長。",
+      "KEYWORDS": "filo member counter, discord 成員數, 成員計數機器人, 成員數頻道, 伺服器統計, discord 社群機器人"
+    },
+    "LOGGING": {
+      "DESCRIPTION": "Filo 會把您伺服器上發生的事記錄在私人頻道中，讓您的團隊知道什麼時候有了什麼變化。",
+      "ABSTRACT": "掌握社群的動態，記錄重要事件，維持公開透明。",
+      "KEYWORDS": "filo logging, discord 記錄機器人, discord 審核日誌, 已刪除訊息記錄, 伺服器記錄, discord 管理機器人"
+    },
+    "REPORTS": {
+      "DESCRIPTION": "成員可以直接從 Discord 的選單檢舉訊息或其他成員，檢舉會送到私人頻道，由您的團隊審查。",
+      "ABSTRACT": "讓成員回報問題，您的團隊就能迅速處理。",
+      "KEYWORDS": "filo reports, discord 檢舉機器人, 在 discord 檢舉成員, 檢舉訊息, 管理團隊, discord 管理機器人"
+    },
+    "MULTI_LANGUAGE": {
+      "DESCRIPTION": "選擇您伺服器的語言，Filo 就會在撰寫的所有內容中使用該語言：回覆、處分、記錄和檢舉。",
+      "ABSTRACT": "以您社群的語言使用 Filo，讓每個人都能看懂。",
+      "KEYWORDS": "filo 語言, 多語言 discord 機器人, 西班牙文 discord 機器人, 越南文 discord 機器人, 中文 discord 機器人, 翻譯 discord 機器人"
     }
+  },
+  "ERROR": {
+    "422": {
+      "DESCRIPTION": "無法處理的內容"
+    },
+    "416": {
+      "DESCRIPTION": "無法滿足請求的範圍"
+    },
+    "417": {
+      "DESCRIPTION": "不符合預期"
+    },
+    "418": {
+      "DESCRIPTION": "我是一個茶壺"
+    },
+    "420": {
+      "DESCRIPTION": "不支援的瀏覽器"
+    },
+    "421": {
+      "DESCRIPTION": "請求傳送到錯誤的伺服器"
+    },
+    "414": {
+      "DESCRIPTION": "請求網址過長"
+    },
+    "415": {
+      "DESCRIPTION": "不支援的媒體類型"
+    },
+    "TITLE": "錯誤",
+    "200": {
+      "DESCRIPTION": "OK"
+    },
+    "400": {
+      "DESCRIPTION": "錯誤的請求"
+    },
+    "401": {
+      "DESCRIPTION": "未經授權"
+    },
+    "402": {
+      "DESCRIPTION": "需要付款"
+    },
+    "403": {
+      "DESCRIPTION": "禁止存取"
+    },
+    "404": {
+      "DESCRIPTION": "找不到頁面"
+    },
+    "405": {
+      "DESCRIPTION": "不允許的方法"
+    },
+    "406": {
+      "DESCRIPTION": "無法接受"
+    },
+    "407": {
+      "DESCRIPTION": "需要代理伺服器驗證"
+    },
+    "408": {
+      "DESCRIPTION": "請求逾時"
+    },
+    "409": {
+      "DESCRIPTION": "衝突"
+    },
+    "410": {
+      "DESCRIPTION": "已不存在"
+    },
+    "411": {
+      "DESCRIPTION": "需要內容長度"
+    },
+    "412": {
+      "DESCRIPTION": "先決條件失敗"
+    },
+    "413": {
+      "DESCRIPTION": "內容過大"
+    },
+    "423": {
+      "DESCRIPTION": "已鎖定"
+    },
+    "424": {
+      "DESCRIPTION": "相依的請求失敗"
+    },
+    "425": {
+      "DESCRIPTION": "太早了"
+    },
+    "426": {
+      "DESCRIPTION": "需要升級通訊協定"
+    },
+    "428": {
+      "DESCRIPTION": "需要先決條件"
+    },
+    "429": {
+      "DESCRIPTION": "請求過多"
+    },
+    "431": {
+      "DESCRIPTION": "請求標頭過大"
+    },
+    "444": {
+      "DESCRIPTION": "連線已關閉且沒有回應"
+    },
+    "451": {
+      "DESCRIPTION": "因法律因素無法提供"
+    },
+    "500": {
+      "DESCRIPTION": "伺服器內部錯誤"
+    },
+    "501": {
+      "DESCRIPTION": "尚未實作"
+    },
+    "502": {
+      "DESCRIPTION": "錯誤的閘道"
+    },
+    "503": {
+      "DESCRIPTION": "服務無法使用"
+    },
+    "504": {
+      "DESCRIPTION": "閘道逾時"
+    },
+    "505": {
+      "DESCRIPTION": "不支援的 HTTP 版本"
+    },
+    "506": {
+      "DESCRIPTION": "變體也在協商"
+    },
+    "507": {
+      "DESCRIPTION": "儲存空間不足"
+    },
+    "508": {
+      "DESCRIPTION": "偵測到迴圈"
+    },
+    "510": {
+      "DESCRIPTION": "未擴充"
+    },
+    "511": {
+      "DESCRIPTION": "需要網路驗證"
+    },
+    "599": {
+      "DESCRIPTION": "網路連線逾時"
+    }
+  },
+  "FAQ": {
+    "DESCRIPTION": "瀏覽常見問題，快速找到關於 Filo、Discord 機器人功能等常見疑問的解答",
+    "QUESTIONS": {
+      "FIRST": {
+        "QUESTION": "Filo 是什麼？能為我的 Discord 社群做什麼？",
+        "ANSWER": "Filo 是一款強大的多功能 Discord 機器人，專為簡化社群的管理與行政工作而設計"
+      },
+      "SECOND": {
+        "QUESTION": "如何邀請 Filo 加入我的 Discord 社群？",
+        "ANSWER": "邀請 Filo 很簡單！只要點擊導覽列上的「邀請」連結並依照步驟操作即可。您可以自訂設定，以符合您社群的需求"
+      },
+      "THIRD": {
+        "QUESTION": "如何取得支援或回報 Filo 的問題？",
+        "ANSWER": "我們很樂意協助！如果您有任何問題、疑慮或需要協助，可以加入我們的支援伺服器，或透過提供的管道聯絡我們的團隊。我們致力於為使用者帶來順暢的體驗"
+      },
+      "FOURTH": {
+        "QUESTION": "Filo 是否為非英語社群提供多語言支援？",
+        "ANSWER": "是的，Filo 提供多語言支援，讓使用各種語言的社群都能使用。您可以將 Filo 設定為您偏好的語言（須為可用語言），打造更包容的體驗"
+      },
+      "FIFTH": {
+        "QUESTION": "我可以依照社群的特定需求自訂 Filo 的管理設定嗎？",
+        "ANSWER": "當然可以！Filo 讓您依照社群的規則與需求自訂管理設定。您可以微調過濾器與設定，維持安全又友善的環境"
+      },
+      "SIXTH": {
+        "QUESTION": "Filo 為社群管理提供哪些主要功能？",
+        "ANSWER": "Filo 提供豐富的功能，包括自動審核、多語言支援、成員計數、防洗版措施等。這些功能讓社群運作得更好、更安全"
+      },
+      "SEVENTH": {
+        "QUESTION": "Filo 如何協助我在社群中維持安全又愉快的環境？",
+        "ANSWER": "Filo 的功能包含對抗洗版、防範外部連結與管理社群安全的工具，為您的社群確保正面且安全的 Discord 體驗"
+      },
+      "EIGHTH": {
+        "QUESTION": "我可以把 Filo 的功能順利整合到現有的社群中嗎？過程會很複雜嗎？",
+        "ANSWER": "Filo 的設計簡單好用，很容易整合到您的社群中。設定過程簡單又直覺"
+      }
+    },
+    "TITLE": "常見問題"
+  },
+  "FEATURED_COMMUNITIES": {
+    "TITLE": "精選社群",
+    "DESCRIPTION": "從我們的精選中獲得靈感：信任 Filo 並與 Filo 合作的社群"
+  },
+  "REVIEWS": {
+    "TITLE": "使用者怎麼說",
+    "DESCRIPTION": "看看滿意的使用者有什麼體驗。閱讀他們的評論與心得，了解 Filo 如何改變了世界各地的 Discord 社群",
+    "READ_MORE": "閱讀全文",
+    "CLOSE": "關閉評論"
+  },
+  "PRIVACY_POLICY": {
+    "TITLE": "隱私權政策",
+    "DESCRIPTION": "您的隱私對我們很重要。我們的隱私權政策頁面概述了當您與 Filo 互動時，我們如何蒐集、使用及保護您的資料",
+    "EFFECTIVE": "生效日期",
+    "LAST_UPDATED": "最後更新",
+    "DATE": "{{year}}/{{month}}/{{day}}",
+    "BEFORE": {
+      "FIRST_PARAGRAPH": "Filobot<em>（以下稱「Filo」）</em>會向其使用者蒐集某些個人資料。",
+      "SECOND_PARAGRAPH": "資料保護相關聯絡事宜的電子郵件：<strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>"
+    },
+    "TYPES_OF_DATA_COLLECTED": {
+      "TITLE": "蒐集的資料類型",
+      "FIRST_PARAGRAPH": "Filo 自行或透過第三方蒐集的個人資料類型包括：追蹤器；使用資料；使用者名稱；伺服器。",
+      "SECOND_PARAGRAPH": "所蒐集的各類個人資料的完整詳細資訊，載於本隱私權政策的專門章節，或載於蒐集資料前所顯示的具體說明文字。",
+      "THIRD_PARAGRAPH": "個人資料可由使用者自由提供，或者，就使用資料而言，在使用 Filo 時自動蒐集。",
+      "FOURTH_PARAGRAPH": "除非另有說明，Filo 要求的所有資料均為必須提供的資料，未提供這些資料可能導致 Filo 無法提供其服務。若 Filo 明確說明某些資料並非必須提供，使用者可自由選擇不提供這些資料，而不會影響本服務的可用性或運作。",
+      "FIFTH_PARAGRAPH": "不確定哪些個人資料為必須提供的使用者，歡迎與所有者聯絡。<br>Filo 或 Filo 所使用之第三方服務的所有者對 Cookie（或其他追蹤工具）的任何使用，除本文件及 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookie 政策</a></strong>中所述的任何其他目的外，亦均以提供使用者所要求的本服務為目的。",
+      "SIXTH_PARAGRAPH": "使用者須對透過 Filo 取得、發布或分享的任何第三方個人資料負責。"
+    },
+    "MODE_AND_PLACE_OF_PROCESSING_THE_DATA": {
+      "TITLE": "處理資料的方式與地點",
+      "METHODS_OF_PROCESSING": {
+        "TITLE": "處理方法",
+        "FIRST_PARAGRAPH": "所有者採取適當的安全措施，以防止資料遭未經授權的存取、揭露、修改或未經授權的銷毀。",
+        "SECOND_PARAGRAPH": "資料處理係使用電腦及／或具備 IT 功能的工具進行，並遵循與所示目的嚴格相關的組織程序及方式。除所有者外，在某些情況下，參與 Filo 營運的特定類型負責人員（行政、銷售、行銷、法務、系統管理），或於必要時由所有者指定為資料處理者的外部各方（例如第三方技術服務提供者、郵遞業者、託管服務提供者、IT 公司、傳播代理商），也可能得以存取資料。可隨時向所有者索取上述各方的最新名單。"
+      },
+      "LEGAL_BASIS_OF_PROCESSING": {
+        "TITLE": "處理的法律依據",
+        "FIRST_PARAGRAPH": "若符合下列任一情形，所有者可處理與使用者有關的個人資料：",
+        "LIST": {
+          "FIRST_ELEMENT": {
+            "FIRST_PARAGRAPH": "當使用者已就一個或多個特定目的給予同意時。注意：依據各種不同的法令，所有者可能獲准處理個人資料，直到使用者對此表示反對為止（「不參與選項」），而無須取得同意或具備任何其他法律依據。然而，當個人資料的處理受歐洲有關個人資料保護的法規規範時，此規定不適用。"
+          },
+          "SECOND_ELEMENT": {
+            "FIRST_PARAGRAPH": "當取得資料為履行與使用者之間的契約及／或其任何其他先契約義務所必要時。"
+          },
+          "THIRD_ELEMENT": {
+            "FIRST_PARAGRAPH": "當處理為履行使用者必須遵守的法律義務所必要時。"
+          },
+          "FOURTH_ELEMENT": {
+            "FIRST_PARAGRAPH": "當處理涉及為公共利益而執行的任務，或涉及行使賦予所有者的公權力時。"
+          },
+          "FIFTH_ELEMENT": {
+            "FIRST_PARAGRAPH": "當處理為所有者或第三方所追求的正當利益之目的所必要時。"
+          }
+        },
+        "SECOND_PARAGRAPH": "無論如何，所有者隨時樂意為您界定適用於處理的具體法律依據，特別是取得個人資料是否為契約或法定要求，或為締結契約所必要的要求。"
+      },
+      "PLACE": {
+        "TITLE": "地點",
+        "FIRST_PARAGRAPH": "資料於所有者的營運辦公處所，以及參與處理的各方所在的任何其他地點進行處理。如需進一步資訊，請與所有者聯絡。"
+      },
+      "RETENTION_TIME": {
+        "TITLE": "保存期間",
+        "FIRST_PARAGRAPH": "資料的保存時間為提供使用者所要求的服務所必要的時間，或本文件所述目的所載明的時間，且使用者可隨時要求所有者停用或移除資料。"
+      }
+    },
+    "THE_USE_OF_THE_COLLECTED_DATA": {
+      "TITLE": "所蒐集資料的使用",
+      "FIRST_PARAGRAPH": "蒐集與使用者有關的資料，是為了讓所有者能夠提供其服務，以及用於下列目的：分析、託管與後端基礎架構、註冊與身分驗證、廣告、顯示外部平台的內容、基礎架構監控、與外部社群網路及平台互動、再行銷與行為定向、垃圾訊息防護、標籤管理，以及流量最佳化與分配。",
+      "SECOND_PARAGRAPH": "用於各項目的的個人資料，概述於本文件的具體章節。"
+    },
+    "DETAILED_INFORMATION_ON_THE_PROCESSING_OF_PERSONAL_DATA": {
+      "TITLE": "關於個人資料處理的詳細資訊",
+      "FIRST_PARAGRAPH": "個人資料係為下列目的並使用下列服務而蒐集：",
+      "ADVERTISING": {
+        "TITLE": "廣告",
+        "FIRST_PARAGRAPH": "此類服務可將使用者資料用於廣告傳播目的，以橫幅及其他廣告的形式顯示於 Filo，並可能以使用者的興趣為依據。",
+        "SECOND_PARAGRAPH": "這並不表示所有個人資料均用於此目的。相關資訊及使用條件如下所示。",
+        "GOOGLE_ADS_CONVERSION_TRACKING": {
+          "TITLE": "Google Ads 轉換追蹤（Google Inc.）",
+          "FIRST_PARAGRAPH": "Google Ads 轉換追蹤是由 Google Inc. 提供的分析服務，可將來自 Google Ads 廣告聯播網的資料與在 Filo 上執行的動作連結。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
+        },
+        "THIRD_PARAGRAPH": "下列某些服務可能使用 Cookie 識別使用者，或可能使用行為重定向技術，亦即顯示依使用者的興趣及行為量身打造的廣告，包括在 Filo 以外偵測到的興趣及行為。如需更多資訊，請查閱相關服務的隱私權政策。",
+        "FOURTH_PARAGRAPH": "除下列任何服務所提供的任何選擇退出機制外，使用者亦可造訪 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Network Advertising Initiative 選擇退出頁面</a></strong>，選擇退出第三方服務對 Cookie 的使用。",
+        "GOOGLE_ADSENSE": {
+          "TITLE": "Google AdSense (Google Inc.)",
+          "FIRST_PARAGRAPH": "Google AdSense 是由 Google Inc. 提供的廣告服務。此服務使用「Doubleclick」Cookie，追蹤 Filo 的使用情形，以及使用者與所提供的廣告、產品及服務有關的行為。",
+          "SECOND_PARAGRAPH": "使用者可決定停用所有 Doubleclick Cookie，方法是點選：<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
+        },
+        "GOOGLE_AD_MANAGER": {
+          "TITLE": "Google Ad Manager (Google Inc.)",
+          "FIRST_PARAGRAPH": "Google Ad Manager 是由 Google Inc. 提供的廣告服務，讓所有者能與外部廣告聯播網合作進行廣告活動；除非本文件另有說明，所有者與這些廣告聯播網並無直接關係。若要選擇退出各廣告聯播網的追蹤，使用者可利用 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Your Online Choices</a></strong>。若要瞭解 Google 對資料的使用，請參閱 Google 的合作夥伴政策。",
+          "SECOND_PARAGRAPH": "此服務使用「DoubleClick」Cookie，追蹤 Filo 的使用情形，以及使用者與所提供的廣告、產品及服務有關的行為。",
+          "THITD_PARAGRAPH": "使用者可決定停用所有 DoubleClick Cookie，方法是點選：<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">myadcenter.google.com/controls</a></strong>。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
+        }
+      },
+      "ANALYTICS": {
+        "TITLE": "分析",
+        "FIRST_PARAGRAPH": "本節所含的服務讓所有者能監控及分析網路流量，並可用於追蹤使用者行為。",
+        "GOOGLE_ANALYTICS": {
+          "TITLE": "Google Analytics (Google Inc.)",
+          "FIRST_PARAGRAPH": "Google Analytics 是由 Google Inc.（「Google」）提供的網路分析服務。Google 利用所蒐集的資料來追蹤及檢視 Filo 的使用情形、製作有關其活動的報告，並與其他 Google 服務共用這些報告。",
+          "SECOND_PARAGRAPH": "Google 可能使用所蒐集的資料，將其自有廣告聯播網的廣告情境化及個人化。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
+        }
+      },
+      "CHAT_SUPPORT": {
+        "TITLE": "聊天支援",
+        "FIRST_PARAGRAPH": "此類服務讓使用者能直接從 Filo 的頁面與第三方即時聊天平台互動，以便聯絡 Filo 支援服務及接受其聯絡。",
+        "CHATWOOT": {
+          "TITLE": "Chatwoot (Chatwoot Inc.)",
+          "FIRST_PARAGRAPH": "Chatwoot 是由 Chatwoot Inc. 提供的聊天支援服務。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；使用服務時所傳達的資料；使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        }
+      },
+      "DISPLAYING_CONTENT_FROM_EXTERNAL_PLATFORMS": {
+        "TITLE": "顯示外部平台的內容",
+        "FIRST_PARAGRAPH": "此類服務讓您能直接從 Filo 的頁面檢視託管於外部平台的內容，並與其互動。",
+        "SECOND_PARAGRAPH": "即使使用者未使用此類服務，此類服務仍可能蒐集安裝該服務之頁面的網路流量資料。",
+        "STATUSPAGE": {
+          "TITLE": "Statuspage 小工具（Atlassian Pty Ltd）",
+          "FIRST_PARAGRAPH": "Statuspage 小工具是由 Atlassian Pty Ltd 提供的內容視覺化服務，讓 Filo 能在其頁面上納入此類內容。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：追蹤器及使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        }
+      },
+      "HOSTING_AND_BACKEND_INFRASTRUCTURE": {
+        "TITLE": "託管與後端基礎架構",
+        "FIRST_PARAGRAPH": "此類服務的目的是託管使 Filo 得以執行及散布的資料與檔案，並提供現成的基礎架構，以執行 Filo 的特定功能或部分。其中某些服務透過分布於不同地理位置的伺服器運作，因此難以確定個人資料儲存的實際位置。",
+        "GALAXYGATE": {
+          "TITLE": "GalaxyGate (GalaxyGate LLC)",
+          "FIRST_PARAGRAPH": "GalaxyGate 是由 GalaxyGate LLC 提供的託管與後端服務。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        },
+        "GOOGLE_CLOUD_PLATFORM": {
+          "TITLE": "Google Cloud Platform (Google Inc.)",
+          "FIRST_PARAGRAPH": "Google Cloud Platform 是由 Google Inc. 提供的託管與後端服務。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        },
+        "ORACLE_CLOUD": {
+          "TITLE": "Oracle Cloud (Oracle Corporation)",
+          "FIRST_PARAGRAPH": "Oracle Cloud 是由 Oracle Corporation 提供的託管與後端服務。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        }
+      },
+      "INTERACTION_WITH_EXTERNAL_SOCIAL_NETWORKS_AND_PLATFORMS": {
+        "DISCORD_WIDGET": {
+          "TITLE": "Discord 按鈕與社群小工具（Discord Inc.）",
+          "FIRST_PARAGRAPH": "Discord 按鈕與社群小工具是由 Discord Inc. 提供、可與 Discord 社群網路互動的服務。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        },
+        "TITLE": "與外部社群網路及平台互動",
+        "FIRST_PARAGRAPH": "此類服務讓使用者能直接從 Filo 的頁面與社群網路或其他外部平台互動。",
+        "SECOND_PARAGRAPH": "透過 Filo 取得的互動及資訊，一律受使用者在各社群網路的隱私設定規範。",
+        "THIRD_PARAGRAPH": "即使使用者未使用此類服務，此類服務仍可能蒐集安裝該服務之頁面的流量資料。",
+        "FOURTH_PARAGRAPH": "建議登出各相關服務，以確保在 Filo 上處理的資料不會被重新連結至使用者的個人檔案。"
+      },
+      "INFRASTRUCTURE_MONITORING": {
+        "TITLE": "基礎架構監控",
+        "FIRST_PARAGRAPH": "此類服務讓 Filo 能監控其元件的使用情形及行為，以便改善其效能、運作、維護及疑難排解。",
+        "SECOND_PARAGRAPH": "處理哪些個人資料，取決於這些服務的特性及實作方式，其功能為過濾 Filo 的活動。",
+        "SENTRY": {
+          "TITLE": "Sentry (Functional Software Inc.)",
+          "FIRST_PARAGRAPH": "Sentry 是由 Functional Software Inc. 提供的監控服務。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：追蹤器及使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        }
+      },
+      "REGISTRATION_AND_AUTHENTICATION": {
+        "TITLE": "註冊與身分驗證",
+        "FIRST_PARAGRAPH": "使用者註冊或進行身分驗證，即允許 Filo 識別其身分，並讓其存取專屬服務。",
+        "SECOND_PARAGRAPH": "依下文所述，第三方可能提供註冊與身分驗證服務。在此情況下，Filo 將能存取由這些第三方服務儲存的某些資料，以供註冊或識別之用。",
+        "DISCORD_AUTH": {
+          "TITLE": "Discord 身分驗證（Discord Inc.）",
+          "FIST_PARAGRAPH": "Discord 身分驗證是由 Discord Inc. 提供的註冊與身分驗證服務，並與 Discord 網路連結。",
+          "FIRST_PARAGRAPH": "Discord 身分驗證是由 Discord Inc. 提供的註冊與身分驗證服務，並與 Discord 網路連結。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：該服務的隱私權政策中所載明的各類資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        }
+      },
+      "REMARKETING_AND_BEHAVIORAL_TARGETING": {
+        "TITLE": "再行銷與行為定向",
+        "FIRST_PARAGRAPH": "此類服務讓 Filo 及其合作夥伴能根據使用者過去對 Filo 的使用情形，為廣告提供資訊、將廣告最佳化並投放廣告。",
+        "SECOND_PARAGRAPH": "此活動透過追蹤使用資料及使用 Cookie 進行，相關資訊會移轉給管理再行銷與行為定向活動的合作夥伴。",
+        "THIRD_PARAGRAPH": "除下列任何服務所提供的任何選擇退出機制外，使用者亦可造訪 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Network Advertising Initiative 選擇退出頁面</a></strong>，選擇退出第三方服務對 Cookie 的使用。",
+        "GOOGLE_ADS_REMARKETING": {
+          "TITLE": "Google Ads 再行銷（Google Inc.）",
+          "FIRST_PARAGRAPH": "Google Ads 再行銷是由 Google Inc. 提供的再行銷與行為定向服務，可將 Filo 的活動與 Google Ads 廣告聯播網及 DoubleClick Cookie 連結。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
+        },
+        "GOOGLE_ANALYTICS_REMARKETING": {
+          "TITLE": "Google Analytics 再行銷（Google Inc.）",
+          "FIRST_PARAGRAPH": "Google Analytics 再行銷是由 Google Inc. 提供的再行銷與行為定向服務，可將 Google Analytics 及其 Cookie 所執行的追蹤活動與 Google Ads 廣告聯播網及 Doubleclick Cookie 連結。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
+        }
+      },
+      "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
+        "FIRST_PARAGRAPH": "此類服務讓 Filo 能使用位於不同國家的伺服器散布其內容，並將其效能最佳化。",
+        "TITLE": "流量最佳化與分配",
+        "SECOND_PARAGRAPH": "處理哪些個人資料，取決於這些服務的特性及實作方式。其功能為過濾 Filo 與使用者瀏覽器之間的通訊。",
+        "THIRD_PARAGRAPH": "鑑於此系統分布廣泛，難以確定可能包含使用者個人資訊的內容會被移轉至哪些地點。",
+        "CLOUDFLARE": {
+          "TITLE": "Cloudflare (Cloudflare Inc.)",
+          "FIRST_PARAGRAPH": "Cloudflare 是由 Cloudflare Inc. 提供的流量最佳化與分配服務。",
+          "SECOND_PARAGRAPH": "Cloudflare 的整合方式意味著其會過濾經由 Filo 的所有流量，亦即 Filo 與使用者瀏覽器之間的通訊，同時也允許蒐集來自 Filo 的分析資料。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及該服務的隱私權政策中所載明的各類資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        }
+      },
+      "SPAM_PROTECTION": {
+        "TITLE": "垃圾訊息防護",
+        "FIRST_PARAGRAPH": "此類服務會分析可能包含使用者個人資料的 Filo 流量，目的是過濾其中被辨識為垃圾訊息的部分流量、訊息及內容。",
+        "TURNSTILE": {
+          "TITLE": "Turnstile (Cloudflare Inc.)",
+          "FIRST_PARAGRAPH": "Turnstile 是由 Cloudflare Inc. 提供的垃圾訊息防護服務。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及該服務的隱私權政策中所載明的各類資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        }
+      },
+      "TAG_MANAGEMENT": {
+        "TITLE": "標籤管理",
+        "FIRST_PARAGRAPH": "此類服務協助所有者以集中方式管理 Filo 所需的標籤或指令碼。",
+        "SECOND_PARAGRAPH": "這會使使用者的資料流經這些服務，並可能導致這些資料被保存。",
+        "GOOGLE_TAG_MANAGER": {
+          "TITLE": "Google Tag Manager (Google LLC)",
+          "FIRST_PARAGRAPH": "Google Tag Manager 是由 Google LLC 提供的標籤管理服務。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie 及使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
+        }
+      }
+    },
+    "ADDITIONAL_INFORMATION_ABOUT_DATA_COLLECTION_AND_PROCESSING": {
+      "LEGAL_ACTION": {
+        "TITLE": "法律行動",
+        "FIRST_PARAGRAPH": "使用者的個人資料可能由所有者為法律目的，在法院，或在因不當使用 Filo 或相關服務而可能引發之法律行動的前期階段中使用。",
+        "SECOND_PARAGRAPH": "使用者聲明其知悉，所有者可能須應公務機關的要求揭露個人資料。"
+      },
+      "TITLE": "關於資料蒐集與處理的其他資訊",
+      "ADDITIONAL_INFORMATION_ABOUT_USER_PERSONAL_DATA": {
+        "TITLE": "關於使用者個人資料的其他資訊",
+        "FIRST_PARAGRAPH": "除本隱私權政策所含的資訊外，Filo 亦可應要求向使用者提供有關特定服務或個人資料蒐集與處理的其他資訊及情境資訊。"
+      },
+      "SYSTEM_LOGS_AND_MAINTENANCE": {
+        "TITLE": "系統日誌與維護",
+        "FIRST_PARAGRAPH": "為營運及維護目的，Filo 及任何第三方服務可能蒐集記錄與 Filo 互動情形的檔案（系統日誌），並為此目的使用其他個人資料（例如 IP 位址）。"
+      },
+      "INFORMATION_NOT_CONTAINED_IN_THIS_POLICY": {
+        "TITLE": "本政策未包含的資訊",
+        "FIRST_PARAGRAPH": "可隨時向所有者索取有關個人資料蒐集或處理的更多詳細資訊。請參閱本文件開頭的聯絡資訊。"
+      },
+      "HOW_DO_NOT_TRACK_REQUESTS_ARE_HANDLED": {
+        "TITLE": "「請勿追蹤」請求的處理方式",
+        "FIRST_PARAGRAPH": "Filo 不支援「請勿追蹤」請求。若要確定其所使用的任何第三方服務是否遵循「請勿追蹤」請求，請閱讀這些服務的隱私權政策。"
+      },
+      "CHANGES_TO_THIS_PRIVACY_POLICY": {
+        "TITLE": "本隱私權政策的變更",
+        "FIRST_PARAGRAPH": "所有者保留隨時變更本隱私權政策的權利，並會在本頁面上且可能在 Filo 內通知其使用者，及／或在技術及法律可行的範圍內，透過所有者可取得的任何聯絡資訊向使用者發送通知。強烈建議經常查看本頁面，並參照列於底部的最後修改日期。",
+        "SECOND_PARAGRAPH": "若變更影響基於使用者的同意而進行的處理活動，所有者應在有此要求的情況下，向使用者取得新的同意。"
+      }
+    },
+    "DEFINITIONS_AND_LEGAL_REFERENCES": {
+      "USAGE_DATA": {
+        "TITLE": "使用資料",
+        "FIRST_PARAGRAPH": "透過 Filo（或 Filo 所採用的第三方服務）自動蒐集的資訊，可能包括：使用 Filo 的使用者所用電腦的 IP 位址或網域名稱、URI 位址（統一資源識別碼）、請求的時間、向伺服器提交請求所用的方法、所收到之回應檔案的大小、表示伺服器回應狀態的數字代碼（成功、錯誤等）、來源國家、使用者所用瀏覽器及作業系統的特徵、每次造訪的各種時間詳細資訊（例如在本應用程式內每個頁面停留的時間）、在本應用程式內所循路徑的詳細資訊（特別是所造訪頁面的順序），以及有關裝置作業系統及／或使用者 IT 環境的其他參數。"
+      },
+      "SERVICE": {
+        "TITLE": "本服務",
+        "FIRST_PARAGRAPH": "由 Filo 提供的服務，如相關條款（如有）及本網站／應用程式中所述。"
+      },
+      "TITLE": "定義與法律參考",
+      "PERSONAL_DATA": {
+        "TITLE": "個人資料（或資料）",
+        "FIRST_PARAGRAPH": "任何可直接、間接或與其他資訊（包括個人識別號碼）結合而識別或得以識別自然人的資訊。"
+      },
+      "USER": {
+        "TITLE": "使用者",
+        "FIRST_PARAGRAPH": "使用 Filo 的個人；除非另有說明，其與資料當事人為同一人。"
+      },
+      "DATA_SUBJECT": {
+        "TITLE": "資料當事人",
+        "FIRST_PARAGRAPH": "個人資料所指涉的自然人。"
+      },
+      "DATA_PROCESSOR": {
+        "TITLE": "資料處理者（或資料監督者）",
+        "FIRST_PARAGRAPH": "如本隱私權政策所述，代表控管者處理個人資料的自然人或法人、公務機關、機構或其他組織。"
+      },
+      "DATA_CONTROLLER": {
+        "TITLE": "資料控管者（或所有者）",
+        "FIRST_PARAGRAPH": "單獨或與他人共同決定個人資料處理的目的及方法（包括有關 Filo 運作及使用的安全措施）的自然人或法人、公務機關、機構或其他組織。除非另有說明，資料控管者為 Filo 的所有者。"
+      },
+      "FILO": {
+        "TITLE": "Filo（或本應用程式）",
+        "FIRST_PARAGRAPH": "用以蒐集及處理使用者個人資料的工具。"
+      },
+      "EUROPEAN_UNION": {
+        "TITLE": "歐洲聯盟（或歐盟）",
+        "FIRST_PARAGRAPH": "除非另有說明，本文件中所有提及歐洲聯盟之處，均包括歐洲聯盟及歐洲經濟區的所有現任成員國。"
+      },
+      "COOKIES": {
+        "TITLE": "Cookie",
+        "FIRST_PARAGRAPH": "儲存於使用者裝置中的小型資料集。"
+      },
+      "LEGAL_INFORMATION": {
+        "TITLE": "法律資訊",
+        "FIRST_PARAGRAPH": "本隱私權聲明係依據多項法令的規定編製，包括歐盟第 2016/679 號規則（一般資料保護規則）第 13/14 條。",
+        "SECOND_PARAGRAPH": "除非本文件另有說明，本隱私權政策僅與 Filo 有關。"
+      }
+    },
+    "LEGAL_BASIS_FOR_PROCESSING": {
+      "LIST": {
+        "SECOND_ELEMENT": "提供資料為履行與使用者之間的協議及／或其任何先契約義務所必要。",
+        "FIRST_ELEMENT": "使用者已就一個或多個特定目的給予同意。",
+        "THIRD_ELEMENT": "處理為遵守所有者所負的法律義務所必要。",
+        "FOURTH_ELEMENT": "處理涉及為公共利益而執行的任務，或涉及行使賦予所有者的公權力。",
+        "FIFTH_ELEMENT": "處理為所有者或第三方所追求的正當利益之目的所必要。"
+      },
+      "TITLE": "處理的法律依據",
+      "FIRST_PARAGRAPH": "若符合下列任一情形，所有者可處理與使用者有關的個人資料：",
+      "SECOND_PARAGRAPH": "無論如何，所有者均樂意協助釐清適用於處理的具體法律依據，特別是提供個人資料是否為法定或契約要求，或為締結契約所必要的要求。",
+      "FURTHER_INFORMATION_ABOUT_RETENTION_TIME": {
+        "TITLE": "關於保存期間的進一步資訊",
+        "FIRST_PARAGRAPH": "個人資料應於其蒐集目的所需的期間內予以處理及儲存。",
+        "SECOND_PARAGRAPH": "因此：",
+        "LIST": {
+          "FIRST_ELEMENT": "基於與履行所有者和使用者之間的契約有關的目的而蒐集的個人資料，應保存至該契約完全履行為止。",
+          "SECOND_ELEMENT": "基於所有者正當利益之目的而蒐集的個人資料，應於達成該等目的所需的期間內予以保存。使用者可在本文件的相關章節中，或透過聯絡所有者，取得有關所有者所追求之正當利益的具體資訊。"
+        },
+        "THIRD_PARAGRAPH": "凡使用者已對該等處理給予同意，只要該同意未被撤回，所有者即可能獲准在更長的期間內保存個人資料。此外，凡為履行法律義務或依機關命令而須如此時，所有者可能有義務在更長的期間內保存個人資料。",
+        "FOURTH_PARAGRAPH": "保存期間一旦屆滿，個人資料應予刪除。因此，存取權、刪除權、更正權及資料可攜權於保存期間屆滿後即無法主張。"
+      },
+      "THE_RIGHTS_OF_USERS_BASED_ON_THE_GENERAL_DATA_PROTECTION_REGULATION": {
+        "TITLE": "使用者依據一般資料保護規則（GDPR）享有的權利",
+        "FIRST_PARAGRAPH": "使用者可就其由所有者處理的資料行使某些權利。",
+        "SECOND_PARAGRAPH": "特別是，使用者有權進行下列事項：",
+        "LIST": {
+          "FIRST_ELEMENT": "隨時撤回其同意。使用者先前已對其個人資料的處理給予同意者，有權撤回同意。",
+          "SECOND_ELEMENT": "反對處理其資料。若處理係基於同意以外的法律依據進行，使用者有權反對處理其資料。",
+          "THIRD_ELEMENT": "存取其資料。使用者有權得知所有者是否正在處理資料、就處理的某些方面取得揭露，並取得正在處理之資料的副本。",
+          "FOURTH_ELEMENT": "查核並請求更正。使用者有權查核其資料的正確性，並要求更新或更正資料。",
+          "FIFTH_ELEMENT": "限制對其資料的處理。使用者有權限制對其資料的處理。在此情況下，除儲存資料外，所有者不會為任何其他目的處理其資料。",
+          "SIXTH_ELEMENT": "要求刪除或以其他方式移除其個人資料。使用者有權要求所有者刪除其資料。",
+          "SEVENTH_ELEMENT": "接收其資料並使資料移轉給另一控管者。使用者有權以結構化、常用且機器可讀的格式接收其資料，並在技術可行的情況下，使資料不受任何阻礙地傳輸給另一控管者。",
+          "EIGHTH_ELEMENT": "提出申訴。使用者有權向其資料保護主管機關提出請求。"
+        },
+        "THIRD_PARAGRAPH": "使用者亦有權瞭解將資料移轉至境外（包括移轉至任何受國際公法規範或由兩個或兩個以上國家設立的國際組織，例如聯合國）的法律依據，以及所有者為保護其資料所採取的安全措施。"
+      },
+      "DETAILS_ABOUT_THE_RIGHT_TO_OBJECT_TO_PROCESSING": {
+        "TITLE": "關於反對處理之權利的詳細資訊",
+        "FIRST_PARAGRAPH": "若個人資料係為公共利益、為行使賦予所有者的公權力，或為所有者所追求的正當利益之目的而處理，使用者可提出與其特定情況有關的理由作為反對的正當依據，以反對該等處理。",
+        "SECOND_PARAGRAPH": "然而，使用者必須知悉，若其個人資料係為直接行銷目的而處理，使用者可隨時反對該處理，而無須提出任何理由。若要瞭解所有者是否為直接行銷目的而處理個人資料，使用者可參閱本文件的相關章節。"
+      },
+      "HOW_TO_EXERCISE_THESE_RIGHTS": {
+        "TITLE": "如何行使這些權利",
+        "FIRST_PARAGRAPH": "任何行使使用者權利的請求，均可透過本文件中提供的聯絡資訊向所有者提出。這些請求可免費行使，所有者將儘早處理，且一律於一個月內處理。"
+      }
+    },
+    "INFORMATION_ON_OPTING_OUT_OF_INTEREST_BASED_ADVERTISING": {
+      "TITLE": "關於選擇退出興趣導向廣告的資訊",
+      "FIRST_PARAGRAPH": "除本文件所列任何服務所提供的任何選擇退出功能外，使用者亦可在 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookie 政策</a></strong>的專門章節中，進一步瞭解一般如何選擇退出興趣導向廣告。"
+    },
+    "COOKIES_POLICY": {
+      "TITLE": "Cookie 政策",
+      "FIRST_PARAGRAPH": "Filo 使用 Cookie。若要進一步瞭解並查看詳細的 Cookie 通知，使用者可參閱 <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">Cookie 政策</a></strong>。"
+    },
+    "FURTHER_INFORMATION_FOR_USERS_IN_THE_EU": {
+      "TITLE": "適用於歐洲聯盟境內使用者的進一步資訊",
+      "FIRST_PARAGRAPH": "依據一般資料保護規則（「GDPR」），本節適用於歐洲聯盟境內的所有使用者，且就該等使用者而言，本節取代隱私權政策中任何其他可能有出入或相牴觸的資訊。有關所處理資料的類別、處理目的、個人資料接收者的類別（如有）的進一步詳細資訊，以及有關個人資料的進一步資訊，請參閱本文件中標題為「<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">關於個人資料處理的詳細資訊</a></strong>」的章節。"
+    }
+  },
+  "COOKIES_POLICY": {
+    "ANALYTICS": {
+      "TITLE": "分析",
+      "FIRST_PARAGRAPH": "本節所含的服務讓所有者能監控及分析網路流量，並可用於追蹤使用者行為。",
+      "GOOGLE_ANALYTICS": {
+        "TITLE": "Google Analytics (Google Inc.)",
+        "FIRST_PARAGRAPH": "Google Analytics 是由 Google Inc.（「Google」）提供的網路分析服務。Google 利用所蒐集的資料來追蹤及檢視本網站的使用情形、製作有關其活動的報告，並與其他 Google 服務共用這些報告。",
+        "SECOND_PARAGRAPH": "Google 可能使用所蒐集的資料，將其自有廣告聯播網的廣告情境化及個人化。",
+        "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；使用資料。",
+        "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong> – <strong><a href=\"{{url2}}\" target=\"_blank\" rel=\"noopener noreferrer\">選擇退出</a></strong>。"
+      }
+    },
+    "TITLE": "Cookie 政策",
+    "DESCRIPTION": "本頁面向您說明我們對於從本網站使用者處收到的個人資訊，在蒐集、使用及揭露方面的政策。",
+    "EFFECTIVE": "生效日期",
+    "LAST_UPDATED": "最後更新",
+    "DATE": "{{year}}/{{month}}/{{day}}",
+    "BEFORE": {
+      "FIRST_PARAGRAPH": "本文件向使用者說明協助本網站達成下述目的的技術。當使用者與本網站互動時，該等技術讓所有者能在使用者的裝置上存取及儲存資訊（例如使用 Cookie）或使用資源（例如執行指令碼）。",
+      "SECOND_PARAGRAPH": "為求簡便，除非有理由加以區分，所有該等技術在本文件中均定義為「追蹤器」。",
+      "THIRD_PARAGRAPH": "例如，雖然 Cookie 可用於網頁瀏覽器及行動瀏覽器，但在行動應用程式的情境中談論 Cookie 並不準確，因為 Cookie 是以瀏覽器為基礎的追蹤器。因此，在本文件中，僅在特別意指該特定類型的追蹤器時，才使用 Cookie 一詞。",
+      "FOURTH_PARAGRAPH": "使用追蹤器的某些目的也可能需要使用者的同意。凡已給予同意者，均可依照本文件中提供的說明隨時自由撤回。",
+      "FIFTH_PARAGRAPH": "本網站僅使用可啟用第三方所提供之服務的追蹤器（所謂的「第三方」追蹤器）。除非本文件另有說明，第三方提供者可存取其追蹤器。",
+      "SIXTH_PARAGRAPH": "第三方 Cookie 及其他類似追蹤器的有效期間及到期期間，可能因相關提供者所設定的存續時間而異。",
+      "SEVENTH_PARAGRAPH": "除下列各類別的說明中所載的內容外，使用者亦可在所連結的各第三方提供者的隱私權政策中，或透過聯絡所有者，找到有關存續時間規格的更精確且最新的資訊，以及任何其他相關資訊（例如是否存在其他追蹤器）。"
+    },
+    "SEVENTH_PARAGRAPH": "除下列各類別的說明中所載的內容外，使用者亦可在所連結的各第三方提供者的隱私權政策中，或透過聯絡所有者，找到有關存續時間規格的更精確且最新的資訊，以及任何其他相關資訊（例如是否存在其他追蹤器）。",
+    "ACTIVITIES_STRICTLY_NECESSARY": {
+      "TITLE": "本網站的運作及本服務的提供所絕對必要的活動",
+      "FIRST_PARAGRAPH": "本網站使用所謂的「技術性」Cookie 及其他類似追蹤器，以進行本服務的運作或提供所絕對必要的活動。"
+    },
+    "THIRD_PARTY_TRACKER": {
+      "TITLE": "第三方追蹤器",
+      "FIRST_PARAGRAPH": "本網站使用由所有者直接管理的追蹤器（所謂的「第一方」追蹤器），以及可啟用第三方所提供之服務的追蹤器（所謂的「第三方」追蹤器）。除非本文件另有說明，第三方提供者可存取其追蹤器。",
+      "TRAFFIC_OPTIMIZATION_AND_DISTRIBUTION": {
+        "TITLE": "流量最佳化與分配",
+        "FIRST_PARAGRAPH": "此類服務讓本網站能使用位於不同國家的伺服器散布其內容，並將其效能最佳化。",
+        "SECOND_PARAGRAPH": "處理哪些個人資料，取決於這些服務的特性及實作方式。其功能為過濾本網站與使用者瀏覽器之間的通訊。",
+        "THIRD_PARAGRAPH": "鑑於此系統分布廣泛，難以確定可能包含使用者個人資訊的內容會被移轉至哪些地點。",
+        "CLOUDFLARE": {
+          "TITLE": "Cloudflare (Cloudflare Inc.)",
+          "FIRST_PARAGRAPH": "Cloudflare 是由 Cloudflare Inc. 提供的流量最佳化與分配服務。<br>Cloudflare 的整合方式意味著其會過濾經由本網站的所有流量，亦即本網站與使用者瀏覽器之間的通訊，同時也允許蒐集來自本網站的分析資料。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；該服務的隱私權政策中所載明的各類資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        }
+      },
+      "CHAT_SUPPORT": {
+        "TITLE": "聊天支援",
+        "FIRST_PARAGRAPH": "此類服務讓使用者能直接從本網站的頁面與第三方即時聊天平台互動，以便聯絡本網站支援服務及接受其聯絡。",
+        "CHATWOOT": {
+          "TITLE": "Chatwoot (Chatwoot Inc.)",
+          "FIRST_PARAGRAPH": "Chatwoot 是由 Chatwoot Inc. 提供的聊天支援服務。",
+          "PERSONAL_DATA_COLLECTED": "<strong>蒐集的個人資料</strong>：Cookie；使用服務時所傳達的資料；使用資料。",
+          "PLACE_OF_PROCESSING": "<strong>處理地點</strong>：美國 – <strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+        }
+      }
+    },
+    "DEFINITIONS_AND_LEGAL_REFERENCES": {
+      "DATA_SUBJECT": {
+        "TITLE": "資料當事人",
+        "FIRST_PARAGRAPH": "個人資料所指涉的自然人。"
+      },
+      "DATA_PROCESSOR": {
+        "TITLE": "資料處理者（或資料監督者）",
+        "FIRST_PARAGRAPH": "如本 Cookie 政策所述，代表控管者處理個人資料的自然人或法人、公務機關、機構或其他組織。"
+      },
+      "TITLE": "定義與法律參考",
+      "PERSONAL_DATA": {
+        "TITLE": "個人資料（或資料）",
+        "FIRST_PARAGRAPH": "任何可直接、間接或與其他資訊（包括個人識別號碼）結合而識別或得以識別自然人的資訊。"
+      },
+      "USAGE_DATA": {
+        "TITLE": "使用資料",
+        "FIRST_PARAGRAPH": "透過本網站（或本網站所採用的第三方服務）自動蒐集的資訊，可能包括：使用本網站的使用者所用電腦的 IP 位址或網域名稱、URI 位址（統一資源識別碼）、請求的時間、向伺服器提交請求所用的方法、所收到之回應檔案的大小、表示伺服器回應狀態的數字代碼（成功、錯誤等）、來源國家、使用者所用瀏覽器及作業系統的特徵、每次造訪的各種時間詳細資訊（例如在本應用程式內每個頁面停留的時間）、在本應用程式內所循路徑的詳細資訊（特別是所造訪頁面的順序），以及有關裝置作業系統及／或使用者 IT 環境的其他參數。"
+      },
+      "USER": {
+        "TITLE": "使用者",
+        "FIRST_PARAGRAPH": "使用本網站的個人；除非另有說明，其與資料當事人為同一人。"
+      },
+      "DATA_CONTROLLER": {
+        "TITLE": "資料控管者（或所有者）",
+        "FIRST_PARAGRAPH": "單獨或與他人共同決定個人資料處理的目的及方法（包括有關本網站運作及使用的安全措施）的自然人或法人、公務機關、機構或其他組織。除非另有說明，資料控管者為本網站的所有者。"
+      },
+      "THIS_WEBSITE": {
+        "TITLE": "本網站（或本應用程式）",
+        "FIRST_PARAGRAPH": "用以蒐集及處理使用者個人資料的工具。"
+      },
+      "SERVICE": {
+        "TITLE": "本服務",
+        "FIRST_PARAGRAPH": "由本網站提供的服務，如相關條款（如有）及本網站／應用程式中所述。"
+      },
+      "EUROPEAN_UNION": {
+        "TITLE": "歐洲聯盟（或歐盟）",
+        "FIRST_PARAGRAPH": "除非另有說明，本文件中所有提及歐洲聯盟之處，均包括歐洲聯盟及歐洲經濟區的所有現任成員國。"
+      },
+      "COOKIES": {
+        "TITLE": "Cookie",
+        "FIRST_PARAGRAPH": "Cookie 是由儲存於使用者瀏覽器中的小型資料集所構成的追蹤器。"
+      },
+      "TRACKER": {
+        "TITLE": "追蹤器",
+        "FIRST_PARAGRAPH": "追蹤器是指任何能夠追蹤使用者的技術（例如 Cookie、唯一識別碼、網路信標、內嵌指令碼、e-tag 及數位指紋技術），追蹤方式例如存取使用者裝置上的資訊或將資訊儲存於使用者裝置。"
+      },
+      "LEGAL_INFORMATION": {
+        "TITLE": "法律資訊",
+        "FIRST_PARAGRAPH": "除非本文件另有說明，本 Cookie 政策僅與本網站有關。"
+      }
+    },
+    "OTHER_ACTIVITIES_INVOLVING_THE_USE_OF_TRACKERS": {
+      "TITLE": "其他涉及使用追蹤器的活動",
+      "FIRST_PARAGRAPH": "本網站使用追蹤器，透過提升偏好設定管理選項的品質，並啟用與外部網路及平台的互動，以提供個人化的使用者體驗。",
+      "MEASUREMENT": {
+        "TITLE": "測量",
+        "FIRST_PARAGRAPH": "本網站使用追蹤器測量流量並分析使用者行為，目標為改善本服務。"
+      }
+    },
+    "HOW_TO_MANAGE_PREFENCES_AND_PROVIDE_OR_WITHDRAW_CONSENT": {
+      "TITLE": "如何管理偏好設定以及給予或撤回同意",
+      "FIRST_PARAGRAPH": "管理與追蹤器相關的偏好設定，以及在相關情況下給予及撤回同意，有多種方式：",
+      "SECOND_PARAGRAPH": "使用者可直接在自己的裝置設定中管理與追蹤器相關的偏好設定，例如阻止使用或儲存追蹤器。",
+      "THIRD_PARAGRAPH": "此外，凡追蹤器的使用係以同意為基礎者，使用者可在 Cookie 通知中設定其偏好，或透過相關的同意偏好設定隱私小工具（如有）相應更新該等偏好設定，以給予或撤回該同意。",
+      "FOURTH_PARAGRAPH": "亦可透過相關的瀏覽器或裝置功能，刪除先前儲存的追蹤器，包括用於記住使用者最初同意偏好設定的追蹤器。",
+      "FIFTH_PARAGRAPH": "瀏覽器本機記憶體中的其他追蹤器，可藉由刪除瀏覽紀錄予以清除。",
+      "SIXTH_PARAGRAPH": "對於任何第三方追蹤器，使用者可透過相關的選擇退出連結（如有提供）、使用該第三方的隱私權政策中指明的方式，或聯絡該第三方，以管理其偏好設定。",
+      "LOCATING_TRACKER_SETTINGS": {
+        "TITLE": "尋找追蹤器設定",
+        "FIRST_PARAGRAPH": "例如，使用者可在下列網址找到有關如何在最常用的瀏覽器中管理 Cookie 的資訊：",
+        "SECOND_PARAGRAPH": "使用者亦可透過相關的裝置設定選擇退出，以管理行動應用程式上使用的某些類別的追蹤器，例如行動裝置的裝置廣告設定，或一般的追蹤設定（使用者可開啟裝置設定並尋找相關設定）。"
+      },
+      "CONSEQUENCES_OF_DENYING_THE_USE_OF_TRACKERS": {
+        "TITLE": "拒絕使用追蹤器的後果",
+        "FIRST_PARAGRAPH": "使用者可自由決定是否允許使用追蹤器。然而，請注意，追蹤器有助於本網站為使用者提供更佳的體驗及進階功能（符合本文件所述的目的）。因此，若使用者選擇封鎖追蹤器的使用，所有者可能無法提供相關功能。"
+      }
+    },
+    "OWNER_AND_DATA_CONTROLLER": {
+      "TITLE": "所有者與資料控管者",
+      "FIRST_PARAGRAPH": "資料保護相關聯絡事宜的電子郵件：<strong><a href=\"mailto:{{email}}\">{{email}}</a></strong>",
+      "SECOND_PARAGRAPH": "由於所有者無法完全控制透過本網站使用的第三方追蹤器，任何對第三方追蹤器的具體提及均應視為參考性質。為取得完整資訊，敬請使用者參閱本文件所列各第三方服務的隱私權政策。",
+      "THIRD_PARAGRAPH": "鑑於追蹤技術在客觀上的複雜性，若使用者希望獲得有關本網站使用該等技術的任何進一步資訊，鼓勵其與所有者聯絡。"
+    }
+  },
+  "TERMS_OF_SALES": {
+    "DATE": "{{year}}/{{month}}/{{day}}",
+    "DESCRIPTION": "我們的承諾是在您與 Filo 同行的整個旅程中，確保清楚與公平。",
+    "EFFECTIVE": "生效日期",
+    "TITLE": "銷售條款",
+    "LAST_UPDATED": "最後更新",
+    "INTRODUCTION": {
+      "TITLE": "簡介",
+      "FIRST_PARAGRAPH": "本銷售條款（「本條款」）規範您對 Filo 的存取與使用，包括在 Filo 上或透過 Filo 提供的任何內容、功能及服務（「本服務」）。",
+      "SECOND_PARAGRAPH": "請記住，Filo 可免費使用，但我們也提供進階訂閱方案，可解鎖更多功能。使用 Filo，即表示您接受並同意遵守本條款及我們的<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>（以引用方式併入本文），並受其拘束。"
+    },
+    "PAID_PRODUCTS": {
+      "TITLE": "付費產品",
+      "FIRST_PARAGRAPH": "作為本服務的一部分，在 Filo 上提供的某些產品是以付費方式提供。",
+      "SECOND_PARAGRAPH": "購買訂閱，即表示您同意向 Filo 支付就該服務所示的每月或每年訂閱費用。款項將於您註冊訂閱當日以預付方式收取，並涵蓋所示的每月或每年訂閱期間內對該服務的使用。訂閱費用可以退還，有關退款的更多資訊，請參閱<strong><a href=\"{{url}}\">退款政策</a></strong>一節。",
+      "THIRD_PARAGRAPH": "除非您在適用的訂閱期間結束前通知 Filo 您想要取消訂閱，否則您的訂閱將自動續訂，且您授權我們使用我們留存的您的任何信用卡或其他付款機制，收取該訂閱屆時適用的每年或每月訂閱費用（以及任何稅金）。訂閱可隨時取消，且您可繼續使用服務，直到訂閱期間結束為止。"
+    },
+    "PRODUCT_DESCRIPTIONS": {
+      "TITLE": "產品說明",
+      "FIRST_PARAGRAPH": "Filo 力求盡可能準確。然而，Filo 不擔保任何 Filo 服務的產品說明或其他內容準確、完整、可靠、最新或沒有錯誤。若 Filo 本身提供的產品與說明不符，您唯一的救濟方式為取消您的訂閱。",
+      "SECOND_PARAGRAPH": "產品說明可能變更，恕不另行通知，並由 Filo 全權決定。",
+      "THIRD_PARAGRAPH": "Filo 保留隨時修改、暫停或停止銷售任何產品的權利，無論是否通知。",
+      "FOURTH_PARAGRAPH": "對於任何產品的任何修改、價格變更、暫停銷售或停止銷售，Filo 對您或任何第三方均不承擔責任。"
+    },
+    "PURCHASE_OF_PRODUCTS": {
+      "TITLE": "產品的購買",
+      "FIRST_PARAGRAPH": "購買產品，即表示您同意向 Filo 支付所示的一次性及／或每月或每年訂閱費用（其他通訊中可能包含額外的付款條款）。訂閱款項將於您註冊升級當日以預付方式收取，並涵蓋所示的每月或每年訂閱期間內對該服務的使用。款項可以退還，有關退款的更多資訊，請參閱<strong><a href=\"{{url}}\">退款政策</a></strong>一節。"
+    },
+    "PURCHASE_PROCESS": {
+      "TITLE": "購買流程",
+      "FIRST_PARAGRAPH": "購買流程如下：",
+      "LIST": {
+        "FIRST_ELEMENT": "使用者選擇想要購買的產品。",
+        "SECOND_ELEMENT": "使用者被重新導向至付款頁面。",
+        "THIRD_ELEMENT": "使用者完成付款流程。",
+        "FOURTH_ELEMENT": "使用者收到產品。"
+      }
+    },
+    "ORDER_SUBMISSION": {
+      "TITLE": "訂單提交",
+      "FIRST_PARAGRAPH": "當您完成購買流程時，您即向 Filo 提出購買該產品的要約。當 Filo 向您發送通知，確認您的訂單已獲接受且產品已交付時，您的要約即獲接受，Filo 與您之間的契約即告成立。",
+      "SECOND_PARAGRAPH": "Filo 保留隨時以任何理由拒絕您所提出的任何購買要約的權利。"
+    },
+    "PRICES": {
+      "TITLE": "價格",
+      "FIRST_PARAGRAPH": "使用者有責任支付與購買產品相關的所有費用及適用稅金。包括但不限於：",
+      "LIST": {
+        "FIRST_ELEMENT": "加值稅（VAT）。",
+        "SECOND_ELEMENT": "運送費用。",
+        "THIRD_ELEMENT": "海關費用。",
+        "FOURTH_ELEMENT": "進口費用。",
+        "FIFTH_ELEMENT": "其他稅金。"
+      }
+    },
+    "PAYMENT_METHODS": {
+      "TITLE": "付款方式",
+      "FIRST_PARAGRAPH": "Filo 接受下列付款方式：",
+      "LIST": {
+        "FIRST_ELEMENT": "信用卡。",
+        "SECOND_ELEMENT": "簽帳金融卡。",
+        "THIRD_ELEMENT": "PayPal。",
+        "FOURTH_ELEMENT": "其他付款方式。"
+      },
+      "SECOND_PARAGRAPH": "您可使用的付款方式可能因您的國家或地區而有所不同。",
+      "THIRD_PARAGRAPH": "提交訂單，即表示您聲明並保證您獲授權使用指定的付款方式，並授權我們或我們的第三方付款處理商，以該付款方式收取您的訂單款項（包括稅金、運送費用、海關費用、進口費用及其他適用費用）。若該付款方式無法驗證、無效或因其他原因不被接受，您的訂單可能會被暫停或取消。",
+      "FOURTH_PARAGRAPH": "您必須解決我們遇到的任何問題，才能繼續進行您的訂單。",
+      "FIFTH_PARAGRAPH": "所有付款均由第三方付款處理商處理。提交訂單，即表示您同意受該第三方付款處理商的服務條款及隱私權政策拘束。"
+    },
+    "RETENTION_OF_PRODUCT_OWNERSHIP": {
+      "TITLE": "產品所有權的保留",
+      "FIRST_PARAGRAPH": "向 Filo 購買的產品，在產品交付給使用者之前，為 Filo 所有。",
+      "SECOND_PARAGRAPH": "產品一旦交付給使用者，使用者即成為該產品的所有權人。"
+    },
+    "RETENTION_OF_USAGE_RIGHTS": {
+      "TITLE": "使用權的保留",
+      "FIRST_PARAGRAPH": "在所有者收到購買總價之前，使用者不會取得使用所購產品的任何權利。"
+    },
+    "DELIVERY": {
+      "TITLE": "交付",
+      "DELIVERY_OF_DIGITAL_PRODUCTS": {
+        "TITLE": "數位產品的交付",
+        "FIRST_PARAGRAPH": "除非另有說明，所有產品均以數位方式交付。數位產品會交付至與您的本服務帳戶相關聯的電子郵件地址。",
+        "SECOND_PARAGRAPH": "數位產品的交付取決於產品的供應情況。Filo 保留隨時變更任何產品的供應情況的權利，恕不另行通知。"
+      },
+      "PERFORMED_SERVICES": {
+        "TITLE": "服務的履行",
+        "FIRST_PARAGRAPH": "除非另有說明，所有服務均以遠端方式履行。服務於使用者與 Filo 約定的時間及日期履行。"
+      }
+    },
+    "CONTRACT_DURATION": {
+      "TITLE": "契約期間",
+      "SUBSCRIPTIONS": {
+        "TITLE": "訂閱",
+        "FIRST_PARAGRAPH": "訂閱在購買時所示的期間內有效。有關訂閱類型及終止的詳細資訊如下。"
+      },
+      "ONE_TIME_PURCHASES": {
+        "TITLE": "一次性購買",
+        "FIRST_PARAGRAPH": "一次性購買在購買時所示的期間內有效。有關訂閱類型及終止的詳細資訊如下。"
+      },
+      "AUTOMATIC_RENEWAL": {
+        "TITLE": "自動續訂",
+        "FIRST_PARAGRAPH": "訂閱會自動續訂，續訂期間與原訂閱期間相同。續訂價格將與前一期間的價格相同，除非 Filo 在訂閱期間結束前至少 30 天通知您。續訂價格將自動以您在 Filo 留存的付款方式收取。"
+      },
+      "TERMINATION": {
+        "TITLE": "終止",
+        "FIRST_PARAGRAPH": "訂閱可隨時終止，且您可繼續使用服務，直到訂閱期間結束為止。"
+      }
+    },
+    "REFUND_POLICY": {
+      "TITLE": "退款政策",
+      "FIRST_PARAGRAPH": "訂閱可於購買日起 5 天內退款。請注意，我們不保證一定退款，是否退款由 Filo 全權決定。",
+      "SECOND_PARAGRAPH": "若我們發現退款申請具詐欺性質，或發現使用者濫用退款政策，Filo 保留拒絕退款申請的權利。",
+      "THIRD_PARAGRAPH": "退款是僅限一次的優惠。若您就某項訂閱申請退款，您將無法再次就同一訂閱申請退款。"
+    }
+  },
+  "ABOUT": {
+    "DESCRIPTION": "自 {{year}} 年起服務 Discord 社群",
+    "MODULES": "可自訂、多語言、檢舉、日誌、歡迎與道別訊息、成員計數器、防邀請連結、自動審核與防規避處分。",
+    "FIGURES": {
+      "TITLE": "從數字看 Filo",
+      "SINCE": "始於"
+    },
+    "TEAM": {
+      "TITLE": "團隊",
+      "DESCRIPTION": "打造 Filo 的幕後推手",
+      "OTHERS": "團隊其他成員",
+      "VIEW_PROFILE": "查看個人檔案",
+      "SINCE": "{{year}} 年加入團隊",
+      "ROLES": {
+        "PENDING": "[職位]"
+      },
+      "BIOS": {
+        "PENDING": "[簡短介紹：是誰、在 Filo 做什麼、喜歡什麼。]"
+      }
+    },
+    "CLOSING": {
+      "TITLE": "想了解更多嗎？",
+      "DESCRIPTION": "歡迎寫信給我們：我們很喜歡和使用 Filo 的社群聊聊"
+    }
+  },
+  "FEATURE_DETAIL": {
+    "BREADCRUMB": "麵包屑導覽",
+    "HOW_IT_WORKS": "運作方式",
+    "PLAY_VIDEO": "播放影片",
+    "MORE_FEATURES": "更多功能",
+    "RELATED": {
+      "TITLE": "相關防護功能",
+      "LABEL": "相關功能",
+      "DESCRIPTION": "與這項功能一起保護您社群的其他 Filo 功能",
+      "COMMUNITY_TITLE": "很適合搭配",
+      "COMMUNITY_DESCRIPTION": "協助您經營社群的其他 Filo 功能"
+    },
+    "GALLERY": {
+      "TITLE": "實際畫面一覽",
+      "DESCRIPTION": "設定畫面與 Filo 實際運作的螢幕截圖"
+    },
+    "AUTO_MODERATION": {
+      "HOW_IT_WORKS": "Filo 讓您自訂審核設定，以符合社群的規則與需求。您可以微調過濾器與各項設定，維持安全又友善的環境。",
+      "RELATED_DESCRIPTION": "其他可與自動審核搭配使用的 Filo 功能",
+      "STEPS": {
+        "INVITE": "<strong>邀請 Filo</strong> 加入您的社群，並依照步驟操作。",
+        "FILTERS": "依照您的規則<strong>選擇過濾器</strong>。",
+        "SETTINGS": "社群有所變化時，隨時<strong>調整設定</strong>。"
+      }
+    },
+    "SCENE": {
+      "LABEL": "這項功能在 Discord 上的範例",
+      "EXAMPLE": "範例",
+      "DELETED": "訊息已由 Filo 刪除",
+      "APPROVE": "核准",
+      "DENY": "拒絕",
+      "IGNORE": "忽略",
+      "CASE_ID": "個案 ID",
+      "REASON": "原因",
+      "EVENT": "事件觸發",
+      "AUTHOR": "作者",
+      "CHANNEL": "頻道",
+      "MESSAGE": "訊息",
+      "MEMBER": "成員",
+      "STATUS": "狀態",
+      "SANCTIONS": {
+        "WARN": "<strong>kai</strong> 已在伺服器中被警告。",
+        "MUTE": "<strong>kai</strong> 已在伺服器中被禁言。",
+        "BAN": "<strong>kai</strong> 已被伺服器暫時停權。"
+      },
+      "KAI_LEFT": "<strong>kai</strong> 離開了伺服器",
+      "LEO_LEFT": "<strong>leo</strong> 離開了伺服器",
+      "NOA_JOINED": "<strong>noa</strong> 加入了伺服器",
+      "CHANNELS": {
+        "GENERAL": "一般",
+        "WELCOME": "歡迎",
+        "LOGS": "記錄",
+        "EVENTS": "活動",
+        "LOUNGE": "交誼廳"
+      }
+    },
+    "OPTIONS": {
+      "TITLE": "依您的社群調整",
+      "DESCRIPTION": "一切都能在 Discord 中用指令變更",
+      "DEFAULT": "預設",
+      "EXCEPTIONS": {
+        "TITLE": "排除的頻道與身分組",
+        "DESCRIPTION": "最多可選擇 <strong>100 個頻道</strong>和 <strong>100 個身分組</strong>，不受這個過濾器檢查。"
+      }
+    },
+    "ACTIONS": {
+      "TITLE": "Filo 會怎麼做",
+      "DESCRIPTION": "選擇如何處理違反規則的人",
+      "CHOICES": {
+        "DELETE": "刪除訊息",
+        "WARN": "警告",
+        "DELETE_WARN": "刪除並警告",
+        "KICK": "踢出",
+        "MUTE": "禁言",
+        "TEMPMUTE": "限時禁言",
+        "SOFTBAN": "軟停權",
+        "TEMPBAN": "限時停權",
+        "BAN": "停權"
+      }
+    },
+    "QUESTIONS": {
+      "EXEMPT": {
+        "QUESTION": "對管理員也有效嗎？",
+        "ANSWER": "不會。Filo 會排除伺服器擁有者、擁有「管理者」或「管理伺服器」權限的成員、身分組與 Filo 同級或更高的成員，以及任何由您授予 Filo 免受處分權限的人"
+      },
+      "EDITED": {
+        "QUESTION": "如果有人事後編輯訊息怎麼辦？",
+        "ANSWER": "Filo 會再檢查一次。編輯過的訊息和新訊息會經過相同的過濾器"
+      },
+      "PERMISSIONS": {
+        "QUESTION": "Filo 需要哪些權限？",
+        "ANSWER": "檢視頻道、傳送訊息、嵌入連結和管理訊息。如果您選擇踢出、禁言或停權，Filo 也需要對應的權限"
+      },
+      "WARNINGS": {
+        "QUESTION": "警告有什麼用途？",
+        "ANSWER": "警告會累積。搭配「自動審核」，當成員達到您設定的警告次數時，Filo 就會給予更重的處分"
+      }
+    },
+    "ANTI_SPAM": {
+      "HOW_IT_WORKS": "當有人一再傳送相同的訊息，或連續傳送大量訊息時，Filo 會察覺並在頻道被洗版之前加以阻止。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-spam enable</code> <strong>啟用</strong>",
+        "LIMIT": "用 <code>/anti-spam duplicates</code> <strong>設定</strong>相同訊息的<strong>上限</strong>",
+        "ACTION": "用 <code>/anti-spam action</code> <strong>選擇 Filo 的處理方式</strong>"
+      },
+      "OPTIONS": {
+        "LIMIT": {
+          "TITLE": "相同的訊息",
+          "DESCRIPTION": "Filo 會在 5 秒內出現<strong>第四則相同訊息</strong>時採取行動。您可以設定 2 到 60 之間的任何數字。"
+        },
+        "FLOOD": {
+          "TITLE": "連續的訊息",
+          "DESCRIPTION": "即使每則內容都不同，5 秒內出現<strong>五則訊息</strong>時也會採取行動。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "今晚有人要一起玩遊戲嗎？",
+        "BEFORE": "我的個人檔案有免費禮物！！<br>我的個人檔案有免費禮物！！<br>我的個人檔案有免費禮物！！",
+        "LAST": "我的個人檔案有免費禮物！！",
+        "REASON": "您傳送的訊息與先前的訊息非常相似。"
+      }
+    },
+    "ANTI_INVITES": {
+      "HOW_IT_WORKS": "Filo 會找出成員所寫內容中其他伺服器的邀請並加以移除，這樣就沒有人能利用您的社群替自己打廣告。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-invites enable</code> <strong>啟用</strong>",
+        "ACTION": "用 <code>/anti-invites action</code> <strong>選擇 Filo 的處理方式</strong>",
+        "ALLOW": "用 <code>/anti-invites guild</code> <strong>允許友好的伺服器</strong>"
+      },
+      "OPTIONS": {
+        "SERVERS": {
+          "TITLE": "允許的伺服器",
+          "DESCRIPTION": "最多可新增 <strong>100 個伺服器</strong>，它們的邀請可以分享。您自己伺服器的邀請一律允許。"
+        },
+        "OFFICIAL": {
+          "TITLE": "官方伺服器",
+          "DESCRIPTION": "<strong>預設</strong>允許 Discord 官方伺服器和 Filo 伺服器的邀請。您可以變更。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "你們看到新活動了嗎？",
+        "INVITE": "來我的伺服器吧，這裡更好玩！ <a>discord.gg/example</a>",
+        "REASON": "您傳送的訊息包含伺服器邀請。"
+      },
+      "QUESTIONS": {
+        "LINKS": {
+          "QUESTION": "可以辨識哪些邀請？",
+          "ANSWER": "以 discord.gg、discord.com/invite 和 discordapp.com/invite 開頭的邀請"
+        }
+      }
+    },
+    "ANTI_BAD_WORDS": {
+      "HOW_IT_WORKS": "Filo 會將每則訊息與您的字詞清單比對，找到相符的字詞時就採取行動，不必有人逐則閱讀，也能讓對話保持尊重。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-bad-words enable</code> <strong>啟用</strong>",
+        "WORDS": "用 <code>/anti-bad-words word</code> <strong>新增您的字詞</strong>",
+        "ACTION": "用 <code>/anti-bad-words action</code> <strong>選擇 Filo 的處理方式</strong>"
+      },
+      "OPTIONS": {
+        "WORDS": {
+          "TITLE": "您自己的清單",
+          "DESCRIPTION": "內建一份<strong>英文字詞</strong>清單供您起步。您可以隨意新增或移除，最多 100 個。"
+        },
+        "AGGRESSIVE": {
+          "TITLE": "強力過濾器",
+          "DESCRIPTION": "能找出<strong>藏在其他字詞中</strong>的字詞。可以攔截更多內容，但也比較容易誤判。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "我覺得另一隊打得比較好",
+        "INSULT": "閉嘴，你這個******",
+        "REASON": "您傳送的訊息包含不當字詞。"
+      },
+      "QUESTIONS": {
+        "LANGUAGES": {
+          "QUESTION": "支援其他語言嗎？",
+          "ANSWER": "支援。內建的清單是英文，但您可以新增任何語言的字詞"
+        }
+      }
+    },
+    "ANTI_EXTERNAL_LINKS": {
+      "HOW_IT_WORKS": "除了您允許的連結之外，Filo 會移除通往其他網站的連結。成員可以把別人帶到哪裡，由您決定。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-external-links enable</code> <strong>啟用</strong>",
+        "ALLOW": "用 <code>/anti-external-links link</code> <strong>允許您信任的網站</strong>",
+        "ACTION": "用 <code>/anti-external-links action</code> <strong>選擇 Filo 的處理方式</strong>"
+      },
+      "OPTIONS": {
+        "LINKS": {
+          "TITLE": "允許的連結",
+          "DESCRIPTION": "最多 <strong>100 個連結</strong>。您可以允許整個網站、網站的一部分或單一頁面。"
+        },
+        "OFFICIAL": {
+          "TITLE": "Discord 與 Filo 的連結",
+          "DESCRIPTION": "<strong>預設</strong>允許。您可以變更。"
+        }
+      },
+      "SCENE": {
+        "LINK": "便宜帳號在這裡： <a>https://shop.example</a>",
+        "REASON": "您傳送的訊息包含連結。",
+        "ALLOWED": "我是在 <a>https://docs.filo.gg</a> 找到的"
+      },
+      "QUESTIONS": {
+        "SCAM": {
+          "QUESTION": "與「防詐騙連結」有什麼不同？",
+          "ANSWER": "這項功能會移除所有您未允許的連結。「防詐騙連結」只移除已知的詐騙連結，其餘都會放行"
+        }
+      }
+    },
+    "ANTI_SCAM_LINKS": {
+      "HOW_IT_WORKS": "Filo 會將每則訊息中的連結與已知詐騙網站清單比對，在有人上當之前移除危險的連結。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-scam-links enable</code> <strong>啟用</strong>",
+        "ACTION": "用 <code>/anti-scam-links action</code> <strong>選擇 Filo 的處理方式</strong>",
+        "AGGRESSIVE": "<strong>想要更多保護？</strong>啟用 <code>/anti-scam-links aggressive-filter</code>"
+      },
+      "OPTIONS": {
+        "LIST": {
+          "TITLE": "隨時保持最新",
+          "DESCRIPTION": "詐騙網站清單<strong>每小時</strong>更新一次，您不必自行維護。"
+        },
+        "AGGRESSIVE": {
+          "TITLE": "強力過濾器",
+          "DESCRIPTION": "也會移除<strong>模仿知名名稱</strong>的網址，但比較容易誤判。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "有人試過新的更新了嗎？",
+        "LINK": "人人都有免費 Nitro！ <a>https://free-gift.example</a>",
+        "REASON": "您傳送的訊息包含詐騙連結。"
+      }
+    },
+    "ANTI_MASS_MENTIONS": {
+      "HOW_IT_WORKS": "Filo 會計算一則訊息中提及的成員人數，太多時就採取行動，這樣就沒有人能一次打擾半個伺服器。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-mass-mentions enable</code> <strong>啟用</strong>",
+        "LIMIT": "用 <code>/anti-mass-mentions threshold</code> <strong>設定上限</strong>",
+        "ACTION": "用 <code>/anti-mass-mentions action</code> <strong>選擇 Filo 的處理方式</strong>"
+      },
+      "OPTIONS": {
+        "LIMIT": {
+          "TITLE": "每則訊息的提及數",
+          "DESCRIPTION": "一次最多可提及 <strong>3 位成員</strong>。您可以設定 2 到 60 之間的任何數字。"
+        },
+        "COUNT": {
+          "TITLE": "哪些不列入計算",
+          "DESCRIPTION": "提及<strong>自己、機器人或 Filo</strong> 不會列入上限。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "<mark>@noa</mark> 你要來嗎？",
+        "MENTIONS": "<mark>@luna</mark> <mark>@noa</mark> <mark>@leo</mark> <mark>@mia</mark> 快看這個！！",
+        "REASON": "您傳送的訊息包含太多提及。"
+      }
+    },
+    "ANTI_REPEATED_TEXT": {
+      "HOW_IT_WORKS": "Filo 能辨識只為了佔版面而不斷重複相同字詞的訊息，並將其從對話中移除。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-repeated-text enable</code> <strong>啟用</strong>",
+        "ACTION": "用 <code>/anti-repeated-text action</code> <strong>選擇 Filo 的處理方式</strong>",
+        "ALLOW": "用 <code>/anti-repeated-text channel</code> <strong>排除</strong>玩笑<strong>頻道</strong>"
+      },
+      "OPTIONS": {
+        "LENGTH": {
+          "TITLE": "只檢查長訊息",
+          "DESCRIPTION": "檢查<strong>超過 7 個字詞</strong>且幾乎全部重複的訊息。「哈哈哈」永遠不會有問題。"
+        }
+      },
+      "SCENE": {
+        "HELLO": "哈哈哈，太讚了",
+        "REPEATED": "哈囉 哈囉 哈囉 哈囉 哈囉 哈囉 哈囉 哈囉 哈囉 哈囉",
+        "REASON": "您傳送的訊息包含重複的文字。"
+      },
+      "QUESTIONS": {
+        "SPAM": {
+          "QUESTION": "與「防洗版」有什麼不同？",
+          "ANSWER": "「防重複文字」檢查單一訊息的內容，「防洗版」檢查連續的多則訊息"
+        }
+      }
+    },
+    "ANTI_EVASION": {
+      "HOW_IT_WORKS": "有些成員會在禁言期間離開伺服器，再若無其事地回來。Filo 會察覺他們離開並將其停權。",
+      "STEPS": {
+        "ENABLE": "用 <code>/anti-evasion enable</code> <strong>啟用</strong>",
+        "ACTION": "用 <code>/anti-evasion action</code> <strong>選擇停權方式</strong>：限時或永久",
+        "REST": "<strong>就這麼簡單。</strong>每當被禁言的成員離開時，其餘的都交給 Filo"
+      },
+      "OPTIONS": {
+        "LENGTH": {
+          "TITLE": "停權時長",
+          "DESCRIPTION": "預設為 <strong>24 小時</strong>。您可以選擇其他時長或設為永久。"
+        },
+        "RECORD": {
+          "TITLE": "一切都有記錄",
+          "DESCRIPTION": "與 Filo 的其他處分一樣，停權也有<strong>自己的個案</strong>和原因。"
+        }
+      },
+      "SCENE": {
+        "REASON": "該使用者為了規避生效中的處分而離開了伺服器。"
+      },
+      "QUESTIONS": {
+        "WHO": {
+          "QUESTION": "會將所有離開的人停權嗎？",
+          "ANSWER": "不會，只有離開時正被 Filo 禁言的成員。其他人可以自由離開和回來"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些權限？",
+          "ANSWER": "對成員停權"
+        }
+      },
+      "ACTIONS": {
+        "TITLE": "Filo 會怎麼做",
+        "DESCRIPTION": "選擇如何處理在禁言期間離開的人",
+        "CHOICES": {
+          "TEMPBAN": "限時停權",
+          "BAN": "永久停權"
+        }
+      }
+    },
+    "WELCOMES": {
+      "HOW_IT_WORKS": "有人加入時，Filo 會在您選擇的頻道中，用您寫的訊息向對方打招呼。",
+      "STEPS": {
+        "ENABLE": "用 <code>/welcomes enable module:Welcome message</code> <strong>啟用</strong>",
+        "CHANNEL": "用 <code>/welcomes channel</code> <strong>選擇頻道</strong>",
+        "MESSAGE": "用 <code>/welcomes message</code> <strong>撰寫您的訊息</strong>"
+      },
+      "OPTIONS": {
+        "MESSAGE": {
+          "TITLE": "屬於您自己的訊息",
+          "DESCRIPTION": "超過 <strong>40 個變數</strong>會自動填入，例如 <code>&#123;&#123;user.tag&#125;&#125;</code> 或 <code>&#123;&#123;server.members&#125;&#125;</code>。"
+        },
+        "TYPE": {
+          "TITLE": "一般或加上外框",
+          "DESCRIPTION": "可以當作一般訊息傳送，也可以用您選擇的顏色以<strong>嵌入訊息</strong>傳送。"
+        }
+      },
+      "SCENE": {
+        "MESSAGE": "歡迎 <mark>@noa</mark> 來到 <strong>Stargazers</strong> 伺服器！ 😉<br>有了你，我們現在共有 <strong>1,284</strong> 位成員！ 🎉",
+        "REPLY": "嗨，noa！很高興你來了 👋"
+      },
+      "QUESTIONS": {
+        "DEFAULT": {
+          "QUESTION": "我必須自己寫訊息嗎？",
+          "ANSWER": "不必。Filo 內建一則英文訊息，您可以隨時變更"
+        },
+        "ROLE": {
+          "QUESTION": "也能給予身分組嗎？",
+          "ANSWER": "可以。使用「歡迎身分組」，Filo 會給每位加入的人一個身分組"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些權限？",
+          "ANSWER": "在您選擇的頻道中需要檢視頻道和傳送訊息權限；如果是嵌入訊息，還需要嵌入連結權限"
+        }
+      }
+    },
+    "WELCOMES_ROLE": {
+      "HOW_IT_WORKS": "新成員一加入，Filo 就會給予身分組，不必等任何人就能看到自己的頻道。",
+      "STEPS": {
+        "ENABLE": "用 <code>/welcomes enable module:Welcome role</code> <strong>啟用</strong>",
+        "ROLE": "用 <code>/welcomes role</code> <strong>選擇身分組</strong>",
+        "ORDER": "在伺服器設定中<strong>將 Filo 的身分組移到它上方</strong>"
+      },
+      "OPTIONS": {
+        "ROLE": {
+          "TITLE": "您想要的身分組",
+          "DESCRIPTION": "任何<strong>低於 Filo</strong> 的身分組都可以，@everyone 和由其他應用程式管理的除外。"
+        },
+        "TOGETHER": {
+          "TITLE": "有沒有訊息都可以",
+          "DESCRIPTION": "身分組和歡迎訊息<strong>分開</strong>啟用。可以只用其中一個，也可以兩個都用。"
+        }
+      },
+      "SCENE": {
+        "ROLE": "探險家"
+      },
+      "QUESTIONS": {
+        "FAILS": {
+          "QUESTION": "為什麼 Filo 沒有給予身分組？",
+          "ANSWER": "請確認 Filo 擁有「管理身分組」權限，而且它的身分組高於您要給予的身分組"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些權限？",
+          "ANSWER": "管理身分組"
+        }
+      }
+    },
+    "FAREWELLS": {
+      "HOW_IT_WORKS": "有人離開時，Filo 會在您選擇的頻道中道別，讓社群知道，也不會有人默默離開。",
+      "STEPS": {
+        "ENABLE": "用 <code>/farewells enable</code> <strong>啟用</strong>",
+        "CHANNEL": "用 <code>/farewells channel</code> <strong>選擇頻道</strong>",
+        "MESSAGE": "用 <code>/farewells message</code> <strong>撰寫您的訊息</strong>"
+      },
+      "OPTIONS": {
+        "MESSAGE": {
+          "TITLE": "屬於您自己的訊息",
+          "DESCRIPTION": "超過 <strong>40 個變數</strong>會自動填入，例如 <code>&#123;&#123;user.tag&#125;&#125;</code> 或 <code>&#123;&#123;server.members&#125;&#125;</code>。"
+        },
+        "TYPE": {
+          "TITLE": "一般或加上外框",
+          "DESCRIPTION": "可以當作一般訊息傳送，也可以用您選擇的顏色以<strong>嵌入訊息</strong>傳送。"
+        }
+      },
+      "SCENE": {
+        "MESSAGE": "再見，<strong>leo</strong>！ 😧<br>我們期待你重返 <strong>Stargazers</strong>。 👋",
+        "REPLY": "我們會想你的，leo！"
+      },
+      "QUESTIONS": {
+        "DEFAULT": {
+          "QUESTION": "我必須自己寫訊息嗎？",
+          "ANSWER": "不必。Filo 內建一則英文訊息，您可以隨時變更"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些權限？",
+          "ANSWER": "在您選擇的頻道中需要檢視頻道和傳送訊息權限；如果是嵌入訊息，還需要嵌入連結權限"
+        }
+      }
+    },
+    "MEMBER_COUNTER": {
+      "HOW_IT_WORKS": "Filo 會把成員人數寫在大家都看得到的語音頻道名稱中，並隨著成員進出而更新。",
+      "STEPS": {
+        "ENABLE": "用 <code>/member-counter enable</code> <strong>啟用</strong>",
+        "CHANNEL": "用 <code>/member-counter channel</code> <strong>選擇語音頻道</strong>",
+        "NAME": "用 <code>/member-counter name</code> <strong>變更文字</strong>"
+      },
+      "OPTIONS": {
+        "NAME": {
+          "TITLE": "您想要的文字",
+          "DESCRIPTION": "最多 <strong>100 個字元</strong>。在要顯示數字的位置寫上 <code>&#123;&#123;members&#125;&#125;</code>。"
+        },
+        "NICKNAME": {
+          "TITLE": "也能放在 Filo 的暱稱",
+          "DESCRIPTION": "計數器可以顯示在 <strong>Filo 的暱稱</strong>中，並使用自己的文字，最多 32 個字元。"
+        }
+      },
+      "SCENE": {
+        "COUNTER": "👥 成員：1,284"
+      },
+      "QUESTIONS": {
+        "DELAY": {
+          "QUESTION": "為什麼數字沒有立刻改變？",
+          "ANSWER": "Filo 最快每 15 分鐘更新一次"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些權限？",
+          "ANSWER": "檢視頻道、連接和管理頻道；如果使用暱稱，還需要變更暱稱"
+        }
+      }
+    },
+    "LOGGING": {
+      "HOW_IT_WORKS": "Filo 會把您伺服器上發生的事記錄在私人頻道中，讓您的團隊知道什麼時候有了什麼變化。",
+      "STEPS": {
+        "ENABLE": "用 <code>/logging enable</code> <strong>啟用</strong>",
+        "EVENTS": "用 <code>/logging events</code> <strong>選擇要記錄的內容</strong>",
+        "CHANNEL": "用 <code>/logging channel</code> <strong>選擇記錄位置</strong>"
+      },
+      "OPTIONS": {
+        "EVENTS": {
+          "TITLE": "25 種事件",
+          "DESCRIPTION": "從編輯訊息到新增身分組，<strong>只啟用您需要的</strong>。"
+        },
+        "CHANNELS": {
+          "TITLE": "各就各位",
+          "DESCRIPTION": "可以把所有內容傳送到一個頻道，也可以<strong>讓每種事件都有自己的頻道</strong>。"
+        }
+      },
+      "SCENE": {
+        "MESSAGE_LOG": "訊息記錄",
+        "DELETED": "訊息刪除。",
+        "TEXT": "忘了我剛剛說的吧",
+        "MEMBER_LOG": "成員記錄",
+        "JOINED": "成員加入。"
+      },
+      "QUESTIONS": {
+        "PRIVATE": {
+          "QUESTION": "誰可以看到記錄？",
+          "ANSWER": "能看到該頻道的人。我們建議使用只有您的團隊才能開啟的頻道"
+        },
+        "PERMISSIONS": {
+          "QUESTION": "Filo 需要哪些權限？",
+          "ANSWER": "管理 Webhook，因為 Filo 就是透過它在頻道中寫入內容"
+        }
+      },
+      "KINDS": {
+        "TITLE": "可以記錄什麼",
+        "DESCRIPTION": "以下任何一項的變更",
+        "CHOICES": {
+          "MESSAGES": "訊息",
+          "MEMBERS": "成員",
+          "CHANNELS": "頻道",
+          "ROLES": "身分組",
+          "SANCTIONS": "處分",
+          "BANS": "停權",
+          "INVITES": "邀請",
+          "THREADS": "討論串",
+          "STAGES": "舞台"
+        }
+      }
+    },
+    "REPORTS": {
+      "HOW_IT_WORKS": "成員可以直接從 Discord 的選單檢舉訊息或其他成員，檢舉會送到私人頻道，由您的團隊審查。",
+      "STEPS": {
+        "ENABLE": "用 <code>/setup</code> <strong>開啟設定</strong>，然後前往 Community modules → Reports",
+        "CHANNEL": "<strong>選擇</strong>接收檢舉的<strong>頻道</strong>",
+        "REVIEW": "用按鈕<strong>逐一審查</strong>：核准、拒絕或忽略"
+      },
+      "OPTIONS": {
+        "SEPARATE": {
+          "TITLE": "訊息與成員",
+          "DESCRIPTION": "每種檢舉都有<strong>自己的設定</strong>和自己的頻道。"
+        },
+        "NOTIFY": {
+          "TITLE": "通知您的團隊",
+          "DESCRIPTION": "收到檢舉時，最多可提及 <strong>5 個身分組</strong>。"
+        },
+        "DETAIL": {
+          "TITLE": "更好的檢舉",
+          "DESCRIPTION": "設定原因需要多長，並<strong>要求</strong>用連結<strong>提供證據</strong>。"
+        }
+      },
+      "SCENE": {
+        "INSULT": "這裡沒有人歡迎你，走開",
+        "REPLY": "回覆",
+        "CHANNEL": "檢舉，您團隊的私人頻道",
+        "TITLE": "檢舉記錄",
+        "PENDING": "待處理。",
+        "REASON": "一直辱罵 noa。"
+      },
+      "QUESTIONS": {
+        "ABUSE": {
+          "QUESTION": "如果有人送出太多檢舉怎麼辦？",
+          "ANSWER": "每次檢舉之間需要等待一分鐘，而且「忽略」按鈕會給該成員您所選的身分組，讓對方無法再檢舉"
+        },
+        "ANSWER": {
+          "QUESTION": "成員會知道處理結果嗎？",
+          "ANSWER": "如果您願意，在您核准或拒絕檢舉時，Filo 會傳送私人訊息給該成員"
+        }
+      }
+    },
+    "MULTI_LANGUAGE": {
+      "HOW_IT_WORKS": "選擇您伺服器的語言，Filo 就會在撰寫的所有內容中使用該語言：回覆、處分、記錄和檢舉。",
+      "STEPS": {
+        "ENABLE": "用 <code>/setup</code> <strong>開啟設定</strong>",
+        "MENU": "<strong>前往</strong> Community modules → Language",
+        "CHOOSE": "<strong>選擇語言</strong>，Filo 就會開始使用"
+      },
+      "OPTIONS": {
+        "SERVER": {
+          "TITLE": "整個伺服器共用一種語言",
+          "DESCRIPTION": "所有人看到的 Filo 都使用<strong>相同的語言</strong>，包括您的記錄和檢舉。"
+        },
+        "BACK": {
+          "TITLE": "隨時都能變更",
+          "DESCRIPTION": "您可以隨時切換回預設語言<strong>英文</strong>。"
+        }
+      },
+      "QUESTIONS": {
+        "MISSING": {
+          "QUESTION": "如果沒有我的語言，或翻譯不完整怎麼辦？",
+          "ANSWER": "您可以在 filo.gg/translate 協助翻譯 Filo"
+        },
+        "OWN": {
+          "QUESTION": "會改變我寫的訊息嗎？",
+          "ANSWER": "不會。您的歡迎和道別訊息會保持原樣"
+        }
+      },
+      "LANGUAGES": {
+        "TITLE": "可用的語言",
+        "DESCRIPTION": "Filo 在 Discord 上會說這些語言"
+      }
+    }
+  },
+  "BRAND": {
+    "TITLE": "品牌",
+    "DESCRIPTION": "介紹 Filo 時需要的一切：標誌、圖形標誌、色彩與字型，全都可以直接使用。",
+    "DOWNLOAD_KIT": "下載素材包",
+    "DOWNLOAD_LOGO": "下載標誌",
+    "ANIMATION": "Filo 圖形標誌逐筆描繪成形的動畫",
+    "VARIANTS": {
+      "SKY_ON_DARK": "深色底淺藍色",
+      "WHITE_ON_SKY": "淺藍底白色",
+      "DARK_ON_WHITE": "白底深藍色",
+      "BLACK_ON_WHITE": "白底黑色",
+      "WHITE_ON_BLACK": "黑底白色"
+    },
+    "LOGO": {
+      "TITLE": "我們的標誌",
+      "DESCRIPTION": "品牌的主要版本。只要空間足夠，請優先使用",
+      "ALT": "Filo 標誌",
+      "DOWNLOAD": "下載 PNG 格式的標誌（{{variant}}）"
+    },
+    "MARK": {
+      "TITLE": "我們的圖形標誌",
+      "DESCRIPTION": "精簡版本，適用於頭像、應用程式圖示與狹小空間",
+      "ALT": "Filo 圖形標誌",
+      "DOWNLOAD": "下載 PNG 格式的圖形標誌（{{variant}}）"
+    },
+    "SPACING": {
+      "TITLE": "安全空間",
+      "DESCRIPTION": "請務必讓標誌周圍標示的區域保持淨空，任何文字、圖片或邊框都不應進入這個範圍",
+      "LOGO_ALT": "Filo 標誌及其安全空間",
+      "MARK_ALT": "Filo 圖形標誌及其安全空間",
+      "MEASURE": "<strong>x</strong> = {{measure}}"
+    },
+    "COLORS": {
+      "TITLE": "色彩",
+      "DESCRIPTION": "點一下顏色即可複製色碼",
+      "DESCRIPTION_STATIC": "品牌色彩及其色碼",
+      "COPIED": "已複製{{name}} {{hex}}",
+      "COPY_FAILED": "無法複製{{name}}，其色碼為 {{hex}}",
+      "NAMES": {
+        "LIGHT_BLUE": "淺藍色",
+        "DARK_BLUE": "深藍色",
+        "WHITE": "白色",
+        "BLACK": "黑色"
+      },
+      "COPY": "複製 HEX 色碼"
+    },
+    "TYPOGRAPHY": {
+      "TITLE": "字型",
+      "DESCRIPTION": "兩個字型家族：一個個性鮮明，用於標題；一個親切易讀，用於內文",
+      "HEADINGS": {
+        "LABEL": "標題",
+        "WEIGHTS": "字重 900、800 與 700"
+      },
+      "TEXT": {
+        "LABEL": "內文",
+        "WEIGHTS": "字重 400 與 700"
+      }
+    },
+    "MISUSE": {
+      "TITLE": "應避免的用法",
+      "DESCRIPTION": "讓 Filo 在任何地方都能維持一致的辨識度",
+      "DISTORT": "請勿扭曲變形",
+      "ROTATE": "請勿旋轉",
+      "RECOLOR": "請勿更改顏色",
+      "LOW_CONTRAST": "請勿用在對比不足的背景上"
+    }
+  },
+  "CONTACT": {
+    "TITLE": "聯絡我們",
+    "DESCRIPTION": "有任何問題、想法或提案嗎？歡迎寫信給我們，每一則我們都會讀。",
+    "ASIDE": {
+      "TITLE": "要聊聊嗎？",
+      "DESCRIPTION": "想快速得到答覆，最好的方式就是到我們的 Discord 伺服器走一趟。",
+      "STATUS": "查看服務狀態"
+    },
+    "FORM": {
+      "LABEL": "聯絡表單",
+      "REQUIRED_NOTE": "必填欄位",
+      "STEPS": {
+        "YOU": "您的資料",
+        "MESSAGE": "您的訊息"
+      },
+      "NAME": {
+        "LABEL": "名字",
+        "PLACEHOLDER": "我們該怎麼稱呼您",
+        "ERROR": "請輸入您的名字。"
+      },
+      "DISCORD": {
+        "LABEL": "Discord 使用者名稱",
+        "PLACEHOLDER": "your_username"
+      },
+      "EMAIL": {
+        "LABEL": "電子郵件地址",
+        "PLACEHOLDER": "you@example.com",
+        "ERROR": "請輸入有效的電子郵件地址，例如 you@example.com。",
+        "HINT": "我們會回覆到這個信箱。"
+      },
+      "SUBJECT": {
+        "LABEL": "主旨",
+        "PLACEHOLDER": "您想聊些什麼",
+        "ERROR": "請告訴我們您想聊些什麼。"
+      },
+      "MESSAGE": {
+        "LABEL": "訊息",
+        "PLACEHOLDER": "慢慢寫，不用急",
+        "ERROR": "請寫下您的訊息。"
+      },
+      "CONSENT": {
+        "LABEL": "我已閱讀並同意<strong><a href=\"/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>",
+        "ERROR": "請先勾選此項目才能送出。"
+      },
+      "TERMS": {
+        "LABEL": "我已閱讀並同意<strong><a href=\"/terms\" target=\"_blank\" rel=\"noopener noreferrer\">服務條款</a></strong>",
+        "ERROR": "請先勾選此項目才能送出。"
+      },
+      "CHALLENGE": {
+        "ERROR": "請先通過驗證才能送出。",
+        "BROKEN": "驗證無法載入。請檢查您的瀏覽器是否封鎖了 Cloudflare。"
+      },
+      "NEXT": "下一步",
+      "BACK": "返回",
+      "SEND": "送出",
+      "INVALID": "尚未送出：請檢查標示的欄位。",
+      "SEND_FAILED": "我們無法送出您的訊息。您寫的內容還在這裡：請再試一次，或到我們的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 伺服器</a>留言給我們。",
+      "MAIL_FAILED": "我們無法開啟您的郵件應用程式。您寫的內容還在這裡：請寫信至 <a href=\"mailto:{{email}}\">{{email}}</a>，或到我們的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 伺服器</a>來找我們。"
+    },
+    "SENDING": "正在送出您的訊息…",
+    "SENT": {
+      "TITLE": "訊息已送出！",
+      "DESCRIPTION": "感謝您的來信，我們已收到您的訊息。",
+      "AGAIN": "再送出一則訊息"
+    },
+    "MAIL": {
+      "TITLE": "已開啟您的郵件應用程式",
+      "DESCRIPTION": "您的訊息已在那裡準備就緒，隨時可以寄出。本頁面並未送出任何內容：請在郵件應用程式中按下「傳送」，才算完成。",
+      "NOTHING": "什麼都沒開啟嗎？請寫信至 <a href=\"mailto:{{email}}\">{{email}}</a>，或到我們的 <a href=\"/discord\" target=\"_blank\" rel=\"noopener noreferrer\">Discord 伺服器</a>來找我們。",
+      "BACK": "返回表單"
+    },
+    "HELP": {
+      "TITLE": "也許問題早已有解答",
+      "DESCRIPTION": "來信之前，不妨先看看說明文件與常見問題",
+      "FAQ": "常見問題"
+    }
+  },
+  "CONSENT": {
+    "BANNER": {
+      "LABEL": "Cookie 通知",
+      "TITLE": "Cookie",
+      "DESCRIPTION": "我們使用本網站必要的 Cookie；如果您同意，還會使用其他 Cookie 來提供服務狀態通知與分析。"
+    },
+    "ACCEPT_ALL": "接受",
+    "REJECT_ALL": "拒絕",
+    "CUSTOMIZE": "自訂",
+    "PREFERENCES": {
+      "TITLE": "Cookie 偏好設定",
+      "DESCRIPTION": "請選擇 Filo 可以在此裝置上使用的項目。您可以隨時透過角落的 Cookie 按鈕變更選擇。",
+      "ALWAYS_ACTIVE": "一律啟用",
+      "SERVICES": "使用方：{{services}}",
+      "SAVE": "儲存我的選擇",
+      "CLOSE": "關閉 Cookie 偏好設定",
+      "SAVED": "您的 Cookie 偏好設定已儲存。"
+    },
+    "CATEGORIES": {
+      "NECESSARY": {
+        "NAME": "必要",
+        "DESCRIPTION": "讓網站維持運作並受到保護，並記住您的語言、Cookie 選擇，以及您是否暫停了動畫。無法關閉。"
+      },
+      "STATUS": {
+        "NAME": "服務狀態通知",
+        "DESCRIPTION": "當 Filo 發生事故或進行排定的維護時顯示通知。"
+      },
+      "ANALYTICS": {
+        "NAME": "分析",
+        "DESCRIPTION": "統計造訪次數與網站的使用情形，協助我們改善網站。"
+      }
+    }
+  },
+  "TERMS_OF_SERVICE": {
+    "RIGHTS_TO_USE_THE_SERVICE": {
+      "LIST": {
+        "TENTH_ELEMENT": "您不當使用本服務、向外部服務（或您自己）發送廣告。",
+        "EIGHTH_ELEMENT": "您參與付費（或無償）的加成活動；您擁有進行加成活動的社群。",
+        "FIRST_ELEMENT": "您未滿 13 歲。",
+        "SECOND_ELEMENT": "您從事違法、詐欺或以其他方式對個人或實體有害的活動。",
+        "THIRD_ELEMENT": "您誹謗、中傷、嘲弄、騷擾、威脅、恐嚇個人或實體，或侵害其權利。",
+        "FOURTH_ELEMENT": "您侵害 Filo 的智慧財產權或與 Filo 相關的服務；您擁有的 Discord 社群中存在侵害 Filo 的智慧財產權或與 Filo 相關的服務的主題。我們不授予使用 Filo 資源的權利。有例外情況。",
+        "FIFTH_ELEMENT": "您參與（蓄意）干擾 Filo 工作人員的工作；您使用本服務干擾 Filo 工作人員的工作；您使用社群網路干擾 Filo 工作人員的工作。",
+        "SIXTH_ELEMENT": "您開發並散布受著作權保護的素材。",
+        "SEVENTH_ELEMENT": "您利用、爭論、公布嚴重的服務錯誤；您未將嚴重錯誤告知 Filo 的工作人員（並從事上述行為）；您拒絕向 Filo 的工作人員提供所發現之嚴重錯誤的詳細資訊。",
+        "NINTH_ELEMENT": "您危害本服務的安全性、完整性、功能性。",
+        "ELEVENTH_ELEMENT": "您試圖規避停權；您在已遭停權的情況下仍使用本服務。",
+        "TWELFTH_ELEMENT": "您以錯誤且蓄意的方式使用 Filo 工作人員所提供的支援管道。"
+      },
+      "TITLE": "使用本服務的權利",
+      "FIRST_PARAGRAPH": "我們授予使用本服務的有限、非專屬且不可撤銷的權利。在下列情況下，我們可撤銷您對本服務的存取權：",
+      "SECOND_PARAGRAPH": "我們保留暫時或永久修改或暫停本服務（或其任何部分）的權利，無論是否通知。我們保留以任何理由拒絕服務的使用而不另行通知的權利，包括但不限於可能違反條件的情形。若您違反這些條件，我們保留就該違反行為發出警告，或立即將您透過 Discord 所提供的本服務建立的帳戶停權的權利。您同意，我們並無義務在將您的帳戶停權之前通知您，但您可以這麼做。"
+    },
+    "TITLE": "服務條款",
+    "DESCRIPTION": "本條款規範您對 Filo 及服務的存取與使用，以及在服務中上傳、下載或顯示的任何資訊、文字、圖形或其他素材（統稱為「內容」）。您對服務的存取與使用，以您接受並遵守本條款為條件。存取或使用服務，即表示您同意受本條款拘束。",
+    "EFFECTIVE": "生效日期",
+    "LAST_UPDATED": "最後更新",
+    "DATE": "{{year}}/{{month}}/{{day}}",
+    "INTRODUCTION": {
+      "TITLE": "簡介",
+      "FIRST_PARAGRAPH": "本服務條款（「本條款」）是 Filobot（「我們」或「我們的」）與您（「您」、「您的」、「使用者」或「終端使用者」）之間的法律協議。使用 Filo（「機器人」）、位於 <strong>{{url}}</strong> 的網站（「本網站」）或其任何別名（統稱為「本服務」），或與其互動，即表示您同意：",
+      "LIST": {
+        "FIRST_ELEMENT": "您已年滿 13 歲。",
+        "SECOND_ELEMENT": "若您已達到或超過您所在司法管轄區的成年年齡，您已閱讀、理解並接受本條款的拘束。",
+        "THIRD_ELEMENT": "若您的年齡介於 13 歲與您所在司法管轄區的成年年齡之間，您的法定監護人已審閱並同意本條款。"
+      },
+      "SECOND_PARAGRAPH": "我們保留全權決定隨時修改或修訂本條款的權利，且您同意受該等修改或修訂拘束。任何該等變更或修改將立即生效，且您繼續使用本服務，即構成您對該等變更或修改的接受及同意。若您反對任何變更或修改，您唯一的救濟方式為停止使用本服務。",
+      "THIRD_PARAGRAPH": "我們與各種平台（「平台」）整合，以向您提供我們的服務。任何平台均未為 Filo 背書，Filo 亦未為這些平台背書。Discord 與 Filo 沒有關聯。"
+    },
+    "FEEDBACKS": {
+      "LIST": {
+        "THIRD_ELEMENT": "該意見回饋不含任何第三方的機密或專有資訊。",
+        "FIRST_ELEMENT": "您有權分享該意見回饋。",
+        "SECOND_ELEMENT": "該意見回饋未侵害任何第三方的智慧財產權。",
+        "FOURTH_ELEMENT": "您的意見不會用於廣告或推廣產品或服務的目的，亦不會用於任何其他商業目的。",
+        "FIFTH_ELEMENT": "我們沒有義務審閱、考慮或實施您的意見回饋，但我們可為任何目的使用您的意見回饋，而不給予您補償。"
+      },
+      "TITLE": "意見回饋",
+      "FIRST_PARAGRAPH": "我們感謝您的回饋、想法、建議（「意見回饋」）。若您決定向我們傳送意見回饋，您聲明並保證：",
+      "SECOND_PARAGRAPH": "我們保留移除任何我們認為不當或具冒犯性的意見回饋的權利。對於您選擇在意見回饋中與我們分享的資訊，或您因分享該意見回饋而可能遭受的任何損失或損害，我們概不負責。"
+    },
+    "TERMS_OF_SALES": {
+      "TITLE": "虛擬貨幣、虛擬商品與銷售條款",
+      "FIRST_PARAGRAPH": "本服務可免費使用，但我們可能提供須付費的額外服務。在向 Filo 購買虛擬貨幣或虛擬商品（定義如下）之前，請仔細閱讀<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">銷售條款</a></strong>。"
+    },
+    "THIRD_PARTY_SERVICES": {
+      "TITLE": "第三方服務",
+      "FIRST_PARAGRAPH": "我們使用第三方服務來協助我們提供本服務，但此種使用並不表示我們為其背書，或對其行為負責或承擔法律責任。此外，本服務可能連結至第三方網站，以利其向您提供服務。若您使用這些連結，您將離開本服務。無論我們是否與該等第三方網站有關聯，我們均不對這些第三方網站、贊助該等第三方網站的組織，或其產品或服務負責，亦不為其背書。您同意，對於因您在第三方網站上或透過第三方網站進行的任何該等往來，或因本服務上出現任何第三方廣告，而招致的任何種類的損失或損害，我們概不負責，亦不承擔法律責任。"
+    },
+    "CONFIDENTIAL_INFORMATION": {
+      "TITLE": "機密資訊",
+      "FIRST_PARAGRAPH": "您同意，未經我們事先書面同意，您不會揭露 Filo 的機密資訊。「機密資訊」包括但不限於下列各項：",
+      "LIST": {
+        "FIRST_ELEMENT": "與本服務有關的任何軟體、技術、程式設計、規格、素材、指引及文件。",
+        "SECOND_ELEMENT": "與本服務效能有關的統計數據。",
+        "THIRD_ELEMENT": "某項服務中 Beta 版功能的存在及其相關資訊。",
+        "FOURTH_ELEMENT": "Filo 提供的任何其他標示為機密，或依其提出時的情況通常會被視為機密的資訊。"
+      },
+      "SECOND_PARAGRAPH": "機密資訊不包括您在使用本服務之前已知悉的資訊、非因您的過失而公開的資訊、由您獨立開發的資訊，或由第三方合法提供給您的資訊。儘管有前述規定，您仍可如實揭露 Filo 因您使用本服務而產生的付款總額。"
+    },
+    "COPYRIGHT": {
+      "TITLE": "著作權",
+      "FIRST_PARAGRAPH": "我們通常接受寄送電子郵件至 <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong> 提出的移除我們服務內容的請求。不允許使用、散布、銷售、發布我們服務的任何內容。有例外情況。若您不使用我們的內容來補充、創作或散布您的內容，我們將十分感謝。保留所有智慧財產權。"
+    },
+    "PRIVACY_POLICY": {
+      "TITLE": "隱私權政策",
+      "FIRST_PARAGRAPH": "有關我們如何蒐集、使用及揭露來自使用者的資訊，請參閱我們的<strong><a href=\"{{url}}\" target=\"_blank\" rel=\"noopener noreferrer\">隱私權政策</a></strong>。"
+    },
+    "EXPERIMENTAL_FEATURES": {
+      "TITLE": "實驗性功能或 Beta 版服務",
+      "FIRST_PARAGRAPH": "我們可能讓您存取被視為實驗性或處於 Beta 版狀態的功能或服務（「Beta 版功能」）。Beta 版功能的安全性、隱私、無障礙、可用性及可靠性標準可能較低或有所不同，且可能無法正確運作，或無法以全面推出的功能或服務的方式運作。我們納入 Beta 版功能，不應解釋為我們或任何第三方對其背書、保證、擔保或推薦。所有 Beta 版功能均依「現狀」提供，風險由您自行承擔，且您同意，對於因您使用或存取任何 Beta 版功能所引起的情事，我們不承擔任何責任。",
+      "SECOND_PARAGRAPH": "我們亦可隨時終止、暫停或修改任何 Beta 版功能，而不事先通知您。我們亦可決定不全面推出某項 Beta 版功能。我們可全權決定隨時在本服務中新增或移除 Beta 版功能。若您決定使用任何 Beta 版功能，風險完全由您自行承擔。"
+    },
+    "DISCLAIMER_OF_WARRANTY": {
+      "TITLE": "擔保免責聲明",
+      "FIRST_PARAGRAPH": "服務及本服務的素材均依「現狀」及「現有」提供，不附帶任何種類的擔保，無論明示或默示，包括但不限於默示擔保、適合性及對任何種類的適合性。不侵權。使用本服務的風險完全由您自行承擔。此外，儘管我們努力提供良好的使用者體驗，我們無法且不會聲明或保證本服務將始終安全且無錯誤，或本服務將始終在沒有延遲、中斷或瑕疵的情況下運作。前述免責聲明將在適用法律允許的範圍內適用。",
+      "SECOND_PARAGRAPH": "我們不對本服務的中斷負責。"
+    },
+    "LIMITATION_OF_LIABILITY": {
+      "TITLE": "責任限制",
+      "FIRST_PARAGRAPH": "您明確承認，我們不對使用者內容（包括但不限於其內容）以及任何第三方的誹謗、冒犯或違法行為負責，且前述情事所致的損害或不利的風險完全由您承擔。"
+    },
+    "INDEMNIFICATION": {
+      "TITLE": "賠償",
+      "FIRST_PARAGRAPH": "您同意就因下列事項所引起的任何及所有請求、損害賠償、義務、損失、責任、成本或債務，以及費用（包括但不限於律師費），為 Filobot 及其子公司、代理人、授權人、管理者及其他關係企業，以及其員工、承包商、代理人、高階主管及董事進行抗辯、予以賠償並使其免受損害：",
+      "LIST": {
+        "FIRST_ELEMENT": "您對本服務的使用及存取，包括由您傳輸或接收的任何資料或內容。",
+        "SECOND_ELEMENT": "您違反本協議的任何條款，包括但不限於您違反上述任何聲明與保證。",
+        "THIRD_ELEMENT": "您侵害任何第三方權利，包括但不限於任何隱私權或智慧財產權。",
+        "FOURTH_ELEMENT": "您違反任何適用的法律、規則或法規。",
+        "FIFTH_ELEMENT": "因您的任何使用者內容或任何透過您的帳戶提交的使用者內容所引起的任何請求或損害賠償。"
+      },
+      "SECOND_PARAGRAPH": "此抗辯及賠償義務於本協議及您對本服務的使用結束後仍繼續有效。"
+    },
+    "TERMINATION": {
+      "TITLE": "終止",
+      "FIRST_PARAGRAPH": "我們可隨時終止或暫停您對本服務的存取，包括在您實際或疑似未經授權使用本服務，或未遵守本條款的情況下。若您或 Filobot 終止您對本服務的使用，我們可刪除與您使用本服務有關的任何內容或其他素材，且我們不會因此對您或任何第三方承擔任何責任。"
+    },
+    "CONTACT": {
+      "TITLE": "聯絡方式",
+      "FIRST_PARAGRAPH": "若您對本條款有任何疑問，請透過 <strong><a href=\"mailto:{{email}}\">{{email}}</a></strong> 與我們聯絡。"
+    }
+  }
 }
