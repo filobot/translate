@@ -6,7 +6,11 @@
       "arguments": {
         "module": {
           "name": "module",
-          "description": "Module you want to enable."
+          "description": "Module you want to enable.",
+          "choices": {
+            "welcome_message": "Welcome message",
+            "welcome_role": "Welcome role"
+          }
         }
       }
     },
@@ -15,7 +19,11 @@
       "arguments": {
         "module": {
           "name": "module",
-          "description": "Module you want to disable."
+          "description": "Module you want to disable.",
+          "choices": {
+            "welcome_message": "Welcome message",
+            "welcome_role": "Welcome role"
+          }
         }
       }
     },
@@ -36,7 +44,11 @@
       "arguments": {
         "type": {
           "name": "type",
-          "description": "Way in which the welcome message will be sent."
+          "description": "Way in which the welcome message will be sent.",
+          "choices": {
+            "normal": "Normal",
+            "embed": "Embed"
+          }
         }
       }
     },
@@ -60,7 +72,11 @@
       "arguments": {
         "confirmation": {
           "name": "confirmation",
-          "description": "Are you really sure you want to reset the data for this module?"
+          "description": "Are you really sure you want to reset the data for this module?",
+          "choices": {
+            "true": "Yes",
+            "false": "No"
+          }
         }
       }
     }

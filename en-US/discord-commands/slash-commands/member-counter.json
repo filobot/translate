@@ -6,7 +6,11 @@
       "arguments": {
         "module": {
           "name": "module",
-          "description": "Module you want to enable."
+          "description": "Module you want to enable.",
+          "choices": {
+            "membercounter_channel": "Member counter channel",
+            "membercounter_nickname": "Member counter nickname"
+          }
         }
       }
     },
@@ -15,7 +19,11 @@
       "arguments": {
         "module": {
           "name": "module",
-          "description": "Module you want to disable."
+          "description": "Module you want to disable.",
+          "choices": {
+            "membercounter_channel": "Member counter channel",
+            "membercounter_nickname": "Member counter nickname"
+          }
         }
       }
     },
@@ -57,7 +65,11 @@
       "arguments": {
         "confirmation": {
           "name": "confirmation",
-          "description": "Are you really sure you want to reset the data for this module?"
+          "description": "Are you really sure you want to reset the data for this module?",
+          "choices": {
+            "true": "Yes",
+            "false": "No"
+          }
         }
       }
     }
