@@ -140,6 +140,7 @@
       "ANTI-REPEATED-TEXT": "Module that allows you to sanction users who send repeated text in the message",
       "ANTI-SPAM": "Module that allows you to avoid spam from users",
       "AUTO-MODERATION": "Module that allows you to automatically sanction users with a certain amount of warnings",
+      "COMMAND-SETTINGS": "Manage Filo's commands by enabling or disabling them",
       "COMMANDS": "Manage Filo's commands by enabling or disabling them",
       "FAREWELLS": "Module that allows you to send a goodbye message to old members",
       "LANGUAGE": "Module that allows you to set the Filo's Language",
