@@ -79,6 +79,7 @@
   "SELECT_THE_ACTION_PLACEHOLDER": "Select the action",
   "SELECT_A_USER": "You must select a user to continue.",
   "SELECT_A_USER_PLACEHOLDER": "Select a user",
+  "SELECT_A_PAGE_PLACEHOLDER": "Select a page",
   "SUBMITTED": "Submitted",
   "PRESS_BUTTON_TO_MODAL": "You must click the **{{name}}** button to display the modal.",
   "NUMBER_OF_SANCTIONS": "Number of sanctions",
