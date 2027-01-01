@@ -12,7 +12,11 @@
       "arguments": {
         "action": {
           "name": "action",
-          "description": "Action to take when someone tries to evade an active sanction."
+          "description": "Action to take when someone tries to evade an active sanction.",
+          "choices": {
+            "1": "Ban",
+            "2": "Temporary ban"
+          }
         },
         "time": {
           "name": "time",
@@ -31,7 +35,11 @@
       "arguments": {
         "confirmation": {
           "name": "confirmation",
-          "description": "Are you really sure you want to reset the data for this module?"
+          "description": "Are you really sure you want to reset the data for this module?",
+          "choices": {
+            "true": "Yes",
+            "false": "No"
+          }
         }
       }
     }
