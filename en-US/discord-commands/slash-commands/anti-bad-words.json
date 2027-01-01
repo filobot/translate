@@ -12,7 +12,18 @@
       "arguments": {
         "action": {
           "name": "action",
-          "description": "Action to take when someone sends bad words."
+          "description": "Action to take when someone sends bad words.",
+          "choices": {
+            "1": "Delete message",
+            "2": "Warn",
+            "3": "Delete message and warn",
+            "4": "Kick",
+            "5": "Mute",
+            "6": "Temporary mute",
+            "7": "Ban",
+            "8": "Temporary ban",
+            "9": "Softban"
+          }
         },
         "time": {
           "name": "time",
@@ -25,7 +36,11 @@
       "arguments": {
         "action": {
           "name": "action",
-          "description": "Action to take with the bad word."
+          "description": "Action to take with the bad word.",
+          "choices": {
+            "add": "Add",
+            "remove": "Remove"
+          }
         },
         "word": {
           "name": "word",
@@ -38,7 +53,11 @@
       "arguments": {
         "action": {
           "name": "action",
-          "description": "Action you want to carry out."
+          "description": "Action you want to carry out.",
+          "choices": {
+            "true": "Enable",
+            "false": "Disable"
+          }
         }
       }
     },
@@ -47,7 +66,11 @@
       "arguments": {
         "action": {
           "name": "action",
-          "description": "Action you want to carry out."
+          "description": "Action you want to carry out.",
+          "choices": {
+            "add": "Add",
+            "remove": "Remove"
+          }
         },
         "channel": {
           "name": "channel",
@@ -60,7 +83,11 @@
       "arguments": {
         "action": {
           "name": "action",
-          "description": "Action you want to carry out."
+          "description": "Action you want to carry out.",
+          "choices": {
+            "add": "Add",
+            "remove": "Remove"
+          }
         },
         "role": {
           "name": "role",
@@ -79,7 +106,11 @@
       "arguments": {
         "confirmation": {
           "name": "confirmation",
-          "description": "Are you really sure you want to reset the data for this module?"
+          "description": "Are you really sure you want to reset the data for this module?",
+          "choices": {
+            "true": "Yes",
+            "false": "No"
+          }
         }
       }
     }
