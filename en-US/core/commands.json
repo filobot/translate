@@ -138,6 +138,7 @@
       "ANTI-INVITES": "Module that allows you to sanction users who send invites from other servers",
       "ANTI-MASS-MENTIONS": "Module that allows you to sanction that users mention too many users",
       "ANTI-REPEATED-TEXT": "Module that allows you to sanction users who send repeated text in the message",
+      "ANTI-SCAM-LINKS": "Module that allows you to prevent users from sending scam links",
       "ANTI-SPAM": "Module that allows you to avoid spam from users",
       "AUTO-MODERATION": "Module that allows you to automatically sanction users with a certain amount of warnings",
       "COMMAND-SETTINGS": "Manage Filo's commands by enabling or disabling them",
